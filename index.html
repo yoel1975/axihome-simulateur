@@ -271,6 +271,7 @@ async function loadFromCMS(){
       if (item.monthlyRentMin) P.rentMin = item.monthlyRentMin;
       if (item.monthlyRentMax) P.rentMax = item.monthlyRentMax;
       if (item.nightlyRate) P.nightly = item.nightlyRate;
+      if (item.shortTermOccupancy) P.stOccItem = item.shortTermOccupancy;
     }
     const now = new Date();
     const R = (rules.dataItems||[]).map(i=>i.data).filter(d => !d.effectiveTo || new Date(d.effectiveTo.$date||d.effectiveTo) >= now);
@@ -360,7 +361,7 @@ function update(){
   $('vizCost').setAttribute('aria-label','Prix '+pct(price,total)+', taxe '+pct(t2,total)+', frais '+pct(fees,total));
   // Potentiel locatif, longue durée
   const rr = $('rent');
-  if (!rr.dataset.init){ rr.min = Math.round(P.rentMin*0.7/100)*100; rr.max = Math.round(P.rentMax*1.3/100)*100; rr.value = Math.round((P.rentMin+P.rentMax)/2/100)*100; rr.dataset.init='1'; }
+  if (!rr.dataset.init){ rr.min = Math.round(P.rentMin*0.7/100)*100; rr.max = Math.round(P.rentMin*1.5/100)*100; rr.value = Math.round(P.rentMin/100)*100; rr.dataset.init='1'; }
   const rent = +rr.value, annual = rent*12;
   const invest = price + t2 + agency + lawyer;
   const vac = annual*P.ltVac/100, maint = annual*P.ltMaint/100, mgmt = annual*P.ltMgmt/100*(1+P.vat/100), ins = P.ltIns;
@@ -368,7 +369,7 @@ function update(){
   const netBefore = annual-costs, netAfter = netBefore-taxR;
   const yp = v => (v*100).toFixed(2).replace('.',',')+' %';
   $('rentOut').textContent = fmt(rent)+' / mois';
-  $('rentNote').textContent = 'Estimation AXIHOME pour ce bien : '+fmt(P.rentMin)+' à '+fmt(P.rentMax)+' par mois.';
+  $('rentNote').textContent = 'Estimation AXIHOME pour ce bien en longue durée : '+fmt(P.rentMin)+' par mois.';
   $('ltGross').textContent = yp(annual/price);
   $('ltNet').textContent = yp(netAfter/invest);
   $('ltNetNote').textContent = 'Après charges et impôt forfaitaire de '+P.rentTax+' % ; avant impôt : '+yp(netBefore/invest);
@@ -381,13 +382,13 @@ function update(){
     + '<tr class="total"><td>Revenu net annuel</td><td>'+fmt(netAfter)+'</td></tr>';
   // Scénario courte durée
   const nr = $('night'), oc = $('occ');
-  if (!nr.dataset.init){ if (P.nightly) nr.value = P.nightly; oc.value = P.stOcc; nr.dataset.init='1'; }
+  if (!nr.dataset.init){ if (P.nightly) nr.value = P.nightly; oc.value = P.stOccItem || P.stOcc; nr.dataset.init='1'; }
   const nightly = +nr.value, occ = +oc.value/100, nights = 365*occ;
   const revTTC = nightly*nights, revHT = revTTC/(1+P.vat/100), vatAmt = revTTC-revHT;
   const fee = revTTC*P.stFee/100, mg = revHT*P.stMgmt/100, clean = nights/P.stStay*P.stClean, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
   const stNet = revHT-fee-mg-clean-ch-mt, stInvest = invest + P.stFurn;
   $('nightOut').textContent = fmt(nightly);
-  $('nightNote').textContent = P.nightly ? 'Estimation AXIHOME pour ce bien.' : 'Valeur d\'exemple : prix par nuit non renseigné pour ce bien.';
+  $('nightNote').textContent = (P.nightly ? 'Estimation AXIHOME pour ce bien' : 'Valeur d\'exemple : prix par nuit non renseigné pour ce bien') + (P.stOccItem ? ', taux d\'occupation estimé '+P.stOccItem+' %.' : '.') + ' Revenu brut ≈ '+fmt(nightly*nights/12)+' par mois.';
   $('occOut').textContent = Math.round(occ*100)+' % ('+Math.round(nights)+' nuits)';
   $('stGross').textContent = yp(revHT/price);
   $('stNet').textContent = yp(stNet/stInvest);
@@ -413,7 +414,7 @@ $('lead').addEventListener('submit',e=>{
     : 'Indiquez votre nom, une adresse e-mail valide et cochez la case de consentement.';
 });
 update();
-loadFromCMS().then(update);
+loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); update(); });
 </script>
 </body>
 </html>
