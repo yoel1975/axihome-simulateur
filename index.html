@@ -191,7 +191,7 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
       <div class="viz">
         <h3>Ce que devient le loyer annuel</h3>
         <div class="bar" id="vizRent" role="img"></div>
-        <div class="legend"><span><i class="seg-down"></i>Revenu net</span><span><i class="seg-fee"></i>Vacance, entretien, assurance, gestion</span><span><i class="seg-loan"></i>Impôt (option 10 %)</span></div>
+        <div class="legend"><span><i class="seg-down"></i>Revenu net</span><span><i class="seg-fee"></i>Entretien, gestion</span><span><i class="seg-loan"></i>Impôt (option 10 %)</span></div>
       </div>
       <table><tbody id="rentRows"></tbody></table>
       <h3 style="font-family:var(--display);font-size:19px;margin:12px 0 0">Scénario courte durée (type Airbnb)</h3>
@@ -214,10 +214,10 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
       <div class="viz">
         <h3>Ce que devient le chiffre d'affaires annuel</h3>
         <div class="bar" id="vizST" role="img"></div>
-        <div class="legend"><span><i class="seg-down"></i>Revenu net</span><span><i class="seg-loan"></i>TVA et commission</span><span><i class="seg-fee"></i>Conciergerie, ménage, charges, entretien</span></div>
+        <div class="legend"><span><i class="seg-down"></i>Revenu net</span><span><i class="seg-loan"></i>TVA et commission</span><span><i class="seg-fee"></i>Ménage, charges, entretien</span></div>
       </div>
       <table><tbody id="stRows"></tbody></table>
-      <p class="note">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : vacance, entretien, assurance, gestion. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
+      <p class="note">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
     </div>
   </details>
 
@@ -248,7 +248,7 @@ const P = {
   ltv: {first:75, replacement:70, investment:50, nonres:50, oleh:75},
   pti: 50, termMax: 30, vat: 18, agency: 2, lawyer: 1,
   rentMin: 12500, rentMax: 15000, nightly: null,
-  stOcc: 65, stFee: 15, stMgmt: 20, stClean: 200, stStay: 4, stCharges: 1500, stMaint: 5, stFurn: 60000, ltVac: 4, ltMaint: 5, ltIns: 1500, ltMgmt: 0, rentTax: 10,
+  stOcc: 65, stComm: 20, stClean: 200, stStay: 4, stCharges: 1500, stMaint: 5, stFurn: 60000, ltMaint: 5, ltMgmt: 0, rentTax: 10,
   tax: {
     single: [[0,1978745,0],[1978745,2347040,3.5],[2347040,6055070,5],[6055070,20183565,8],[20183565,Infinity,10]],
     extra:  [[0,6055070,8],[6055070,Infinity,10]]
@@ -302,9 +302,9 @@ async function loadFromCMS(){
       investment:ltv('investment','resident')||50, nonres:ltv('any','non_resident')||50, oleh:ltv('first_home','resident')||75};
     const g = (t,k,def) => { const r = one(t); return r && r[k]!=null ? r[k] : def; };
     P.pti = g('pti_max','rate',P.pti); P.termMax = g('loan_term_max','fixedValue',P.termMax);
-    P.ltVac = g('lt_vacancy','rate',P.ltVac); P.ltMaint = g('lt_maintenance','rate',P.ltMaint); P.ltIns = g('lt_insurance','fixedValue',P.ltIns);
+    P.ltMaint = g('lt_maintenance','rate',P.ltMaint);
     P.ltMgmt = g('lt_management','rate',P.ltMgmt); P.rentTax = g('rent_tax_flat','rate',P.rentTax);
-    P.stOcc = g('st_occupancy','rate',P.stOcc); P.stFee = g('st_platform_fee','rate',P.stFee); P.stMgmt = g('st_management','rate',P.stMgmt);
+    P.stOcc = g('st_occupancy','rate',P.stOcc); P.stComm = g('st_commission','rate',P.stComm);
     P.stClean = g('st_cleaning','fixedValue',P.stClean); P.stStay = g('st_avg_stay','fixedValue',P.stStay); P.stCharges = g('st_owner_charges','fixedValue',P.stCharges);
     P.stMaint = g('st_maintenance','rate',P.stMaint); P.stFurn = g('st_furnishing','fixedValue',P.stFurn);
     P.vat = g('vat','rate',P.vat); P.agency = g('agency_fee','rate',P.agency); P.lawyer = g('lawyer_fee','rate',P.lawyer);
@@ -387,8 +387,8 @@ function update(){
   if (!rr.dataset.init){ rr.min = Math.round(P.rentMin*0.7/100)*100; rr.max = Math.round(P.rentMin*1.5/100)*100; rr.value = Math.round(P.rentMin/100)*100; rr.dataset.init='1'; }
   const rent = +rr.value, annual = rent*12;
   const invest = price + t2 + agency + lawyer;
-  const vac = annual*P.ltVac/100, maint = annual*P.ltMaint/100, mgmt = annual*P.ltMgmt/100*(1+P.vat/100), ins = P.ltIns;
-  const costs = vac+maint+mgmt+ins, taxR = annual*P.rentTax/100;
+  const maint = annual*P.ltMaint/100, mgmt = annual*P.ltMgmt/100*(1+P.vat/100);
+  const costs = maint+mgmt, taxR = annual*P.rentTax/100;
   const netBefore = annual-costs, netAfter = netBefore-taxR;
   const yp = v => (v*100).toFixed(2).replace('.',',')+' %';
   $('rentOut').textContent = fmt(rent)+' / mois';
@@ -398,7 +398,7 @@ function update(){
   $('ltNetNote').textContent = 'Après charges et impôt forfaitaire de '+P.rentTax+' % ; avant impôt : '+yp(netBefore/invest);
   $('vizRent').innerHTML = seg('seg-down',netAfter,annual,pct(netAfter,annual)) + seg('seg-fee',costs,annual,pct(costs,annual)) + seg('seg-loan',taxR,annual,pct(taxR,annual));
   $('vizRent').setAttribute('aria-label','Revenu net '+pct(netAfter,annual)+', charges '+pct(costs,annual)+', impôt '+pct(taxR,annual));
-  $('rentRows').innerHTML = [['Loyer annuel',annual],['Vacance locative ('+P.ltVac+' %)',-vac],['Entretien ('+P.ltMaint+' %)',-maint],['Assurance propriétaire',-ins]]
+  $('rentRows').innerHTML = [['Loyer annuel',annual],['Entretien ('+P.ltMaint+' %)',-maint]]
     .concat(P.ltMgmt?[['Gestion locative ('+P.ltMgmt+' % + TVA)',-mgmt]]:[])
     .concat([['Impôt, option forfaitaire '+P.rentTax+' %',-taxR]])
     .map(r=>'<tr><td>'+r[0]+'</td><td>'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</td></tr>').join('')
@@ -408,8 +408,8 @@ function update(){
   if (!nr.dataset.init){ if (P.nightly) nr.value = P.nightly; oc.value = P.stOccItem || P.stOcc; nr.dataset.init='1'; }
   const nightly = +nr.value, occ = +oc.value/100, nights = 365*occ;
   const revTTC = nightly*nights, revHT = revTTC/(1+P.vat/100), vatAmt = revTTC-revHT;
-  const fee = revTTC*P.stFee/100, mg = revHT*P.stMgmt/100, clean = nights/P.stStay*P.stClean, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
-  const stNet = revHT-fee-mg-clean-ch-mt, stInvest = invest + P.stFurn;
+  const fee = revTTC*P.stComm/100, clean = nights/P.stStay*P.stClean, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
+  const stNet = revHT-fee-clean-ch-mt, stInvest = invest + P.stFurn;
   $('nightOut').textContent = fmt(nightly);
   $('nightNote').textContent = (P.nightly ? 'Estimation AXIHOME pour ce bien' : GENERIC ? 'Valeur d\'exemple, à ajuster' : 'Valeur d\'exemple : prix par nuit non renseigné pour ce bien') + (P.stOccItem ? ', taux d\'occupation estimé '+P.stOccItem+' %.' : '.') + ' Revenu brut ≈ '+fmt(nightly*nights/12)+' par mois.';
   $('occOut').textContent = Math.round(occ*100)+' % ('+Math.round(nights)+' nuits)';
@@ -417,9 +417,9 @@ function update(){
   $('stNet').textContent = yp(stNet/stInvest);
   $('stCompare').textContent = 'À comparer à '+yp(netBefore/invest)+' en longue durée avant impôt. Investissement compté avec '+fmt(P.stFurn)+' d\'ameublement.';
   const tot = revTTC;
-  $('vizST').innerHTML = stNet>0 ? seg('seg-down',stNet,tot,pct(stNet,tot)) + seg('seg-loan',vatAmt+fee,tot,pct(vatAmt+fee,tot)) + seg('seg-fee',mg+clean+ch+mt,tot,pct(mg+clean+ch+mt,tot)) : '';
+  $('vizST').innerHTML = stNet>0 ? seg('seg-down',stNet,tot,pct(stNet,tot)) + seg('seg-loan',vatAmt+fee,tot,pct(vatAmt+fee,tot)) + seg('seg-fee',clean+ch+mt,tot,pct(clean+ch+mt,tot)) : '';
   $('vizST').setAttribute('aria-label','Revenu net '+pct(Math.max(stNet,0),tot)+' du chiffre d\'affaires');
-  $('stRows').innerHTML = [['Chiffre d\'affaires TTC ('+Math.round(nights)+' nuits)',revTTC],['TVA '+P.vat+' %',-vatAmt],['Commission plateforme ('+P.stFee+' %)',-fee],['Conciergerie ('+P.stMgmt+' % du HT)',-mg],
+  $('stRows').innerHTML = [['Chiffre d\'affaires TTC ('+Math.round(nights)+' nuits)',revTTC],['TVA '+P.vat+' %',-vatAmt],['Commission société de gestion, tout compris ('+P.stComm+' % du CA TTC)',-fee],
     ['Ménage et linge ('+fmt(P.stClean)+' par séjour de '+P.stStay+' nuits)',-clean],['Arnona, vaad bayit, énergie, internet',-ch],['Entretien et usure ('+P.stMaint+' %)',-mt]]
     .map(r=>'<tr><td>'+r[0]+'</td><td>'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</td></tr>').join('')
     + '<tr class="total"><td>Revenu net annuel avant impôt</td><td>'+(stNet<0?'− ':'')+fmt(Math.abs(stNet))+'</td></tr>';
