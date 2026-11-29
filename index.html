@@ -67,7 +67,7 @@ td small{display:block;color:var(--muted);font-size:12px}
 .viz{display:flex;flex-direction:column;gap:8px}
 .viz h3{font-size:14px;font-weight:600;margin:0;color:var(--muted)}
 .bar{position:relative;display:flex;height:34px;border-radius:10px;overflow:hidden;background:var(--line)}
-.bar span{display:flex;align-items:center;padding:0 10px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;color:#fff;transition:flex-basis .25s}
+.bar span{box-sizing:border-box;min-width:0;display:flex;align-items:center;padding:0 10px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;color:#fff;transition:flex-basis .25s}
 .seg-down{background:var(--teal)}.seg-loan{background:var(--wine)}.seg-int{background:var(--salmon);color:#00050B!important}
 .seg-tax{background:var(--wine)}.seg-fee{background:var(--salmon);color:#00050B!important}.seg-price{background:var(--teal)}.seg-opt{background:var(--muted)}
 .cap{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--fg)}
@@ -115,7 +115,7 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
     <div class="body">
       <div class="field">
         <div class="top"><label for="down">Apport personnel</label><output id="downOut"></output></div>
-        <input type="range" id="down" min="25" max="100" step="1" value="50">
+        <input type="range" id="down" min="25" max="100" step="1" value="25">
         <div class="note" id="downNote"></div>
       </div>
       <div class="grid2">
@@ -336,6 +336,8 @@ function update(){
   const minDownPct = 100 - P.ltv[st];
   const down = $('down');
   down.min = minDownPct;
+  // Au changement de profil (et tant que l'internaute n'a pas bougé le curseur), l'apport se place sur le minimum du profil
+  if (down.dataset.snap !== st && down.dataset.snap !== 'user:'+st) { down.value = minDownPct; down.dataset.snap = st; }
   if (+down.value < minDownPct) down.value = minDownPct;
   const dPct = +down.value, downAmt = price*dPct/100, loan = price - downAmt;
   const n = +$('years').value*12, r = +$('rate').value/100/12;
@@ -429,6 +431,8 @@ function update(){
   if (st==='investment'||st==='nonres'){ tf.className='flag'; tf.textContent='Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.'; }
   else { tf.className=''; tf.textContent=''; }
 }
+// Dès que l'internaute règle lui-même l'apport, on garde sa valeur jusqu'au prochain changement de profil
+$('down').addEventListener('input',()=>{ $('down').dataset.snap = 'user:'+status(); });
 document.querySelectorAll('input').forEach(i=>i.addEventListener('input',update));
 $('lead').addEventListener('submit',e=>{
   e.preventDefault();
@@ -438,7 +442,7 @@ $('lead').addEventListener('submit',e=>{
     : 'Indiquez votre nom, une adresse e-mail valide et cochez la case de consentement.';
 });
 update();
-loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); update(); });
+loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; update(); });
 </script>
 </body>
 </html>
