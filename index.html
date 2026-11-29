@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -25,13 +25,13 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-
 .site{position:sticky;top:0;z-index:10;background:#F5EBE9;border-bottom:1px solid #e6d6d2;color-scheme:light}
 .site-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;min-height:72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .logo{display:block;line-height:0;text-decoration:none}.logo img{height:68px;width:auto;display:block}
-.site nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.site nav{display:flex;gap:22px;margin-inline-start:auto;font-size:15px}
 .site nav a{color:#00050B;text-decoration:none;font-weight:500}
 .site nav a:hover{color:#9F200F}
 .back{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1.5px solid #9F200F;color:#9F200F;text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
 .back:hover{background:#9F200F;color:#fff}
 .site a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-@media (max-width:760px){.site nav{display:none}.logo img{height:52px}.back{margin-left:auto;padding:7px 12px;font-size:13px}}
+@media (max-width:760px){.site nav{display:none}.logo img{height:52px}.lang{margin-inline-start:auto}.back{padding:7px 12px;font-size:13px}}
 .wrap{max-width:760px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
 .proto{font-size:13px;color:var(--warn);border:1px dashed var(--warn);border-radius:12px;padding:8px 12px}
 .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600}
@@ -67,11 +67,11 @@ input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
 .result{background:var(--bg);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
 .big{font-family:var(--display);font-size:clamp(30px,7vw,42px);font-variant-numeric:tabular-nums;line-height:1.1}
 .note{font-size:13px;color:var(--muted)}
-.flag{font-size:14px;padding:10px 12px;border-radius:12px;border-left:4px solid var(--warn);background:var(--bg)}
+.flag{font-size:14px;padding:10px 12px;border-radius:12px;border-inline-start:4px solid var(--warn);background:var(--bg)}
 .flag.ok{border-color:var(--ok)}
 table{width:100%;border-collapse:collapse;font-size:15px}
 td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px}
+td:last-child{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap;padding-inline-start:12px}
 tr.total td{border-bottom:none;font-weight:600;font-size:17px;padding-top:12px}
 td small{display:block;color:var(--muted);font-size:12px}
 .viz{display:flex;flex-direction:column;gap:8px}
@@ -82,7 +82,7 @@ td small{display:block;color:var(--muted);font-size:12px}
 .seg-tax{background:var(--wine)}.seg-fee{background:var(--salmon);color:#00050B!important}.seg-price{background:var(--teal)}.seg-opt{background:var(--muted)}
 .cap{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--fg)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
 @media (prefers-reduced-motion:reduce){.bar span{transition:none}}
 .cta{display:flex;flex-direction:column;gap:12px;border:1.5px solid var(--line);border-radius:24px;padding:20px}
 button{font:inherit;font-weight:600;background:var(--wine);color:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer;align-self:flex-start}
@@ -91,106 +91,114 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .check input{margin-top:4px}
 .legal{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){summary .chev{transition:none}}
+.lang{display:flex;gap:2px;border:1.5px solid #e0cbc6;border-radius:999px;padding:2px;background:#fff}
+.lang button{background:transparent;color:#4F4F4F;padding:5px 10px;font-size:13px;font-weight:600;border-radius:999px;align-self:auto}
+.lang button[aria-pressed=true]{background:#00050B;color:#fff}
+[dir=rtl] .eyebrow{letter-spacing:0}
 </style>
 </head>
 <body>
 <header class="site">
   <div class="site-in">
-    <a class="logo" href="https://www.axihome.co.il/"><img src="https://static.wixstatic.com/media/e39aef_0779608123fa4b6991f95d5d103f84a4~mv2.png/v1/fill/w_290,h_205,al_c,q_85/axihome-logo.png" width="96" height="68" alt="AXIHOME, retour à l'accueil"></a>
-    <nav aria-label="Menu du site">
-      <a href="https://www.axihome.co.il/">Accueil</a>
-      <a href="https://www.axihome.co.il/2-e-main">Seconde main</a>
-      <a href="https://www.axihome.co.il/#About%20Us">À propos</a>
-      <a href="https://www.axihome.co.il/#Contact%20Us">Contact</a>
+    <a class="logo" id="navLogo" href="https://www.axihome.co.il/"><img src="https://static.wixstatic.com/media/e39aef_0779608123fa4b6991f95d5d103f84a4~mv2.png/v1/fill/w_290,h_205,al_c,q_85/axihome-logo.png" width="96" height="68" data-i-alt="logoAlt" alt="AXIHOME, retour à l'accueil"></a>
+    <nav data-i-aria="navLabel" aria-label="Menu du site">
+      <a id="navHome" href="https://www.axihome.co.il/" data-i="nav_home">Accueil</a>
+      <a id="navResale" href="https://www.axihome.co.il/2-e-main" data-i="nav_resale">Seconde main</a>
+      <a id="navAbout" href="https://www.axihome.co.il/#About%20Us" data-i="nav_about">À propos</a>
+      <a id="navContact" href="https://www.axihome.co.il/#Contact%20Us" data-i="nav_contact">Contact</a>
     </nav>
+    <div class="lang" role="group" data-i-aria="langLabel" aria-label="Langue">
+      <button type="button" data-lang="fr" lang="fr">FR</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+    </div>
     <a class="back" id="backLink" href="https://www.axihome.co.il/">← Retour au site</a>
   </div>
 </header>
 
 <div class="wrap">
-  <div class="proto">Chargement des données du bien…</div>
+  <div class="proto" data-i="loading">Chargement des données du bien…</div>
 
   <header>
-    <div class="eyebrow">Préparez votre acquisition</div>
+    <div class="eyebrow" data-i="eyebrow">Préparez votre acquisition</div>
     <h1 id="ptitle">Appartement 3 pièces à 50 m du boulevard Rothschild</h1>
     <div class="rule"><i></i><b></b></div>
   </header>
-  <div class="prop" id="propLine"><span>Tel-Aviv, Ahad Ha'am 81</span><span>Prix&nbsp;: <strong id="pprice">4 890 000 ₪</strong></span><span>70 m², 3 pièces</span></div>
+  <div class="prop" id="propLine"><bdi id="propAddr">Tel-Aviv, Ahad Ha'am 81</bdi><span><span data-i="price_lbl">Prix&nbsp;:</span> <strong id="pprice">4 890 000 ₪</strong></span><span id="propSize">70 m², 3 pièces</span></div>
   <div class="field" id="priceField" hidden>
-    <div class="top"><label for="priceIn">Prix du bien (₪)</label><output id="priceOut"></output></div>
+    <div class="top"><label for="priceIn" data-i="price_field">Prix du bien (₪)</label><output id="priceOut"></output></div>
     <input type="number" id="priceIn" min="300000" max="60000000" step="10000" value="3000000" inputmode="numeric">
   </div>
 
   <section aria-labelledby="st">
-    <h2 id="st" style="font-size:18px;margin-bottom:10px">Votre situation</h2>
+    <h2 id="st" style="font-size:18px;margin-bottom:10px" data-i="situation">Votre situation</h2>
     <div class="status" role="radiogroup" aria-labelledby="st">
-      <label><input type="radio" name="status" id="s-first" value="first" checked><span>Résident, premier logement</span></label>
-      <label><input type="radio" name="status" id="s-repl" value="replacement"><span>Résident, logement de remplacement</span></label>
-      <label><input type="radio" name="status" id="s-inv" value="investment"><span>Résident, investissement</span></label>
-      <label><input type="radio" name="status" id="s-nr" value="nonres"><span>Non-résident</span></label>
-      <label><input type="radio" name="status" id="s-oleh" value="oleh"><span>Olé hadash</span></label>
+      <label><input type="radio" name="status" id="s-first" value="first" checked><span data-i="s_first">Résident, premier logement</span></label>
+      <label><input type="radio" name="status" id="s-repl" value="replacement"><span data-i="s_repl">Résident, logement de remplacement</span></label>
+      <label><input type="radio" name="status" id="s-inv" value="investment"><span data-i="s_inv">Résident, investissement</span></label>
+      <label><input type="radio" name="status" id="s-nr" value="nonres"><span data-i="s_nr">Non-résident</span></label>
+      <label><input type="radio" name="status" id="s-oleh" value="oleh"><span data-i="s_oleh">Olé hadash</span></label>
     </div>
   </section>
 
   <details open id="d1">
-    <summary><h2>Simulateur de financement</h2><span class="chev" aria-hidden="true">+</span></summary>
+    <summary><h2 data-i="fin_title">Simulateur de financement</h2><span class="chev" aria-hidden="true">+</span></summary>
     <div class="body">
       <div class="field">
-        <div class="top"><label for="down">Apport personnel</label><output id="downOut"></output></div>
+        <div class="top"><label for="down" data-i="down_lbl">Apport personnel</label><output id="downOut"></output></div>
         <input type="range" id="down" min="25" max="100" step="1" value="25">
         <div class="note" id="downNote"></div>
       </div>
       <div class="grid2">
         <div class="field">
-          <div class="top"><label for="years">Durée du crédit</label><output id="yearsOut"></output></div>
+          <div class="top"><label for="years" data-i="years_lbl">Durée du crédit</label><output id="yearsOut"></output></div>
           <input type="range" id="years" min="5" max="30" step="1" value="25">
         </div>
         <div class="field">
-          <div class="top"><label for="rate">Taux annuel</label><output id="rateOut"></output></div>
+          <div class="top"><label for="rate" data-i="rate_lbl">Taux annuel</label><output id="rateOut"></output></div>
           <input type="range" id="rate" min="1" max="8" step="0.05" value="4.5">
         </div>
       </div>
       <div class="field">
-        <div class="top"><label for="income">Revenu net mensuel du foyer (facultatif)</label></div>
-        <input type="number" id="income" inputmode="numeric" min="0" step="1000" placeholder="ex. 40 000">
+        <div class="top"><label for="income" data-i="income_lbl">Revenu net mensuel du foyer (facultatif)</label></div>
+        <input type="number" id="income" inputmode="numeric" min="0" step="1000" data-i-ph="income_ph" placeholder="ex. 40 000">
       </div>
       <div class="result" aria-live="polite">
-        <div class="note">Montant du crédit&nbsp;: <strong id="loanOut"></strong></div>
-        <div class="note">Mensualité estimée</div>
+        <div class="note"><span data-i="loan_lbl">Montant du crédit&nbsp;:</span> <strong id="loanOut"></strong></div>
+        <div class="note" data-i="monthly_lbl">Mensualité estimée</div>
         <div class="big" id="monthly"></div>
         <div id="ptiFlag"></div>
       </div>
       <div class="viz">
-        <h3>Répartition du financement</h3>
+        <h3 data-i="viz_fin">Répartition du financement</h3>
         <div class="bar" id="vizFin" role="img"></div>
-        <div class="legend"><span><i class="seg-down"></i>Apport</span><span><i class="seg-loan"></i>Crédit bancaire</span><span>▏ plafond de financement</span></div>
+        <div class="legend"><span><i class="seg-down"></i><span data-i="lg_down">Apport</span></span><span><i class="seg-loan"></i><span data-i="lg_loan">Crédit bancaire</span></span><span data-i="lg_cap">▏ plafond de financement</span></div>
       </div>
       <div class="viz">
-        <h3>Ce que vous rembourserez au total</h3>
+        <h3 data-i="viz_repay">Ce que vous rembourserez au total</h3>
         <div class="bar" id="vizRepay" role="img"></div>
-        <div class="legend"><span><i class="seg-loan"></i>Capital emprunté</span><span><i class="seg-int"></i>Intérêts</span></div>
+        <div class="legend"><span><i class="seg-loan"></i><span data-i="lg_capital">Capital emprunté</span></span><span><i class="seg-int"></i><span data-i="lg_interest">Intérêts</span></span></div>
       </div>
-      <p class="note">Calcul à taux constant, hors assurance, frais bancaires et indexation. Plafonds appliqués selon la directive 329 de la Banque d'Israël&nbsp;: financement maximal selon votre situation, durée maximale de 30 ans, mensualité limitée à 50&nbsp;% du revenu.</p>
+      <p class="note" data-i="fin_note">Calcul à taux constant, hors assurance, frais bancaires et indexation. Plafonds appliqués selon la directive 329 de la Banque d'Israël&nbsp;: financement maximal selon votre situation, durée maximale de 30 ans, mensualité limitée à 50&nbsp;% du revenu.</p>
     </div>
   </details>
 
   <details class="alt" open id="d2">
-    <summary><h2>Coût global d'acquisition</h2><span class="chev" aria-hidden="true">+</span></summary>
+    <summary><h2 data-i="cost_title">Coût global d'acquisition</h2><span class="chev" aria-hidden="true">+</span></summary>
     <div class="body">
       <table>
         <tbody id="costRows"></tbody>
       </table>
       <div class="grid2">
-        <div class="field"><label class="note" for="reno">Budget rénovation (facultatif, ₪)</label><input type="number" id="reno" min="0" step="10000" placeholder="0"></div>
-        <div class="field"><label class="note" for="furn">Budget ameublement (facultatif, ₪)</label><input type="number" id="furn" min="0" step="5000" placeholder="0"></div>
+        <div class="field"><label class="note" for="reno" data-i="reno_lbl">Budget rénovation (facultatif, ₪)</label><input type="number" id="reno" min="0" step="10000" placeholder="0"></div>
+        <div class="field"><label class="note" for="furn" data-i="furn_lbl">Budget ameublement (facultatif, ₪)</label><input type="number" id="furn" min="0" step="5000" placeholder="0"></div>
       </div>
       <div class="viz">
-        <h3>Composition du budget</h3>
+        <h3 data-i="viz_cost">Composition du budget</h3>
         <div class="bar" id="vizCost" role="img"></div>
-        <div class="legend"><span><i class="seg-price"></i>Prix</span><span><i class="seg-tax"></i>Taxe d'acquisition</span><span><i class="seg-fee"></i>Honoraires</span><span><i class="seg-opt"></i>Travaux et mobilier</span></div>
+        <div class="legend"><span><i class="seg-price"></i><span data-i="lg_price">Prix</span></span><span><i class="seg-tax"></i><span data-i="lg_tax">Taxe d'acquisition</span></span><span><i class="seg-fee"></i><span data-i="lg_fees">Honoraires</span></span><span><i class="seg-opt"></i><span data-i="lg_opt">Travaux et mobilier</span></span></div>
       </div>
       <div class="result">
-        <div class="note">Budget total nécessaire</div>
+        <div class="note" data-i="total_lbl">Budget total nécessaire</div>
         <div class="big" id="total"></div>
         <div class="note" id="cash"></div>
       </div>
@@ -199,73 +207,264 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
   </details>
 
   <details class="alt" open id="d3">
-    <summary><h2>Potentiel locatif</h2><span class="chev" aria-hidden="true">+</span></summary>
+    <summary><h2 data-i="rent_title">Potentiel locatif</h2><span class="chev" aria-hidden="true">+</span></summary>
     <div class="body">
-      <h3 style="font-family:var(--display);font-size:19px;margin:0">Scénario longue durée</h3>
+      <h3 style="font-family:var(--display);font-size:19px;margin:0" data-i="lt_title">Scénario longue durée</h3>
       <div class="field">
-        <div class="top"><label for="rent">Loyer mensuel, location longue durée</label><output id="rentOut"></output></div>
+        <div class="top"><label for="rent" data-i="rent_lbl">Loyer mensuel, location longue durée</label><output id="rentOut"></output></div>
         <input type="range" id="rent" min="5000" max="20000" step="100" value="13750">
         <div class="note" id="rentNote"></div>
       </div>
       <div class="grid2">
-        <div class="result"><div class="note">Rendement brut</div><div class="big" id="ltGross"></div><div class="note">Loyer annuel / prix du bien</div></div>
-        <div class="result"><div class="note">Rendement net estimé</div><div class="big" id="ltNet"></div><div class="note" id="ltNetNote"></div></div>
+        <div class="result"><div class="note" data-i="gross_lbl">Rendement brut</div><div class="big" id="ltGross"></div><div class="note" data-i="gross_sub">Loyer annuel / prix du bien</div></div>
+        <div class="result"><div class="note" data-i="net_lbl">Rendement net estimé</div><div class="big" id="ltNet"></div><div class="note" id="ltNetNote"></div></div>
       </div>
       <div class="viz">
-        <h3>Ce que devient le loyer annuel</h3>
+        <h3 data-i="viz_rent">Ce que devient le loyer annuel</h3>
         <div class="bar" id="vizRent" role="img"></div>
-        <div class="legend"><span><i class="seg-down"></i>Revenu net</span><span><i class="seg-fee"></i>Entretien, gestion</span><span><i class="seg-loan"></i>Impôt (option 10 %)</span></div>
+        <div class="legend"><span><i class="seg-down"></i><span data-i="lg_net">Revenu net</span></span><span><i class="seg-fee"></i><span data-i="lg_maint">Entretien, gestion</span></span><span><i class="seg-loan"></i><span id="lgTaxR">Impôt (option 10 %)</span></span></div>
       </div>
       <table><tbody id="rentRows"></tbody></table>
-      <h3 style="font-family:var(--display);font-size:19px;margin:18px 0 0;padding-top:24px;border-top:2px solid var(--line)">Scénario courte durée (type Airbnb)</h3>
-      <div class="flag"><strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (רע"פ 48804-06-25, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</div>
+      <h3 style="font-family:var(--display);font-size:19px;margin:18px 0 0;padding-top:24px;border-top:2px solid var(--line)" data-i="st_title">Scénario courte durée (type Airbnb)</h3>
+      <div class="flag" data-i-html="st_flag"><strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (<bdi>רע"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</div>
       <div class="grid2">
         <div class="field">
-          <div class="top"><label for="night">Prix moyen par nuit</label><output id="nightOut"></output></div>
+          <div class="top"><label for="night" data-i="night_lbl">Prix moyen par nuit</label><output id="nightOut"></output></div>
           <input type="range" id="night" min="300" max="2500" step="10" value="800">
           <div class="note" id="nightNote"></div>
         </div>
         <div class="field">
-          <div class="top"><label for="occ">Taux d'occupation</label><output id="occOut"></output></div>
+          <div class="top"><label for="occ" data-i="occ_lbl">Taux d'occupation</label><output id="occOut"></output></div>
           <input type="range" id="occ" min="30" max="95" step="1" value="65">
         </div>
       </div>
       <div class="grid2">
-        <div class="result"><div class="note">Rendement brut (CA hors TVA / prix)</div><div class="big" id="stGross"></div></div>
-        <div class="result"><div class="note">Rendement net estimé, avant impôt sur le revenu</div><div class="big" id="stNet"></div><div class="note" id="stCompare"></div></div>
+        <div class="result"><div class="note" data-i="st_gross_lbl">Rendement brut (CA hors TVA / prix)</div><div class="big" id="stGross"></div></div>
+        <div class="result"><div class="note" data-i="st_net_lbl">Rendement net estimé, avant impôt sur le revenu</div><div class="big" id="stNet"></div><div class="note" id="stCompare"></div></div>
       </div>
       <div class="viz">
-        <h3>Ce que devient le chiffre d'affaires annuel</h3>
+        <h3 data-i="viz_st">Ce que devient le chiffre d'affaires annuel</h3>
         <div class="bar" id="vizST" role="img"></div>
-        <div class="legend"><span><i class="seg-down"></i>Revenu net</span><span><i class="seg-loan"></i>TVA et commission</span><span><i class="seg-fee"></i>Charges, entretien</span></div>
+        <div class="legend"><span><i class="seg-down"></i><span data-i="lg_net">Revenu net</span></span><span><i class="seg-loan"></i><span data-i="lg_vat">TVA et commission</span></span><span><i class="seg-fee"></i><span data-i="lg_charges">Charges, entretien</span></span></div>
       </div>
       <table><tbody id="stRows"></tbody></table>
-      <p class="note">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
+      <p class="note" data-i="rent_foot">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
     </div>
   </details>
 
   <form class="cta" id="lead" novalidate>
-    <h2>Être accompagné par AXIHOME</h2>
-    <p class="note" style="margin:0">Recevez cette simulation et un premier échange avec un conseiller, sans engagement.</p>
+    <h2 data-i="cta_title">Être accompagné par AXIHOME</h2>
+    <p class="note" style="margin:0" data-i="cta_sub">Recevez cette simulation et un premier échange avec un conseiller, sans engagement.</p>
     <div class="grid2">
-      <div class="field"><label class="note" for="lname">Nom complet</label><input type="text" id="lname" autocomplete="name" required></div>
-      <div class="field"><label class="note" for="lphone">Téléphone</label><input type="tel" id="lphone" autocomplete="tel"></div>
+      <div class="field"><label class="note" for="lname" data-i="f_name">Nom complet</label><input type="text" id="lname" autocomplete="name" required></div>
+      <div class="field"><label class="note" for="lphone" data-i="f_phone">Téléphone</label><input type="tel" id="lphone" autocomplete="tel"></div>
     </div>
-    <div class="field"><label class="note" for="lemail">E-mail</label><input type="email" id="lemail" autocomplete="email" required></div>
-    <label class="check"><input type="checkbox" id="lconsent" required> J'accepte qu'AXIHOME conserve ces informations pour me recontacter au sujet de mon projet.</label>
-    <button type="submit">Envoyer ma simulation</button>
+    <div class="field"><label class="note" for="lemail" data-i="f_email">E-mail</label><input type="email" id="lemail" autocomplete="email" required></div>
+    <label class="check"><input type="checkbox" id="lconsent" required> <span data-i="f_consent">J'accepte qu'AXIHOME conserve ces informations pour me recontacter au sujet de mon projet.</span></label>
+    <button type="submit" data-i="f_submit">Envoyer ma simulation</button>
     <div id="leadMsg" class="note" aria-live="polite"></div>
   </form>
 
-  <p class="legal">Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.</p>
+  <p class="legal" data-i="legal">Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.</p>
 </div>
 
+<script>
+// Textes du simulateur. FR = langue d'origine ; EN visible ; HE prêt mais non proposé (accessible seulement via ?lang=he).
+const I18N = {
+fr: {
+  logoAlt:"AXIHOME, retour à l'accueil", navLabel:"Menu du site", langLabel:"Langue",
+  nav_home:"Accueil", nav_resale:"Seconde main", nav_about:"À propos", nav_contact:"Contact",
+  back_site:"← Retour au site", back_prop:"← Retour au bien",
+  loading:"Chargement des données du bien…", cms_fail:"Lecture du CMS impossible, valeurs de secours affichées. Aucune donnée n'est envoyée.",
+  eyebrow:"Préparez votre acquisition", title_generic:"Simulez votre acquisition en Israël",
+  price_lbl:"Prix :", rooms:n=>n+' pièces', price_field:"Prix du bien (₪)",
+  situation:"Votre situation", s_first:"Résident, premier logement", s_repl:"Résident, logement de remplacement",
+  s_inv:"Résident, investissement", s_nr:"Non-résident", s_oleh:"Olé hadash",
+  fin_title:"Simulateur de financement", down_lbl:"Apport personnel", years_lbl:"Durée du crédit", rate_lbl:"Taux annuel",
+  income_lbl:"Revenu net mensuel du foyer (facultatif)", income_ph:"ex. 40 000", loan_lbl:"Montant du crédit :", monthly_lbl:"Mensualité estimée",
+  viz_fin:"Répartition du financement", lg_down:"Apport", lg_loan:"Crédit bancaire", lg_cap:"▏ plafond de financement",
+  viz_repay:"Ce que vous rembourserez au total", lg_capital:"Capital emprunté", lg_interest:"Intérêts",
+  fin_note:"Calcul à taux constant, hors assurance, frais bancaires et indexation. Plafonds appliqués selon la directive 329 de la Banque d'Israël : financement maximal selon votre situation, durée maximale de 30 ans, mensualité limitée à 50 % du revenu.",
+  cost_title:"Coût global d'acquisition", reno_lbl:"Budget rénovation (facultatif, ₪)", furn_lbl:"Budget ameublement (facultatif, ₪)",
+  viz_cost:"Composition du budget", lg_price:"Prix", lg_tax:"Taxe d'acquisition", lg_fees:"Honoraires", lg_opt:"Travaux et mobilier", total_lbl:"Budget total nécessaire",
+  rent_title:"Potentiel locatif", lt_title:"Scénario longue durée", rent_lbl:"Loyer mensuel, location longue durée",
+  gross_lbl:"Rendement brut", gross_sub:"Loyer annuel / prix du bien", net_lbl:"Rendement net estimé",
+  viz_rent:"Ce que devient le loyer annuel", lg_net:"Revenu net", lg_maint:"Entretien, gestion", lg_taxr:r=>'Impôt (option '+r+')',
+  st_title:"Scénario courte durée (type Airbnb)",
+  st_flag:"<strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (<bdi>רע\"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.",
+  night_lbl:"Prix moyen par nuit", occ_lbl:"Taux d'occupation", st_gross_lbl:"Rendement brut (CA hors TVA / prix)", st_net_lbl:"Rendement net estimé, avant impôt sur le revenu",
+  viz_st:"Ce que devient le chiffre d'affaires annuel", lg_vat:"TVA et commission", lg_charges:"Charges, entretien",
+  rent_foot:"Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.",
+  cta_title:"Être accompagné par AXIHOME", cta_sub:"Recevez cette simulation et un premier échange avec un conseiller, sans engagement.",
+  f_name:"Nom complet", f_phone:"Téléphone", f_email:"E-mail", f_consent:"J'accepte qu'AXIHOME conserve ces informations pour me recontacter au sujet de mon projet.", f_submit:"Envoyer ma simulation",
+  legal:"Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.",
+  // Textes calculés
+  down_out:(p,a)=>p+' · '+a,
+  down_note:(p,a,l)=>'Apport minimum pour votre situation : '+p+' ('+a+'), soit un financement bancaire de '+l+' au plus.',
+  years_out:y=>y+' ans', per_month:' / mois',
+  pti_ok:(r,c)=>'La mensualité représente '+r+' de votre revenu, sous le plafond de '+c+'.',
+  pti_ko:(r,c)=>'La mensualité représente '+r+' de votre revenu : au-delà du plafond de '+c+', une banque refusera ce montage. Augmentez l\'apport ou la durée.',
+  row_price:'Prix du bien', row_tax:'Taxe d\'acquisition (Mas Rechisha)', tax_tbd:'Barème en cours de mise à jour, contactez-nous',
+  tax_oleh:'Barème logement unique, montant maximal : le régime olim peut réduire la taxe, à vérifier avec votre avocat',
+  tax_single:'Barème logement unique', tax_extra_nr:'Barème logement supplémentaire, à confirmer par votre avocat', tax_extra:'Barème logement supplémentaire',
+  row_agency:'Honoraires d\'agence', row_lawyer:'Honoraires d\'avocat', plus_vat:(r,v)=>r+' + TVA '+v,
+  row_reno:'Rénovation', row_furn:'Ameublement', total:'Total',
+  cap_title:l=>'Plafond : '+l+' de financement',
+  aria_fin:(d,l,c)=>'Apport '+d+', crédit '+l+', plafond de financement '+c,
+  aria_repay:(c,i)=>'Capital '+c+', intérêts '+i, aria_cost:(p,t,f)=>'Prix '+p+', taxe '+t+', frais '+f,
+  rent_note_generic:'Valeur indicative (environ 3,3 % du prix par an), à ajuster selon le bien.',
+  rent_note_prop:a=>'Estimation AXIHOME pour ce bien en longue durée : '+a+' par mois.',
+  lt_net_note:(t,b)=>'Après charges et impôt forfaitaire de '+t+' ; avant impôt : '+b,
+  aria_rent:(n,c,t)=>'Revenu net '+n+', charges '+c+', impôt '+t,
+  r_annual:'Loyer annuel', r_maint:p=>'Entretien ('+p+')', r_mgmt:p=>'Gestion locative ('+p+' + TVA)', r_tax:p=>'Impôt, option forfaitaire '+p, r_net:'Revenu net annuel',
+  n_prop:'Estimation AXIHOME pour ce bien', n_generic:'Valeur d\'exemple, à ajuster', n_missing:'Valeur d\'exemple : prix par nuit non renseigné pour ce bien',
+  n_occ:p=>', taux d\'occupation estimé '+p+'.', n_gross:a=>' Revenu brut ≈ '+a+' par mois.',
+  occ_out:(p,n)=>p+' ('+n+' nuits)',
+  st_compare:(y,f)=>'À comparer à '+y+' en longue durée avant impôt. Investissement compté avec '+f+' d\'ameublement.',
+  aria_st:p=>'Revenu net '+p+' du chiffre d\'affaires',
+  st_rev:n=>'Chiffre d\'affaires TTC ('+n+' nuits)', st_vat:v=>'TVA '+v, st_comm:p=>'Commission société de gestion, tout compris avec ménage et linge ('+p+' du CA TTC)',
+  st_charges:'Arnona, vaad bayit, énergie, internet', st_maint:p=>'Entretien et usure ('+p+')', st_net:'Revenu net annuel avant impôt',
+  cash:(e,l)=>'Dont fonds propres à mobiliser : '+e+' (apport et frais), crédit bancaire : '+l+'.',
+  tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.',
+  lead_ok:'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.',
+  lead_ko:'Indiquez votre nom, une adresse e-mail valide et cochez la case de consentement.'
+},
+en: {
+  logoAlt:"AXIHOME, back to the home page", navLabel:"Site menu", langLabel:"Language",
+  nav_home:"Home", nav_resale:"Resale", nav_about:"About", nav_contact:"Contact",
+  back_site:"← Back to the site", back_prop:"← Back to the property",
+  loading:"Loading property data…", cms_fail:"Could not read the CMS, fallback values shown. No data is sent.",
+  eyebrow:"Plan your purchase", title_generic:"Simulate your property purchase in Israel",
+  price_lbl:"Price:", rooms:n=>n+' rooms ('+(n-1)+' bedroom'+(n-1>1?'s':'')+')', price_field:"Property price (₪)",
+  situation:"Your situation", s_first:"Resident, first home", s_repl:"Resident, replacement home",
+  s_inv:"Resident, investment", s_nr:"Non-resident", s_oleh:"New immigrant (oleh)",
+  fin_title:"Mortgage simulator", down_lbl:"Down payment", years_lbl:"Loan term", rate_lbl:"Annual interest rate",
+  income_lbl:"Net monthly household income (optional)", income_ph:"e.g. 40,000", loan_lbl:"Loan amount:", monthly_lbl:"Estimated monthly payment",
+  viz_fin:"Financing breakdown", lg_down:"Down payment", lg_loan:"Bank loan", lg_cap:"▏ financing cap",
+  viz_repay:"What you will repay in total", lg_capital:"Principal", lg_interest:"Interest",
+  fin_note:"Fixed-rate calculation, excluding insurance, bank fees and indexation. Caps applied under Bank of Israel directive 329: maximum financing by buyer profile, 30-year maximum term, monthly payment capped at 50% of income.",
+  cost_title:"Total purchase cost", reno_lbl:"Renovation budget (optional, ₪)", furn_lbl:"Furnishing budget (optional, ₪)",
+  viz_cost:"Budget breakdown", lg_price:"Price", lg_tax:"Purchase tax", lg_fees:"Fees", lg_opt:"Works and furniture", total_lbl:"Total budget required",
+  rent_title:"Rental potential", lt_title:"Long-term rental scenario", rent_lbl:"Monthly rent, long-term rental",
+  gross_lbl:"Gross yield", gross_sub:"Annual rent / property price", net_lbl:"Estimated net yield",
+  viz_rent:"Where the annual rent goes", lg_net:"Net income", lg_maint:"Maintenance, management", lg_taxr:r=>'Tax ('+r+' option)',
+  st_title:"Short-term rental scenario (Airbnb-type)",
+  st_flag:"<strong>Theoretical scenario, to be checked with a lawyer.</strong> Israel's Supreme Court (<bdi>רע\"פ 48804-06-25</bdi>, 2025) ruled that short-term holiday rental is a prohibited use in a residential zone, and courts require a permit and a business licence. The building's bylaws may also forbid it. Income is taxed as a business activity, with VAT, with no exemption and no 10% flat-rate option.",
+  night_lbl:"Average nightly rate", occ_lbl:"Occupancy rate", st_gross_lbl:"Gross yield (revenue excl. VAT / price)", st_net_lbl:"Estimated net yield, before income tax",
+  viz_st:"Where the annual revenue goes", lg_vat:"VAT and commission", lg_charges:"Running costs, maintenance",
+  rent_foot:"Net yield calculated on the total investment (price and purchase costs), without a loan. Adjustable AXIHOME assumptions: maintenance, management, short-term management company commission. In a long-term rental, arnona (municipal tax) and routine vaad bayit (building fees) are normally paid by the tenant.",
+  cta_title:"Get support from AXIHOME", cta_sub:"Receive this simulation and a first conversation with an advisor, with no commitment.",
+  f_name:"Full name", f_phone:"Phone", f_email:"Email", f_consent:"I agree that AXIHOME may keep this information to contact me about my project.", f_submit:"Send my simulation",
+  legal:"Indicative simulation only; it is neither tax or legal advice nor a loan offer. Purchase tax calculated using the brackets published for 2026 (thresholds frozen until 15/01/2028; \"additional home\" brackets valid until 31/12/2026). Fees per AXIHOME's schedule; excluding bank and currency exchange fees. Parameters updated on 24/11/2026.",
+  down_out:(p,a)=>p+' · '+a,
+  down_note:(p,a,l)=>'Minimum down payment for your situation: '+p+' ('+a+'), i.e. bank financing of '+l+' at most.',
+  years_out:y=>y+' years', per_month:' / month',
+  pti_ok:(r,c)=>'The monthly payment is '+r+' of your income, below the '+c+' cap.',
+  pti_ko:(r,c)=>'The monthly payment is '+r+' of your income: above the '+c+' cap, a bank will refuse this plan. Increase the down payment or the term.',
+  row_price:'Property price', row_tax:'Purchase tax (Mas Rechisha)', tax_tbd:'Brackets being updated, please contact us',
+  tax_oleh:'Single-home brackets, maximum amount: the olim scheme may reduce the tax, to be checked with your lawyer',
+  tax_single:'Single-home brackets', tax_extra_nr:'Additional-home brackets, to be confirmed by your lawyer', tax_extra:'Additional-home brackets',
+  row_agency:'Agency fees', row_lawyer:'Lawyer fees', plus_vat:(r,v)=>r+' + VAT '+v,
+  row_reno:'Renovation', row_furn:'Furnishing', total:'Total',
+  cap_title:l=>'Cap: '+l+' financing',
+  aria_fin:(d,l,c)=>'Down payment '+d+', loan '+l+', financing cap '+c,
+  aria_repay:(c,i)=>'Principal '+c+', interest '+i, aria_cost:(p,t,f)=>'Price '+p+', tax '+t+', fees '+f,
+  rent_note_generic:'Indicative value (about 3.3% of the price per year), to adjust for the property.',
+  rent_note_prop:a=>'AXIHOME long-term estimate for this property: '+a+' per month.',
+  lt_net_note:(t,b)=>'After costs and the '+t+' flat-rate tax; before tax: '+b,
+  aria_rent:(n,c,t)=>'Net income '+n+', costs '+c+', tax '+t,
+  r_annual:'Annual rent', r_maint:p=>'Maintenance ('+p+')', r_mgmt:p=>'Property management ('+p+' + VAT)', r_tax:p=>'Tax, '+p+' flat-rate option', r_net:'Net annual income',
+  n_prop:'AXIHOME estimate for this property', n_generic:'Example value, to adjust', n_missing:'Example value: no nightly rate entered for this property',
+  n_occ:p=>', estimated occupancy '+p+'.', n_gross:a=>' Gross revenue ≈ '+a+' per month.',
+  occ_out:(p,n)=>p+' ('+n+' nights)',
+  st_compare:(y,f)=>'Compare with '+y+' for long-term rental before tax. Investment includes '+f+' of furnishing.',
+  aria_st:p=>'Net income '+p+' of revenue',
+  st_rev:n=>'Revenue incl. VAT ('+n+' nights)', st_vat:v=>'VAT '+v, st_comm:p=>'Management company commission, all-inclusive with cleaning and linen ('+p+' of revenue incl. VAT)',
+  st_charges:'Arnona, vaad bayit, utilities, internet', st_maint:p=>'Maintenance and wear ('+p+')', st_net:'Net annual income before tax',
+  cash:(e,l)=>'Including equity to provide: '+e+' (down payment and costs), bank loan: '+l+'.',
+  tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure valid until 31/12/2026. The simulator will be updated as soon as the next rule is published.',
+  lead_ok:'Preview: in the final version, the simulation and your details will be sent to an AXIHOME advisor. Nothing has been sent.',
+  lead_ko:'Please enter your name and a valid email address, and tick the consent box.'
+},
+he: {
+  logoAlt:"AXIHOME, חזרה לדף הבית", navLabel:"תפריט האתר", langLabel:"שפה",
+  nav_home:"דף הבית", nav_resale:"יד שנייה", nav_about:"אודות", nav_contact:"צור קשר",
+  back_site:"→ חזרה לאתר", back_prop:"→ חזרה לנכס",
+  loading:"טוען את נתוני הנכס…", cms_fail:"לא ניתן לקרוא את הנתונים, מוצגים ערכי ברירת מחדל. שום מידע לא נשלח.",
+  eyebrow:"מתכננים רכישה", title_generic:"סימולציית רכישת נכס בישראל",
+  price_lbl:"מחיר:", rooms:n=>n+' חדרים', price_field:"מחיר הנכס (₪)",
+  situation:"המצב שלכם", s_first:"תושב, דירה ראשונה", s_repl:"תושב, דירה חלופית",
+  s_inv:"תושב, השקעה", s_nr:"תושב חוץ", s_oleh:"עולה חדש",
+  fin_title:"סימולטור משכנתא", down_lbl:"הון עצמי", years_lbl:"תקופת ההלוואה", rate_lbl:"ריבית שנתית",
+  income_lbl:"הכנסה נטו חודשית של משק הבית (רשות)", income_ph:"לדוגמה 40,000", loan_lbl:"סכום המשכנתא:", monthly_lbl:"החזר חודשי משוער",
+  viz_fin:"חלוקת המימון", lg_down:"הון עצמי", lg_loan:"משכנתא", lg_cap:"▏ תקרת מימון",
+  viz_repay:"כמה תחזירו בסך הכול", lg_capital:"קרן", lg_interest:"ריבית",
+  fin_note:"חישוב בריבית קבועה, ללא ביטוח, עמלות בנק והצמדה. התקרות לפי הוראה 329 של בנק ישראל: שיעור מימון מרבי לפי סוג הרוכש, תקופה מרבית של 30 שנה, החזר חודשי עד 50% מההכנסה.",
+  cost_title:"עלות הרכישה הכוללת", reno_lbl:"תקציב שיפוץ (רשות, ₪)", furn_lbl:"תקציב ריהוט (רשות, ₪)",
+  viz_cost:"הרכב התקציב", lg_price:"מחיר", lg_tax:"מס רכישה", lg_fees:"שכר טרחה", lg_opt:"שיפוץ וריהוט", total_lbl:"תקציב כולל נדרש",
+  rent_title:"פוטנציאל השכרה", lt_title:"השכרה לטווח ארוך", rent_lbl:"שכר דירה חודשי, השכרה לטווח ארוך",
+  gross_lbl:"תשואה ברוטו", gross_sub:"שכר דירה שנתי / מחיר הנכס", net_lbl:"תשואה נטו משוערת",
+  viz_rent:"לאן הולך שכר הדירה השנתי", lg_net:"הכנסה נטו", lg_maint:"תחזוקה, ניהול", lg_taxr:r=>'מס (מסלול '+r+')',
+  st_title:"השכרה לטווח קצר (בסגנון Airbnb)",
+  st_flag:"<strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong> בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.",
+  night_lbl:"מחיר ממוצע ללילה", occ_lbl:"שיעור תפוסה", st_gross_lbl:"תשואה ברוטו (הכנסות ללא מע\"מ / מחיר)", st_net_lbl:"תשואה נטו משוערת, לפני מס הכנסה",
+  viz_st:"לאן הולכות ההכנסות השנתיות", lg_vat:"מע\"מ ועמלה", lg_charges:"הוצאות שוטפות, תחזוקה",
+  rent_foot:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה, ניהול, עמלת חברת הניהול לטווח קצר. בהשכרה לטווח ארוך, הארנונה וּועד הבית השוטף משולמים בדרך כלל על ידי השוכר.",
+  cta_title:"ליווי של AXIHOME", cta_sub:"קבלו את הסימולציה ושיחה ראשונה עם יועץ, ללא התחייבות.",
+  f_name:"שם מלא", f_phone:"טלפון", f_email:"דוא\"ל", f_consent:"אני מסכים/ה ש-AXIHOME תשמור מידע זה כדי ליצור איתי קשר בנוגע לפרויקט שלי.", f_submit:"שליחת הסימולציה",
+  legal:"סימולציה להמחשה בלבד, אינה מהווה ייעוץ מס או ייעוץ משפטי ואינה הצעת אשראי. מס הרכישה מחושב לפי המדרגות שפורסמו לשנת 2026 (המדרגות מוקפאות עד 15/01/2028; מדרגות \"דירה נוספת\" בתוקף עד 31/12/2026). שכר הטרחה לפי תעריף AXIHOME; לא כולל עמלות בנק והמרת מטבע. הפרמטרים עודכנו ב-24/11/2026.",
+  down_out:(p,a)=>p+' · '+a,
+  down_note:(p,a,l)=>'הון עצמי מינימלי למצבכם: '+p+' ('+a+'), כלומר מימון בנקאי של '+l+' לכל היותר.',
+  years_out:y=>y+' שנים', per_month:' לחודש',
+  pti_ok:(r,c)=>'ההחזר החודשי הוא '+r+' מההכנסה, מתחת לתקרה של '+c+'.',
+  pti_ko:(r,c)=>'ההחזר החודשי הוא '+r+' מההכנסה: מעל התקרה של '+c+', הבנק יסרב למבנה הזה. הגדילו את ההון העצמי או את התקופה.',
+  row_price:'מחיר הנכס', row_tax:'מס רכישה', tax_tbd:'המדרגות מתעדכנות, צרו איתנו קשר',
+  tax_oleh:'מדרגות דירה יחידה, סכום מרבי: הטבת עולים עשויה להפחית את המס, יש לבדוק עם עורך דין',
+  tax_single:'מדרגות דירה יחידה', tax_extra_nr:'מדרגות דירה נוספת, לאישור עורך הדין', tax_extra:'מדרגות דירה נוספת',
+  row_agency:'דמי תיווך', row_lawyer:'שכר טרחת עורך דין', plus_vat:(r,v)=>r+' + מע"מ '+v,
+  row_reno:'שיפוץ', row_furn:'ריהוט', total:'סה"כ',
+  cap_title:l=>'תקרה: מימון של '+l,
+  aria_fin:(d,l,c)=>'הון עצמי '+d+', משכנתא '+l+', תקרת מימון '+c,
+  aria_repay:(c,i)=>'קרן '+c+', ריבית '+i, aria_cost:(p,t,f)=>'מחיר '+p+', מס '+t+', שכר טרחה '+f,
+  rent_note_generic:'ערך להמחשה (כ-3.3% מהמחיר בשנה), יש להתאים לנכס.',
+  rent_note_prop:a=>'הערכת AXIHOME לנכס זה בהשכרה לטווח ארוך: '+a+' לחודש.',
+  lt_net_note:(t,b)=>'לאחר הוצאות ומס בשיעור קבוע של '+t+'; לפני מס: '+b,
+  aria_rent:(n,c,t)=>'הכנסה נטו '+n+', הוצאות '+c+', מס '+t,
+  r_annual:'שכר דירה שנתי', r_maint:p=>'תחזוקה ('+p+')', r_mgmt:p=>'ניהול הנכס ('+p+' + מע"מ)', r_tax:p=>'מס, מסלול '+p, r_net:'הכנסה שנתית נטו',
+  n_prop:'הערכת AXIHOME לנכס זה', n_generic:'ערך לדוגמה, יש להתאים', n_missing:'ערך לדוגמה: לא הוזן מחיר ללילה לנכס זה',
+  n_occ:p=>', תפוסה משוערת '+p+'.', n_gross:a=>' הכנסה ברוטו ≈ '+a+' לחודש.',
+  occ_out:(p,n)=>p+' ('+n+' לילות)',
+  st_compare:(y,f)=>'להשוואה: '+y+' בהשכרה לטווח ארוך לפני מס. ההשקעה כוללת '+f+' לריהוט.',
+  aria_st:p=>'הכנסה נטו '+p+' מההכנסות',
+  st_rev:n=>'הכנסות כולל מע"מ ('+n+' לילות)', st_vat:v=>'מע"מ '+v, st_comm:p=>'עמלת חברת הניהול, כולל ניקיון ומצעים ('+p+' מההכנסות כולל מע"מ)',
+  st_charges:'ארנונה, ועד בית, חשמל, אינטרנט', st_maint:p=>'תחזוקה ובלאי ('+p+')', st_net:'הכנסה שנתית נטו לפני מס',
+  cash:(e,l)=>'מתוכו הון עצמי נדרש: '+e+' (הון עצמי ועלויות), משכנתא: '+l+'.',
+  tax_flag:'מדרגות "דירה נוספת" (8% ואחר כך 10%) הן הוראת שעה בתוקף עד 31/12/2026. הסימולטור יעודכן עם פרסום הכלל הבא.',
+  lead_ok:'תצוגה מקדימה: בגרסה הסופית, הסימולציה ופרטיכם יועברו ליועץ של AXIHOME. שום דבר לא נשלח.',
+  lead_ko:'נא להזין שם, כתובת דוא"ל תקינה ולסמן את תיבת ההסכמה.'
+}
+};
+const LANGS_SHOWN = ['fr','en'];   // l'hébreu sera ajouté ici quand le site HE sera public
+const LOCALE = {fr:'fr-FR', en:'en-US', he:'he-IL'};
+function detectLang(){
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q && I18N[q]) return q;
+  const m = document.referrer.match(/^https:\/\/(?:www\.)?axihome\.co\.il\/(en|he)(?:[\/?#]|$)/);
+  if (m) return m[1];
+  const nav = (navigator.languages || [navigator.language || '']).map(l => (l||'').slice(0,2).toLowerCase());
+  const first = nav.find(l => l==='fr' || l==='en');
+  return first || 'fr';
+}
+let LANG = detectLang();
+const t = (k, ...a) => { const v = (I18N[LANG] && I18N[LANG][k] != null) ? I18N[LANG][k] : I18N.fr[k]; return typeof v === 'function' ? v(...a) : v; };
+</script>
 <script>
 // Configuration : renseigner l'identifiant client public (OAuth Wix) pour lire le CMS en direct.
 // Sans identifiant, la page utilise l'instantané ci-dessous (valeurs du CMS au 24/11/2026).
 const WIX_CLIENT_ID = "c7f69d37-b598-4517-a461-ec87ce2b5ce1"; // client public « AXIHOME Simulateur », lecture seule
 const PROPERTIES_COLLECTION = "Properties";
 const SETTINGS_COLLECTION = "AxihomeFinancialSettings";
+const SITE = "https://www.axihome.co.il";
 const P = {
   price: 4890000,
   ltv: {first:75, replacement:70, investment:50, nonres:50, oleh:75},
@@ -278,42 +477,80 @@ const P = {
   }
 };
 const $ = id => document.getElementById(id);
-const fmt = n => Math.round(n).toLocaleString('fr-FR').replace(/ | /g,' ') + ' ₪';
+const fmt = n => Math.round(n).toLocaleString(LOCALE[LANG]).replace(/[  ]/g,' ') + ' ₪';
+// Pourcentage : « 25 % » en français, « 25% » en anglais et en hébreu
+const pc = v => v + (LANG==='fr' ? ' %' : '%');
+const dec = (v,d) => LANG==='fr' ? v.toFixed(d).replace('.',',') : v.toFixed(d);
 const status = () => document.querySelector('input[name=status]:checked').value;
-const GENERIC = !new URLSearchParams(location.search).get('bien');
+const BIEN = new URLSearchParams(location.search).get('bien');
+const GENERIC = !BIEN;
+let ITEM = null;   // fiche du bien lue dans le CMS, dans la langue affichée
+const siteBase = () => SITE + (LANG==='fr' ? '' : '/'+LANG);
+const singleLike = st => st==='first'||st==='replacement'||st==='oleh';
+
+// Textes fixes, liens du site et bouton retour dans la langue choisie
+function applyLang(){
+  const html = document.documentElement;
+  html.lang = LANG; html.dir = LANG==='he' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i]').forEach(e => { e.textContent = t(e.dataset.i); });
+  document.querySelectorAll('[data-i-html]').forEach(e => { e.innerHTML = t(e.dataset.iHtml); });
+  document.querySelectorAll('[data-i-alt]').forEach(e => { e.alt = t(e.dataset.iAlt); });
+  document.querySelectorAll('[data-i-aria]').forEach(e => { e.setAttribute('aria-label', t(e.dataset.iAria)); });
+  document.querySelectorAll('[data-i-ph]').forEach(e => { e.placeholder = t(e.dataset.iPh); });
+  const b = siteBase();
+  $('navLogo').href = b; $('navHome').href = b; $('navResale').href = b+'/2-e-main';
+  $('navAbout').href = b+'#About%20Us'; $('navContact').href = b+'#Contact%20Us';
+  const back = $('backLink');
+  const path = ITEM && ((Object.keys(ITEM).find(x => x.startsWith('_pageLink')) && ITEM[Object.keys(ITEM).find(x => x.startsWith('_pageLink'))]) || (ITEM._slug ? '/properties/'+ITEM._slug : ''));
+  back.href = path ? b+path : b;
+  back.textContent = path ? t('back_prop') : t('back_site');
+  document.querySelectorAll('.lang button').forEach(x => {
+    x.hidden = !LANGS_SHOWN.includes(x.dataset.lang);
+    x.setAttribute('aria-pressed', x.dataset.lang===LANG ? 'true' : 'false');
+  });
+  if (GENERIC) { $('ptitle').textContent = t('title_generic'); }
+  else if (ITEM) {
+    if (ITEM.title) $('ptitle').textContent = ITEM.title;
+    $('propAddr').textContent = ITEM.address || [ITEM.neighborhood, ITEM.city].filter(Boolean).join(', ');
+    // <bdi> isole chaque morceau pour garder un ordre de lecture correct en hébreu
+    const esc = x => String(x).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    $('propSize').innerHTML = [ITEM.areaDisplay || (ITEM.interiorArea ? ITEM.interiorArea+' m²' : ''), ITEM.rooms ? t('rooms', ITEM.rooms) : ''].filter(Boolean).map(x => '<bdi>'+esc(x)+'</bdi>').join(', ');
+  }
+  document.title = (LANG==='fr' ? 'Simulateur' : LANG==='en' ? 'Simulator' : 'סימולטור') + ' AXIHOME';
+}
 if (GENERIC) {
   // Mode « prix libre » : ouvert depuis le menu, sans bien précis
-  $('ptitle').textContent = 'Simulez votre acquisition en Israël';
   $('propLine').hidden = true;
   $('priceField').hidden = false;
   P.price = 0;
 }
-const singleLike = st => st==='first'||st==='replacement'||st==='oleh';
+let TOKEN = null;
+const q = (coll, filter, lang) => fetch('https://www.wixapis.com/wix-data/v2/items/query',{method:'POST',
+  headers:{'Content-Type':'application/json','Authorization':TOKEN},
+  body:JSON.stringify(Object.assign({dataCollectionId:coll,query:{filter:filter||{},paging:{limit:100}}}, lang && lang!=='fr' ? {language:lang} : {}))}).then(r=>r.json());
+// Relit la fiche du bien dans la langue affichée (traductions Wix Multilingual)
+async function loadItem(){
+  if (!BIEN || !TOKEN) return;
+  const props = await q(PROPERTIES_COLLECTION,{_id:{$eq:BIEN}}, LANG);
+  const item = props && props.dataItems && props.dataItems[0] && props.dataItems[0].data;
+  if (!item) return;
+  ITEM = item;
+  if (item.price) {
+    P.price = item.price;
+    $('pprice').textContent = fmt(item.price);
+    if (item.monthlyRentMin) P.rentMin = item.monthlyRentMin;
+    if (item.monthlyRentMax) P.rentMax = item.monthlyRentMax;
+    if (item.nightlyRate) P.nightly = item.nightlyRate;
+    if (item.shortTermOccupancy) P.stOccItem = item.shortTermOccupancy;
+  }
+}
 async function loadFromCMS(){
   if (!WIX_CLIENT_ID) return;
   try {
     const tk = await fetch('https://www.wixapis.com/oauth2/token',{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({clientId:WIX_CLIENT_ID,grantType:'anonymous'})}).then(r=>r.json());
-    const q = (coll, filter) => fetch('https://www.wixapis.com/wix-data/v2/items/query',{method:'POST',
-      headers:{'Content-Type':'application/json','Authorization':tk.access_token},
-      body:JSON.stringify({dataCollectionId:coll,query:{filter:filter||{},paging:{limit:100}}})}).then(r=>r.json());
-    const bien = new URLSearchParams(location.search).get('bien');
-    const [props, rules] = await Promise.all([bien ? q(PROPERTIES_COLLECTION,{_id:{$eq:bien}}) : null, q(SETTINGS_COLLECTION,{active:{$eq:true}})]);
-    const item = props && props.dataItems && props.dataItems[0] && props.dataItems[0].data;
-    if (item) {
-      const k = Object.keys(item).find(x => x.startsWith('_pageLink'));
-      const path = (k && item[k]) || (item._slug ? '/properties/'+item._slug : '');
-      if (path) { const b = $('backLink'); b.href = 'https://www.axihome.co.il'+path; b.textContent = '← Retour au bien'; }
-    }
-    if (item && item.price) {
-      P.price = item.price;
-      if (item.title) $('ptitle').textContent = item.title;
-      $('pprice').textContent = item.priceDisplay || fmt(item.price);
-      if (item.monthlyRentMin) P.rentMin = item.monthlyRentMin;
-      if (item.monthlyRentMax) P.rentMax = item.monthlyRentMax;
-      if (item.nightlyRate) P.nightly = item.nightlyRate;
-      if (item.shortTermOccupancy) P.stOccItem = item.shortTermOccupancy;
-    }
+    TOKEN = tk.access_token;
+    const [, rules] = await Promise.all([loadItem(), q(SETTINGS_COLLECTION,{active:{$eq:true}})]);
     const now = new Date();
     const R = (rules.dataItems||[]).map(i=>i.data).filter(d => !d.effectiveTo || new Date(d.effectiveTo.$date||d.effectiveTo) >= now);
     const one = t => R.find(d=>d.ruleType===t);
@@ -340,13 +577,13 @@ async function loadFromCMS(){
     $('years').max = P.termMax;
     document.querySelector('.proto').hidden = true;
   } catch(err) {
-    document.querySelector('.proto').textContent = 'Lecture du CMS impossible, valeurs de secours affichées. Aucune donnée n\'est envoyée.';
+    const pr = document.querySelector('.proto'); pr.dataset.i = 'cms_fail'; pr.textContent = t('cms_fail');
   }
 }
 function purchaseTax(price, st){
   if (!singleLike(st) && !P.tax.extra) return NaN;
-  const t = singleLike(st) ? P.tax.single : (st==='nonres' ? (P.tax.nonres||P.tax.extra) : P.tax.extra);
-  return t.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
+  const tb = singleLike(st) ? P.tax.single : (st==='nonres' ? (P.tax.nonres||P.tax.extra) : P.tax.extra);
+  return tb.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
 }
 function update(){
   if (GENERIC) {
@@ -369,20 +606,18 @@ function update(){
   const dPct = +down.value, downAmt = price*dPct/100, loan = price - downAmt;
   const n = +$('years').value*12, r = +$('rate').value/100/12;
   const m = loan<=0 ? 0 : (r===0 ? loan/n : loan*r/(1-Math.pow(1+r,-n)));
-  $('downOut').textContent = dPct+' % · '+fmt(downAmt);
-  $('downNote').textContent = 'Apport minimum pour votre situation : '+minDownPct+' % ('+fmt(price*minDownPct/100)+'), soit un financement bancaire de '+P.ltv[st]+' % au plus.';
-  $('yearsOut').textContent = $('years').value+' ans';
-  $('rateOut').textContent = (+$('rate').value).toFixed(2).replace('.',',')+' %';
+  $('downOut').textContent = t('down_out', pc(dPct), fmt(downAmt));
+  $('downNote').textContent = t('down_note', pc(minDownPct), fmt(price*minDownPct/100), pc(P.ltv[st]));
+  $('yearsOut').textContent = t('years_out', $('years').value);
+  $('rateOut').textContent = pc(dec(+$('rate').value, 2));
   $('loanOut').textContent = fmt(loan);
-  $('monthly').textContent = fmt(m)+' / mois';
+  $('monthly').textContent = fmt(m)+t('per_month');
   const inc = +$('income').value;
   const f = $('ptiFlag');
   if (inc>0 && loan>0){
     const ratio = m/inc*100;
     f.className = 'flag'+(ratio<=P.pti?' ok':'');
-    f.textContent = ratio<=P.pti
-      ? 'La mensualité représente '+ratio.toFixed(0)+' % de votre revenu, sous le plafond de '+P.pti+' %.'
-      : 'La mensualité représente '+ratio.toFixed(0)+' % de votre revenu : au-delà du plafond de '+P.pti+' %, une banque refusera ce montage. Augmentez l\'apport ou la durée.';
+    f.textContent = ratio<=P.pti ? t('pti_ok', pc(ratio.toFixed(0)), pc(P.pti)) : t('pti_ko', pc(ratio.toFixed(0)), pc(P.pti));
   } else { f.className=''; f.textContent=''; }
 
   const tax = purchaseTax(price, st);
@@ -390,28 +625,28 @@ function update(){
   const lawyer = price*P.lawyer/100*(1+P.vat/100);
   const reno = +$('reno').value||0, furn = +$('furn').value||0;
   const rows = [
-    ['Prix du bien','',price],
-    ['Taxe d\'acquisition (Mas Rechisha)', isNaN(tax) ? 'Barème en cours de mise à jour, contactez-nous' : (st==='oleh' ? 'Barème logement unique, montant maximal : le régime olim peut réduire la taxe, à vérifier avec votre avocat' : (singleLike(st)?'Barème logement unique':(st==='nonres'?'Barème logement supplémentaire, à confirmer par votre avocat':'Barème logement supplémentaire'))), isNaN(tax)?0:tax],
-    ['Honoraires d\'agence', P.agency+' % + TVA '+P.vat+' %', agency],
-    ['Honoraires d\'avocat', P.lawyer+' % + TVA '+P.vat+' %', lawyer],
+    [t('row_price'),'',price],
+    [t('row_tax'), isNaN(tax) ? t('tax_tbd') : (st==='oleh' ? t('tax_oleh') : (singleLike(st) ? t('tax_single') : (st==='nonres' ? t('tax_extra_nr') : t('tax_extra')))), isNaN(tax)?0:tax],
+    [t('row_agency'), t('plus_vat', pc(P.agency), pc(P.vat)), agency],
+    [t('row_lawyer'), t('plus_vat', pc(P.lawyer), pc(P.vat)), lawyer],
   ];
-  if (reno) rows.push(['Rénovation','',reno]);
-  if (furn) rows.push(['Ameublement','',furn]);
+  if (reno) rows.push([t('row_reno'),'',reno]);
+  if (furn) rows.push([t('row_furn'),'',furn]);
   const total = rows.reduce((s,r)=>s+r[2],0);
-  $('costRows').innerHTML = rows.map(r=>'<tr><td>'+r[0]+(r[1]?'<small>'+r[1]+'</small>':'')+'</td><td>'+fmt(r[2])+'</td></tr>').join('')
-    + '<tr class="total"><td>Total</td><td>'+fmt(total)+'</td></tr>';
+  $('costRows').innerHTML = rows.map(r=>'<tr><td>'+r[0]+(r[1]?'<small>'+r[1]+'</small>':'')+'</td><td><bdi dir="ltr">'+fmt(r[2])+'</bdi></td></tr>').join('')
+    + '<tr class="total"><td>'+t('total')+'</td><td><bdi dir="ltr">'+fmt(total)+'</bdi></td></tr>';
   $('total').textContent = fmt(total);
   const seg = (cls, v, sum, label) => v>0 ? '<span class="'+cls+'" style="flex:0 0 '+(v/sum*100).toFixed(2)+'%">'+label+'</span>' : '';
-  const pct = (v,s) => Math.round(v/s*100)+' %';
+  const pct = (v,s) => pc(Math.round(v/s*100));
   $('vizFin').innerHTML = seg('seg-down',downAmt,price,pct(downAmt,price)) + seg('seg-loan',loan,price,pct(loan,price))
-    + '<i class="cap" style="left:'+(100-P.ltv[st])+'%" title="Plafond : '+P.ltv[st]+' % de financement"></i>';
-  $('vizFin').setAttribute('aria-label','Apport '+pct(downAmt,price)+', crédit '+pct(loan,price)+', plafond de financement '+P.ltv[st]+' %');
+    + '<i class="cap" style="inset-inline-start:'+(100-P.ltv[st])+'%" title="'+t('cap_title', pc(P.ltv[st]))+'"></i>';
+  $('vizFin').setAttribute('aria-label', t('aria_fin', pct(downAmt,price), pct(loan,price), pc(P.ltv[st])));
   const repay = m*n, interest = Math.max(0, repay-loan);
   $('vizRepay').innerHTML = loan>0 ? seg('seg-loan',loan,repay,fmt(loan)) + seg('seg-int',interest,repay,fmt(interest)) : '';
-  $('vizRepay').setAttribute('aria-label','Capital '+fmt(loan)+', intérêts '+fmt(interest));
+  $('vizRepay').setAttribute('aria-label', t('aria_repay', fmt(loan), fmt(interest)));
   const fees = agency+lawyer, opt = reno+furn, t2 = isNaN(tax)?0:tax;
   $('vizCost').innerHTML = seg('seg-price',price,total,pct(price,total)) + seg('seg-tax',t2,total,pct(t2,total)) + seg('seg-fee',fees,total,pct(fees,total)) + seg('seg-opt',opt,total,pct(opt,total));
-  $('vizCost').setAttribute('aria-label','Prix '+pct(price,total)+', taxe '+pct(t2,total)+', frais '+pct(fees,total));
+  $('vizCost').setAttribute('aria-label', t('aria_cost', pct(price,total), pct(t2,total), pct(fees,total)));
   // Potentiel locatif, longue durée
   const rr = $('rent');
   if (!rr.dataset.init){ rr.min = Math.round(P.rentMin*0.7/100)*100; rr.max = Math.round(P.rentMin*1.5/100)*100; rr.value = Math.round(P.rentMin/100)*100; rr.dataset.init='1'; }
@@ -420,19 +655,20 @@ function update(){
   const maint = annual*P.ltMaint/100, mgmt = annual*P.ltMgmt/100*(1+P.vat/100);
   const costs = maint+mgmt, taxR = annual*P.rentTax/100;
   const netBefore = annual-costs, netAfter = netBefore-taxR;
-  const yp = v => (v*100).toFixed(2).replace('.',',')+' %';
-  $('rentOut').textContent = fmt(rent)+' / mois';
-  $('rentNote').textContent = GENERIC ? 'Valeur indicative (environ 3,3 % du prix par an), à ajuster selon le bien.' : 'Estimation AXIHOME pour ce bien en longue durée : '+fmt(P.rentMin)+' par mois.';
+  const yp = v => pc(dec(v*100, 2));
+  $('rentOut').textContent = fmt(rent)+t('per_month');
+  $('rentNote').textContent = GENERIC ? t('rent_note_generic') : t('rent_note_prop', fmt(P.rentMin));
   $('ltGross').textContent = yp(annual/price);
   $('ltNet').textContent = yp(netAfter/invest);
-  $('ltNetNote').textContent = 'Après charges et impôt forfaitaire de '+P.rentTax+' % ; avant impôt : '+yp(netBefore/invest);
+  $('ltNetNote').textContent = t('lt_net_note', pc(P.rentTax), yp(netBefore/invest));
+  $('lgTaxR').textContent = t('lg_taxr', pc(P.rentTax));
   $('vizRent').innerHTML = seg('seg-down',netAfter,annual,pct(netAfter,annual)) + seg('seg-fee',costs,annual,pct(costs,annual)) + seg('seg-loan',taxR,annual,pct(taxR,annual));
-  $('vizRent').setAttribute('aria-label','Revenu net '+pct(netAfter,annual)+', charges '+pct(costs,annual)+', impôt '+pct(taxR,annual));
-  $('rentRows').innerHTML = [['Loyer annuel',annual],['Entretien ('+P.ltMaint+' %)',-maint]]
-    .concat(P.ltMgmt?[['Gestion locative ('+P.ltMgmt+' % + TVA)',-mgmt]]:[])
-    .concat([['Impôt, option forfaitaire '+P.rentTax+' %',-taxR]])
-    .map(r=>'<tr><td>'+r[0]+'</td><td>'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</td></tr>').join('')
-    + '<tr class="total"><td>Revenu net annuel</td><td>'+fmt(netAfter)+'</td></tr>';
+  $('vizRent').setAttribute('aria-label', t('aria_rent', pct(netAfter,annual), pct(costs,annual), pct(taxR,annual)));
+  $('rentRows').innerHTML = [[t('r_annual'),annual],[t('r_maint', pc(P.ltMaint)),-maint]]
+    .concat(P.ltMgmt?[[t('r_mgmt', pc(P.ltMgmt)),-mgmt]]:[])
+    .concat([[t('r_tax', pc(P.rentTax)),-taxR]])
+    .map(r=>'<tr><td>'+r[0]+'</td><td><bdi dir="ltr">'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</bdi></td></tr>').join('')
+    + '<tr class="total"><td>'+t('r_net')+'</td><td><bdi dir="ltr">'+fmt(netAfter)+'</bdi></td></tr>';
   // Scénario courte durée
   const nr = $('night'), oc = $('occ');
   if (!nr.dataset.init){ if (P.nightly) nr.value = P.nightly; oc.value = P.stOccItem || P.stOcc; nr.dataset.init='1'; }
@@ -441,21 +677,21 @@ function update(){
   const fee = revTTC*P.stComm/100, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
   const stNet = revHT-fee-ch-mt, stInvest = invest + P.stFurn;
   $('nightOut').textContent = fmt(nightly);
-  $('nightNote').textContent = (P.nightly ? 'Estimation AXIHOME pour ce bien' : GENERIC ? 'Valeur d\'exemple, à ajuster' : 'Valeur d\'exemple : prix par nuit non renseigné pour ce bien') + (P.stOccItem ? ', taux d\'occupation estimé '+P.stOccItem+' %.' : '.') + ' Revenu brut ≈ '+fmt(nightly*nights/12)+' par mois.';
-  $('occOut').textContent = Math.round(occ*100)+' % ('+Math.round(nights)+' nuits)';
+  $('nightNote').textContent = (P.nightly ? t('n_prop') : GENERIC ? t('n_generic') : t('n_missing')) + (P.stOccItem ? t('n_occ', pc(P.stOccItem)) : '.') + t('n_gross', fmt(nightly*nights/12));
+  $('occOut').textContent = t('occ_out', pc(Math.round(occ*100)), Math.round(nights));
   $('stGross').textContent = yp(revHT/price);
   $('stNet').textContent = yp(stNet/stInvest);
-  $('stCompare').textContent = 'À comparer à '+yp(netBefore/invest)+' en longue durée avant impôt. Investissement compté avec '+fmt(P.stFurn)+' d\'ameublement.';
+  $('stCompare').textContent = t('st_compare', yp(netBefore/invest), fmt(P.stFurn));
   const tot = revTTC;
   $('vizST').innerHTML = stNet>0 ? seg('seg-down',stNet,tot,pct(stNet,tot)) + seg('seg-loan',vatAmt+fee,tot,pct(vatAmt+fee,tot)) + seg('seg-fee',ch+mt,tot,pct(ch+mt,tot)) : '';
-  $('vizST').setAttribute('aria-label','Revenu net '+pct(Math.max(stNet,0),tot)+' du chiffre d\'affaires');
-  $('stRows').innerHTML = [['Chiffre d\'affaires TTC ('+Math.round(nights)+' nuits)',revTTC],['TVA '+P.vat+' %',-vatAmt],['Commission société de gestion, tout compris avec ménage et linge ('+P.stComm+' % du CA TTC)',-fee],
-    ['Arnona, vaad bayit, énergie, internet',-ch],['Entretien et usure ('+P.stMaint+' %)',-mt]]
-    .map(r=>'<tr><td>'+r[0]+'</td><td>'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</td></tr>').join('')
-    + '<tr class="total"><td>Revenu net annuel avant impôt</td><td>'+(stNet<0?'− ':'')+fmt(Math.abs(stNet))+'</td></tr>';
-  $('cash').textContent = 'Dont fonds propres à mobiliser : '+fmt(total-loan)+' (apport et frais), crédit bancaire : '+fmt(loan)+'.';
+  $('vizST').setAttribute('aria-label', t('aria_st', pct(Math.max(stNet,0),tot)));
+  $('stRows').innerHTML = [[t('st_rev', Math.round(nights)),revTTC],[t('st_vat', pc(P.vat)),-vatAmt],[t('st_comm', pc(P.stComm)),-fee],
+    [t('st_charges'),-ch],[t('st_maint', pc(P.stMaint)),-mt]]
+    .map(r=>'<tr><td>'+r[0]+'</td><td><bdi dir="ltr">'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</bdi></td></tr>').join('')
+    + '<tr class="total"><td>'+t('st_net')+'</td><td><bdi dir="ltr">'+(stNet<0?'− ':'')+fmt(Math.abs(stNet))+'</bdi></td></tr>';
+  $('cash').textContent = t('cash', fmt(total-loan), fmt(loan));
   const tf = $('taxFlag');
-  if (st==='investment'||st==='nonres'){ tf.className='flag'; tf.textContent='Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.'; }
+  if (st==='investment'||st==='nonres'){ tf.className='flag'; tf.textContent=t('tax_flag'); }
   else { tf.className=''; tf.textContent=''; }
 }
 // Dès que l'internaute règle lui-même l'apport, on garde sa valeur jusqu'au prochain changement de profil
@@ -465,15 +701,22 @@ $('backLink').addEventListener('click', e => {
   if (/^https:\/\/(www\.)?axihome\.co\.il\//.test(document.referrer) && history.length > 1) { e.preventDefault(); history.back(); }
 });
 document.querySelectorAll('input').forEach(i=>i.addEventListener('input',update));
+// Sélecteur de langue : change les textes sans recharger ni perdre les réglages, et garde la langue dans l'adresse
+document.querySelectorAll('.lang button').forEach(btn => btn.addEventListener('click', async () => {
+  if (btn.dataset.lang === LANG) return;
+  LANG = btn.dataset.lang;
+  try { const u = new URL(location.href); u.searchParams.set('lang', LANG); history.replaceState(null, '', u); } catch(e) {}
+  applyLang(); update();
+  if (BIEN && TOKEN) { try { await loadItem(); applyLang(); } catch(e) {} }
+}));
 $('lead').addEventListener('submit',e=>{
   e.preventDefault();
   const ok = $('lname').value.trim() && /\S+@\S+\.\S+/.test($('lemail').value) && $('lconsent').checked;
-  $('leadMsg').textContent = ok
-    ? 'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.'
-    : 'Indiquez votre nom, une adresse e-mail valide et cochez la case de consentement.';
+  $('leadMsg').textContent = ok ? t('lead_ok') : t('lead_ko');
 });
+applyLang();
 update();
-loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; update(); });
+loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; applyLang(); update(); });
 </script>
 </body>
 </html>
