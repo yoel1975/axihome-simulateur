@@ -25,6 +25,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px
 .wrap{max-width:760px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
 .proto{font-size:13px;color:var(--warn);border:1px dashed var(--warn);border-radius:12px;padding:8px 12px}
 .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600}
+[hidden]{display:none!important}
 h1{font-family:var(--display);font-size:clamp(26px,5vw,36px);line-height:1.15;margin:4px 0 0;text-wrap:balance}
 h2{font-family:var(--display);font-size:22px;margin:0}
 .rule{display:flex;align-items:center;gap:0;margin-top:8px}.rule i{display:block;height:2px;width:56px;background:var(--wine)}.rule b{display:block;width:7px;height:7px;background:var(--wine)}
@@ -92,7 +93,11 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
     <h1 id="ptitle">Appartement 3 pièces à 50 m du boulevard Rothschild</h1>
     <div class="rule"><i></i><b></b></div>
   </header>
-  <div class="prop"><span>Tel-Aviv, Ahad Ha'am 81</span><span>Prix&nbsp;: <strong id="pprice">4 890 000 ₪</strong></span><span>70 m², 3 pièces</span></div>
+  <div class="prop" id="propLine"><span>Tel-Aviv, Ahad Ha'am 81</span><span>Prix&nbsp;: <strong id="pprice">4 890 000 ₪</strong></span><span>70 m², 3 pièces</span></div>
+  <div class="field" id="priceField" hidden>
+    <div class="top"><label for="priceIn">Prix du bien (₪)</label><output id="priceOut"></output></div>
+    <input type="number" id="priceIn" min="300000" max="60000000" step="10000" value="3000000" inputmode="numeric">
+  </div>
 
   <section aria-labelledby="st">
     <h2 id="st" style="font-size:18px;margin-bottom:10px">Votre situation</h2>
@@ -252,6 +257,14 @@ const P = {
 const $ = id => document.getElementById(id);
 const fmt = n => Math.round(n).toLocaleString('fr-FR').replace(/ | /g,' ') + ' ₪';
 const status = () => document.querySelector('input[name=status]:checked').value;
+const GENERIC = !new URLSearchParams(location.search).get('bien');
+if (GENERIC) {
+  // Mode « prix libre » : ouvert depuis le menu, sans bien précis
+  $('ptitle').textContent = 'Simulez votre acquisition en Israël';
+  $('propLine').hidden = true;
+  $('priceField').hidden = false;
+  P.price = 0;
+}
 const singleLike = st => st==='first'||st==='replacement'||st==='oleh';
 async function loadFromCMS(){
   if (!WIX_CLIENT_ID) return;
@@ -308,6 +321,16 @@ function purchaseTax(price, st){
   return t.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
 }
 function update(){
+  if (GENERIC) {
+    const v = Math.max(+$('priceIn').value || 0, 0);
+    if (v !== P.price) {
+      P.price = v;
+      P.rentMin = Math.round(v*0.033/12/100)*100;
+      P.rentMax = Math.round(P.rentMin*1.2/100)*100;
+      delete $('rent').dataset.init;
+    }
+    $('priceOut').textContent = fmt(v);
+  }
   const st = status(), price = P.price;
   const minDownPct = 100 - P.ltv[st];
   const down = $('down');
@@ -369,7 +392,7 @@ function update(){
   const netBefore = annual-costs, netAfter = netBefore-taxR;
   const yp = v => (v*100).toFixed(2).replace('.',',')+' %';
   $('rentOut').textContent = fmt(rent)+' / mois';
-  $('rentNote').textContent = 'Estimation AXIHOME pour ce bien en longue durée : '+fmt(P.rentMin)+' par mois.';
+  $('rentNote').textContent = GENERIC ? 'Valeur indicative (environ 3,3 % du prix par an), à ajuster selon le bien.' : 'Estimation AXIHOME pour ce bien en longue durée : '+fmt(P.rentMin)+' par mois.';
   $('ltGross').textContent = yp(annual/price);
   $('ltNet').textContent = yp(netAfter/invest);
   $('ltNetNote').textContent = 'Après charges et impôt forfaitaire de '+P.rentTax+' % ; avant impôt : '+yp(netBefore/invest);
@@ -388,7 +411,7 @@ function update(){
   const fee = revTTC*P.stFee/100, mg = revHT*P.stMgmt/100, clean = nights/P.stStay*P.stClean, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
   const stNet = revHT-fee-mg-clean-ch-mt, stInvest = invest + P.stFurn;
   $('nightOut').textContent = fmt(nightly);
-  $('nightNote').textContent = (P.nightly ? 'Estimation AXIHOME pour ce bien' : 'Valeur d\'exemple : prix par nuit non renseigné pour ce bien') + (P.stOccItem ? ', taux d\'occupation estimé '+P.stOccItem+' %.' : '.') + ' Revenu brut ≈ '+fmt(nightly*nights/12)+' par mois.';
+  $('nightNote').textContent = (P.nightly ? 'Estimation AXIHOME pour ce bien' : GENERIC ? 'Valeur d\'exemple, à ajuster' : 'Valeur d\'exemple : prix par nuit non renseigné pour ce bien') + (P.stOccItem ? ', taux d\'occupation estimé '+P.stOccItem+' %.' : '.') + ' Revenu brut ≈ '+fmt(nightly*nights/12)+' par mois.';
   $('occOut').textContent = Math.round(occ*100)+' % ('+Math.round(nights)+' nuits)';
   $('stGross').textContent = yp(revHT/price);
   $('stNet').textContent = yp(stNet/stInvest);
