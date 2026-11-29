@@ -21,7 +21,17 @@
 :root[data-theme="dark"]{
   --bg:#0b1117; --fg:#eef2f5; --muted:#a9b3bc; --card:#16202a; --card2:#241a1a;
   --teal:#4fb6dc; --wine:#e0705f; --salmon:#f2a693; --line:#2a3642; --ok:#5fc795; --warn:#e3a54a; color-scheme:dark}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5}
+.site{position:sticky;top:0;z-index:10;background:var(--card2);border-bottom:1px solid var(--line)}
+.site-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;min-height:60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.logo{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.06em;color:var(--fg);text-decoration:none}
+.site nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.site nav a{color:var(--fg);text-decoration:none;font-weight:500}
+.site nav a:hover{color:var(--wine)}
+.back{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+.back:hover{background:var(--wine);color:#fff}
+.site a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media (max-width:640px){.site nav{display:none}.back{margin-left:auto;padding:7px 12px;font-size:13px}}
 .wrap{max-width:760px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
 .proto{font-size:13px;color:var(--warn);border:1px dashed var(--warn);border-radius:12px;padding:8px 12px}
 .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600}
@@ -84,6 +94,16 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 </style>
 </head>
 <body>
+<header class="site">
+  <div class="site-in">
+    <a class="logo" href="https://www.axihome.co.il/" aria-label="AXIHOME, retour à l'accueil">AXIHOME</a>
+    <nav aria-label="Menu du site">
+      <a href="https://www.axihome.co.il/">Accueil</a>
+      <a href="https://www.axihome.co.il/2-e-main">Seconde main</a>
+    </nav>
+    <a class="back" id="backLink" href="https://www.axihome.co.il/">← Retour au site</a>
+  </div>
+</header>
 
 <div class="wrap">
   <div class="proto">Chargement des données du bien…</div>
@@ -278,6 +298,11 @@ async function loadFromCMS(){
     const bien = new URLSearchParams(location.search).get('bien');
     const [props, rules] = await Promise.all([bien ? q(PROPERTIES_COLLECTION,{_id:{$eq:bien}}) : null, q(SETTINGS_COLLECTION,{active:{$eq:true}})]);
     const item = props && props.dataItems && props.dataItems[0] && props.dataItems[0].data;
+    if (item) {
+      const k = Object.keys(item).find(x => x.startsWith('_pageLink'));
+      const path = (k && item[k]) || (item._slug ? '/properties/'+item._slug : '');
+      if (path) { const b = $('backLink'); b.href = 'https://www.axihome.co.il'+path; b.textContent = '← Retour au bien'; }
+    }
     if (item && item.price) {
       P.price = item.price;
       if (item.title) $('ptitle').textContent = item.title;
@@ -433,6 +458,10 @@ function update(){
 }
 // Dès que l'internaute règle lui-même l'apport, on garde sa valeur jusqu'au prochain changement de profil
 $('down').addEventListener('input',()=>{ $('down').dataset.snap = 'user:'+status(); });
+$('backLink').addEventListener('click', e => {
+  // Ouvert dans le même onglet depuis le site : on revient exactement à la page précédente
+  if (/^https:\/\/(www\.)?axihome\.co\.il\//.test(document.referrer) && history.length > 1) { e.preventDefault(); history.back(); }
+});
 document.querySelectorAll('input').forEach(i=>i.addEventListener('input',update));
 $('lead').addEventListener('submit',e=>{
   e.preventDefault();
