@@ -84,6 +84,20 @@ td small{display:block;color:var(--muted);font-size:12px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
 @media (prefers-reduced-motion:reduce){.bar span{transition:none}}
+/* Comparaison mensualité / loyers nets : une barre par montant, même échelle, trait = niveau de la mensualité */
+.cover{background:var(--bg);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:14px}
+#coverRows{display:flex;flex-direction:column;gap:18px}
+.cover h3{font-family:var(--display);font-size:19px;margin:0}
+.crow{display:flex;flex-direction:column;gap:5px}
+.ctop{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:var(--muted)}
+.ctop strong{color:var(--fg);font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctrack{position:relative;height:16px;border-radius:8px;background:var(--card)}
+.cfill{position:absolute;inset-block:0;inset-inline-start:0;border-radius:8px;transition:width .25s}
+.cfill.pay{background:var(--wine)}.cfill.rent{background:var(--teal)}
+.cmark{position:absolute;top:-4px;bottom:-4px;width:0;border-inline-start:2px dashed var(--fg)}
+.cgap{font-size:14px;font-weight:600;color:var(--warn)}.cgap.ok{color:var(--ok)}
+.cgap small{font-weight:400;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.cfill{transition:none}}
 .cta{display:flex;flex-direction:column;gap:12px;border:1.5px solid var(--line);border-radius:24px;padding:20px}
 button{font:inherit;font-weight:600;background:var(--wine);color:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer;align-self:flex-start}
 button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
@@ -209,7 +223,12 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
   <details class="alt" open id="d3">
     <summary><h2 data-i="rent_title">Potentiel locatif</h2><span class="chev" aria-hidden="true">+</span></summary>
     <div class="body">
-      <h3 style="font-family:var(--display);font-size:19px;margin:0" data-i="lt_title">Scénario longue durée</h3>
+      <div class="cover" aria-live="polite">
+        <h3 data-i="cov_title">Les loyers couvrent-ils la mensualité ?</h3>
+        <div id="coverRows"></div>
+        <p class="note" style="margin:0" id="coverNote"></p>
+      </div>
+      <h3 style="font-family:var(--display);font-size:19px;margin:8px 0 0;padding-top:24px;border-top:2px solid var(--line)" data-i="lt_title">Scénario longue durée</h3>
       <div class="field">
         <div class="top"><label for="rent" data-i="rent_lbl">Loyer mensuel, location longue durée</label><output id="rentOut"></output></div>
         <input type="range" id="rent" min="5000" max="20000" step="100" value="13750">
@@ -324,6 +343,11 @@ fr: {
   aria_st:p=>'Revenu net '+p+' du chiffre d\'affaires',
   st_rev:n=>'Chiffre d\'affaires TTC ('+n+' nuits)', st_vat:v=>'TVA '+v, st_comm:p=>'Commission société de gestion, tout compris avec ménage et linge ('+p+' du CA TTC)',
   st_charges:'Arnona, vaad bayit, énergie, internet', st_maint:p=>'Entretien et usure ('+p+')', st_net:'Revenu net annuel avant impôt',
+  r_month:'Soit par mois', st_month:'Revenu net mensuel après impôt indicatif', st_tax:p=>'Impôt, taux indicatif '+p+' du revenu net',
+  cov_title:'Les loyers couvrent-ils la mensualité ?', cov_pay:'Mensualité du crédit', cov_lt:'Loyer net, longue durée', cov_st:'Loyer net, courte durée*',
+  cov_ok:a=>'Couvre la mensualité : reste '+a+' par mois', cov_ko:(a,p)=>'Ne couvre pas : il manque '+a+' par mois', cov_part:p=>' (loyer = '+p+' de la mensualité)',
+  cov_noloan:'Pas de crédit dans ce montage : tout le loyer net vous reste.',
+  cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus bas, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, puis impôt de '+tx+' sur ce revenu. Ce taux est indicatif : l\'option forfaitaire de 10 % est réservée à la location résidentielle longue durée, la courte durée est imposée comme une activité commerciale selon votre situation. La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessous.',
   cash:(e,l)=>'Dont fonds propres à mobiliser : '+e+' (apport et frais), crédit bancaire : '+l+'.',
   tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.',
   lead_ok:'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.',
@@ -381,6 +405,11 @@ en: {
   aria_st:p=>'Net income '+p+' of revenue',
   st_rev:n=>'Revenue incl. VAT ('+n+' nights)', st_vat:v=>'VAT '+v, st_comm:p=>'Management company commission, all-inclusive with cleaning and linen ('+p+' of revenue incl. VAT)',
   st_charges:'Arnona, vaad bayit, utilities, internet', st_maint:p=>'Maintenance and wear ('+p+')', st_net:'Net annual income before tax',
+  r_month:'Per month', st_month:'Net monthly income after indicative tax', st_tax:p=>'Tax, indicative '+p+' of net income',
+  cov_title:'Does the rent cover the mortgage payment?', cov_pay:'Monthly mortgage payment', cov_lt:'Net rent, long-term', cov_st:'Net rent, short-term*',
+  cov_ok:a=>'Covers the payment: '+a+' left over each month', cov_ko:(a,p)=>'Does not cover it: '+a+' short each month', cov_part:p=>' (rent = '+p+' of the payment)',
+  cov_noloan:'No loan in this plan: all the net rent is yours.',
+  cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set below, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, then '+tx+' tax on that income. This rate is indicative: the 10% flat-rate option only applies to long-term residential rental; short-term rental is taxed as a business activity depending on your situation. The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning below.',
   cash:(e,l)=>'Including equity to provide: '+e+' (down payment and costs), bank loan: '+l+'.',
   tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure valid until 31/12/2026. The simulator will be updated as soon as the next rule is published.',
   lead_ok:'Preview: in the final version, the simulation and your details will be sent to an AXIHOME advisor. Nothing has been sent.',
@@ -668,7 +697,8 @@ function update(){
     .concat(P.ltMgmt?[[t('r_mgmt', pc(P.ltMgmt)),-mgmt]]:[])
     .concat([[t('r_tax', pc(P.rentTax)),-taxR]])
     .map(r=>'<tr><td>'+r[0]+'</td><td><bdi dir="ltr">'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</bdi></td></tr>').join('')
-    + '<tr class="total"><td>'+t('r_net')+'</td><td><bdi dir="ltr">'+fmt(netAfter)+'</bdi></td></tr>';
+    + '<tr class="total"><td>'+t('r_net')+'</td><td><bdi dir="ltr">'+fmt(netAfter)+'</bdi></td></tr>'
+    + '<tr class="total"><td>'+t('r_month')+'</td><td><bdi dir="ltr">'+fmt(netAfter/12)+t('per_month')+'</bdi></td></tr>';
   // Scénario courte durée
   const nr = $('night'), oc = $('occ');
   if (!nr.dataset.init){ if (P.nightly) nr.value = P.nightly; oc.value = P.stOccItem || P.stOcc; nr.dataset.init='1'; }
@@ -676,6 +706,8 @@ function update(){
   const revTTC = nightly*nights, revHT = revTTC/(1+P.vat/100), vatAmt = revTTC-revHT;
   const fee = revTTC*P.stComm/100, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
   const stNet = revHT-fee-ch-mt, stInvest = invest + P.stFurn;
+  // Impôt indicatif au même taux que la longue durée (choix AXIHOME), appliqué au revenu net s'il est positif
+  const stTax = Math.max(stNet,0)*P.rentTax/100, stAfter = stNet-stTax;
   $('nightOut').textContent = fmt(nightly);
   $('nightNote').textContent = (P.nightly ? t('n_prop') : GENERIC ? t('n_generic') : t('n_missing')) + (P.stOccItem ? t('n_occ', pc(P.stOccItem)) : '.') + t('n_gross', fmt(nightly*nights/12));
   $('occOut').textContent = t('occ_out', pc(Math.round(occ*100)), Math.round(nights));
@@ -688,7 +720,23 @@ function update(){
   $('stRows').innerHTML = [[t('st_rev', Math.round(nights)),revTTC],[t('st_vat', pc(P.vat)),-vatAmt],[t('st_comm', pc(P.stComm)),-fee],
     [t('st_charges'),-ch],[t('st_maint', pc(P.stMaint)),-mt]]
     .map(r=>'<tr><td>'+r[0]+'</td><td><bdi dir="ltr">'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</bdi></td></tr>').join('')
-    + '<tr class="total"><td>'+t('st_net')+'</td><td><bdi dir="ltr">'+(stNet<0?'− ':'')+fmt(Math.abs(stNet))+'</bdi></td></tr>';
+    + '<tr class="total"><td>'+t('st_net')+'</td><td><bdi dir="ltr">'+(stNet<0?'− ':'')+fmt(Math.abs(stNet))+'</bdi></td></tr>'
+    + '<tr><td>'+t('st_tax', pc(P.rentTax))+'</td><td><bdi dir="ltr">− '+fmt(stTax)+'</bdi></td></tr>'
+    + '<tr class="total"><td>'+t('st_month')+'</td><td><bdi dir="ltr">'+(stAfter<0?'− ':'')+fmt(Math.abs(stAfter/12))+t('per_month')+'</bdi></td></tr>';
+  // Comparaison : mensualité du crédit face aux deux loyers nets mensuels, sur la même échelle
+  const ltM = netAfter/12, stM = stAfter/12;
+  const scale = Math.max(m, ltM, stM, 1);
+  const w = v => (Math.max(v,0)/scale*100).toFixed(2)+'%';
+  const mark = m>0 ? '<i class="cmark" style="inset-inline-start:'+w(m)+'"></i>' : '';
+  const amt = v => '<bdi dir="ltr">'+(v<0?'− ':'')+fmt(Math.abs(v))+'</bdi>';
+  const row = (lbl, v, cls, gap) => '<div class="crow"><div class="ctop"><span>'+lbl+'</span><strong>'+amt(v)+t('per_month')+'</strong></div>'
+    + '<div class="ctrack"><span class="cfill '+cls+'" style="width:'+w(v)+'"></span>'+(cls==='rent'?mark:'')+'</div>'+(gap||'')+'</div>';
+  const gapTxt = v => { if (m<=0) return ''; const d = v-m;
+    return d>=0 ? '<div class="cgap ok">'+t('cov_ok', amt(d))+'</div>'
+      : '<div class="cgap">'+t('cov_ko', amt(-d))+'<small>'+t('cov_part', pc(Math.max(0,Math.round(v/m*100))))+'</small></div>'; };
+  $('coverRows').innerHTML = (m>0 ? row(t('cov_pay'), m, 'pay') : '<div class="cgap ok">'+t('cov_noloan')+'</div>')
+    + row(t('cov_lt'), ltM, 'rent', gapTxt(ltM)) + row(t('cov_st'), stM, 'rent', gapTxt(stM));
+  $('coverNote').textContent = t('cov_note', pc(P.ltMaint), pc(P.rentTax), pc(P.stComm));
   $('cash').textContent = t('cash', fmt(total-loan), fmt(loan));
   const tf = $('taxFlag');
   if (st==='investment'||st==='nonres'){ tf.className='flag'; tf.textContent=t('tax_flag'); }
