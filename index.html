@@ -85,7 +85,7 @@ td small{display:block;color:var(--muted);font-size:12px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
 @media (prefers-reduced-motion:reduce){.bar span{transition:none}}
 /* Comparaison mensualité / loyers nets : une barre par montant, même échelle, trait = niveau de la mensualité */
-.cover{background:var(--bg);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.cover{background:var(--bg);border-radius:16px;padding:16px;margin-top:8px;border:2px solid var(--wine);display:flex;flex-direction:column;gap:14px}
 #coverRows{display:flex;flex-direction:column;gap:18px}
 .cover h3{font-family:var(--display);font-size:19px;margin:0}
 .crow{display:flex;flex-direction:column;gap:5px}
@@ -223,12 +223,7 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
   <details class="alt" open id="d3">
     <summary><h2 data-i="rent_title">Potentiel locatif</h2><span class="chev" aria-hidden="true">+</span></summary>
     <div class="body">
-      <div class="cover" aria-live="polite">
-        <h3 data-i="cov_title">Les loyers couvrent-ils la mensualité ?</h3>
-        <div id="coverRows"></div>
-        <p class="note" style="margin:0" id="coverNote"></p>
-      </div>
-      <h3 style="font-family:var(--display);font-size:19px;margin:8px 0 0;padding-top:24px;border-top:2px solid var(--line)" data-i="lt_title">Scénario longue durée</h3>
+      <h3 style="font-family:var(--display);font-size:19px;margin:0" data-i="lt_title">Scénario longue durée</h3>
       <div class="field">
         <div class="top"><label for="rent" data-i="rent_lbl">Loyer mensuel, location longue durée</label><output id="rentOut"></output></div>
         <input type="range" id="rent" min="5000" max="20000" step="100" value="13750">
@@ -268,6 +263,11 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
       </div>
       <table><tbody id="stRows"></tbody></table>
       <p class="note" data-i="rent_foot">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
+      <div class="cover" id="cover" aria-live="polite">
+        <h3 data-i="cov_title">Les loyers couvrent-ils la mensualité ?</h3>
+        <div id="coverRows"></div>
+        <p class="note" style="margin:0" id="coverNote"></p>
+      </div>
     </div>
   </details>
 
@@ -347,7 +347,7 @@ fr: {
   cov_title:'Les loyers couvrent-ils la mensualité ?', cov_pay:'Mensualité du crédit', cov_lt:'Loyer net, longue durée', cov_st:'Loyer net, courte durée*',
   cov_ok:a=>'Couvre la mensualité : reste '+a+' par mois', cov_ko:(a,p)=>'Ne couvre pas : il manque '+a+' par mois', cov_part:p=>' (loyer = '+p+' de la mensualité)',
   cov_noloan:'Pas de crédit dans ce montage : tout le loyer net vous reste.',
-  cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus bas, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, puis impôt de '+tx+' sur ce revenu. Ce taux est indicatif : l\'option forfaitaire de 10 % est réservée à la location résidentielle longue durée, la courte durée est imposée comme une activité commerciale selon votre situation. La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessous.',
+  cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus haut, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, puis impôt de '+tx+' sur ce revenu. Ce taux est indicatif : l\'option forfaitaire de 10 % est réservée à la location résidentielle longue durée, la courte durée est imposée comme une activité commerciale selon votre situation. La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessus.',
   cash:(e,l)=>'Dont fonds propres à mobiliser : '+e+' (apport et frais), crédit bancaire : '+l+'.',
   tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.',
   lead_ok:'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.',
@@ -409,7 +409,7 @@ en: {
   cov_title:'Does the rent cover the mortgage payment?', cov_pay:'Monthly mortgage payment', cov_lt:'Net rent, long-term', cov_st:'Net rent, short-term*',
   cov_ok:a=>'Covers the payment: '+a+' left over each month', cov_ko:(a,p)=>'Does not cover it: '+a+' short each month', cov_part:p=>' (rent = '+p+' of the payment)',
   cov_noloan:'No loan in this plan: all the net rent is yours.',
-  cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set below, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, then '+tx+' tax on that income. This rate is indicative: the 10% flat-rate option only applies to long-term residential rental; short-term rental is taxed as a business activity depending on your situation. The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning below.',
+  cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set above, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, then '+tx+' tax on that income. This rate is indicative: the 10% flat-rate option only applies to long-term residential rental; short-term rental is taxed as a business activity depending on your situation. The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning above.',
   cash:(e,l)=>'Including equity to provide: '+e+' (down payment and costs), bank loan: '+l+'.',
   tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure valid until 31/12/2026. The simulator will be updated as soon as the next rule is published.',
   lead_ok:'Preview: in the final version, the simulation and your details will be sent to an AXIHOME advisor. Nothing has been sent.',
