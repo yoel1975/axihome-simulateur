@@ -343,11 +343,11 @@ fr: {
   aria_st:p=>'Revenu net '+p+' du chiffre d\'affaires',
   st_rev:n=>'Chiffre d\'affaires TTC ('+n+' nuits)', st_vat:v=>'TVA '+v, st_comm:p=>'Commission société de gestion, tout compris avec ménage et linge ('+p+' du CA TTC)',
   st_charges:'Arnona, vaad bayit, énergie, internet', st_maint:p=>'Entretien et usure ('+p+')', st_net:'Revenu net annuel avant impôt',
-  r_month:'Soit par mois', st_month:'Soit par mois, avant impôt',
+  r_month:'Soit par mois', st_month:'Revenu net mensuel après impôt indicatif', st_tax:p=>'Impôt, taux indicatif '+p+' du revenu net',
   cov_title:'Les loyers couvrent-ils la mensualité ?', cov_pay:'Mensualité du crédit', cov_lt:'Loyer net, longue durée', cov_st:'Loyer net, courte durée*',
   cov_ok:a=>'Couvre la mensualité : reste '+a+' par mois', cov_ko:(a,p)=>'Ne couvre pas : il manque '+a+' par mois', cov_part:p=>' (loyer = '+p+' de la mensualité)',
   cov_noloan:'Pas de crédit dans ce montage : tout le loyer net vous reste.',
-  cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus bas, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, mais avant impôt sur le revenu (taux selon votre situation). La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessous.',
+  cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus bas, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, puis impôt de '+tx+' sur ce revenu. Ce taux est indicatif : l\'option forfaitaire de 10 % est réservée à la location résidentielle longue durée, la courte durée est imposée comme une activité commerciale selon votre situation. La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessous.',
   cash:(e,l)=>'Dont fonds propres à mobiliser : '+e+' (apport et frais), crédit bancaire : '+l+'.',
   tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.',
   lead_ok:'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.',
@@ -405,11 +405,11 @@ en: {
   aria_st:p=>'Net income '+p+' of revenue',
   st_rev:n=>'Revenue incl. VAT ('+n+' nights)', st_vat:v=>'VAT '+v, st_comm:p=>'Management company commission, all-inclusive with cleaning and linen ('+p+' of revenue incl. VAT)',
   st_charges:'Arnona, vaad bayit, utilities, internet', st_maint:p=>'Maintenance and wear ('+p+')', st_net:'Net annual income before tax',
-  r_month:'Per month', st_month:'Per month, before tax',
+  r_month:'Per month', st_month:'Net monthly income after indicative tax', st_tax:p=>'Tax, indicative '+p+' of net income',
   cov_title:'Does the rent cover the mortgage payment?', cov_pay:'Monthly mortgage payment', cov_lt:'Net rent, long-term', cov_st:'Net rent, short-term*',
   cov_ok:a=>'Covers the payment: '+a+' left over each month', cov_ko:(a,p)=>'Does not cover it: '+a+' short each month', cov_part:p=>' (rent = '+p+' of the payment)',
   cov_noloan:'No loan in this plan: all the net rent is yours.',
-  cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set below, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, but before income tax (rate depends on your situation). The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning below.',
+  cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set below, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, then '+tx+' tax on that income. This rate is indicative: the 10% flat-rate option only applies to long-term residential rental; short-term rental is taxed as a business activity depending on your situation. The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning below.',
   cash:(e,l)=>'Including equity to provide: '+e+' (down payment and costs), bank loan: '+l+'.',
   tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure valid until 31/12/2026. The simulator will be updated as soon as the next rule is published.',
   lead_ok:'Preview: in the final version, the simulation and your details will be sent to an AXIHOME advisor. Nothing has been sent.',
@@ -706,6 +706,8 @@ function update(){
   const revTTC = nightly*nights, revHT = revTTC/(1+P.vat/100), vatAmt = revTTC-revHT;
   const fee = revTTC*P.stComm/100, ch = P.stCharges*12, mt = revHT*P.stMaint/100;
   const stNet = revHT-fee-ch-mt, stInvest = invest + P.stFurn;
+  // Impôt indicatif au même taux que la longue durée (choix AXIHOME), appliqué au revenu net s'il est positif
+  const stTax = Math.max(stNet,0)*P.rentTax/100, stAfter = stNet-stTax;
   $('nightOut').textContent = fmt(nightly);
   $('nightNote').textContent = (P.nightly ? t('n_prop') : GENERIC ? t('n_generic') : t('n_missing')) + (P.stOccItem ? t('n_occ', pc(P.stOccItem)) : '.') + t('n_gross', fmt(nightly*nights/12));
   $('occOut').textContent = t('occ_out', pc(Math.round(occ*100)), Math.round(nights));
@@ -719,9 +721,10 @@ function update(){
     [t('st_charges'),-ch],[t('st_maint', pc(P.stMaint)),-mt]]
     .map(r=>'<tr><td>'+r[0]+'</td><td><bdi dir="ltr">'+(r[1]<0?'− ':'')+fmt(Math.abs(r[1]))+'</bdi></td></tr>').join('')
     + '<tr class="total"><td>'+t('st_net')+'</td><td><bdi dir="ltr">'+(stNet<0?'− ':'')+fmt(Math.abs(stNet))+'</bdi></td></tr>'
-    + '<tr class="total"><td>'+t('st_month')+'</td><td><bdi dir="ltr">'+(stNet<0?'− ':'')+fmt(Math.abs(stNet/12))+t('per_month')+'</bdi></td></tr>';
+    + '<tr><td>'+t('st_tax', pc(P.rentTax))+'</td><td><bdi dir="ltr">− '+fmt(stTax)+'</bdi></td></tr>'
+    + '<tr class="total"><td>'+t('st_month')+'</td><td><bdi dir="ltr">'+(stAfter<0?'− ':'')+fmt(Math.abs(stAfter/12))+t('per_month')+'</bdi></td></tr>';
   // Comparaison : mensualité du crédit face aux deux loyers nets mensuels, sur la même échelle
-  const ltM = netAfter/12, stM = stNet/12;
+  const ltM = netAfter/12, stM = stAfter/12;
   const scale = Math.max(m, ltM, stM, 1);
   const w = v => (Math.max(v,0)/scale*100).toFixed(2)+'%';
   const mark = m>0 ? '<i class="cmark" style="inset-inline-start:'+w(m)+'"></i>' : '';
