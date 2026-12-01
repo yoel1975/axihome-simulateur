@@ -387,7 +387,7 @@
     if (minP < Infinity) h += '<div class="price"><small>' + T.from + '</small>' + price(minP) + '</div>';
     if (rows.length) h += '<ul>' + rows.map(function (g) {
       var mo = T.models(g.n);
-      return '<li><span>' + esc(T.rooms(g.r)) + (mo ? ' <em>· ' + esc(mo) + '</em>' : '') + '</span><span>' + (g.p < Infinity ? T.from + ' ' + price(g.p) : '') + '</span></li>';
+      return '<li><span>' + esc(T.rooms(g.r)) + (mo ? ' <em>· ' + esc(mo) + '</em>' : '') + '</span><span>' + (g.p < Infinity ? T.from + (LANG === 'he' ? '' : ' ') + price(g.p) : '') + '</span></li>';
     }).join('') + '</ul>';
     return h + '<span class="btn">' + T.seeP + '</span></div></a>';
   }
