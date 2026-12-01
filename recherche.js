@@ -75,7 +75,7 @@
       h1: 'חיפוש נכס', intro: 'דירות יד שנייה ופרויקטים חדשים שנבחרו על ידי AXIHOME. סננו לפי מה שחשוב לכם, והרשימה מתעדכנת מיד.',
       type: 'סוג נכס', all: 'הכול', neuf: 'פרויקטים חדשים', ancien: 'יד שנייה', ville: 'עיר', villes: 'כל הערים',
       pieces: 'חדרים', piecesAll: 'הכול', budget: 'תקציב', budgetAll: 'כל התקציבים',
-      b: ['עד 1.5 מיליון ₪', '1.5–2.5 מיליון ₪', '2.5–4 מיליון ₪', 'מעל 4 מיליון ₪'],
+      b: ['עד 1.5 מיליון ₪', 'בין 1.5 ל-2.5 מיליון ₪', 'בין 2.5 ל-4 מיליון ₪', 'מעל 4 מיליון ₪'],
       r: ['1–2 חדרים', '3 חדרים', '4 חדרים', '5 חדרים ומעלה'],
       more: 'סינון נוסף', less: 'פחות אפשרויות', deliv: 'כניסה', delivAll: 'לא משנה', delivNow: 'מיידית (יד שנייה)',
       delivBy: function (y) { return 'עד סוף ' + y; }, ext: 'עם מרפסת, מרפסת גג או גינה',
@@ -490,6 +490,7 @@
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var root = document.createElement('div'); root.id = ROOT_ID;
     if (LANG === 'he') root.setAttribute('dir', 'rtl');
+    root.style.flexShrink = '0'; // la section Wix est une colonne flex : sans cela le bloc est écrasé
     if (MODE === 'page') root.style.minHeight = '70vh';
     if (MODE === 'bar') root.style.margin = '28px auto';
     place(root);
