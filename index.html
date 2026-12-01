@@ -39,6 +39,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-
 h1{font-family:var(--display);font-size:clamp(26px,5vw,36px);line-height:1.15;margin:4px 0 0;text-wrap:balance}
 h2{font-family:var(--display);font-size:22px;margin:0}
 .rule{display:flex;align-items:center;gap:0;margin-top:8px}.rule i{display:block;height:2px;width:56px;background:var(--wine)}.rule b{display:block;width:7px;height:7px;background:var(--wine)}
+.typoNote{margin:10px 0 0;font-size:14px;color:var(--muted)}
 .prop{display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--muted);font-size:15px}
 .prop strong{color:var(--fg);font-variant-numeric:tabular-nums}
 .status{display:flex;flex-wrap:wrap;gap:8px}
@@ -138,6 +139,7 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
     <div class="rule"><i></i><b></b></div>
   </header>
   <div class="prop" id="propLine"><bdi id="propAddr">Tel-Aviv, Ahad Ha'am 81</bdi><span><span data-i="price_lbl">Prix&nbsp;:</span> <strong id="pprice">4 890 000 ₪</strong></span><span id="propSize">70 m², 3 pièces</span></div>
+  <p class="typoNote" id="typoNote" data-i="typo_note" hidden></p>
   <div class="field" id="priceField" hidden>
     <div class="top"><label for="priceIn" data-i="price_field">Prix du bien (₪)</label><output id="priceOut"></output></div>
     <input type="number" id="priceIn" min="300000" max="60000000" step="10000" value="3000000" inputmode="numeric">
@@ -296,6 +298,7 @@ fr: {
   back_site:"← Retour au site", back_prop:"← Retour au bien",
   loading:"Chargement des données du bien…", cms_fail:"Lecture du CMS impossible, valeurs de secours affichées. Aucune donnée n'est envoyée.",
   eyebrow:"Préparez votre acquisition", title_generic:"Simulez votre acquisition en Israël",
+  price_from_lbl:"À partir de :", typo_note:"Projet neuf vendu sur plan : le paiement est échelonné jusqu'à la livraison et le prêt est débloqué au fil des versements. Le calcul ci-dessous reste une estimation sur le prix « à partir de ».",
   price_lbl:"Prix :", rooms:n=>n+' pièces', price_field:"Prix du bien (₪)",
   situation:"Votre situation", s_first:"Résident, premier logement", s_repl:"Résident, logement de remplacement",
   s_inv:"Résident, investissement", s_nr:"Non-résident", s_oleh:"Olé hadash",
@@ -359,6 +362,7 @@ en: {
   back_site:"← Back to the site", back_prop:"← Back to the property",
   loading:"Loading property data…", cms_fail:"Could not read the CMS, fallback values shown. No data is sent.",
   eyebrow:"Plan your purchase", title_generic:"Simulate your property purchase in Israel",
+  price_from_lbl:"From:", typo_note:"New-build project sold off-plan: payments are staggered until delivery and the mortgage is released in stages. The calculation below is an estimate based on the starting price.",
   price_lbl:"Price:", rooms:n=>n+' rooms ('+(n-1)+' bedroom'+(n-1>1?'s':'')+')', price_field:"Property price (₪)",
   situation:"Your situation", s_first:"Resident, first home", s_repl:"Resident, replacement home",
   s_inv:"Resident, investment", s_nr:"Non-resident", s_oleh:"New immigrant (oleh)",
@@ -421,6 +425,7 @@ he: {
   back_site:"→ חזרה לאתר", back_prop:"→ חזרה לנכס",
   loading:"טוען את נתוני הנכס…", cms_fail:"לא ניתן לקרוא את הנתונים, מוצגים ערכי ברירת מחדל. שום מידע לא נשלח.",
   eyebrow:"מתכננים רכישה", title_generic:"סימולציית רכישת נכס בישראל",
+  price_from_lbl:"החל מ-:", typo_note:"פרויקט חדש שנמכר על הנייר: התשלומים נפרסים עד המסירה והמשכנתא משתחררת בהתאם להתקדמות. החישוב שלהלן הוא הערכה לפי המחיר ההתחלתי.",
   price_lbl:"מחיר:", rooms:n=>n+' חדרים', price_field:"מחיר הנכס (₪)",
   situation:"המצב שלכם", s_first:"תושב, דירה ראשונה", s_repl:"תושב, דירה חלופית",
   s_inv:"תושב, השקעה", s_nr:"תושב חוץ", s_oleh:"עולה חדש",
@@ -492,6 +497,7 @@ const t = (k, ...a) => { const v = (I18N[LANG] && I18N[LANG][k] != null) ? I18N[
 // Sans identifiant, la page utilise l'instantané ci-dessous (valeurs du CMS au 24/11/2026).
 const WIX_CLIENT_ID = "c7f69d37-b598-4517-a461-ec87ce2b5ce1"; // client public « AXIHOME Simulateur », lecture seule
 const PROPERTIES_COLLECTION = "Properties";
+const TYPOLOGIES_COLLECTION = "AxihomeProjectTypologies";
 const SETTINGS_COLLECTION = "AxihomeFinancialSettings";
 const SITE = "https://www.axihome.co.il";
 const P = {
@@ -512,7 +518,9 @@ const pc = v => v + (LANG==='fr' ? ' %' : '%');
 const dec = (v,d) => LANG==='fr' ? v.toFixed(d).replace('.',',') : v.toFixed(d);
 const status = () => document.querySelector('input[name=status]:checked').value;
 const BIEN = new URLSearchParams(location.search).get('bien');
-const GENERIC = !BIEN;
+// ?typo=<id> : appartement type d'un projet neuf (collection AxihomeProjectTypologies)
+const TYPO = BIEN ? null : new URLSearchParams(location.search).get('typo');
+const GENERIC = !BIEN && !TYPO;
 let ITEM = null;   // fiche du bien lue dans le CMS, dans la langue affichée
 const siteBase = () => SITE + (LANG==='fr' ? '' : '/'+LANG);
 const singleLike = st => st==='first'||st==='replacement'||st==='oleh';
@@ -530,7 +538,7 @@ function applyLang(){
   $('navLogo').href = b; $('navHome').href = b; $('navResale').href = b+'/2-e-main';
   $('navAbout').href = b+'#About%20Us'; $('navContact').href = b+'#Contact%20Us';
   const back = $('backLink');
-  const path = ITEM && ((Object.keys(ITEM).find(x => x.startsWith('_pageLink')) && ITEM[Object.keys(ITEM).find(x => x.startsWith('_pageLink'))]) || (ITEM._slug ? '/properties/'+ITEM._slug : ''));
+  const path = ITEM && (ITEM._projectPath || (Object.keys(ITEM).find(x => x.startsWith('_pageLink')) && ITEM[Object.keys(ITEM).find(x => x.startsWith('_pageLink'))]) || (ITEM._slug ? '/properties/'+ITEM._slug : ''));
   back.href = path ? b+path : b;
   back.textContent = path ? t('back_prop') : t('back_site');
   document.querySelectorAll('.lang button').forEach(x => {
@@ -540,6 +548,7 @@ function applyLang(){
   if (GENERIC) { $('ptitle').textContent = t('title_generic'); }
   else if (ITEM) {
     if (ITEM.title) $('ptitle').textContent = ITEM.title;
+    if (ITEM._typo) { document.querySelector('[data-i=price_lbl]').textContent = t('price_from_lbl'); $('typoNote').hidden = false; }
     $('propAddr').textContent = ITEM.address || [ITEM.neighborhood, ITEM.city].filter(Boolean).join(', ');
     // <bdi> isole chaque morceau pour garder un ordre de lecture correct en hébreu
     const esc = x => String(x).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -558,7 +567,25 @@ const q = (coll, filter, lang) => fetch('https://www.wixapis.com/wix-data/v2/ite
   headers:{'Content-Type':'application/json','Authorization':TOKEN},
   body:JSON.stringify(Object.assign({dataCollectionId:coll,query:{filter:filter||{},paging:{limit:100}}}, lang && lang!=='fr' ? {language:lang} : {}))}).then(r=>r.json());
 // Relit la fiche du bien dans la langue affichée (traductions Wix Multilingual)
+async function loadTypo(){
+  const res = await q(TYPOLOGIES_COLLECTION,{_id:{$eq:TYPO}}, LANG);
+  const d = res && res.dataItems && res.dataItems[0] && res.dataItems[0].data;
+  if (!d || !d.priceFrom) return;
+  const projects = d.projectSlug ? await q('Projets',{_id:{$eq:d.projectSlug}}, LANG) : null;
+  const pr = projects && projects.dataItems && projects.dataItems[0] && projects.dataItems[0].data;
+  const name = pr && pr.title ? pr.title.split(' — ')[0] : '';
+  ITEM = {title: (name ? name+' · ' : '') + d.title, address: pr && pr.address || '',
+    areaDisplay: d.interiorAreaMin ? d.interiorAreaMin+' m²' : '', rooms: d.rooms,
+    _projectPath: d.projectSlug ? '/projets/'+d.projectSlug : '', _typo: true};
+  P.price = d.priceFrom;
+  $('pprice').textContent = fmt(d.priceFrom);
+  // Loyers : champs facultatifs de la typologie, sinon environ 3,3 % du prix par an
+  P.rentMin = d.monthlyRentMin || Math.round(d.priceFrom*0.033/12/100)*100;
+  P.rentMax = d.monthlyRentMax || Math.round(P.rentMin*1.2/100)*100;
+  P.typoRentEstimated = !d.monthlyRentMin;
+}
 async function loadItem(){
+  if (TYPO && TOKEN) return loadTypo();
   if (!BIEN || !TOKEN) return;
   const props = await q(PROPERTIES_COLLECTION,{_id:{$eq:BIEN}}, LANG);
   const item = props && props.dataItems && props.dataItems[0] && props.dataItems[0].data;
@@ -686,7 +713,7 @@ function update(){
   const netBefore = annual-costs, netAfter = netBefore-taxR;
   const yp = v => pc(dec(v*100, 2));
   $('rentOut').textContent = fmt(rent)+t('per_month');
-  $('rentNote').textContent = GENERIC ? t('rent_note_generic') : t('rent_note_prop', fmt(P.rentMin));
+  $('rentNote').textContent = (GENERIC || P.typoRentEstimated) ? t('rent_note_generic') : t('rent_note_prop', fmt(P.rentMin));
   $('ltGross').textContent = yp(annual/price);
   $('ltNet').textContent = yp(netAfter/invest);
   $('ltNetNote').textContent = t('lt_net_note', pc(P.rentTax), yp(netBefore/invest));
@@ -755,7 +782,7 @@ document.querySelectorAll('.lang button').forEach(btn => btn.addEventListener('c
   LANG = btn.dataset.lang;
   try { const u = new URL(location.href); u.searchParams.set('lang', LANG); history.replaceState(null, '', u); } catch(e) {}
   applyLang(); update();
-  if (BIEN && TOKEN) { try { await loadItem(); applyLang(); } catch(e) {} }
+  if ((BIEN || TYPO) && TOKEN) { try { await loadItem(); applyLang(); } catch(e) {} }
 }));
 $('lead').addEventListener('submit',e=>{
   e.preventDefault();
