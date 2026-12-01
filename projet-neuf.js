@@ -3,7 +3,7 @@
 (function () {
   var M = location.pathname.match(/^\/(?:(en|he)\/)?projets\/([^\/?#]+)/);
   var SLUG = window.__AXP_SLUG || (M && decodeURIComponent(M[2]));
-  if (!SLUG) return;
+  if (!SLUG || document.getElementById('axp')) return;
   var LANG = (M && M[1]) || 'fr';
   var CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1';
   var API = 'https://www.wixapis.com';
