@@ -314,7 +314,7 @@
         h += '</div>';
         if (t.priceFrom) h += '<div class="price"><span>' + (/partir/i.test(t.priceType || '') ? 'À partir de' : 'Prix') + (p.pricingDisplay ? ' · ' + esc(p.pricingDisplay) : '') + '</span><b>' + price(t.priceFrom) + '</b></div>';
         if (t.parking) h += '<div class="avail">' + esc(t.parking) + '</div>';
-        h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + (LANG !== 'fr' ? '&lang=' + LANG : '') + '">Simuler le financement de ce ' + esc(noun) + '</a>';
+        h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">Simuler le financement de ce ' + esc(noun) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-msg="Merci de m\'envoyer le plan et les lots disponibles : ' + esc(name) + ', ' + esc(t.title) + ' (type ' + esc(t.typeLetter || '') + ').">Recevoir le plan et les lots disponibles</a></div>';
         h += '</div></div>';
       });

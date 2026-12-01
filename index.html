@@ -568,11 +568,16 @@ const q = (coll, filter, lang) => fetch('https://www.wixapis.com/wix-data/v2/ite
   body:JSON.stringify(Object.assign({dataCollectionId:coll,query:{filter:filter||{},paging:{limit:100}}}, lang && lang!=='fr' ? {language:lang} : {}))}).then(r=>r.json());
 // Relit la fiche du bien dans la langue affichée (traductions Wix Multilingual)
 async function loadTypo(){
-  const res = await q(TYPOLOGIES_COLLECTION,{_id:{$eq:TYPO}}, LANG);
-  const d = res && res.dataItems && res.dataItems[0] && res.dataItems[0].data;
+  // Typologies et Projets ne sont pas forcément traduits : sans résultat dans la langue, on relit en français
+  const first = async (coll, filter) => {
+    const pick = r => r && r.dataItems && r.dataItems[0] && r.dataItems[0].data;
+    let x = pick(await q(coll, filter, LANG).catch(() => null));
+    if (!x && LANG !== 'fr') x = pick(await q(coll, filter).catch(() => null));
+    return x;
+  };
+  const d = await first(TYPOLOGIES_COLLECTION, {_id:{$eq:TYPO}});
   if (!d || !d.priceFrom) return;
-  const projects = d.projectSlug ? await q('Projets',{_id:{$eq:d.projectSlug}}, LANG) : null;
-  const pr = projects && projects.dataItems && projects.dataItems[0] && projects.dataItems[0].data;
+  const pr = d.projectSlug ? await first('Projets', {$or:[{_id:{$eq:d.projectSlug}},{_slug:{$eq:d.projectSlug}}]}) : null;
   const name = pr && pr.title ? pr.title.split(' — ')[0] : '';
   ITEM = {title: (name ? name+' · ' : '') + d.title, address: pr && pr.address || '',
     areaDisplay: d.interiorAreaMin ? d.interiorAreaMin+' m²' : '', rooms: d.rooms,
