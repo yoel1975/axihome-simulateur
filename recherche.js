@@ -123,7 +123,8 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmtNum(n) { return String(n).replace('.', LANG === 'fr' ? ',' : '.'); }
   function ordinal(n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
-  function price(n) { return Math.round(n).toLocaleString('fr-FR').replace(/[  ]/g, ' ') + ' ₪'; }
+  // Isolé en gauche-à-droite (LRI…PDI) : sinon, en hébreu, « 2 700 000 » s'affiche « 000 700 2 ».
+  function price(n) { return '\u2066' + Math.round(n).toLocaleString('fr-FR').replace(/[\u00a0\u202f ]/g, '\u00a0') + '\u00a0₪\u2069'; }
   function key(s) {
     var k = String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     return ALIAS[k] || k;
