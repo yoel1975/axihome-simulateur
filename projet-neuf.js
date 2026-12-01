@@ -194,7 +194,7 @@
   function q(token, coll, filter, sort) {
     var body = { dataCollectionId: coll, query: { filter: filter, paging: { limit: 50 } } };
     if (sort) body.query.sort = sort;
-    if (LANG !== 'fr') body.language = LANG;
+    // Projets et Typologies ne sont pas multilingues : une requête avec « language » échoue (WDE0161)
     return fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': token }, body: JSON.stringify(body) })
       .then(function (r) { return r.json(); })
       .then(function (j) { return (j.dataItems || []).map(function (i) { return i.data; }); });
