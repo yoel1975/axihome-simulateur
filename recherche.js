@@ -269,8 +269,8 @@
   // ---------- Styles ----------
   var css = [
     '#axr,#axrb{--ink:#00050B;--txt:#4F4F4F;--bord:#9F200F;--sal:#FAAC9B;--pale:#FCEDE8;--line:#DADFE5;font-family:oktah-round,Onest,Arial,sans-serif;color:var(--txt);font-size:16px;line-height:1.5;box-sizing:border-box}',
-    '#axr *,#axrb *{box-sizing:border-box;margin:0;padding:0}',
-    '#axr a,#axrb a{text-decoration:none;color:inherit}',
+    ':where(#axr,#axrb) *{box-sizing:border-box;margin:0;padding:0}',
+    ':where(#axr,#axrb) a{text-decoration:none;color:inherit}',
     '#axr{max-width:1240px;width:100%;margin:0 auto;padding:56px 40px 60px}',
     '#axr h1{color:var(--ink);font-weight:700;font-size:48px;line-height:1.1;letter-spacing:-.01em;margin-bottom:12px}',
     '#axr .intro{font-size:18px;max-width:820px;margin-bottom:26px}',
