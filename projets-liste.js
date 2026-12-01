@@ -20,7 +20,7 @@
       to: ' to ', none: 'No project at the moment.' },
     he: { h1: 'פרויקטים חדשים', intro: 'פרויקטים חדשים בישראל שנבחרו על ידי AXIHOME, נמכרים על הנייר עם ערבות בנקאית. בחרו פרויקט כדי לראות את הדירות, התוכניות והמחירים.',
       from: 'דירות החל מ-', dès: 'החל מ-', see: 'לצפייה בפרויקט', types: function (n) { return n > 1 ? n + ' סוגי דירות' : 'סוג דירה אחד'; },
-      rooms: function (r) { return r + ' חדרים'; }, deliv: 'מסירה', count: function (n) { return n + ' פרויקטים'; },
+      rooms: function (r) { return r + ' חדרים'; }, deliv: 'מסירה', count: function (n) { return n > 1 ? n + ' פרויקטים' : 'פרויקט אחד'; },
       to: '–', none: 'אין פרויקטים כרגע.' }
   }[LANG];
 
@@ -60,6 +60,19 @@
     '}'
   ].join('\n');
 
+  // Date de livraison saisie en français (« Mai 2028 ») : on traduit le mois en EN/HE.
+  var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  var MONTHS = {
+    en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    he: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר']
+  };
+  function month(d) {
+    if (LANG === 'fr' || !MONTHS[LANG]) return lc1(d);
+    return String(d).replace(/[a-zéû]+/i, function (w) {
+      var k = MOIS.indexOf(w.toLowerCase());
+      return k < 0 ? w : MONTHS[LANG][k];
+    });
+  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function img(src, w, h) {
     var m = String(src || '').match(/^wix:image:\/\/v1\/([^\/]+)\/([^#]*)/);
@@ -99,7 +112,7 @@
 
     var h = '<a class="card" href="' + esc(href) + '"><div class="ph">';
     if (pic) h += '<img src="' + esc(img(pic, 900, 640)) + '" alt="' + esc(name) + '" loading="lazy">';
-    if (p.deliveryDisplay) h += '<span class="badge">' + T.deliv + ' ' + esc(lc1(p.deliveryDisplay)) + '</span>';
+    if (p.deliveryDisplay) h += '<span class="badge">' + T.deliv + ' ' + esc(month(p.deliveryDisplay)) + '</span>';
     h += '</div><div class="tx">';
     if (city) h += '<div class="city">' + esc(city) + '</div>';
     h += '<h2>' + esc(name) + '</h2>';
