@@ -480,7 +480,8 @@
   }
   function place(root) {
     var a = anchor(); if (!a) return false;
-    if (MODE === 'bar' && !(TEST && TEST.anchor) && !window.AXR_HOME_ANCHOR) a.parentNode.insertBefore(root, a.nextSibling);
+    // Accueil : en bas de la première section (sous l'image principale). Page recherche : en tête de la première section.
+    if (MODE === 'bar') a.appendChild(root);
     else a.insertBefore(root, a.firstChild);
     return true;
   }
