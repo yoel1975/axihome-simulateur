@@ -426,6 +426,12 @@
     var root = document.createElement('div'); root.id = 'axp'; root.setAttribute('aria-busy', 'true');
     root.style.minHeight = '60vh'; root.style.width = '100%';
     first.insertBefore(root, first.firstChild);
+    // Wix réhydrate la page après le chargement et peut retirer le bloc : on le remet en place (30 s).
+    var dead = false, t0 = Date.now();
+    var keep = setInterval(function () {
+      if (dead || Date.now() - t0 > 30000) { clearInterval(keep); return; }
+      if (!root.isConnected) { var a = anchor(); if (a) a.insertBefore(root, a.firstChild); }
+    }, 300);
     fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CLIENT, grantType: 'anonymous' }) })
       .then(function (r) { return r.json(); })
       .then(function (tk) {
@@ -436,7 +442,7 @@
       })
       .then(function (res) {
         var p = res[0][0];
-        if (!p) { root.remove(); return; }
+        if (!p) { dead = true; root.remove(); return; }
         var typos = res[1].filter(function (t) { return !/masqu|hidden|attente/i.test(t.status || ''); });
         var waA = document.querySelector('header a[href*="whatsapp"], header a[href*="wa.me"]') || document.querySelector('a[href*="whatsapp"], a[href*="wa.me"]');
         var out = render(p, typos, waA && waA.href);
@@ -454,7 +460,7 @@
           document.body.appendChild(bar); document.body.classList.add('axp-on');
         }
       })
-      .catch(function () { root.remove(); });
+      .catch(function (e) { dead = true; root.remove(); if (window.console) console.warn('AXIHOME projet', e); });
   }
   var obs = new MutationObserver(start);
   obs.observe(document.documentElement, { childList: true, subtree: true });
