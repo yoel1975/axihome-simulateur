@@ -1,0 +1,328 @@
+{
+ "project": {
+  "en": {
+   "title": "Greenside — large new development by the park, from 1-bedroom apartments to penthouses",
+   "subtitle": "Phase 2 of a 14-building development on Katznelson Street, in the upper part of Bat Yam: from 1-bedroom apartments to penthouses, delivery December 2027",
+   "cityLine": "BAT YAM · KIRYAT HATARBUT",
+   "badge": "New development · Phase 2 · Expected delivery December 2027",
+   "address": "Katznelson St, Kiryat HaTarbut, Bat Yam",
+   "priceFromDisplay": "2,162,727 ₪",
+   "priceNote": "Price incl. VAT, parking and storage room included, no indexation",
+   "deliveryDisplay": "December 2027 (phase 2)",
+   "floorsDisplay": "Ground + 9 floors",
+   "typologiesDisplay": "1 to 4 bedrooms · gardens · penthouses · loft duplexes",
+   "unitsDisplay": "14 buildings · 834 homes in total",
+   "pricingDisplay": "Incl. VAT, parking and storage room included",
+   "description": "Greenside is a large new development of 14 buildings on Katznelson Street, in Bat Yam's cultural district (Kiryat HaTarbut), on the highest point of the city. It is laid out around an inner linear park, in a quiet, green setting about 1 km from the sea. The light rail and the shopping centre are a few minutes' walk away. The first buildings (phase 1) have already been delivered and are lived in. The apartments offered here belong to phase 2, with delivery expected in December 2027.",
+   "locationText": "Katznelson Street, in Bat Yam's cultural district (Kiryat HaTarbut), in the upper part of the city. The sea is about 1 km away; the light rail and the shopping centre are a few minutes' walk away. Art museum, cultural centre, schools, nurseries and shops nearby.",
+   "opinion": "A large developer-built development, already partly delivered, so you can judge the build quality with your own eyes before buying. Prices remain much more affordable than on the seafront, with parking and storage room included, in a green and quiet neighbourhood. A good choice both as a family home and as a rental investment.",
+   "amenities": "• Development of 14 buildings around an inner linear park\n• In the upper part of Bat Yam, about 1 km from the sea\n• Light rail and shopping centre a few minutes' walk away\n• Phase 1 already delivered: you can see the actual finishing level\n• 4 lifts per building (2 per wing)\n• Underground parking space and storage room included for every apartment, provision for a charging point\n• Terrace for every apartment, private gardens on the ground floor, penthouses and loft duplexes on the top floor\n• Smart home (air conditioning, water heater, shutters and lighting via WiFi), electric shutters, large-format porcelain stoneware floors\n• Pneumatic waste collection, residents' club\n• Built by Electra Construction, supervised by Margolin\n• Also available, plans on request: mini-penthouses, 3-bedroom garden apartments, 4-bedroom duplexes",
+   "guaranteesShort": "On every payment\nIncluded in the price\nSet by law\n1 to 7 years, then 3 years",
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is protected by a bank guarantee or an insurance policy, as required by the Sale Law.",
+   "g2Title": "Parking and storage room included",
+   "g2Text": "An underground parking space and a storage room are included in the price of every apartment.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% at signing, 80% on delivery, with no indexation.",
+   "pay2Title": "0% indexation",
+   "pay2Text": "Your price is locked: the price you sign is the price you pay. Price incl. VAT, underground parking and storage room included.",
+   "neighborhoodText": "A quiet, green residential neighbourhood next to the park and the Bat Yam art museum. Schools, nurseries, health clinic and shopping centre within walking distance; light rail and quick access to the Ayalon highways.",
+   "galleryTitles": [
+    "The buildings of the development, artist's impression",
+    "General view, artist's impression",
+    "Inner park in the evening, artist's impression",
+    "Penthouse terrace with sea view, artist's impression",
+    "Terrace with jacuzzi, artist's impression",
+    "Garden apartment, artist's impression",
+    "Living room with view, artist's impression",
+    "Living room, artist's impression",
+    "Living room and kitchen, artist's impression",
+    "Building entrance, artist's impression",
+    "Lobby, artist's impression",
+    "Terrace of a delivered penthouse, phase 1 already delivered (real photo)",
+    "Terrace of a delivered penthouse, sea view, phase 1 already delivered (real photo)",
+    "Living room of a delivered apartment, phase 1 already delivered (real photo)",
+    "Kitchen of a delivered apartment, phase 1 already delivered (real photo)",
+    "Lobby of a delivered building, phase 1 already delivered (real photo)"
+   ],
+   "g3Title": "Compensation for late delivery",
+   "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+  },
+  "he": {
+   "title": "גרינסייד — פרויקט מגורים חדש וגדול ליד הפארק, מדירות 2 חדרים ועד פנטהאוזים",
+   "subtitle": "שלב ב' בפרויקט של 14 בניינים ברחוב כצנלסון, בחלק הגבוה של בת ים: מדירות 2 חדרים ועד פנטהאוזים, מסירה בדצמבר 2027",
+   "cityLine": "בת ים · קריית התרבות",
+   "badge": "פרויקט חדש · שלב ב' · מסירה צפויה בדצמבר 2027",
+   "address": "רחוב כצנלסון, קריית התרבות, בת ים",
+   "priceFromDisplay": "2,162,727 ₪",
+   "priceNote": "המחיר כולל מע\"מ, חניה ומחסן, ללא הצמדה למדד",
+   "deliveryDisplay": "דצמבר 2027 (שלב ב')",
+   "floorsDisplay": "קרקע + 9 קומות",
+   "typologiesDisplay": "2 עד 5 חדרים · גינות · פנטהאוזים · לופטים דופלקס",
+   "unitsDisplay": "14 בניינים · 834 יחידות דיור בסך הכול",
+   "pricingDisplay": "כולל מע\"מ, חניה ומחסן",
+   "description": "גרינסייד הוא פרויקט מגורים חדש וגדול של 14 בניינים ברחוב כצנלסון, בשכונת קריית התרבות בבת ים, בנקודה הגבוהה ביותר בעיר. הפרויקט בנוי סביב פארק לינארי פנימי, בסביבה שקטה וירוקה, כ-1 ק\"מ מהים. הרכבת הקלה והמרכז המסחרי במרחק דקות הליכה. הבניינים הראשונים (שלב א') כבר נמסרו ומאוכלסים. הדירות המוצעות כאן שייכות לשלב ב', שמסירתו צפויה בדצמבר 2027.",
+   "locationText": "רחוב כצנלסון, בשכונת קריית התרבות בבת ים, בחלק הגבוה של העיר. הים במרחק כ-1 ק\"מ; הרכבת הקלה והמרכז המסחרי במרחק דקות הליכה. מוזיאון לאמנות, היכל התרבות, בתי ספר, גני ילדים וחנויות בסביבה.",
+   "opinion": "פרויקט גדול של יזם, שחלקו כבר נמסר, כך שאפשר לבחון את איכות הבנייה במו עיניכם לפני הרכישה. המחירים נגישים הרבה יותר מאשר בקו הים, עם חניה ומחסן כלולים, בשכונה ירוקה ושקטה. בחירה טובה גם לדירת מגורים למשפחה וגם להשקעה להשכרה.",
+   "amenities": "• פרויקט של 14 בניינים סביב פארק לינארי פנימי\n• בחלק הגבוה של בת ים, כ-1 ק\"מ מהים\n• הרכבת הקלה והמרכז המסחרי במרחק דקות הליכה\n• שלב א' כבר נמסר: אפשר לראות את רמת הגמר בפועל\n• 4 מעליות בכל בניין (2 בכל אגף)\n• חניה תת-קרקעית ומחסן כלולים לכל דירה, הכנה לעמדת טעינה\n• מרפסת לכל דירה, גינות פרטיות בקומת הקרקע, פנטהאוזים ולופטים דופלקס בקומה העליונה\n• בית חכם (מיזוג, דוד, תריסים ותאורה דרך WiFi), תריסים חשמליים, ריצוף פורצלן בפורמט גדול\n• פינוי אשפה פנאומטי, מועדון דיירים\n• ביצוע: אלקטרה בנייה, פיקוח: מרגולין\n• זמינות גם, תוכניות לפי בקשה: מיני פנטהאוזים, דירות 4 חדרים עם גינה, דופלקסים 5 חדרים",
+   "guaranteesShort": "על כל תשלום\nכלולים במחיר\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית או בפוליסת ביטוח, כפי שמחייב חוק המכר.",
+   "g2Title": "חניה ומחסן כלולים",
+   "g2Text": "חניה תת-קרקעית ומחסן כלולים במחיר של כל דירה.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה למדד.",
+   "pay2Title": "0% הצמדה",
+   "pay2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים. המחיר כולל מע\"מ, חניה תת-קרקעית ומחסן.",
+   "neighborhoodText": "שכונת מגורים שקטה וירוקה, ליד הפארק ומוזיאון בת ים לאמנות. בתי ספר, גני ילדים, קופת חולים ומרכז מסחרי במרחק הליכה; רכבת קלה וגישה מהירה לנתיבי איילון.",
+   "galleryTitles": [
+    "בנייני הפרויקט, הדמיה",
+    "מבט כללי, הדמיה",
+    "הפארק הפנימי בערב, הדמיה",
+    "מרפסת פנטהאוז עם נוף לים, הדמיה",
+    "מרפסת עם ג'קוזי, הדמיה",
+    "דירת גן, הדמיה",
+    "סלון עם נוף, הדמיה",
+    "סלון, הדמיה",
+    "סלון ומטבח, הדמיה",
+    "כניסה לבניין, הדמיה",
+    "לובי, הדמיה",
+    "מרפסת של פנטהאוז שנמסר, שלב א' כבר נמסר (צילום אמיתי)",
+    "מרפסת של פנטהאוז שנמסר, נוף לים, שלב א' כבר נמסר (צילום אמיתי)",
+    "סלון של דירה שנמסרה, שלב א' כבר נמסר (צילום אמיתי)",
+    "מטבח של דירה שנמסרה, שלב א' כבר נמסר (צילום אמיתי)",
+    "לובי של בניין שנמסר, שלב א' כבר נמסר (צילום אמיתי)"
+   ],
+   "g3Title": "פיצוי על איחור במסירה",
+   "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+  }
+ },
+ "typologies": {
+  "greenside-3a-t": {
+   "en": {
+    "title": "2-bedroom apartment",
+    "orientation": "East",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "5th to 8th",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים",
+    "orientation": "מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "5 עד 8",
+    "galleryTitles": [
+     "תוכנית 3 חדרים"
+    ]
+   }
+  },
+  "greenside-2a-t": {
+   "en": {
+    "title": "1-bedroom apartment",
+    "orientation": "East",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1st to 5th",
+    "galleryTitles": [
+     "Floor plan, 1-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "2 חדרים",
+    "orientation": "מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1 עד 5",
+    "galleryTitles": [
+     "תוכנית 2 חדרים"
+    ]
+   }
+  },
+  "greenside-3b-t": {
+   "en": {
+    "title": "2-bedroom apartment",
+    "orientation": "South / east",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "6th and 8th",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "6 ו-8",
+    "galleryTitles": [
+     "תוכנית 3 חדרים"
+    ]
+   }
+  },
+  "greenside-4b-td": {
+   "en": {
+    "title": "3-bedroom apartment",
+    "orientation": "North / west",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1st and 4th",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים",
+    "orientation": "צפון / מערב",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1 ו-4",
+    "galleryTitles": [
+     "תוכנית 4 חדרים"
+    ]
+   }
+  },
+  "greenside-4c-t": {
+   "en": {
+    "title": "Large 3-bedroom apartment",
+    "orientation": "North / west",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "6th to 8th",
+    "galleryTitles": [
+     "Floor plan, large 3-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים גדולה",
+    "orientation": "צפון / מערב",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "6 עד 8",
+    "galleryTitles": [
+     "תוכנית 4 חדרים גדולה"
+    ]
+   }
+  },
+  "greenside-4d-t": {
+   "en": {
+    "title": "Large 3-bedroom apartment, east side",
+    "orientation": "North / east",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "7th and 8th",
+    "galleryTitles": [
+     "Floor plan, large 3-bedroom apartment, east side"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים גדולה, צד מזרח",
+    "orientation": "צפון / מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "7 ו-8",
+    "galleryTitles": [
+     "תוכנית 4 חדרים גדולה, צד מזרח"
+    ]
+   }
+  },
+  "greenside-5b-t": {
+   "en": {
+    "title": "4-bedroom apartment",
+    "orientation": "North / east",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "5th",
+    "galleryTitles": [
+     "Floor plan, 4-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "5 חדרים",
+    "orientation": "צפון / מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "5",
+    "galleryTitles": [
+     "תוכנית 5 חדרים"
+    ]
+   }
+  },
+  "greenside-4f-p": {
+   "en": {
+    "title": "3-bedroom penthouse",
+    "orientation": "South / east",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "9th (top floor)",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom penthouse"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "9 (קומה עליונה)",
+    "galleryTitles": [
+     "תוכנית פנטהאוז 4 חדרים"
+    ]
+   }
+  },
+  "greenside-4e-pd": {
+   "en": {
+    "title": "3-bedroom loft duplex",
+    "orientation": "North / west",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Terraces",
+    "floorsDisplay": "9th and roof",
+    "galleryTitles": [
+     "Floor plan, loft duplex 4E-PD, living level",
+     "Floor plan, loft duplex 4E-PD, upper level"
+    ]
+   },
+   "he": {
+    "title": "לופט דופלקס 4 חדרים",
+    "orientation": "צפון / מערב",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "מרפסות",
+    "floorsDisplay": "9 וגג",
+    "galleryTitles": [
+     "תוכנית לופט דופלקס 4E-PD, מפלס הסלון",
+     "תוכנית לופט דופלקס 4E-PD, מפלס עליון"
+    ]
+   }
+  },
+  "greenside-5a-g": {
+   "en": {
+    "title": "4-bedroom garden apartment",
+    "orientation": "South / east",
+    "parking": "Parking + storage room included · Safe room (Mamad)",
+    "exteriorLabel": "Garden",
+    "floorsDisplay": "Garden level",
+    "galleryTitles": [
+     "Floor plan, 4-bedroom garden apartment"
+    ]
+   },
+   "he": {
+    "title": "5 חדרים עם גינה",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה ומחסן כלולים · ממ\"ד",
+    "exteriorLabel": "גינה",
+    "floorsDisplay": "קומת גן",
+    "galleryTitles": [
+     "תוכנית 5 חדרים עם גינה"
+    ]
+   }
+  }
+ }
+}

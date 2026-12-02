@@ -1,0 +1,256 @@
+{
+ "project": {
+  "en": {
+   "title": "Harav Kook — new 9-storey building, from 1-bedroom apartments to penthouses",
+   "subtitle": "In central Bat Yam, on a quiet street, 500 m from the sea and 200 m from the light rail",
+   "cityLine": "BAT YAM · CITY CENTRE",
+   "badge": "New development · Expected delivery end of 2029",
+   "address": "Harav Kook St, Bat Yam",
+   "priceFromDisplay": "1,940,000 ₪",
+   "priceNote": "The price you sign is the price you pay",
+   "deliveryDisplay": "End of 2029 (estimate)",
+   "floorsDisplay": "9 floors",
+   "typologiesDisplay": "1 to 4 bedrooms · gardens · penthouses",
+   "unitsDisplay": "39 apartments",
+   "pricingDisplay": "0% indexation",
+   "description": "In the heart of Bat Yam, on a quiet street off Balfour Street, the city's main shopping street, a new 9-storey building is under construction. From 1-bedroom apartments to penthouses, including garden apartments, every home has its own safe room (Mamad) and outdoor space: a terrace, a garden or a roof terrace.",
+   "locationText": "A quiet residential street off Balfour Street, Bat Yam's central shopping street. The light rail is 200 m away for a car-free ride to Tel Aviv, and the beach is 500 m away.",
+   "opinion": "A convenient address in central Bat Yam: a quiet street, the sea and the light rail within walking distance, and only 20% to pay at signing, at a price that is not index-linked.",
+   "amenities": "• Safe room (Mamad) in every apartment\n• One underground parking space for every apartment\n• Terrace, private garden or roof terrace depending on the apartment\n• Mini-central air conditioning, dropped ceilings included\n• 80×80 porcelain stoneware floors\n• Electric roller shutters (except Mamad and wet rooms)\n• High-end entrance door, quality interior doors\n• Double-glazed aluminium windows\n• Kitchen by a well-known manufacturer\n• Wall-hung toilets\n• Solar water heater\n• Insulated stone facade\n• Designer entrance lobby, underground parking, bike and stroller room\n• Pre-wiring for electric car charging",
+   "guaranteesShort": "On every payment\nSigned price = price paid\nSet by law\n1 to 7 years, then 3 years",
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+   "g2Title": "0% indexation",
+   "g2Text": "Your price is locked: the price you sign is the price you pay.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% at signing, 80% on delivery.",
+   "pay2Title": "25 / 25 / 50",
+   "pay2Text": "25% at signing, 25% one year later, 50% on delivery.",
+   "neighborhoodText": "Beach and promenade 500 m away, light rail 200 m away, and the shops, cafés and services of Balfour Street just around the corner.",
+   "galleryTitles": [
+    "Harav Kook St, artist's impression",
+    "Street facade, artist's impression",
+    "The building, artist's impression"
+   ],
+   "g3Title": "Compensation for late delivery",
+   "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+  },
+  "he": {
+   "title": "הרב קוק — בניין חדש בן 9 קומות, מדירות 2 חדרים ועד פנטהאוזים",
+   "subtitle": "במרכז בת ים, ברחוב שקט, 500 מ׳ מהים ו-200 מ׳ מהרכבת הקלה",
+   "cityLine": "בת ים · מרכז העיר",
+   "badge": "פרויקט חדש · מסירה צפויה בסוף 2029",
+   "address": "רחוב הרב קוק, בת ים",
+   "priceFromDisplay": "1,940,000 ₪",
+   "priceNote": "המחיר שנחתם הוא המחיר שמשלמים",
+   "deliveryDisplay": "סוף 2029 (הערכה)",
+   "floorsDisplay": "9 קומות",
+   "typologiesDisplay": "2 עד 5 חדרים · גינות · פנטהאוזים",
+   "unitsDisplay": "39 דירות",
+   "pricingDisplay": "0% הצמדה למדד",
+   "description": "בלב בת ים, ברחוב שקט הניצב לרחוב בלפור, רחוב הקניות המרכזי של העיר, נבנה בניין חדש בן 9 קומות. מדירות 2 חדרים ועד פנטהאוזים, כולל דירות גן, לכל דירה ממ\"ד ושטח חוץ: מרפסת, גינה או מרפסת גג.",
+   "locationText": "רחוב מגורים שקט הניצב לרחוב בלפור, רחוב הקניות המרכזי של בת ים. הרכבת הקלה במרחק 200 מ׳ ומגיעה לתל אביב בלי רכב, והחוף במרחק 500 מ׳.",
+   "opinion": "כתובת נוחה במרכז בת ים: רחוב שקט, הים והרכבת הקלה במרחק הליכה, ורק 20% לתשלום בחתימה, במחיר שאינו צמוד למדד.",
+   "amenities": "• ממ\"ד בכל דירה\n• חניה תת-קרקעית לכל דירה\n• מרפסת, גינה פרטית או מרפסת גג, לפי הדירה\n• מיזוג מיני מרכזי, כולל תקרות מונמכות\n• ריצוף פורצלן 80×80\n• תריסי גלילה חשמליים (למעט ממ\"ד וחדרים רטובים)\n• דלת כניסה מעוצבת, דלתות פנים איכותיות\n• חלונות אלומיניום עם זיגוג כפול\n• מטבח של יצרן מוכר\n• אסלות תלויות\n• דוד שמש\n• חזית אבן עם בידוד\n• לובי כניסה מעוצב, חניון תת-קרקעי, חדר אופניים ועגלות\n• הכנה לעמדת טעינה לרכב חשמלי",
+   "guaranteesShort": "על כל תשלום\nהמחיר שנחתם = המחיר שמשלמים\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+   "g2Title": "0% הצמדה",
+   "g2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% בחתימה, 80% במסירה.",
+   "pay2Title": "25 / 25 / 50",
+   "pay2Text": "25% בחתימה, 25% כעבור שנה, 50% במסירה.",
+   "neighborhoodText": "החוף והטיילת במרחק 500 מ׳, הרכבת הקלה במרחק 200 מ׳, והחנויות, בתי הקפה והשירותים של רחוב בלפור ממש קרוב.",
+   "galleryTitles": [
+    "רחוב הרב קוק, הדמיה",
+    "החזית לרחוב, הדמיה",
+    "הבניין, הדמיה"
+   ],
+   "g3Title": "פיצוי על איחור במסירה",
+   "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+  }
+ },
+ "typologies": {
+  "harav-kook-e": {
+   "en": {
+    "title": "1-bedroom apartment",
+    "orientation": "West",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "2 to 4",
+    "galleryTitles": [
+     "Floor plan, 1-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "2 חדרים",
+    "orientation": "מערב",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "2 עד 4",
+    "galleryTitles": [
+     "תוכנית 2 חדרים"
+    ]
+   }
+  },
+  "harav-kook-j1": {
+   "en": {
+    "title": "2.5-room garden apartment (1 bedroom)",
+    "orientation": "North / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Garden",
+    "floorsDisplay": "Ground floor",
+    "galleryTitles": [
+     "Floor plan, 2.5-room garden apartment (1 bedroom)"
+    ]
+   },
+   "he": {
+    "title": "2.5 חדרים עם גינה",
+    "orientation": "צפון / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "גינה",
+    "floorsDisplay": "קומת קרקע",
+    "galleryTitles": [
+     "תוכנית 2.5 חדרים עם גינה"
+    ]
+   }
+  },
+  "harav-kook-d": {
+   "en": {
+    "title": "2-bedroom apartment, high floor",
+    "orientation": "South / west",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "8th",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment, high floor"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים בקומה גבוהה",
+    "orientation": "דרום / מערב",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "8",
+    "galleryTitles": [
+     "תוכנית 3 חדרים בקומה גבוהה"
+    ]
+   }
+  },
+  "harav-kook-a": {
+   "en": {
+    "title": "3-bedroom apartment",
+    "orientation": "North / west",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1st",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים",
+    "orientation": "צפון / מערב",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1",
+    "galleryTitles": [
+     "תוכנית 4 חדרים"
+    ]
+   }
+  },
+  "harav-kook-f": {
+   "en": {
+    "title": "Large 3-bedroom apartment",
+    "orientation": "South / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1st and 5th",
+    "galleryTitles": [
+     "Floor plan, large 3-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים גדולה",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1 ו-5",
+    "galleryTitles": [
+     "תוכנית 4 חדרים גדולה"
+    ]
+   }
+  },
+  "harav-kook-j2": {
+   "en": {
+    "title": "3-bedroom garden apartment",
+    "orientation": "South / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Garden",
+    "floorsDisplay": "Ground floor",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom garden apartment"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים עם גינה",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "גינה",
+    "floorsDisplay": "קומת קרקע",
+    "galleryTitles": [
+     "תוכנית 4 חדרים עם גינה"
+    ]
+   }
+  },
+  "harav-kook-g": {
+   "en": {
+    "title": "4-bedroom apartment",
+    "orientation": "North / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1st, 6th, 7th and 8th",
+    "galleryTitles": [
+     "Floor plan, 4-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "5 חדרים",
+    "orientation": "צפון / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1, 6, 7 ו-8",
+    "galleryTitles": [
+     "תוכנית 5 חדרים"
+    ]
+   }
+  },
+  "harav-kook-ph": {
+   "en": {
+    "title": "3-bedroom penthouse",
+    "orientation": "South / east / west",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Roof terrace",
+    "floorsDisplay": "9th (top floor)",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom penthouse"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים",
+    "orientation": "דרום / מזרח / מערב",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת גג",
+    "floorsDisplay": "9 (קומה עליונה)",
+    "galleryTitles": [
+     "תוכנית פנטהאוז 4 חדרים"
+    ]
+   }
+  }
+ }
+}
