@@ -1,0 +1,176 @@
+{
+ "project": {
+  "en": {
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+   "g3Title": "Compensation for delays",
+   "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% at signing, 80% on delivery, no index-linking.",
+   "pay2Title": "0% index-linking",
+   "pay2Text": "Your price is fixed: the price you sign is the price you pay.",
+   "title": "Yehezkel Street — new boutique building with 11 apartments in Tel Aviv's Old North",
+   "subtitle": "In the Old North, one of Tel Aviv's most sought-after neighbourhoods: only 11 apartments, from a 1-bedroom to a penthouse with a rooftop pool. Permit granted, delivery expected early 2029",
+   "cityLine": "TEL AVIV · OLD NORTH",
+   "badge": "New development · Permit granted · Expected delivery early 2029",
+   "address": "Yehezkel St, Tel Aviv",
+   "priceFromDisplay": "₪3,550,000",
+   "priceNote": "Price incl. VAT, no parking",
+   "deliveryDisplay": "Early 2029 (expected)",
+   "floorsDisplay": "7 storeys",
+   "typologiesDisplay": "1 to 4 bedrooms",
+   "unitsDisplay": "11 apartments",
+   "pricingDisplay": "0% index-linking, no parking",
+   "progressDisplay": "Permit granted",
+   "description": "A small new 7-storey building with 11 apartments on Yehezkel Street, in the heart of Tel Aviv's Old North. The project is a TAMA 38/2 scheme: the old building is demolished and entirely rebuilt. With so few homes, it keeps the feel of a calm, intimate building in the middle of a lively neighbourhood. The layouts favour natural light, well-used rooms and clean lines; a lift serves every floor from the lobby. Every apartment has its own safe room (Mamad), room-by-room VRF air conditioning and high-end finishes. The building has no parking: a deliberate choice in a neighbourhood where everything is done on foot, by bike or by public transport. The building permit has been granted; according to the developer, works start in early 2027 and delivery is expected in early 2029.",
+   "locationText": "Yehezkel Street, in Tel Aviv's Old North: tree-lined residential streets, cafés and local shops, all everyday services nearby and easy access to the city's main transport routes and cycle lanes.",
+   "neighborhoodText": "Quiet tree-lined streets, cafés, local shops and services within walking distance, easy access to public transport and cycle lanes.",
+   "opinion": "The Old North is one of Tel Aviv's most sought-after residential neighbourhoods and new-build supply there is rare. This building has only 11 apartments, at about ₪72,000/m² for the 2-bedroom and ₪75,000/m² for the 1-bedroom (excluding balcony). The 1-bedroom with its study works well for renting; the garden duplex and the penthouse with a rooftop pool are rare properties in the area. The 20/80 payment with no index-linking leaves 80% of the price to be paid on delivery, expected in early 2029. One point to keep in mind: there is no parking.",
+   "amenities": "• Boutique building: 7 storeys, only 11 apartments\n• TAMA 38/2 project: full demolition and rebuild, permit granted\n• Render façade combined with hard materials, lobby designed by an interior architect, landscaped gardens\n• Designer lift serving every floor, video intercom at the entrance\n• Safe room (Mamad) in every apartment\n• VRF air conditioning with independent control in every room, three-phase electricity, central solar water heater\n• Acoustic and thermal double glazing, sliding doors to the balcony\n• Large-format porcelain stoneware (120x120, 100x100 or 90x90) to choose from, parquet or SPC optional in bedrooms\n• Designer kitchen, stone worktop, undermount sink, dishwasher connection\n• Bathrooms: wall-hung toilets, built-in vanity with mirror, GROHE or equivalent taps, 4-function shower\n• Balconies: non-slip floor, tap, socket and light point\n• No parking in the building",
+   "guaranteesShort": "On every payment\nPermit granted\nSet by law\n1 to 7 years, then 3 years",
+   "g2Title": "Permit granted",
+   "g2Text": "The building permit has been granted. According to the developer, works start in early 2027 for delivery expected in early 2029.",
+   "galleryTitles": [
+    "The 7-storey building from the street, artist's impression",
+    "The façade and its balconies at dusk, artist's impression",
+    "The penthouse living room opening onto the terrace, artist's impression",
+    "Living room and open kitchen of a 2-bedroom apartment, artist's impression",
+    "The bright living room of a 2-bedroom apartment, artist's impression"
+   ]
+  },
+  "he": {
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה למדד.",
+   "pay2Title": "0% הצמדה",
+   "pay2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים.",
+   "title": "רחוב יחזקאל — בניין בוטיק חדש עם 11 דירות בצפון הישן של תל אביב",
+   "subtitle": "בצפון הישן, אחת השכונות המבוקשות בתל אביב: 11 דירות בלבד, מדירת 2 חדרים ועד פנטהאוז עם בריכה על הגג. היתר התקבל, מסירה צפויה בתחילת 2029",
+   "cityLine": "תל אביב · הצפון הישן",
+   "badge": "פרויקט חדש · היתר התקבל · מסירה צפויה בתחילת 2029",
+   "address": "רחוב יחזקאל, תל אביב",
+   "priceFromDisplay": "3,550,000 ₪",
+   "priceNote": "המחיר כולל מע\"מ, ללא חניה",
+   "deliveryDisplay": "תחילת 2029 (הערכה)",
+   "floorsDisplay": "7 קומות",
+   "typologiesDisplay": "2 עד 5 חדרים",
+   "unitsDisplay": "11 דירות",
+   "pricingDisplay": "0% הצמדה, ללא חניה",
+   "progressDisplay": "היתר התקבל",
+   "description": "בניין קטן וחדש בן 7 קומות ו-11 דירות ברחוב יחזקאל, בלב הצפון הישן של תל אביב. הפרויקט הוא תמ\"א 38/2: הבניין הישן נהרס ונבנה מחדש כולו. עם מספר דירות קטן כל כך, האווירה נשארת של בניין שקט ואינטימי בלב שכונה תוססת. התכנון מעדיף אור טבעי, ניצול טוב של החדרים וקווים נקיים; מעלית משרתת את כל הקומות מהלובי. לכל דירה ממ\"ד, מיזוג VRF לכל חדר ומפרט גבוה. בבניין אין חניה: בחירה מודעת בשכונה שבה הכול נעשה ברגל, באופניים או בתחבורה ציבורית. היתר הבנייה התקבל; לפי היזם, העבודות יתחילו בתחילת 2027 והמסירה צפויה בתחילת 2029.",
+   "locationText": "רחוב יחזקאל, בצפון הישן של תל אביב: רחובות מגורים מוצלים בעצים, בתי קפה וחנויות שכונתיות, כל השירותים היומיומיים בקרבת מקום וגישה נוחה לצירי התחבורה הראשיים ולשבילי האופניים בעיר.",
+   "neighborhoodText": "רחובות שקטים ומוריקים, בתי קפה, חנויות ושירותים שכונתיים במרחק הליכה, גישה נוחה לתחבורה ציבורית ולשבילי אופניים.",
+   "opinion": "הצפון הישן הוא אחת משכונות המגורים המבוקשות בתל אביב, והיצע הדירות החדשות בה נדיר. בבניין רק 11 דירות, בכ-72,000 ₪ למ\"ר לדירת 3 חדרים וכ-75,000 ₪ למ\"ר לדירת 2 חדרים (ללא מרפסת). דירת 2 החדרים עם חדר העבודה מתאימה מאוד להשכרה; דופלקס הגן והפנטהאוז עם הבריכה על הגג הם נכסים נדירים בשכונה. תשלום 20/80 ללא הצמדה משאיר 80% מהמחיר לתשלום במסירה, הצפויה בתחילת 2029. נקודה שכדאי לזכור: אין חניה.",
+   "amenities": "• בניין בוטיק: 7 קומות, 11 דירות בלבד\n• פרויקט תמ\"א 38/2: הריסה ובנייה מחדש מלאה, היתר התקבל\n• חזית טיח בשילוב חומרים קשיחים, לובי בעיצוב מעצבת פנים, גינות מגוננות\n• מעלית מעוצבת לכל הקומות, אינטרקום וידאו בכניסה\n• ממ\"ד בכל דירה\n• מיזוג VRF עם שליטה נפרדת בכל חדר, חשמל תלת-פאזי, דוד שמש מרכזי\n• זיגוג כפול אקוסטי ותרמי, דלתות הזזה למרפסת\n• ריצוף פורצלן בפורמט גדול (120x120, 100x100 או 90x90) לבחירה, פרקט או SPC בחדרי השינה כאופציה\n• מטבח מעוצב, משטח אבן, כיור שקוע, הכנה למדיח\n• חדרי רחצה: אסלות תלויות, ארון אינטגרלי עם מראה, ברזים GROHE או שווה ערך, מקלחת 4 פונקציות\n• מרפסות: ריצוף מונע החלקה, ברז, שקע ונקודת תאורה\n• אין חניה בבניין",
+   "guaranteesShort": "על כל תשלום\nהיתר התקבל\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g2Title": "היתר התקבל",
+   "g2Text": "היתר הבנייה התקבל. לפי היזם, העבודות יתחילו בתחילת 2027 והמסירה צפויה בתחילת 2029.",
+   "galleryTitles": [
+    "הבניין בן 7 הקומות מצד הרחוב, הדמיה",
+    "החזית והמרפסות בשעת בין ערביים, הדמיה",
+    "הסלון בפנטהאוז הפתוח למרפסת, הדמיה",
+    "סלון ומטבח פתוח בדירת 3 חדרים, הדמיה",
+    "הסלון המואר בדירת 3 חדרים, הדמיה"
+   ]
+  }
+ },
+ "typologies": {
+  "yehezkel-tel-aviv-2p": {
+   "en": {
+    "title": "1-bedroom apartment + study",
+    "orientation": "East, north, west (garden side)",
+    "parking": "No parking · Bedroom-Mamad + small study",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "3rd",
+    "galleryTitles": [
+     "Floor plan, 1-bedroom apartment with study"
+    ]
+   },
+   "he": {
+    "title": "2 חדרים + חדר עבודה",
+    "orientation": "מזרח, צפון, מערב (לכיוון הגינה)",
+    "parking": "ללא חניה · חדר שינה-ממ\"ד + חדר עבודה קטן",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "3",
+    "galleryTitles": [
+     "תוכנית 2 חדרים עם חדר עבודה"
+    ]
+   }
+  },
+  "yehezkel-tel-aviv-3p": {
+   "en": {
+    "title": "2-bedroom apartment, street side",
+    "orientation": "West, south, east (street side)",
+    "parking": "No parking · 2 bathrooms · Same apartment on the 2nd floor, same price",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "1st",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment, street side"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים לכיוון הרחוב",
+    "orientation": "מערב, דרום, מזרח (לכיוון הרחוב)",
+    "parking": "ללא חניה · 2 חדרי רחצה · אותה דירה בקומה 2, באותו מחיר",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1",
+    "galleryTitles": [
+     "תוכנית 3 חדרים לכיוון הרחוב"
+    ]
+   }
+  },
+  "yehezkel-tel-aviv-duplex-jardin": {
+   "en": {
+    "title": "4-bedroom garden duplex",
+    "orientation": "East, north, west",
+    "parking": "No parking · 67 m² on the garden level + 72 m² on the lower level, lit by 2 light wells (13 m²) · Optional jacuzzi",
+    "exteriorLabel": "Private garden",
+    "floorsDisplay": "Garden level + lower level",
+    "galleryTitles": [
+     "Floor plan, 4-bedroom garden duplex on two levels"
+    ]
+   },
+   "he": {
+    "title": "דופלקס גן 5 חדרים",
+    "orientation": "מזרח, צפון, מערב",
+    "parking": "ללא חניה · 67 מ\"ר בקומת הגן + 72 מ\"ר במפלס התחתון, מואר ב-2 חצרות אנגליות (13 מ\"ר) · ג'קוזי כאופציה",
+    "exteriorLabel": "גינה פרטית",
+    "floorsDisplay": "קומת גן + מפלס תחתון",
+    "galleryTitles": [
+     "תוכנית דופלקס גן 5 חדרים בשני מפלסים"
+    ]
+   }
+  },
+  "yehezkel-tel-aviv-penthouse": {
+   "en": {
+    "title": "3-bedroom penthouse with rooftop pool",
+    "orientation": "4 aspects",
+    "parking": "No parking · Terraces of about 44 m² + private roof terrace of about 26 m² with pool · 2 suites · Optional jacuzzi on the terrace",
+    "exteriorLabel": "Terraces + roof terrace with pool",
+    "floorsDisplay": "6th + roof terrace",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom penthouse and its roof terrace with pool",
+     "The penthouse living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים עם בריכה על הגג",
+    "orientation": "4 כיווני אוויר",
+    "parking": "ללא חניה · מרפסות של כ-44 מ\"ר + מרפסת גג פרטית של כ-26 מ\"ר עם בריכה · 2 סוויטות · ג'קוזי כאופציה במרפסת",
+    "exteriorLabel": "מרפסות + מרפסת גג עם בריכה",
+    "floorsDisplay": "6 + מרפסת גג",
+    "galleryTitles": [
+     "תוכנית הפנטהאוז 4 חדרים ומרפסת הגג עם הבריכה",
+     "הסלון בפנטהאוז, הדמיה"
+    ]
+   }
+  }
+ }
+}
