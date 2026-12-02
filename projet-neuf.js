@@ -59,7 +59,7 @@
       pay2: 'שתי דרכים לשלם', pay: 'תשלום', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול',
       plan: 'תוכנית', p3d: 'הדמיות', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
-      area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'החל מ-', priceL: 'מחיר',
+      area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
       noun: function (r) { return r ? 'דירת ' + r + ' חדרים' : 'דירה'; }, sim: function (n) { return 'סימולציית מימון ל' + n; },
       lotsMsg: function (n, t, l) { return 'אשמח לקבל את התוכנית והדירות הפנויות: ' + n + ', ' + t + ' (סוג ' + l + ').'; },
       lots: 'לקבלת התוכנית והדירות הפנויות', more: function (n) { return 'לעוד ' + n + ' דירות'; },
