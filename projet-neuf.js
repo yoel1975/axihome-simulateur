@@ -404,8 +404,8 @@
         h += '<h3>' + esc(t.title) + '</h3><div class="dl">';
         if (t.rooms) h += '<div><span>' + T.rooms + '</span><strong>' + esc(t.rooms) + '</strong></div>';
         h += '<div><span>' + (multi ? T.floors : T.floor) + '</span><strong>' + esc(floors) + '</strong></div>';
-        if (t.interiorAreaMin) h += '<div><span>' + T.area + '</span><strong>' + esc(t.interiorAreaMin) + ' m²</strong></div>';
-        if (t.exteriorAreaMin) h += '<div><span>' + esc(t.exteriorLabel || T.ext) + '</span><strong>' + esc(t.exteriorAreaMin) + ' m²</strong></div>';
+        if (t.interiorAreaMin) h += '<div><span>' + T.area + '</span><strong>' + esc(t.interiorAreaMin) + T.m2 + '</strong></div>';
+        if (t.exteriorAreaMin) h += '<div><span>' + esc(t.exteriorLabel || T.ext) + '</span><strong>' + esc(t.exteriorAreaMin) + T.m2 + '</strong></div>';
         h += '</div>';
         if (t.priceFrom) h += '<div class="price"><span>' + (/partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (p.pricingDisplay ? ' · ' + esc(p.pricingDisplay) : '') + '</span><b>' + price(t.priceFrom) + '</b></div>';
         if (t.parking) h += '<div class="avail">' + esc(t.parking) + '</div>';
