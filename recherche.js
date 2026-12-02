@@ -112,8 +112,6 @@
   var ALIAS = { 'tel-aviv-yafo': 'tel-aviv', 'tel-aviv-jaffa': 'tel-aviv', 'tel-aviv-jaffo': 'tel-aviv', 'jerusalem-yerushalayim': 'jerusalem', 'herzlia': 'herzliya', 'raanana-': 'raanana', 'petach-tikva': 'petah-tikva', 'rishon-le-zion': 'rishon-lezion', 'modiin-maccabim-reut': 'modiin' };
   var LI = { fr: 0, en: 1, he: 2 }[LANG];
   var BUDGETS = [['0-1.5', 0, 1.5e6], ['1.5-2.5', 1.5e6, 2.5e6], ['2.5-4', 2.5e6, 4e6], ['4-6', 4e6, 6e6], ['6-8', 6e6, 8e6], ['8-10', 8e6, 10e6], ['10-14', 10e6, 14e6], ['14+', 14e6, Infinity]];
-  // Anciens liens partagés (avant le 02/12/2026) : « 4+ » = 4 M₪ et plus.
-  var BUDGET_OLD = { '4+': [4e6, Infinity] };
   var ROOMS = [['1-2', 0, 2.99], ['3', 3, 3.99], ['4', 4, 4.99], ['5', 5, 99]];
   var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MONTHS = {
@@ -152,7 +150,6 @@
   }
   function inRange(v, list, code) {
     if (!code) return true;
-    if (list === BUDGETS && BUDGET_OLD[code]) return v != null && v >= BUDGET_OLD[code][0];
     for (var i = 0; i < list.length; i++) if (list[i][0] === code) return v != null && v >= list[i][1] && v < (list[i][2] === Infinity ? Infinity : list[i][2] + (list === ROOMS ? 0.01 : 0));
     return true;
   }
@@ -226,6 +223,9 @@
   function readState() {
     var s = {}, u = new URLSearchParams(location.search);
     KEYS.forEach(function (k) { s[k] = u.get(k) || ''; });
+    // « 14+ » tapé tel quel dans une adresse arrive en « 14 » (le + devient une espace).
+    s.budget = s.budget.replace(/ +$/, '+');
+    if (s.budget && !BUDGETS.some(function (b) { return b[0] === s.budget; })) s.budget = '';
     return s;
   }
   function stateQuery(s) {
