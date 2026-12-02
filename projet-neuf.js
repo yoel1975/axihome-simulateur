@@ -28,7 +28,7 @@
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
       close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé',
-      short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }
+      short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²'
     },
     en: {
       synth: 'Artist\'s impression, not contractual', allPh: function (n) { return 'See all ' + n + ' photos'; },
@@ -47,7 +47,7 @@
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
       close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back',
-      short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }
+      short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²'
     },
     he: {
       synth: 'הדמיה, אינה מחייבת', allPh: function (n) { return 'לכל ' + n + ' התמונות'; },
@@ -66,7 +66,7 @@
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
       close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי',
-      short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }
+      short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר'
     }
   }[LANG];
   var RTL = LANG === 'he';
@@ -281,7 +281,7 @@
     if (!m) return src || '';
     return 'https://static.wixstatic.com/media/' + m[1] + '/v1/' + (mode || 'fill') + '/w_' + w + ',h_' + h + ',al_c,q_85,enc_auto/' + (m[2] || 'image.jpg');
   }
-  function price(n) { return Math.round(n).toLocaleString('fr-FR').replace(/[  ]/g, ' ') + ' ₪'; }
+  function price(n) { return Math.round(n).toLocaleString(LANG === 'fr' ? 'fr-FR' : 'en-US').replace(/[  ]/g, ' ') + ' ₪'; }
   function short(n) { return T.short(n); }
   function lc1(s) { s = String(s || ''); return LANG === 'fr' ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
   function uline() { return '<div class="ul"><i></i><b></b></div>'; }
