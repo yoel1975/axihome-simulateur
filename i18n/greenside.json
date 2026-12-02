@@ -48,7 +48,11 @@
    "g3Title": "Compensation for late delivery",
    "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
    "g4Title": "Guarantees after delivery",
-   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty.",
+   "videoTitles": [
+    "Phase 1, already delivered (real video)",
+    "Phase 1, already delivered (real video)"
+   ]
   },
   "he": {
    "title": "גרינסייד — פרויקט מגורים חדש וגדול ליד הפארק, מדירות 2 חדרים ועד פנטהאוזים",
@@ -98,7 +102,11 @@
    "g3Title": "פיצוי על איחור במסירה",
    "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
    "g4Title": "אחריות לאחר המסירה",
-   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "videoTitles": [
+    "שלב 1, שכבר נמסר (סרטון אמיתי)",
+    "שלב 1, שכבר נמסר (סרטון אמיתי)"
+   ]
   }
  },
  "typologies": {

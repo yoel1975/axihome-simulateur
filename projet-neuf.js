@@ -23,8 +23,8 @@
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
       noun: function (r) { return r ? r + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
-      lotsMsg: function (n, t, l) { return 'Merci de m\'envoyer le plan et les lots disponibles : ' + n + ', ' + t + ' (type ' + l + ').'; },
-      lots: 'Recevoir le plan et les lots disponibles', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
+      lotsMsg: function (n, t, l) { return 'Merci de m\'envoyer plus d\'informations et les lots disponibles : ' + n + ', ' + t + ' (type ' + l + ').'; },
+      lots: 'Obtenir plus d\'infos et les lots disponibles', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
       close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé',
@@ -42,8 +42,8 @@
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
       area: 'Built area', ext: 'Outdoor space', fromP: 'From', priceL: 'Price',
       noun: function (r) { return !r ? 'apartment' : r - 1 >= 1 ? (r - 1) + '-bedroom apartment' : 'studio'; }, sim: function (n) { return 'Simulate financing for this ' + n; },
-      lotsMsg: function (n, t, l) { return 'Please send me the floor plan and available units: ' + n + ', ' + t + ' (type ' + l + ').'; },
-      lots: 'Get the floor plan and available units', more: function (n) { return 'See ' + n + ' more apartments'; },
+      lotsMsg: function (n, t, l) { return 'Please send me more information and the available units: ' + n + ', ' + t + ' (type ' + l + ').'; },
+      lots: 'Get more info and available units', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
       close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back',
@@ -61,8 +61,8 @@
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
       area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
       noun: function (r) { return r ? 'דירת ' + r + ' חדרים' : 'דירה'; }, sim: function (n) { return 'סימולציית מימון ל' + n; },
-      lotsMsg: function (n, t, l) { return 'אשמח לקבל את התוכנית והדירות הפנויות: ' + n + ', ' + t + ' (סוג ' + l + ').'; },
-      lots: 'לקבלת התוכנית והדירות הפנויות', more: function (n) { return 'לעוד ' + n + ' דירות'; },
+      lotsMsg: function (n, t, l) { return 'אשמח לקבל פרטים נוספים ואת הדירות הפנויות: ' + n + ', ' + t + ' (סוג ' + l + ').'; },
+      lots: 'לפרטים נוספים ודירות פנויות', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
       close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי',
@@ -76,11 +76,12 @@
   function tr(item, o) {
     if (LANG === 'fr' || !item || !o) return item;
     var out = {}; for (var k in item) out[k] = item[k];
-    for (var f in o) if (f !== 'galleryTitles' && o[f] != null && o[f] !== '') out[f] = o[f];
+    for (var f in o) if (f !== 'galleryTitles' && f !== 'videoTitles' && o[f] != null && o[f] !== '') out[f] = o[f];
     if (o.galleryTitles && out.gallery) out.gallery = out.gallery.map(function (g, i) {
       var t = o.galleryTitles[i]; if (!t || !g) return g;
       var c = {}; for (var k2 in g) c[k2] = g[k2]; c.title = t; c.alt = t; return c;
     });
+    if (o.videoTitles) out.videoTitles = o.videoTitles;
     return out;
   }
   function loadI18n() {
@@ -116,6 +117,7 @@
     '#axp .btn.full{background:var(--bord);color:#fff}',
     '#axp .btn.wa{border-color:#1F8F4E;color:#1F8F4E}',
     '#axp section{margin-top:56px}',
+    '#axp .vids{display:flex;flex-wrap:wrap;gap:20px}#axp .vids figure{margin:0;width:300px;max-width:100%}#axp .vids video{width:100%;aspect-ratio:9/16;background:#000;border-radius:16px;display:block;object-fit:cover}#axp .vids figcaption{font-size:14px;margin-top:8px;color:var(--txt)}',
     '#axp section>h2,#axp .two h2{font-size:32px;margin-bottom:6px}',
     '#axp .ul{display:flex;align-items:center;margin:4px 0 26px}#axp .ul i{display:block;width:70px;height:2px;background:var(--bord)}#axp .ul b{width:7px;height:7px;background:var(--bord)}',
     '#axp .box{border:1px solid var(--line);border-radius:24px;padding:36px 44px}',
@@ -367,6 +369,15 @@
     h += '</div>';
     if (amen.length) h += '<details class="acc"' + (innerWidth > 750 ? ' open' : '') + '><summary><h2>' + T.presta + '</h2><span class="chev">+</span></summary>' + uline() + '<ul class="presta">' + amen.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul></details>';
     h += '</div></section>';
+
+    var vids = p.videos; if (typeof vids === 'string') { try { vids = JSON.parse(vids); } catch (e) { vids = []; } }
+    vids = (vids || []).filter(function (v) { return v && v.src; });
+    if (vids.length) {
+      h += '<section><h2>' + T.vid + '</h2>' + uline() + '<div class="vids">' + vids.map(function (v, i) {
+        var t = (p.videoTitles || [])[i] || v.title || '';
+        return '<figure><video controls playsinline preload="none"' + (v.poster ? ' poster="' + esc(v.poster) + '"' : '') + ' src="' + esc(v.src) + '"></video>' + (t ? '<figcaption>' + esc(t) + '</figcaption>' : '') + '</figure>';
+      }).join('') + '</div></section>';
+    }
 
     var gs = [1, 2, 3, 4].map(function (k, i) { return { t: p['g' + k + 'Title'], d: p['g' + k + 'Text'], s: shorts[i] || '', ic: gIcons[i] }; }).filter(function (g) { return g.t; });
     if (gs.length) {
