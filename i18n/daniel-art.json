@@ -1,0 +1,294 @@
+{
+ "project": {
+  "en": {
+   "title": "Daniel Art — 9-storey boutique building, 1 to 3-bedroom apartments",
+   "subtitle": "750 m from the beach, a short walk from the light rail, prices not index-linked",
+   "cityLine": "BAT YAM · CENTRE",
+   "badge": "New development · Delivery May 2028",
+   "address": "Daniel St, Bat Yam",
+   "priceFromDisplay": "1,950,000 ₪",
+   "priceNote": "The price you sign is the price you pay",
+   "deliveryDisplay": "May 2028",
+   "floorsDisplay": "9 floors",
+   "typologiesDisplay": "1 to 3 bedrooms · mini-penthouse · gardens",
+   "unitsDisplay": "30 apartments",
+   "pricingDisplay": "0% indexation",
+   "description": "In central Bat Yam, in a green residential neighbourhood undergoing renewal, Daniel Art is a 9-storey boutique building, the first phase of a new residential complex. From 1-bedroom garden apartments to the mini-penthouse, every home has its own safe room (Mamad) and outdoor space: a terrace or a garden.",
+   "locationText": "A 2-minute walk from the light rail, 750 m from the beach and the promenade, close to parks, schools and main roads. Tel Aviv (Rothschild Boulevard, Neve Tzedek) is 15 to 20 minutes away.",
+   "opinion": "A well-placed project for those who want to live on Tel Aviv's doorstep at about half its prices, while staying as close as possible to the city.",
+   "amenities": "• Safe room (Mamad) in every apartment\n• Underground parking (depending on the unit)\n• Terrace or private garden\n• Large-format porcelain stoneware floors (80×80), your choice\n• Tiles, sanitary ware and taps to choose at MODY\n• Wall-hung toilets\n• Virtual tour of your apartment to choose your finishes\n• Bathroom vanity unit and kitchen sink of your choice",
+   "guaranteesShort": "On every payment\nSigned price = price paid\nSet by law\n1 to 7 years, then 3 years",
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+   "g2Title": "0% indexation",
+   "g2Text": "Your price is locked: the price you sign is the price you pay.",
+   "pay1Title": "Staged payments",
+   "pay1Text": "15% at signing, 25% every 4 months, 10% at key handover.",
+   "pay2Title": "With the developer's loan",
+   "pay2Text": "15% at signing, the balance financed. Own funds from 300,000 ₪.",
+   "neighborhoodText": "Beach and promenade 750 m away, light rail a 2-minute walk away, supermarkets, cafés and shops a few minutes away.",
+   "galleryTitles": [
+    "Daniel Art, artist's impression",
+    "Living room, artist's impression",
+    "The light rail",
+    "Bedroom, artist's impression",
+    "Living room, artist's impression",
+    "Bat Yam and the sea"
+   ],
+   "g3Title": "Compensation for late delivery",
+   "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+  },
+  "he": {
+   "title": "דניאל ארט — בניין בוטיק בן 9 קומות, דירות 2 עד 4 חדרים",
+   "subtitle": "750 מ׳ מהחוף, צעדים מהרכבת הקלה, מחירים שאינם צמודים למדד",
+   "cityLine": "בת ים · מרכז העיר",
+   "badge": "פרויקט חדש · מסירה במאי 2028",
+   "address": "רחוב דניאל, בת ים",
+   "priceFromDisplay": "1,950,000 ₪",
+   "priceNote": "המחיר שנחתם הוא המחיר שמשלמים",
+   "deliveryDisplay": "מאי 2028",
+   "floorsDisplay": "9 קומות",
+   "typologiesDisplay": "2 עד 4 חדרים · מיני פנטהאוז · גינות",
+   "unitsDisplay": "30 דירות",
+   "pricingDisplay": "0% הצמדה למדד",
+   "description": "במרכז בת ים, בשכונת מגורים ירוקה בתנופת התחדשות, דניאל ארט הוא בניין בוטיק בן 9 קומות, השלב הראשון של מתחם מגורים חדש. מדירות 2 חדרים עם גינה ועד מיני פנטהאוז, לכל דירה ממ\"ד ושטח חוץ: מרפסת או גינה.",
+   "locationText": "2 דקות הליכה מהרכבת הקלה, 750 מ׳ מהחוף ומהטיילת, קרוב לפארקים, לבתי ספר ולצירים הראשיים. תל אביב (שדרות רוטשילד, נווה צדק) במרחק 15 עד 20 דקות.",
+   "opinion": "פרויקט במיקום מצוין למי שרוצה לגור בשערי תל אביב, בכמחצית ממחיריה, ועדיין קרוב ככל האפשר לעיר.",
+   "amenities": "• ממ\"ד בכל דירה\n• חניה תת-קרקעית (לפי הדירה)\n• מרפסת או גינה פרטית\n• ריצוף פורצלן בפורמט גדול (80×80), לבחירה\n• חיפויים, כלים סניטריים וברזים לבחירה ב-MODY\n• אסלות תלויות\n• סיור וירטואלי בדירה לבחירת הגמרים\n• ארון אמבטיה וכיור מטבח לבחירה",
+   "guaranteesShort": "על כל תשלום\nהמחיר שנחתם = המחיר שמשלמים\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+   "g2Title": "0% הצמדה",
+   "g2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים.",
+   "pay1Title": "תשלומים מדורגים",
+   "pay1Text": "15% בחתימה, 25% כל 4 חודשים, 10% במסירת המפתח.",
+   "pay2Title": "עם הלוואת היזם",
+   "pay2Text": "15% בחתימה, היתרה במימון. הון עצמי החל מ-300,000 ₪.",
+   "neighborhoodText": "החוף והטיילת במרחק 750 מ׳, הרכבת הקלה במרחק 2 דקות הליכה, סופרמרקטים, בתי קפה וחנויות במרחק דקות.",
+   "galleryTitles": [
+    "דניאל ארט, הדמיה",
+    "סלון, הדמיה",
+    "הרכבת הקלה",
+    "חדר שינה, הדמיה",
+    "סלון, הדמיה",
+    "בת ים והים"
+   ],
+   "g3Title": "פיצוי על איחור במסירה",
+   "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+  }
+ },
+ "typologies": {
+  "daniel-art-h": {
+   "en": {
+    "title": "Large 3-bedroom apartment",
+    "orientation": "North / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "3, 7 and 8",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים גדולה",
+    "orientation": "צפון / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "3, 7 ו-8",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-g": {
+   "en": {
+    "title": "3-bedroom apartment",
+    "orientation": "South / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1st",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-f": {
+   "en": {
+    "title": "2-bedroom mini-penthouse",
+    "orientation": "South / west",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "9th (top floor)",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "מיני פנטהאוז 3 חדרים",
+    "orientation": "דרום / מערב",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "9 (קומה עליונה)",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-e": {
+   "en": {
+    "title": "2-bedroom garden apartment",
+    "orientation": "South / west",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Garden",
+    "floorsDisplay": "Ground floor",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים עם גינה",
+    "orientation": "דרום / מערב",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "גינה",
+    "floorsDisplay": "קומת קרקע",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-d": {
+   "en": {
+    "title": "2-bedroom apartment, high floor",
+    "orientation": "South / east",
+    "parking": "Parking included · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "7 and 8",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים בקומה גבוהה",
+    "orientation": "דרום / מזרח",
+    "parking": "חניה כלולה · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "7 ו-8",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-c": {
+   "en": {
+    "title": "2-bedroom apartment",
+    "orientation": "South / west",
+    "parking": "Parking optional · Safe room (Mamad)",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "1 to 5",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים",
+    "orientation": "דרום / מערב",
+    "parking": "חניה אופציונלית · ממ\"ד",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1 עד 5",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-b": {
+   "en": {
+    "title": "1-bedroom penthouse",
+    "orientation": "North / west",
+    "parking": "Safe room (Mamad) · parking not specified",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "9th (top floor)",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 2 חדרים",
+    "orientation": "צפון / מערב",
+    "parking": "ממ\"ד · חניה לא צוינה",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "9 (קומה עליונה)",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  },
+  "daniel-art-a": {
+   "en": {
+    "title": "1-bedroom garden apartment",
+    "orientation": "South",
+    "parking": "Safe room (Mamad) · parking not specified",
+    "exteriorLabel": "Garden",
+    "floorsDisplay": "Ground floor",
+    "galleryTitles": [
+     "Living room, artist's impression",
+     "Bedroom, artist's impression",
+     "Living room, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "2 חדרים עם גינה",
+    "orientation": "דרום",
+    "parking": "ממ\"ד · חניה לא צוינה",
+    "exteriorLabel": "גינה",
+    "floorsDisplay": "קומת קרקע",
+    "galleryTitles": [
+     "סלון, הדמיה",
+     "חדר שינה, הדמיה",
+     "סלון, הדמיה"
+    ]
+   }
+  }
+ }
+}

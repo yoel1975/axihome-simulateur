@@ -1,0 +1,152 @@
+{
+ "project": {
+  "en": {
+   "title": "Pinsker — small high-end new building between Dizengoff Square and the sea, Tel Aviv",
+   "subtitle": "A new building of only 6 floors on Pinsker Street, in the heart of Tel Aviv: 2 and 3-bedroom apartments, a 3-bedroom duplex and a garden-level apartment",
+   "cityLine": "TEL AVIV · CITY CENTRE",
+   "badge": "New development · Under construction · Expected delivery in about 2 years",
+   "address": "Pinsker St, Tel Aviv",
+   "priceFromDisplay": "5,735,000 ₪",
+   "priceNote": "Price incl. VAT, parking included",
+   "deliveryDisplay": "End of 2028 (estimate, about 2 years)",
+   "floorsDisplay": "Only 6 floors",
+   "typologiesDisplay": "2 and 3 bedrooms · 3-bedroom duplex · garden level",
+   "unitsDisplay": "9 homes",
+   "pricingDisplay": "Incl. VAT, parking included",
+   "description": "On Pinsker Street, right in the centre of Tel Aviv, a small new building of only 6 floors and 9 homes. The street runs off Bograshov Street, known for its cafés and restaurants. Dizengoff Square, lively at all hours, is about 200 m away and the sea about 400 m. The building is designed by architect Gidi Bar-Orian: it echoes the spirit of the street's listed buildings with a clean, modern line, a large lobby and high-end apartments, each with a balcony, a safe room (Mamad) and parking. Construction is under way and delivery is expected in about 2 years. Payment terms are flexible: 25% at signing, 25% one year later and 50% on delivery.",
+   "locationText": "Pinsker Street, in central Tel Aviv, off Bograshov Street. Dizengoff Square about 200 m away, the beach about 400 m, Dizengoff Center a few minutes' walk and Habima Theatre about a 10-minute walk.",
+   "opinion": "A rare product in central Tel Aviv: a new building on a human scale, with only 9 homes, between Dizengoff Square and the sea, and a parking space for every apartment, which is unusual in this area. The 25 / 25 / 50 schedule spreads the financial effort until delivery. It works as a main home, a pied-à-terre or a rental investment in one of the most sought-after neighbourhoods of the city.",
+   "amenities": "• Pinsker Street, about 200 m from Dizengoff Square and 400 m from the sea\n• Off Bograshov Street, with its cafés and restaurants\n• Small building of only 6 floors, 9 homes\n• Architect: Gidi Bar-Orian; large entrance lobby\n• Under construction, expected delivery in about 2 years\n• Every apartment: balcony, safe room (Mamad) and parking (automated car park)\n• 3-bedroom apartments: storage room included; 2-bedroom apartments: storage room optional\n• 201 m² 3-bedroom duplex on the 4th and 5th floors, with 3 terraces (94 m²) and 2 parking spaces\n• Also available on request: 70 m² garden-level apartment with a 100 m² garden and 4.6 m ceiling height\n• Flexible payment: 25% at signing, 25% after one year, 50% on delivery",
+   "guaranteesShort": "On every payment\nParking for every apartment\nSet by law\n1 to 7 years, then 3 years",
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is protected by a bank guarantee or an insurance policy, as required by the Sale Law.",
+   "g2Title": "Parking included",
+   "g2Text": "A space in the building's automated car park is provided for every apartment, two for the duplex.",
+   "pay1Title": "25 / 25 / 50",
+   "pay1Text": "25% at signing, 25% one year after signing, 50% on delivery.",
+   "pay2Title": "Prices incl. VAT",
+   "pay2Text": "All prices shown include VAT. Every apartment has a parking space (automated car park), two for the duplex.",
+   "neighborhoodText": "The lively heart of Tel Aviv: Bograshov Street with its cafés and restaurants, Dizengoff Square busy day and night, the shops of Dizengoff Street, and the beach a few minutes' walk away. Pinsker Street still has many 1930s buildings, which gives it a character of its own.",
+   "galleryTitles": [
+    "The building on Pinsker Street, artist's impression",
+    "Garden-side facade in the evening, artist's impression",
+    "Private garden with pond, artist's impression",
+    "Living room and kitchen, artist's impression",
+    "Roof terrace with pool and view over Tel Aviv, artist's impression",
+    "Dizengoff Square, about 200 m from the project (photo)"
+   ],
+   "g3Title": "Compensation for late delivery",
+   "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+  },
+  "he": {
+   "title": "פינסקר — בניין בוטיק חדש ויוקרתי בין כיכר דיזנגוף לים, תל אביב",
+   "subtitle": "בניין חדש בן 6 קומות בלבד ברחוב פינסקר, בלב תל אביב: דירות 3 ו-4 חדרים, דופלקס 4 חדרים ודירת גן",
+   "cityLine": "תל אביב · מרכז העיר",
+   "badge": "פרויקט חדש · בבנייה · מסירה צפויה בעוד כשנתיים",
+   "address": "רחוב פינסקר, תל אביב",
+   "priceFromDisplay": "5,735,000 ₪",
+   "priceNote": "המחיר כולל מע\"מ וחניה",
+   "deliveryDisplay": "סוף 2028 (הערכה, בעוד כשנתיים)",
+   "floorsDisplay": "6 קומות בלבד",
+   "typologiesDisplay": "3 ו-4 חדרים · דופלקס 4 חדרים · דירת גן",
+   "unitsDisplay": "9 יחידות דיור",
+   "pricingDisplay": "כולל מע\"מ וחניה",
+   "description": "ברחוב פינסקר, בלב תל אביב, בניין בוטיק חדש בן 6 קומות בלבד ו-9 יחידות דיור. הרחוב ניצב לרחוב בוגרשוב, הידוע בבתי הקפה והמסעדות שלו. כיכר דיזנגוף, התוססת בכל שעה, במרחק כ-200 מ׳, והים במרחק כ-400 מ׳. את הבניין תכנן האדריכל גידי בר-אוריין: הוא שומר על רוח הבניינים לשימור ברחוב בקו נקי ומודרני, עם לובי גדול ודירות ברמה גבוהה, ולכל אחת מרפסת, ממ\"ד וחניה. הבנייה בעיצומה והמסירה צפויה בעוד כשנתיים. תנאי התשלום גמישים: 25% בחתימה, 25% כעבור שנה ו-50% במסירה.",
+   "locationText": "רחוב פינסקר, במרכז תל אביב, ברחוב הניצב לבוגרשוב. כיכר דיזנגוף במרחק כ-200 מ׳, החוף במרחק כ-400 מ׳, דיזנגוף סנטר במרחק דקות הליכה ותיאטרון הבימה במרחק כ-10 דקות הליכה.",
+   "opinion": "מוצר נדיר במרכז תל אביב: בניין חדש בקנה מידה אנושי, עם 9 יחידות דיור בלבד, בין כיכר דיזנגוף לים, וחניה לכל דירה, דבר שאינו שכיח באזור. פריסת התשלומים 25 / 25 / 50 מחלקת את המאמץ הכספי עד המסירה. מתאים לדירת מגורים, לדירה לשהייה בארץ או להשקעה להשכרה באחת השכונות המבוקשות בעיר.",
+   "amenities": "• רחוב פינסקר, כ-200 מ׳ מכיכר דיזנגוף ו-400 מ׳ מהים\n• רחוב הניצב לבוגרשוב, עם בתי הקפה והמסעדות שלו\n• בניין בוטיק בן 6 קומות בלבד, 9 יחידות דיור\n• אדריכל: גידי בר-אוריין; לובי כניסה גדול\n• בבנייה, מסירה צפויה בעוד כשנתיים\n• בכל דירה: מרפסת, ממ\"ד וחניה (חניון רובוטי)\n• דירות 4 חדרים: מחסן כלול; דירות 3 חדרים: מחסן אופציונלי\n• דופלקס 4 חדרים של 201 מ\"ר בקומות 4 ו-5, עם 3 מרפסות (94 מ\"ר) ו-2 חניות\n• זמינה גם לפי בקשה: דירת גן של 70 מ\"ר עם גינה של 100 מ\"ר וגובה תקרה של 4.6 מ׳\n• תשלום גמיש: 25% בחתימה, 25% כעבור שנה, 50% במסירה",
+   "guaranteesShort": "על כל תשלום\nחניה לכל דירה\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית או בפוליסת ביטוח, כפי שמחייב חוק המכר.",
+   "g2Title": "חניה כלולה",
+   "g2Text": "לכל דירה חניה בחניון הרובוטי של הבניין, ולדופלקס שתי חניות.",
+   "pay1Title": "25 / 25 / 50",
+   "pay1Text": "25% בחתימה, 25% שנה לאחר החתימה, 50% במסירה.",
+   "pay2Title": "מחירים כולל מע\"מ",
+   "pay2Text": "כל המחירים המוצגים כוללים מע\"מ. לכל דירה חניה (חניון רובוטי), ולדופלקס שתי חניות.",
+   "neighborhoodText": "הלב התוסס של תל אביב: רחוב בוגרשוב עם בתי הקפה והמסעדות, כיכר דיזנגוף ההומה יומם ולילה, החנויות של רחוב דיזנגוף, והחוף במרחק דקות הליכה. ברחוב פינסקר נשמרו בניינים רבים משנות ה-30, מה שמעניק לו אופי מיוחד.",
+   "galleryTitles": [
+    "הבניין ברחוב פינסקר, הדמיה",
+    "החזית לצד הגינה בערב, הדמיה",
+    "גינה פרטית עם בריכת נוי, הדמיה",
+    "סלון ומטבח, הדמיה",
+    "מרפסת גג עם בריכה ונוף לתל אביב, הדמיה",
+    "כיכר דיזנגוף, כ-200 מ׳ מהפרויקט (צילום)"
+   ],
+   "g3Title": "פיצוי על איחור במסירה",
+   "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+  }
+ },
+ "typologies": {
+  "pinsker-tel-aviv-3p": {
+   "en": {
+    "title": "2-bedroom apartment",
+    "orientation": "North, south, east, west",
+    "parking": "Parking · Safe room (Mamad) · Storage room optional",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "1st to 4th",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים",
+    "orientation": "צפון, דרום, מזרח, מערב",
+    "parking": "חניה · ממ\"ד · מחסן אופציונלי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1 עד 4",
+    "galleryTitles": [
+     "תוכנית 3 חדרים"
+    ]
+   }
+  },
+  "pinsker-tel-aviv-4p": {
+   "en": {
+    "title": "3-bedroom apartment",
+    "orientation": "North, south, east",
+    "parking": "Parking · Safe room (Mamad) · Storage room included",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "1st to 3rd",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom apartment"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים",
+    "orientation": "צפון, דרום, מזרח",
+    "parking": "חניה · ממ\"ד · מחסן כלול",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1 עד 3",
+    "galleryTitles": [
+     "תוכנית 4 חדרים"
+    ]
+   }
+  },
+  "pinsker-tel-aviv-duplex-4p": {
+   "en": {
+    "title": "3-bedroom duplex",
+    "orientation": "North, south, east",
+    "parking": "2 parking spaces · Safe room (Mamad)",
+    "exteriorLabel": "3 terraces (14 + 37 + 43 m²)",
+    "floorsDisplay": "4th and 5th (duplex)",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom duplex"
+    ]
+   },
+   "he": {
+    "title": "דופלקס 4 חדרים",
+    "orientation": "צפון, דרום, מזרח",
+    "parking": "2 חניות · ממ\"ד",
+    "exteriorLabel": "3 מרפסות (14 + 37 + 43 מ\"ר)",
+    "floorsDisplay": "4 ו-5 (דופלקס)",
+    "galleryTitles": [
+     "תוכנית דופלקס 4 חדרים"
+    ]
+   }
+  }
+ }
+}
