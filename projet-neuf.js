@@ -22,7 +22,7 @@
       plan: 'Plan', p3d: 'Images 3D', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
-      noun: function (r) { return r ? r + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
+      noun: function (r) { return r ? String(r).replace('.', ',') + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
       lotsMsg: function (n, t, l) { return 'Merci de m\'envoyer plus d\'informations et les lots disponibles : ' + n + ', ' + t + ' (type ' + l + ').'; },
       lots: 'Obtenir plus d\'infos et les lots disponibles', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',

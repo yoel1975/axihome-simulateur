@@ -1,0 +1,192 @@
+{
+ "project": {
+  "en": {
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+   "g3Title": "Compensation for delays",
+   "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% at signing, 80% on delivery, no index-linking.",
+   "pay2Title": "0% index-linking",
+   "pay2Text": "Your price is fixed: the price you sign is the price you pay.",
+   "priceNote": "The price you sign is the price you pay, parking included",
+   "pricingDisplay": "0% index-linking, parking included",
+   "title": "Balfour Street — new 25-storey tower in the heart of Bat Yam, 200 m from the light rail",
+   "subtitle": "Right in the city centre, on Bat Yam's shopping street, 200 m from the light rail and about 7 minutes from the sea: 2 and 3-bedroom apartments, delivery expected late 2029",
+   "cityLine": "BAT YAM · BALFOUR STREET",
+   "badge": "New development · Expected delivery late 2029",
+   "address": "Balfour St, Bat Yam",
+   "priceFromDisplay": "₪2,450,000",
+   "deliveryDisplay": "Late 2029 (expected)",
+   "floorsDisplay": "25 storeys",
+   "typologiesDisplay": "2 to 3 bedrooms",
+   "unitsDisplay": "105 apartments",
+   "progressDisplay": "Construction in progress",
+   "description": "A new 25-storey residential tower with 105 apartments on Balfour Street, the main shopping street in the centre of Bat Yam. The light rail is about 200 m away and the beach about 7 minutes away. You enjoy all the advantages of a modern tower: a luxurious lobby, a gym, well-kept common areas and large floor-to-ceiling windows, with a sea view from the 8th floor. Every apartment has its own parking space. Works are under way and delivery is expected in about 3 years.",
+   "locationText": "Balfour Street, the shopping street in the centre of Bat Yam: shops, cafés and services at the foot of the building. The light rail is about 200 m away and the beach about 7 minutes away.",
+   "neighborhoodText": "Shops, cafés and services on the street, light rail about 200 m away, beach about 7 minutes away.",
+   "opinion": "A new tower right in the centre of Bat Yam, on the shopping street and 200 m from the light rail to Tel Aviv: a location that rents easily. The sea view opens from the 8th floor, which matters when you resell. The 20/80 payment with no index-linking leaves most of the price to be paid on delivery, in about 3 years: it suits a main home planned ahead as well as an investment.",
+   "amenities": "• Luxurious lobby\n• Residents' gym\n• Well-kept common areas\n• Large floor-to-ceiling windows\n• Sea view from the 8th floor\n• One parking space for every apartment\n• 12 m² balcony in every apartment",
+   "guaranteesShort": "On every payment\nWorks under way\nSet by law\n1 to 7 years, then 3 years",
+   "g2Title": "Construction in progress",
+   "g2Text": "Works have started, delivery is expected in about 3 years.",
+   "galleryTitles": [
+    "The tower facing the sea at sunset, artist's impression",
+    "The 25-storey tower, artist's impression",
+    "The foot of the tower in the evening, artist's impression",
+    "High-floor terraces and sea view, artist's impression",
+    "The façade seen from below, artist's impression",
+    "The garden and glazed entrance, artist's impression",
+    "The lobby, artist's impression",
+    "The lobby lounge, artist's impression",
+    "The lobby opening onto the garden, artist's impression",
+    "A living room with sea view, artist's impression",
+    "Open kitchen and living room with sea-view balcony, artist's impression",
+    "A living room with a view of Tel Aviv, artist's impression"
+   ]
+  },
+  "he": {
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה למדד.",
+   "pay2Title": "0% הצמדה",
+   "pay2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים.",
+   "priceNote": "המחיר שנחתם הוא המחיר שמשלמים, כולל חניה",
+   "pricingDisplay": "0% הצמדה, כולל חניה",
+   "title": "רחוב בלפור — מגדל חדש בן 25 קומות בלב בת ים, 200 מ׳ מהרכבת הקלה",
+   "subtitle": "במרכז העיר, ברחוב המסחרי של בת ים, 200 מ׳ מהרכבת הקלה וכ-7 דקות מהים: דירות 3 ו-4 חדרים, מסירה צפויה בסוף 2029",
+   "cityLine": "בת ים · רחוב בלפור",
+   "badge": "פרויקט חדש · מסירה צפויה בסוף 2029",
+   "address": "רחוב בלפור, בת ים",
+   "priceFromDisplay": "2,450,000 ₪",
+   "deliveryDisplay": "סוף 2029 (הערכה)",
+   "floorsDisplay": "25 קומות",
+   "typologiesDisplay": "3 עד 4 חדרים",
+   "unitsDisplay": "105 דירות",
+   "progressDisplay": "בבנייה",
+   "description": "מגדל מגורים חדש בן 25 קומות ו-105 דירות ברחוב בלפור, הרחוב המסחרי הראשי במרכז בת ים. הרכבת הקלה במרחק כ-200 מ׳ והחוף במרחק כ-7 דקות. נהנים מכל היתרונות של מגדל מודרני: לובי מפואר, חדר כושר, שטחים משותפים מטופחים וחלונות גדולים מהרצפה עד התקרה, עם נוף לים החל מהקומה ה-8. לכל דירה חניה משלה. העבודות בביצוע והמסירה צפויה בעוד כ-3 שנים.",
+   "locationText": "רחוב בלפור, הרחוב המסחרי במרכז בת ים: חנויות, בתי קפה ושירותים למרגלות הבניין. הרכבת הקלה במרחק כ-200 מ׳ והחוף במרחק כ-7 דקות.",
+   "neighborhoodText": "חנויות, בתי קפה ושירותים ברחוב, הרכבת הקלה במרחק כ-200 מ׳, החוף במרחק כ-7 דקות.",
+   "opinion": "מגדל חדש בלב בת ים, ברחוב המסחרי ו-200 מ׳ מהרכבת הקלה לתל אביב: מיקום שקל להשכיר. הנוף לים נפתח מהקומה ה-8, וזה חשוב במכירה. תשלום 20/80 ללא הצמדה משאיר את רוב המחיר לתשלום במסירה, בעוד כ-3 שנים: מתאים גם לדירת מגורים שמתכננים מראש וגם להשקעה.",
+   "amenities": "• לובי מפואר\n• חדר כושר לדיירים\n• שטחים משותפים מטופחים\n• חלונות גדולים מהרצפה עד התקרה\n• נוף לים החל מהקומה ה-8\n• חניה לכל דירה\n• מרפסת של 12 מ\"ר בכל דירה",
+   "guaranteesShort": "על כל תשלום\nהעבודות בביצוע\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g2Title": "בבנייה",
+   "g2Text": "העבודות החלו, המסירה צפויה בעוד כ-3 שנים.",
+   "galleryTitles": [
+    "המגדל מול הים בשקיעה, הדמיה",
+    "המגדל בן 25 הקומות, הדמיה",
+    "בסיס המגדל בערב, הדמיה",
+    "המרפסות בקומות הגבוהות והנוף לים, הדמיה",
+    "החזית במבט מלמטה, הדמיה",
+    "הגינה והכניסה המזוגגת, הדמיה",
+    "הלובי, הדמיה",
+    "פינת הישיבה בלובי, הדמיה",
+    "הלובי הפתוח לגינה, הדמיה",
+    "סלון עם נוף לים, הדמיה",
+    "מטבח פתוח וסלון עם מרפסת לים, הדמיה",
+    "סלון עם נוף לתל אביב, הדמיה"
+   ]
+  }
+ },
+ "typologies": {
+  "balfour-bat-yam-3p": {
+   "en": {
+    "title": "2-bedroom apartment",
+    "orientation": "North, towards Tel Aviv",
+    "parking": "Parking included · Also on floors 6-7, 16-17 and 21-24",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "5th",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment, type A"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים",
+    "orientation": "צפון, לכיוון תל אביב",
+    "parking": "חניה כלולה · גם בקומות 6-7, 16-17 ו-21-24",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "5",
+    "typeLetter": "טיפוס A",
+    "galleryTitles": [
+     "תוכנית 3 חדרים, טיפוס A"
+    ]
+   }
+  },
+  "balfour-bat-yam-3-5p": {
+   "en": {
+    "title": "2.5-bedroom apartment (laid out like a 3-bedroom)",
+    "orientation": "South-east",
+    "parking": "Parking included · 2 bathrooms · Also on floors 5 to 9",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "4th",
+    "galleryTitles": [
+     "Floor plan, 2.5-bedroom apartment, type C"
+    ]
+   },
+   "he": {
+    "title": "3.5 חדרים (מתוכננת כמו 4 חדרים)",
+    "orientation": "דרום-מזרח",
+    "parking": "חניה כלולה · 2 חדרי רחצה · גם בקומות 5 עד 9",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "4",
+    "typeLetter": "טיפוס C",
+    "galleryTitles": [
+     "תוכנית 3.5 חדרים, טיפוס C"
+    ]
+   }
+  },
+  "balfour-bat-yam-4p": {
+   "en": {
+    "title": "3-bedroom apartment",
+    "orientation": "North-east",
+    "parking": "Parking included · Also on floors 5 to 8, 16 and 20 to 23",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "4th",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom apartment 92 m², type B"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים",
+    "orientation": "צפון-מזרח",
+    "parking": "חניה כלולה · גם בקומות 5 עד 8, 16 ו-20 עד 23",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "4",
+    "typeLetter": "טיפוס B",
+    "galleryTitles": [
+     "תוכנית 4 חדרים 92 מ\"ר, טיפוס B"
+    ]
+   }
+  },
+  "balfour-bat-yam-4p-face-mer": {
+   "en": {
+    "title": "3-bedroom apartment facing the sea",
+    "orientation": "West-south, facing the sea",
+    "parking": "Parking included · Sea view from the 8th floor · Also on floors 5 to 9 and 18 to 22",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "4th",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom apartment 110 m², type D"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים מול הים",
+    "orientation": "מערב-דרום, מול הים",
+    "parking": "חניה כלולה · נוף לים החל מהקומה ה-8 · גם בקומות 5 עד 9 ו-18 עד 22",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "4",
+    "typeLetter": "טיפוס D",
+    "galleryTitles": [
+     "תוכנית 4 חדרים 110 מ\"ר, טיפוס D"
+    ]
+   }
+  }
+ }
+}
