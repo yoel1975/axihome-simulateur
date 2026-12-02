@@ -16,7 +16,7 @@
       from: 'Appartements à partir de', helpMsg: function (n) { return 'Je souhaite être accompagné(e) pour le projet ' + n + '.'; }, help: 'Être accompagné',
       plansMsg: function (n) { return 'Merci de m\'envoyer les plans et les prix du projet ' + n + '.'; }, plans: 'Recevoir les plans et les prix',
       key: 'L\'essentiel du projet', fDel: 'Livraison prévue', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
-      steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours',
+      steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
       proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
       pay2: 'Deux façons de payer', pay: 'Paiement', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous',
       plan: 'Plan', p3d: 'Images 3D', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
@@ -35,7 +35,7 @@
       from: 'Apartments from', helpMsg: function (n) { return 'I would like AXIHOME to assist me with the ' + n + ' project.'; }, help: 'Get personal guidance',
       plansMsg: function (n) { return 'Please send me the floor plans and prices for the ' + n + ' project.'; }, plans: 'Get the floor plans and prices',
       key: 'Project at a glance', fDel: 'Expected delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
-      steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress',
+      steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
       proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
       pay2: 'Two ways to pay', pay: 'Payment', rest: 'Financed balance', apts: 'The apartments', all: 'All',
       plan: 'Plan', p3d: '3D images', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
@@ -54,7 +54,7 @@
       from: 'דירות החל מ-', helpMsg: function (n) { return 'אשמח לליווי של AXIHOME בפרויקט ' + n + '.'; }, help: 'לליווי אישי',
       plansMsg: function (n) { return 'אשמח לקבל את התוכניות והמחירים של פרויקט ' + n + '.'; }, plans: 'לקבלת תוכניות ומחירים',
       key: 'הפרויקט במבט אחד', fDel: 'מסירה צפויה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
-      steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך',
+      steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
       proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
       pay2: 'שתי דרכים לשלם', pay: 'תשלום', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול',
       plan: 'תוכנית', p3d: 'הדמיות', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
@@ -318,8 +318,13 @@
     if (!gal.length && p.image) gal = [{ src: p.image, title: p.title }];
     var heroN = Math.min(gal.length, 3);
     var waHref = wa || '#axp-contact';
-    var steps = T.steps.map(function (s, i) { return [s[0], i === 3 ? lc1(p.deliveryDisplay || '') : s[1]]; });
     var cur = /livr/i.test(p.status || '') ? 3 : /finition/i.test(p.status || '') ? 2 : /constr/i.test(p.status || '') ? 1 : 0;
+    var permitOk = cur > 0 || /obtenu/i.test(p.status || '');
+    var steps = T.steps.map(function (s, i) {
+      var st = i === 0 ? (permitOk ? 'done' : 'now') : i < cur ? 'done' : i === cur ? 'now' : '';
+      var lb = i === 3 ? lc1(p.deliveryDisplay || '') : st === 'done' ? T.stDone[i] : st === 'now' ? T.inProg : '';
+      return [s[0], lb, st];
+    });
     var amen = String(p.amenities || '').split(/\n+/).map(function (s) { return s.replace(/^[\s•\-–]+/, '').trim(); }).filter(Boolean);
     var shorts = String(p.guaranteesShort || '').split(/\n/);
     var gIcons = ['shield', 'wave', 'doc', 'user'];
@@ -352,7 +357,7 @@
     [['cal', T.fDel, p.deliveryDisplay], ['bld', T.fH, p.floorsDisplay], ['typ', T.fTy, p.typologiesDisplay], ['home', T.fU, p.unitsDisplay], ['wave', T.fP, p.pricingDisplay]]
       .forEach(function (f) { if (f[2]) h += '<div class="f">' + svg(f[0]) + '<span>' + f[1] + '</span><strong>' + esc(f[2]) + '</strong></div>'; });
     h += '</div><div class="steps">' + steps.map(function (s, i) {
-      return '<div class="step' + (i < cur ? ' done' : i === cur ? ' now' : '') + '"><b>' + s[0] + '</b>' + esc(i === 0 && cur === 0 ? T.inProg : s[1]) + '</div>';
+      return '<div class="step' + (s[2] ? ' ' + s[2] : '') + '"><b>' + s[0] + '</b>' + esc(s[1]) + '</div>';
     }).join('') + '</div></div></section>';
 
     h += '<section><div class="two"><div><h2>' + T.proj + '</h2>' + uline();
