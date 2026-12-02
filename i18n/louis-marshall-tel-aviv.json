@@ -1,0 +1,336 @@
+{
+ "project": {
+  "en": {
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+   "g3Title": "Compensation for delays",
+   "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
+   "guaranteesShort": "On every payment\nConstruction under way\nSet by law\n1 to 7 years, then 3 years",
+   "g2Title": "Construction under way",
+   "title": "Louis Marshall Street — boutique building with 20 apartments in Tel Aviv's Old North",
+   "subtitle": "A quiet street in the Old North, near Hayarkon Park and Kikar HaMedina: 1 and 2-bedroom apartments, penthouses and combined units of up to 5 bedrooms. Delivery expected January 2029, 20% / 80% payment with no index-linking.",
+   "cityLine": "TEL AVIV · OLD NORTH",
+   "badge": "New development · Under construction · Expected delivery January 2029",
+   "address": "Louis Marshall St, Tel Aviv",
+   "priceFromDisplay": "₪4,500,000",
+   "priceNote": "Price incl. VAT",
+   "deliveryDisplay": "January 2029 (expected)",
+   "floorsDisplay": "8 levels",
+   "typologiesDisplay": "1 to 5 bedrooms",
+   "unitsDisplay": "20 apartments",
+   "pricingDisplay": "20% at signing, 0% index-linking",
+   "progressDisplay": "Under construction",
+   "description": "A new 8-level boutique building on Louis Marshall Street, a quiet street in Tel Aviv's Old North, close to Hayarkon Park, Kikar HaMedina and Ibn Gabirol Street, with the sea still within walking distance. The project has only 20 apartments: just 3 per floor, each with two aspects and a balcony, two garden apartments on the ground floor and penthouses on the top levels. The architecture is contemporary and the specification carefully chosen: VRF air conditioning, home automation, a kitchen designed by the architect, acoustic double glazing and electric shutters. Construction is under way and delivery is expected in January 2029. On offer are 1 and 2-bedroom apartments on upper floors, a 1-bedroom garden apartment, a 2-bedroom penthouse with a 50 m² terrace, and two possible combinations at the top: a 120 m² 3-bedroom penthouse and a 196 m² 5-bedroom duplex penthouse.",
+   "locationText": "Louis Marshall Street, in Tel Aviv's Old North, a quiet and sought-after residential street. According to the developer, Hayarkon Park, Kikar HaMedina and Ibn Gabirol Street are within walking distance, as is the sea.",
+   "neighborhoodText": "Hayarkon Park, Kikar HaMedina and its boutiques, cafés and shops on Ibn Gabirol and North Dizengoff, the beach within walking distance, Old North schools and kindergartens.",
+   "opinion": "New developments remain rare in the Old North, and this one has two strengths: a quiet street a few minutes from Hayarkon Park, and a 20/80 payment with no index-linking, with delivery expected in January 2029. Price differences per m² within the building are clear: the 2-bedroom apartments on the 1st and 2nd floors come to about ₪64,000 to ₪65,000/m², while the 7th-floor units and the penthouses are between ₪84,000 and ₪93,000/m². For a rental investment, the 2-bedroom apartments on the lower floors offer the best price-to-size ratio. For a main home with outdoor space, the 6th-floor penthouse (80 m² and a 50 m² terrace) and the combined units at the top are rare in the neighbourhood. Note: the 196 m² duplex combination is subject to an amended building permit.",
+   "amenities": "• New 8-level boutique building, only 20 apartments\n• 3 apartments per floor, 2 aspects for each apartment\n• A balcony for every apartment, private gardens on the ground floor, penthouses on the top levels\n• Underground parking\n• VRF air conditioning\n• Home automation, Gewiss or BTicino electrical fittings\n• Kitchen designed to the architect's plan\n• Bathrooms tiled to the ceiling, concealed cisterns, Hamat, Grohe, Ideal Standard or Geberit taps and sanitary ware\n• Aluminium frames, electric shutters with Somfy motors, acoustic double glazing, insect screens\n• Designer armoured entrance door with colour video intercom, 2.10 m premium interior doors\n• Safe room (Mamad) as per plans",
+   "g2Text": "Works are under way. Delivery is expected in January 2029.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% at signing, 80% on delivery, no index-linking: the price you sign is the price you pay, and most of it is paid when you get the keys.",
+   "pay2Title": "Underground parking",
+   "pay2Text": "The building has underground parking. The allocation of spaces per apartment is to be confirmed with us.",
+   "galleryTitles": [
+    "The building, artist's impression",
+    "Penthouse terrace facing the Tel Aviv towers, artist's impression",
+    "Living room opening onto a penthouse terrace, artist's impression",
+    "Penthouse terrace with a city view, artist's impression",
+    "Entrance and glass doors of a penthouse, artist's impression",
+    "Living room and kitchen, artist's impression",
+    "Living room and dining area, artist's impression",
+    "Open kitchen, artist's impression",
+    "Living room, artist's impression",
+    "Bedroom, artist's impression",
+    "Master bedroom with walk-in closet, artist's impression",
+    "Bathroom, artist's impression",
+    "Balcony, artist's impression",
+    "Floor plan, 1-bedroom garden apartment on the ground floor",
+    "Floor plan, 69.5 m² 2-bedroom apartment on the 1st floor",
+    "Floor plan, 76 m² 2-bedroom apartment on the 1st floor",
+    "Floor plan, 2-bedroom apartment on the 2nd floor",
+    "Floor plan, 2-bedroom penthouse on the 6th floor with a 50 m² terrace",
+    "Floor plan, 2-bedroom apartment on the 7th floor",
+    "Floor plan, 1-bedroom apartment on the 7th floor",
+    "Floor plan, 3-bedroom penthouse on the 7th floor (two apartments combined)",
+    "Floor plan, 5-bedroom duplex penthouse on the 6th and 7th floors (three apartments combined)"
+   ]
+  },
+  "he": {
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
+   "guaranteesShort": "על כל תשלום\nהבנייה בעיצומה\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g2Title": "הבנייה בעיצומה",
+   "title": "רחוב לואי מרשל — בניין בוטיק עם 20 דירות בצפון הישן של תל אביב",
+   "subtitle": "רחוב שקט בצפון הישן, ליד פארק הירקון וכיכר המדינה: דירות 2 ו-3 חדרים, פנטהאוזים ואיחודי דירות עד 6 חדרים. מסירה צפויה בינואר 2029, תשלום 20% / 80% ללא הצמדה.",
+   "cityLine": "תל אביב · הצפון הישן",
+   "badge": "פרויקט חדש · בבנייה · מסירה צפויה בינואר 2029",
+   "address": "רחוב לואי מרשל, תל אביב",
+   "priceFromDisplay": "4,500,000 ₪",
+   "priceNote": "המחיר כולל מע\"מ",
+   "deliveryDisplay": "ינואר 2029 (הערכה)",
+   "floorsDisplay": "8 מפלסים",
+   "typologiesDisplay": "2 עד 6 חדרים",
+   "unitsDisplay": "20 דירות",
+   "pricingDisplay": "20% בחתימה, 0% הצמדה",
+   "progressDisplay": "בבנייה",
+   "description": "בניין בוטיק חדש בן 8 מפלסים ברחוב לואי מרשל, רחוב שקט בצפון הישן של תל אביב, בקרבת פארק הירקון, כיכר המדינה ורחוב אבן גבירול, והים עדיין במרחק הליכה. בפרויקט 20 דירות בלבד: 3 דירות בקומה, לכל אחת שני כיווני אוויר ומרפסת, שתי דירות גן בקומת הקרקע ופנטהאוזים בקומות העליונות. האדריכלות עכשווית והמפרט מוקפד: מיזוג VRF, בית חכם, מטבח בתכנון האדריכל, זיגוג כפול אקוסטי ותריסים חשמליים. הבנייה בעיצומה והמסירה צפויה בינואר 2029. מוצעות דירות 2 ו-3 חדרים בקומות, דירת 2 חדרים עם גינה, פנטהאוז 3 חדרים עם מרפסת של 50 מ\"ר, ושני איחודים אפשריים בקומות העליונות: פנטהאוז 4 חדרים של 120 מ\"ר ודופלקס פנטהאוז 6 חדרים של 196 מ\"ר.",
+   "locationText": "רחוב לואי מרשל, בצפון הישן של תל אביב, רחוב מגורים שקט ומבוקש. לפי היזם, פארק הירקון, כיכר המדינה ורחוב אבן גבירול במרחק הליכה, וכך גם הים.",
+   "neighborhoodText": "פארק הירקון, כיכר המדינה והבוטיקים שלה, בתי קפה וחנויות באבן גבירול ובדיזנגוף צפון, החוף במרחק הליכה, בתי ספר וגני ילדים בצפון הישן.",
+   "opinion": "פרויקטים חדשים עדיין נדירים בצפון הישן, ולזה שני יתרונות: רחוב שקט כמה דקות מפארק הירקון, ותשלום 20/80 ללא הצמדה, עם מסירה צפויה בינואר 2029. הפערים במחיר למ\"ר בתוך הבניין ברורים: דירות 3 החדרים בקומות 1 ו-2 עומדות על כ-64,000 עד 65,000 ₪ למ\"ר, ואילו הדירות בקומה 7 והפנטהאוזים בין 84,000 ל-93,000 ₪ למ\"ר. להשקעה להשכרה, דירות 3 החדרים בקומות הנמוכות מציעות את היחס הטוב ביותר בין מחיר לשטח. לדירת מגורים עם שטח חוץ, הפנטהאוז בקומה 6 (80 מ\"ר ומרפסת של 50 מ\"ר) והאיחודים בקומות העליונות הם מוצרים נדירים בשכונה. שימו לב: איחוד הדופלקס של 196 מ\"ר כפוף לקבלת היתר שינויים.",
+   "amenities": "• בניין בוטיק חדש בן 8 מפלסים, 20 דירות בלבד\n• 3 דירות בקומה, 2 כיווני אוויר לכל דירה\n• מרפסת לכל דירה, גינות פרטיות בקומת הקרקע, פנטהאוזים בקומות העליונות\n• חניון תת-קרקעי\n• מיזוג VRF\n• בית חכם, אביזרי חשמל Gewiss או BTicino\n• מטבח בתכנון האדריכל\n• חדרי רחצה מחופים עד התקרה, מיכלי הדחה סמויים, ברזים וכלים סניטריים חמת, Grohe, Ideal Standard או Geberit\n• חלונות אלומיניום, תריסים חשמליים עם מנועי Somfy, זיגוג כפול אקוסטי, רשתות\n• דלת כניסה ממוגנת מעוצבת עם אינטרקום וידאו צבעוני, דלתות פנים פרימיום בגובה 2.10 מ׳\n• ממ\"ד לפי התוכניות",
+   "g2Text": "העבודות בביצוע. המסירה צפויה בינואר 2029.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה: המחיר שנחתם הוא המחיר שמשלמים, ועיקר הסכום משולם בקבלת המפתח.",
+   "pay2Title": "חניון תת-קרקעי",
+   "pay2Text": "בבניין חניון תת-קרקעי. הקצאת החניות לכל דירה תאושר מולנו.",
+   "galleryTitles": [
+    "הבניין, הדמיה",
+    "מרפסת פנטהאוז מול מגדלי תל אביב, הדמיה",
+    "סלון הפתוח למרפסת פנטהאוז, הדמיה",
+    "מרפסת פנטהאוז עם נוף לעיר, הדמיה",
+    "כניסה וחלונות זכוכית בפנטהאוז, הדמיה",
+    "סלון ומטבח, הדמיה",
+    "סלון ופינת אוכל, הדמיה",
+    "מטבח פתוח, הדמיה",
+    "סלון, הדמיה",
+    "חדר שינה, הדמיה",
+    "חדר שינה הורים עם חדר ארונות, הדמיה",
+    "חדר רחצה, הדמיה",
+    "מרפסת, הדמיה",
+    "תוכנית דירת 2 חדרים עם גינה בקומת הקרקע",
+    "תוכנית דירת 3 חדרים של 69.5 מ\"ר בקומה 1",
+    "תוכנית דירת 3 חדרים של 76 מ\"ר בקומה 1",
+    "תוכנית דירת 3 חדרים בקומה 2",
+    "תוכנית פנטהאוז 3 חדרים בקומה 6 עם מרפסת של 50 מ\"ר",
+    "תוכנית דירת 3 חדרים בקומה 7",
+    "תוכנית דירת 2 חדרים בקומה 7",
+    "תוכנית פנטהאוז 4 חדרים בקומה 7 (איחוד שתי דירות)",
+    "תוכנית דופלקס פנטהאוז 6 חדרים בקומות 6 ו-7 (איחוד שלוש דירות)"
+   ]
+  }
+ },
+ "typologies": {
+  "louis-marshall-tel-aviv-3p-1er-a": {
+   "en": {
+    "title": "2-bedroom apartment on the 1st floor (69.5 m²)",
+    "orientation": "Two aspects",
+    "parking": "11 m² balcony at the end of the living room · Two bedrooms · Bathroom with bathtub · Underground parking",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "1st",
+    "typeLetter": "1st A",
+    "galleryTitles": [
+     "Floor plan, 69.5 m² 2-bedroom apartment on the 1st floor"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים בקומה 1 (69.5 מ\"ר)",
+    "orientation": "שני כיווני אוויר",
+    "parking": "מרפסת של 11 מ\"ר בקצה הסלון · שני חדרי שינה · חדר רחצה עם אמבטיה · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1",
+    "typeLetter": "קומה 1 A",
+    "galleryTitles": [
+     "תוכנית דירת 3 חדרים של 69.5 מ\"ר בקומה 1"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-3p-1er-b": {
+   "en": {
+    "title": "2-bedroom apartment on the 1st floor (76 m²)",
+    "orientation": "Two aspects",
+    "parking": "11 m² balcony along the living room and master bedroom · Large living-kitchen · Underground parking",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "1st",
+    "typeLetter": "1st B",
+    "galleryTitles": [
+     "Floor plan, 76 m² 2-bedroom apartment on the 1st floor"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים בקומה 1 (76 מ\"ר)",
+    "orientation": "שני כיווני אוויר",
+    "parking": "מרפסת של 11 מ\"ר לאורך הסלון וחדר השינה הראשי · סלון-מטבח גדול · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "1",
+    "typeLetter": "קומה 1 B",
+    "galleryTitles": [
+     "תוכנית דירת 3 חדרים של 76 מ\"ר בקומה 1"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-3p-2e": {
+   "en": {
+    "title": "2-bedroom apartment on the 2nd floor",
+    "orientation": "Two aspects",
+    "parking": "11 m² balcony at the end of the living room · Two bedrooms · Bathroom with bathtub · Underground parking",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "2nd",
+    "typeLetter": "2nd",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment on the 2nd floor"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים בקומה 2",
+    "orientation": "שני כיווני אוויר",
+    "parking": "מרפסת של 11 מ\"ר בקצה הסלון · שני חדרי שינה · חדר רחצה עם אמבטיה · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "2",
+    "typeLetter": "קומה 2",
+    "galleryTitles": [
+     "תוכנית דירת 3 חדרים בקומה 2"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-2p-jardin": {
+   "en": {
+    "title": "1-bedroom garden apartment",
+    "orientation": "Two aspects",
+    "parking": "43 m² private garden · Large living-kitchen over 6 m long · One bedroom · Underground parking",
+    "exteriorLabel": "Garden",
+    "floorsDisplay": "Ground floor",
+    "typeLetter": "Garden",
+    "galleryTitles": [
+     "Floor plan, 1-bedroom garden apartment on the ground floor"
+    ]
+   },
+   "he": {
+    "title": "2 חדרים עם גינה",
+    "orientation": "שני כיווני אוויר",
+    "parking": "גינה פרטית של 43 מ\"ר · סלון-מטבח גדול באורך של יותר מ-6 מ׳ · חדר שינה אחד · חניון תת-קרקעי",
+    "exteriorLabel": "גינה",
+    "floorsDisplay": "קומת קרקע",
+    "typeLetter": "גן",
+    "galleryTitles": [
+     "תוכנית דירת 2 חדרים עם גינה בקומת הקרקע"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-2p-7e": {
+   "en": {
+    "title": "1-bedroom apartment on the 7th floor",
+    "orientation": "Two aspects",
+    "parking": "Top floor · 5.5 m² balcony · Can be combined with the neighbouring 2-bedroom into a 3-bedroom penthouse · Underground parking",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "7th",
+    "typeLetter": "7th",
+    "galleryTitles": [
+     "Floor plan, 1-bedroom apartment on the 7th floor"
+    ]
+   },
+   "he": {
+    "title": "2 חדרים בקומה 7",
+    "orientation": "שני כיווני אוויר",
+    "parking": "קומה עליונה · מרפסת של 5.5 מ\"ר · ניתן לאחד עם דירת 3 החדרים השכנה לפנטהאוז 4 חדרים · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "7",
+    "typeLetter": "קומה 7",
+    "galleryTitles": [
+     "תוכנית דירת 2 חדרים בקומה 7"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-3p-7e": {
+   "en": {
+    "title": "2-bedroom apartment on the 7th floor",
+    "orientation": "Two aspects",
+    "parking": "Top floor · Corner living room with nearly 10 m of frontage · 6 m² balcony · Can be combined with the neighbouring 1-bedroom · Underground parking",
+    "exteriorLabel": "Balcony",
+    "floorsDisplay": "7th",
+    "typeLetter": "7th B",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom apartment on the 7th floor"
+    ]
+   },
+   "he": {
+    "title": "3 חדרים בקומה 7",
+    "orientation": "שני כיווני אוויר",
+    "parking": "קומה עליונה · סלון פינתי עם חזית של כמעט 10 מ׳ · מרפסת של 6 מ\"ר · ניתן לאחד עם דירת 2 החדרים השכנה · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "7",
+    "typeLetter": "קומה 7 B",
+    "galleryTitles": [
+     "תוכנית דירת 3 חדרים בקומה 7"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-penthouse-3p": {
+   "en": {
+    "title": "2-bedroom penthouse on the 6th floor",
+    "orientation": "Two aspects",
+    "parking": "50 m² terrace along the whole living-room frontage · Living-kitchen with nearly 12 m of frontage · Two bedrooms · Underground parking",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "6th",
+    "typeLetter": "PH 6th",
+    "galleryTitles": [
+     "Floor plan, 2-bedroom penthouse on the 6th floor with a 50 m² terrace"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 3 חדרים בקומה 6",
+    "orientation": "שני כיווני אוויר",
+    "parking": "מרפסת של 50 מ\"ר לאורך כל חזית הסלון · סלון-מטבח עם חזית של כמעט 12 מ׳ · שני חדרי שינה · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "6",
+    "typeLetter": "PH קומה 6",
+    "galleryTitles": [
+     "תוכנית פנטהאוז 3 חדרים בקומה 6 עם מרפסת של 50 מ\"ר"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-penthouse-4p": {
+   "en": {
+    "title": "3-bedroom penthouse on the 7th floor (two apartments combined)",
+    "orientation": "Two aspects",
+    "parking": "The two 7th-floor apartments combined · 19.8 m² terrace · Two master suites, a third bedroom in the safe room · Three bathrooms · Underground parking",
+    "exteriorLabel": "Terrace",
+    "floorsDisplay": "7th",
+    "typeLetter": "PH 7th",
+    "galleryTitles": [
+     "Floor plan, 3-bedroom penthouse on the 7th floor (two apartments combined)"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים בקומה 7 (איחוד שתי דירות)",
+    "orientation": "שני כיווני אוויר",
+    "parking": "איחוד שתי הדירות בקומה 7 · מרפסת של 19.8 מ\"ר · שתי סוויטות הורים, חדר שינה שלישי בממ\"ד · שלושה חדרי רחצה · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסת",
+    "floorsDisplay": "7",
+    "typeLetter": "PH קומה 7",
+    "galleryTitles": [
+     "תוכנית פנטהאוז 4 חדרים בקומה 7 (איחוד שתי דירות)"
+    ]
+   }
+  },
+  "louis-marshall-tel-aviv-duplex-penthouse-6p": {
+   "en": {
+    "title": "5-bedroom duplex penthouse (three apartments combined)",
+    "orientation": "Two aspects",
+    "parking": "The 6th and 7th-floor apartments combined, subject to an amended building permit · Nearly 67 m² of terraces · Two master suites and three other bedrooms · Underground parking",
+    "exteriorLabel": "Terraces",
+    "floorsDisplay": "6th and 7th",
+    "typeLetter": "Duplex",
+    "galleryTitles": [
+     "Floor plan, 5-bedroom duplex penthouse on the 6th and 7th floors (three apartments combined)"
+    ]
+   },
+   "he": {
+    "title": "דופלקס פנטהאוז 6 חדרים (איחוד שלוש דירות)",
+    "orientation": "שני כיווני אוויר",
+    "parking": "איחוד הדירות בקומות 6 ו-7, בכפוף לקבלת היתר שינויים · כמעט 67 מ\"ר של מרפסות · שתי סוויטות הורים ושלושה חדרי שינה נוספים · חניון תת-קרקעי",
+    "exteriorLabel": "מרפסות",
+    "floorsDisplay": "6 ו-7",
+    "typeLetter": "דופלקס",
+    "galleryTitles": [
+     "תוכנית דופלקס פנטהאוז 6 חדרים בקומות 6 ו-7 (איחוד שלוש דירות)"
+    ]
+   }
+  }
+ }
+}
