@@ -25,7 +25,7 @@
       h1: 'Rechercher un bien', intro: 'Appartements en revente et projets neufs sélectionnés par AXIHOME. Affinez avec les filtres : la liste se met à jour aussitôt.',
       type: 'Type de bien', all: 'Tous', neuf: 'Projets neufs', ancien: 'Revente', ville: 'Ville', villes: 'Toutes les villes',
       pieces: 'Pièces', piecesAll: 'Toutes', budget: 'Budget', budgetAll: 'Tous les budgets',
-      b: ['Moins de 1,5 M₪', '1,5 à 2,5 M₪', '2,5 à 4 M₪', 'Plus de 4 M₪'],
+      b: ['Moins de 1,5 M₪', '1,5 à 2,5 M₪', '2,5 à 4 M₪', '4 à 6 M₪', '6 à 8 M₪', '8 à 10 M₪', '10 à 14 M₪', 'Plus de 14 M₪'],
       r: ['1 à 2 pièces', '3 pièces', '4 pièces', '5 pièces et plus'],
       more: 'Plus de filtres', less: 'Moins de filtres', deliv: 'Disponible', delivAll: 'Peu importe', delivNow: 'Immédiatement (revente)',
       delivBy: function (y) { return 'Au plus tard fin ' + y; }, ext: 'Avec balcon, terrasse ou jardin',
@@ -50,7 +50,7 @@
       h1: 'Find a property', intro: 'Resale apartments and new developments selected by AXIHOME. Narrow down with the filters: the list updates instantly.',
       type: 'Property type', all: 'All', neuf: 'New developments', ancien: 'Resale', ville: 'City', villes: 'All cities',
       pieces: 'Bedrooms', piecesAll: 'Any', budget: 'Budget', budgetAll: 'Any budget',
-      b: ['Under ₪1.5M', '₪1.5M to ₪2.5M', '₪2.5M to ₪4M', 'Over ₪4M'],
+      b: ['Under ₪1.5M', '₪1.5M to ₪2.5M', '₪2.5M to ₪4M', '₪4M to ₪6M', '₪6M to ₪8M', '₪8M to ₪10M', '₪10M to ₪14M', 'Over ₪14M'],
       r: ['Studio or 1 bedroom', '2 bedrooms', '3 bedrooms', '4 bedrooms or more'],
       more: 'More filters', less: 'Fewer filters', deliv: 'Available', delivAll: 'Any time', delivNow: 'Now (resale)',
       delivBy: function (y) { return 'By the end of ' + y; }, ext: 'With balcony, terrace or garden',
@@ -75,7 +75,7 @@
       h1: 'חיפוש נכס', intro: 'דירות יד שנייה ופרויקטים חדשים שנבחרו על ידי AXIHOME. סננו לפי מה שחשוב לכם, והרשימה מתעדכנת מיד.',
       type: 'סוג נכס', all: 'הכול', neuf: 'פרויקטים חדשים', ancien: 'יד שנייה', ville: 'עיר', villes: 'כל הערים',
       pieces: 'חדרים', piecesAll: 'הכול', budget: 'תקציב', budgetAll: 'כל התקציבים',
-      b: ['עד 1.5 מיליון ₪', 'בין 1.5 ל-2.5 מיליון ₪', 'בין 2.5 ל-4 מיליון ₪', 'מעל 4 מיליון ₪'],
+      b: ['עד 1.5 מיליון ₪', 'בין 1.5 ל-2.5 מיליון ₪', 'בין 2.5 ל-4 מיליון ₪', 'בין 4 ל-6 מיליון ₪', 'בין 6 ל-8 מיליון ₪', 'בין 8 ל-10 מיליון ₪', 'בין 10 ל-14 מיליון ₪', 'מעל 14 מיליון ₪'],
       r: ['1–2 חדרים', '3 חדרים', '4 חדרים', '5 חדרים ומעלה'],
       more: 'סינון נוסף', less: 'פחות אפשרויות', deliv: 'כניסה', delivAll: 'לא משנה', delivNow: 'מיידית (יד שנייה)',
       delivBy: function (y) { return 'עד סוף ' + y; }, ext: 'עם מרפסת, מרפסת גג או גינה',
@@ -111,7 +111,9 @@
   };
   var ALIAS = { 'tel-aviv-yafo': 'tel-aviv', 'tel-aviv-jaffa': 'tel-aviv', 'tel-aviv-jaffo': 'tel-aviv', 'jerusalem-yerushalayim': 'jerusalem', 'herzlia': 'herzliya', 'raanana-': 'raanana', 'petach-tikva': 'petah-tikva', 'rishon-le-zion': 'rishon-lezion', 'modiin-maccabim-reut': 'modiin' };
   var LI = { fr: 0, en: 1, he: 2 }[LANG];
-  var BUDGETS = [['0-1.5', 0, 1.5e6], ['1.5-2.5', 1.5e6, 2.5e6], ['2.5-4', 2.5e6, 4e6], ['4+', 4e6, Infinity]];
+  var BUDGETS = [['0-1.5', 0, 1.5e6], ['1.5-2.5', 1.5e6, 2.5e6], ['2.5-4', 2.5e6, 4e6], ['4-6', 4e6, 6e6], ['6-8', 6e6, 8e6], ['8-10', 8e6, 10e6], ['10-14', 10e6, 14e6], ['14+', 14e6, Infinity]];
+  // Anciens liens partagés (avant le 02/12/2026) : « 4+ » = 4 M₪ et plus.
+  var BUDGET_OLD = { '4+': [4e6, Infinity] };
   var ROOMS = [['1-2', 0, 2.99], ['3', 3, 3.99], ['4', 4, 4.99], ['5', 5, 99]];
   var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MONTHS = {
@@ -150,6 +152,7 @@
   }
   function inRange(v, list, code) {
     if (!code) return true;
+    if (list === BUDGETS && BUDGET_OLD[code]) return v != null && v >= BUDGET_OLD[code][0];
     for (var i = 0; i < list.length; i++) if (list[i][0] === code) return v != null && v >= list[i][1] && v < (list[i][2] === Infinity ? Infinity : list[i][2] + (list === ROOMS ? 0.01 : 0));
     return true;
   }
