@@ -79,7 +79,7 @@
     if (!m) return src || '';
     return 'https://static.wixstatic.com/media/' + m[1] + '/v1/fill/w_' + w + ',h_' + h + ',al_c,q_85,enc_auto/' + (m[2] || 'image.jpg');
   }
-  function price(n) { return Math.round(n).toLocaleString('fr-FR').replace(/[  ]/g, ' ') + ' ₪'; }
+  function price(n) { return '\u2066' + Math.round(n).toLocaleString(LANG === 'fr' ? 'fr-FR' : 'en-US').replace(/[\u00a0\u202f ]/g, '\u00a0') + '\u00a0₪\u2069'; }
   function area(n) { return String(Math.round(n * 10) / 10).replace('.', LANG === 'fr' ? ',' : '.'); }
   function lc1(s) { s = String(s || ''); return LANG === 'fr' ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
   function q(token, coll, filter, sort) {
@@ -108,7 +108,7 @@
     });
     var rows = Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return a.r - b.r; });
     var minP = rows.reduce(function (m, g) { return Math.min(m, g.p); }, Infinity);
-    var fromTxt = minP < Infinity ? price(minP) : (p.priceFromDisplay || '');
+    var fromTxt = minP < Infinity ? price(minP) : (p.priceFromDisplay ? '\u2066' + p.priceFromDisplay + '\u2069' : '');
 
     var h = '<a class="card" href="' + esc(href) + '"><div class="ph">';
     if (pic) h += '<img src="' + esc(img(pic, 900, 640)) + '" alt="' + esc(name) + '" loading="lazy">';

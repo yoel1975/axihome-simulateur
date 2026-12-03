@@ -283,7 +283,7 @@
     if (!m) return src || '';
     return 'https://static.wixstatic.com/media/' + m[1] + '/v1/' + (mode || 'fill') + '/w_' + w + ',h_' + h + ',al_c,q_85,enc_auto/' + (m[2] || 'image.jpg');
   }
-  function price(n) { return Math.round(n).toLocaleString(LANG === 'fr' ? 'fr-FR' : 'en-US').replace(/[  ]/g, ' ') + ' ₪'; }
+  function price(n) { return '\u2066' + Math.round(n).toLocaleString(LANG === 'fr' ? 'fr-FR' : 'en-US').replace(/[\u00a0\u202f ]/g, '\u00a0') + '\u00a0₪\u2069'; }
   function short(n) { return T.short(n); }
   function lc1(s) { s = String(s || ''); return LANG === 'fr' ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
   function uline() { return '<div class="ul"><i></i><b></b></div>'; }
@@ -347,7 +347,7 @@
     h += '<h1>' + esc(p.title) + '</h1>';
     if (p.subtitle) h += '<div class="sub">' + esc(p.subtitle) + '</div>';
     if (p.address) h += '<div class="addr">' + esc(p.address) + '</div>';
-    if (p.priceFromDisplay) h += '<div class="from">' + T.from + '<b>' + esc(p.priceFromDisplay) + '</b></div>';
+    if (p.priceFromDisplay) h += '<div class="from">' + T.from + '<b dir="ltr">' + esc(p.priceFromDisplay) + '</b></div>';
     if (p.priceNote) h += '<div class="pnote">' + esc(p.priceNote) + '</div>';
     h += '</div><div class="cta">';
     h += '<a class="btn" href="#axp-contact" data-msg="' + esc(T.helpMsg(name)) + '">' + T.help + '</a>';
