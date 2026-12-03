@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Simulateur AXIHOME</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Varela+Round&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Onest:wght@400;500;600&family=Varela+Round&display=swap">
 <style>
 /* Layout: une colonne étroite façon fiche de bien ; deux simulateurs dépliables puis demande d'accompagnement */
 :root{
@@ -110,6 +110,9 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .lang button{background:transparent;color:#4F4F4F;padding:5px 10px;font-size:13px;font-weight:600;border-radius:999px;align-self:auto}
 .lang button[aria-pressed=true]{background:#00050B;color:#fff}
 [dir=rtl] .eyebrow{letter-spacing:0}
+html[lang=he]{--display:"Assistant",system-ui,sans-serif;--body:"Assistant",system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=he] h3{font-weight:700}
+#pprice{unicode-bidi:isolate;direction:ltr}#propSize{unicode-bidi:isolate}
 </style>
 </head>
 <body>
@@ -125,6 +128,7 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
     <div class="lang" role="group" data-i-aria="langLabel" aria-label="Langue">
       <button type="button" data-lang="fr" lang="fr">FR</button>
       <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="he" lang="he">עב</button>
     </div>
     <a class="back" id="backLink" href="https://www.axihome.co.il/">← Retour au site</a>
   </div>
@@ -290,7 +294,7 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 </div>
 
 <script>
-// Textes du simulateur. FR = langue d'origine ; EN visible ; HE prêt mais non proposé (accessible seulement via ?lang=he).
+// Textes du simulateur. FR = langue d'origine ; EN et HE proposés dans le sélecteur.
 const I18N = {
 fr: {
   logoAlt:"AXIHOME, retour à l'accueil", navLabel:"Menu du site", langLabel:"Langue",
@@ -424,17 +428,17 @@ he: {
   nav_home:"דף הבית", nav_resale:"יד שנייה", nav_about:"אודות", nav_contact:"צור קשר",
   back_site:"→ חזרה לאתר", back_prop:"→ חזרה לנכס",
   loading:"טוען את נתוני הנכס…", cms_fail:"לא ניתן לקרוא את הנתונים, מוצגים ערכי ברירת מחדל. שום מידע לא נשלח.",
-  eyebrow:"מתכננים רכישה", title_generic:"סימולציית רכישת נכס בישראל",
-  price_from_lbl:"החל מ-:", typo_note:"פרויקט חדש שנמכר על הנייר: התשלומים נפרסים עד המסירה והמשכנתא משתחררת בהתאם להתקדמות. החישוב שלהלן הוא הערכה לפי המחיר ההתחלתי.",
+  eyebrow:"מתכננים לקנות דירה?", title_generic:"כמה באמת תעלה לכם הדירה",
+  price_from_lbl:"מחיר החל מ:", typo_note:"פרויקט חדש שנמכר על הנייר: התשלומים נפרסים עד המסירה והמשכנתא משתחררת בהתאם להתקדמות. החישוב שלהלן הוא הערכה לפי המחיר ההתחלתי.",
   price_lbl:"מחיר:", rooms:n=>n+' חדרים', price_field:"מחיר הנכס (₪)",
-  situation:"המצב שלכם", s_first:"תושב, דירה ראשונה", s_repl:"תושב, דירה חלופית",
-  s_inv:"תושב, השקעה", s_nr:"תושב חוץ", s_oleh:"עולה חדש",
+  situation:"מי אתם?", s_first:"דירה ראשונה (דירה יחידה)", s_repl:"משפרי דיור (דירה חלופית)",
+  s_inv:"משקיעים (דירה נוספת)", s_nr:"תושבי חוץ", s_oleh:"עולים חדשים",
   fin_title:"סימולטור משכנתא", down_lbl:"הון עצמי", years_lbl:"תקופת ההלוואה", rate_lbl:"ריבית שנתית",
-  income_lbl:"הכנסה נטו חודשית של משק הבית (רשות)", income_ph:"לדוגמה 40,000", loan_lbl:"סכום המשכנתא:", monthly_lbl:"החזר חודשי משוער",
+  income_lbl:"הכנסה חודשית נטו של משק הבית (לא חובה)", income_ph:"לדוגמה 40,000", loan_lbl:"סכום המשכנתא:", monthly_lbl:"החזר חודשי משוער",
   viz_fin:"חלוקת המימון", lg_down:"הון עצמי", lg_loan:"משכנתא", lg_cap:"▏ תקרת מימון",
   viz_repay:"כמה תחזירו בסך הכול", lg_capital:"קרן", lg_interest:"ריבית",
-  fin_note:"חישוב בריבית קבועה, ללא ביטוח, עמלות בנק והצמדה. התקרות לפי הוראה 329 של בנק ישראל: שיעור מימון מרבי לפי סוג הרוכש, תקופה מרבית של 30 שנה, החזר חודשי עד 50% מההכנסה.",
-  cost_title:"עלות הרכישה הכוללת", reno_lbl:"תקציב שיפוץ (רשות, ₪)", furn_lbl:"תקציב ריהוט (רשות, ₪)",
+  fin_note:"חישוב בריבית קבועה, ללא ביטוח, עמלות בנק והצמדה. התקרות לפי הוראת ניהול בנקאי תקין 329 של בנק ישראל: שיעור מימון מרבי לפי סוג הרוכש, תקופה מרבית של 30 שנה, החזר חודשי עד 50% מההכנסה.",
+  cost_title:"עלות הרכישה הכוללת", reno_lbl:"תקציב שיפוץ (לא חובה, ₪)", furn_lbl:"תקציב ריהוט (לא חובה, ₪)",
   viz_cost:"הרכב התקציב", lg_price:"מחיר", lg_tax:"מס רכישה", lg_fees:"שכר טרחה", lg_opt:"שיפוץ וריהוט", total_lbl:"תקציב כולל נדרש",
   rent_title:"פוטנציאל השכרה", lt_title:"השכרה לטווח ארוך", rent_lbl:"שכר דירה חודשי, השכרה לטווח ארוך",
   gross_lbl:"תשואה ברוטו", gross_sub:"שכר דירה שנתי / מחיר הנכס", net_lbl:"תשואה נטו משוערת",
@@ -443,8 +447,8 @@ he: {
   st_flag:"<strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong> בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.",
   night_lbl:"מחיר ממוצע ללילה", occ_lbl:"שיעור תפוסה", st_gross_lbl:"תשואה ברוטו (הכנסות ללא מע\"מ / מחיר)", st_net_lbl:"תשואה נטו משוערת, לפני מס הכנסה",
   viz_st:"לאן הולכות ההכנסות השנתיות", lg_vat:"מע\"מ ועמלה", lg_charges:"הוצאות שוטפות, תחזוקה",
-  rent_foot:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה, ניהול, עמלת חברת הניהול לטווח קצר. בהשכרה לטווח ארוך, הארנונה וּועד הבית השוטף משולמים בדרך כלל על ידי השוכר.",
-  cta_title:"ליווי של AXIHOME", cta_sub:"קבלו את הסימולציה ושיחה ראשונה עם יועץ, ללא התחייבות.",
+  rent_foot:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה, ניהול, עמלת חברת הניהול לטווח קצר. בהשכרה לטווח ארוך, הארנונה וועד הבית משולמים בדרך כלל על ידי השוכר.",
+  cta_title:"רוצים שנעבור על זה יחד?", cta_sub:"שלחו לנו את הסימולציה ונחזור אליכם לשיחת היכרות, בלי התחייבות.",
   f_name:"שם מלא", f_phone:"טלפון", f_email:"דוא\"ל", f_consent:"אני מסכים/ה ש-AXIHOME תשמור מידע זה כדי ליצור איתי קשר בנוגע לפרויקט שלי.", f_submit:"שליחת הסימולציה",
   legal:"סימולציה להמחשה בלבד, אינה מהווה ייעוץ מס או ייעוץ משפטי ואינה הצעת אשראי. מס הרכישה מחושב לפי המדרגות שפורסמו לשנת 2026 (המדרגות מוקפאות עד 15/01/2028; מדרגות \"דירה נוספת\" בתוקף עד 31/12/2026). שכר הטרחה לפי תעריף AXIHOME; לא כולל עמלות בנק והמרת מטבע. הפרמטרים עודכנו ב-24/11/2026.",
   down_out:(p,a)=>p+' · '+a,
@@ -473,12 +477,17 @@ he: {
   st_rev:n=>'הכנסות כולל מע"מ ('+n+' לילות)', st_vat:v=>'מע"מ '+v, st_comm:p=>'עמלת חברת הניהול, כולל ניקיון ומצעים ('+p+' מההכנסות כולל מע"מ)',
   st_charges:'ארנונה, ועד בית, חשמל, אינטרנט', st_maint:p=>'תחזוקה ובלאי ('+p+')', st_net:'הכנסה שנתית נטו לפני מס',
   cash:(e,l)=>'מתוכו הון עצמי נדרש: '+e+' (הון עצמי ועלויות), משכנתא: '+l+'.',
+  r_month:'בממוצע לחודש', st_month:'הכנסה חודשית נטו אחרי מס (הערכה)', st_tax:p=>'מס, בשיעור משוער של '+p+' מההכנסה נטו',
+  cov_title:'האם שכר הדירה מכסה את המשכנתא?', cov_pay:'החזר משכנתא חודשי', cov_lt:'שכר דירה נטו, טווח ארוך', cov_st:'הכנסה נטו, טווח קצר*',
+  cov_ok:a=>'מכסה את ההחזר, ונשארים לכם '+a+' בחודש', cov_ko:(a,p)=>'לא מכסה: חסרים '+a+' בחודש', cov_part:p=>' (שכר הדירה מכסה '+p+' מההחזר)',
+  cov_noloan:'אין משכנתא בתרחיש הזה: כל שכר הדירה נטו נשאר אצלכם.',
+  cov_note:(m,tx,c)=>'טווח ארוך: שכר הדירה החודשי אחרי תחזוקה ('+m+') ומס בשיעור קבוע של '+tx+', בלי חודשים ריקים. טווח קצר*: הכנסות לפי המחיר ללילה ושיעור התפוסה שבחרתם למעלה, אחרי מע"מ, עמלת חברת הניהול הכוללת ('+c+'), ארנונה, ועד בית, חשמל, אינטרנט ותחזוקה, ואחר כך מס של '+tx+' על ההכנסה. השיעור הזה הוא הערכה בלבד: מסלול ה-10% חל רק על השכרה למגורים לטווח ארוך, והשכרה לטווח קצר ממוסה כעסק לפי המצב האישי שלכם. חשוב לזכור שחלק מההחזר החודשי הוא החזר קרן, שנשאר שלכם. * תרחיש תיאורטי, ראו את האזהרה המשפטית למעלה.',
   tax_flag:'מדרגות "דירה נוספת" (8% ואחר כך 10%) הן הוראת שעה בתוקף עד 31/12/2026. הסימולטור יעודכן עם פרסום הכלל הבא.',
   lead_ok:'תצוגה מקדימה: בגרסה הסופית, הסימולציה ופרטיכם יועברו ליועץ של AXIHOME. שום דבר לא נשלח.',
   lead_ko:'נא להזין שם, כתובת דוא"ל תקינה ולסמן את תיבת ההסכמה.'
 }
 };
-const LANGS_SHOWN = ['fr','en'];   // l'hébreu sera ajouté ici quand le site HE sera public
+const LANGS_SHOWN = ['fr','en','he'];
 const LOCALE = {fr:'fr-FR', en:'en-US', he:'he-IL'};
 function detectLang(){
   const q = new URLSearchParams(location.search).get('lang');
@@ -486,7 +495,7 @@ function detectLang(){
   const m = document.referrer.match(/^https:\/\/(?:www\.)?axihome\.co\.il\/(en|he)(?:[\/?#]|$)/);
   if (m) return m[1];
   const nav = (navigator.languages || [navigator.language || '']).map(l => (l||'').slice(0,2).toLowerCase());
-  const first = nav.find(l => l==='fr' || l==='en');
+  const first = nav.find(l => l==='fr' || l==='en' || l==='he');
   return first || 'fr';
 }
 let LANG = detectLang();
