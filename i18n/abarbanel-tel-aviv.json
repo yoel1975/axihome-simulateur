@@ -237,7 +237,7 @@
   "abarbanel-tel-aviv-4p-e": {
    "en": {
     "title": "3-bedroom apartment on the 8th floor with a 31 m² terrace",
-    "orientation": "Façade",
+    "orientation": "South-east and north-east",
     "parking": "South building (19 apartments) · Living room with kitchen, 3 bedrooms including a master suite, terrace of about 31 m² · On the plan, the apartment is the upper part (labelled \"דירת 4 חדרים, 107.20 מ\"ר\") · Optional parking",
     "exteriorLabel": "Terrace",
     "floorsDisplay": "8th floor",
@@ -247,7 +247,7 @@
    },
    "he": {
     "title": "4 חדרים בקומה 8 עם מרפסת של 31 מ\"ר",
-    "orientation": "חזית",
+    "orientation": "דרום-מזרח וצפון-מזרח",
     "parking": "בניין דרומי (19 דירות) · סלון עם מטבח, 3 חדרי שינה כולל סוויטת הורים, מרפסת של כ-31 מ\"ר · בתוכנית, הדירה היא החלק העליון (\"דירת 4 חדרים, 107.20 מ\"ר\") · חניה כאופציה",
     "exteriorLabel": "מרפסת",
     "floorsDisplay": "קומה 8",
@@ -347,7 +347,7 @@
   "abarbanel-tel-aviv-3p-f": {
    "en": {
     "title": "2-bedroom apartment, garden side",
-    "orientation": "Garden side",
+    "orientation": "South-west and south-east",
     "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, 2 bathrooms, garden-side balcony · Price depends on the floor (1st: ₪4,862,000; 8th: ₪5,166,000) · Optional parking",
     "exteriorLabel": "Balcony",
     "floorsDisplay": "1st to 8th floor",
@@ -357,7 +357,7 @@
    },
    "he": {
     "title": "3 חדרים לכיוון הגינה",
-    "orientation": "לכיוון הגינה",
+    "orientation": "דרום-מערב ודרום-מזרח",
     "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, 2 חדרי רחצה, מרפסת לכיוון הגינה · המחיר לפי הקומה (קומה 1: 4,862,000 ₪; קומה 8: 5,166,000 ₪) · חניה כאופציה",
     "exteriorLabel": "מרפסת",
     "floorsDisplay": "קומות 1 עד 8",
