@@ -498,8 +498,7 @@
     var a = anchor(); if (!a) return false;
     // Accueil : en bas de la première section (sous l'image principale). Page recherche : en tête de la première section.
     if (MODE === 'bar') a.appendChild(root);
-    else if (LIST) a.parentNode.insertBefore(root, a); // à côté de la section masquée, pas dedans
-    else a.insertBefore(root, a.firstChild);
+    else { a.insertBefore(root, a.firstChild); if (LIST) a.setAttribute('data-axr-host', ''); }
     return true;
   }
   var started = false;
@@ -510,7 +509,7 @@
     if (LIST) {
       // Masque la liste Wix d'origine (et le bloc projets-liste.js) : seul le bloc de recherche reste.
       var hide = document.createElement('style');
-      hide.textContent = 'main section{display:none!important}#axl{display:none!important}';
+      hide.textContent = 'main section:not([data-axr-host]){display:none!important}[data-axr-host]>:not(#axr){display:none!important}#axl{display:none!important}';
       document.head.appendChild(hide);
     }
     var root = document.createElement('div'); root.id = ROOT_ID;
