@@ -285,6 +285,24 @@
   }
   function price(n) { return Math.round(n).toLocaleString(LANG === 'fr' ? 'fr-FR' : 'en-US').replace(/[  ]/g, ' ') + ' ₪'; }
   function short(n) { return T.short(n); }
+  // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  function delivTr(d, lang) {
+    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+    var L = lang === 'he' ? {
+      m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
+      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
+    } : {
+      m: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
+    };
+    s = s.replace(/^fin\s+/i, L.fin + ' ').replace(/^d[ée]but\s+/i, L.debut + ' ')
+      .replace(/^mi-\s*/i, lang === 'he' ? L.mi + ' ' : L.mi);
+    s = s.replace(/^([a-zéûè]+)(?=\s+20\d\d)/i, function (w) { var k = MO.indexOf(w.toLowerCase()); return k < 0 ? w : L.m[k]; });
+    s = s.replace(/pr[ée]vision/gi, L.prev).replace(/environ\s+(\d+)\s+ans?/gi, function (a, n) { return L.env(n); })
+      .replace(/phase\s+(\d+)/gi, function (a, n) { return L.phase + ' ' + n; });
+    return s;
+  }
   function lc1(s) { s = String(s || ''); return LANG === 'fr' ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
   function uline() { return '<div class="ul"><i></i><b></b></div>'; }
 
@@ -324,7 +342,7 @@
     var permitOk = cur > 0 || /obtenu/i.test(p.status || '');
     var steps = T.steps.map(function (s, i) {
       var st = i === 0 ? (permitOk ? 'done' : 'now') : i < cur ? 'done' : i === cur ? 'now' : '';
-      var lb = i === 3 ? lc1(p.deliveryDisplay || '') : st === 'done' ? T.stDone[i] : st === 'now' ? T.inProg : '';
+      var lb = i === 3 ? lc1(delivTr(p.deliveryDisplay, LANG)) : st === 'done' ? T.stDone[i] : st === 'now' ? T.inProg : '';
       return [s[0], lb, st];
     });
     var amen = String(p.amenities || '').split(/\n+/).map(function (s) { return s.replace(/^[\s•\-–]+/, '').trim(); }).filter(Boolean);
@@ -356,7 +374,7 @@
     h += '</div></div>';
 
     h += '<section><div class="box"><h2 style="font-size:30px">' + T.key + '</h2>' + uline() + '<div class="facts">';
-    [['cal', T.fDel, p.deliveryDisplay], ['bld', T.fH, p.floorsDisplay], ['typ', T.fTy, p.typologiesDisplay], ['home', T.fU, p.unitsDisplay], ['wave', T.fP, p.pricingDisplay]]
+    [['cal', T.fDel, delivTr(p.deliveryDisplay, LANG)], ['bld', T.fH, p.floorsDisplay], ['typ', T.fTy, p.typologiesDisplay], ['home', T.fU, p.unitsDisplay], ['wave', T.fP, p.pricingDisplay]]
       .forEach(function (f) { if (f[2]) h += '<div class="f">' + svg(f[0]) + '<span>' + f[1] + '</span><strong>' + esc(f[2]) + '</strong></div>'; });
     h += '</div><div class="steps">' + steps.map(function (s, i) {
       return '<div class="step' + (s[2] ? ' ' + s[2] : '') + '"><b>' + s[0] + '</b>' + esc(s[1]) + '</div>';

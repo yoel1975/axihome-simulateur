@@ -68,11 +68,27 @@
   };
   function month(d) {
     if (LANG === 'fr' || !MONTHS[LANG]) return lc1(d);
-    return String(d).replace(/[a-zéû]+/i, function (w) {
-      var k = MOIS.indexOf(w.toLowerCase());
-      return k < 0 ? w : MONTHS[LANG][k];
-    });
+    return delivTr(d, LANG);
   }
+  // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  function delivTr(d, lang) {
+    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+    var L = lang === 'he' ? {
+      m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
+      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
+    } : {
+      m: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
+    };
+    s = s.replace(/^fin\s+/i, L.fin + ' ').replace(/^d[ée]but\s+/i, L.debut + ' ')
+      .replace(/^mi-\s*/i, lang === 'he' ? L.mi + ' ' : L.mi);
+    s = s.replace(/^([a-zéûè]+)(?=\s+20\d\d)/i, function (w) { var k = MO.indexOf(w.toLowerCase()); return k < 0 ? w : L.m[k]; });
+    s = s.replace(/pr[ée]vision/gi, L.prev).replace(/environ\s+(\d+)\s+ans?/gi, function (a, n) { return L.env(n); })
+      .replace(/phase\s+(\d+)/gi, function (a, n) { return L.phase + ' ' + n; });
+    return s;
+  }
+
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function img(src, w, h) {
     var m = String(src || '').match(/^wix:image:\/\/v1\/([^\/]+)\/([^#]*)/);

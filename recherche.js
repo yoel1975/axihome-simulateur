@@ -8,11 +8,15 @@
   var path = location.pathname;
   var mPage = path.match(/^\/(?:(en|he)\/)?rechercher\/?$/);
   var mHome = path.match(/^\/(?:(en|he))?\/?$/);
-  var MODE = TEST ? TEST.mode : mPage ? 'page' : (mHome && window.AXR_HOME_BAR) ? 'bar' : null;
+  // Pages du menu « Seconde main » et « Projets neufs » : même bloc que /rechercher, type présélectionné,
+  // la liste Wix d'origine est masquée.
+  var mList = path.match(/^\/(?:(en|he)\/)?(2-e-main|projets-neufs)\/?$/);
+  var LIST = TEST ? (TEST.list || '') : (mList && window.AXR_LIST_PAGES) ? (mList[2] === '2-e-main' ? 'ancien' : 'neuf') : '';
+  var MODE = TEST ? TEST.mode : mPage ? 'page' : LIST ? 'page' : (mHome && window.AXR_HOME_BAR) ? 'bar' : null;
   if (!MODE) return;
   var ROOT_ID = MODE === 'page' ? 'axr' : 'axrb';
   if (document.getElementById(ROOT_ID)) return;
-  var LANG = TEST ? TEST.lang : ((mPage || mHome)[1] || 'fr');
+  var LANG = TEST ? TEST.lang : ((mPage || (LIST && mList) || mHome)[1] || 'fr');
   var PRE = LANG === 'fr' ? '' : '/' + LANG;
   var CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1';
   var API = 'https://www.wixapis.com';
@@ -22,6 +26,7 @@
   // ---------- Textes ----------
   var T = {
     fr: {
+      listH1: { ancien: 'Appartements de seconde main', neuf: 'Projets neufs' },
       h1: 'Rechercher un bien', intro: 'Appartements en revente et projets neufs sélectionnés par AXIHOME. Affinez avec les filtres : la liste se met à jour aussitôt.',
       type: 'Type de bien', all: 'Tous', neuf: 'Projets neufs', ancien: 'Revente', ville: 'Ville', villes: 'Toutes les villes',
       pieces: 'Pièces', piecesAll: 'Toutes', budget: 'Budget', budgetAll: 'Tous les budgets',
@@ -47,6 +52,7 @@
       shareMsg: 'Regarde cette sélection de biens AXIHOME : '
     },
     en: {
+      listH1: { ancien: 'Resale apartments', neuf: 'New developments' },
       h1: 'Find a property', intro: 'Resale apartments and new developments selected by AXIHOME. Narrow down with the filters: the list updates instantly.',
       type: 'Property type', all: 'All', neuf: 'New developments', ancien: 'Resale', ville: 'City', villes: 'All cities',
       pieces: 'Bedrooms', piecesAll: 'Any', budget: 'Budget', budgetAll: 'Any budget',
@@ -72,6 +78,7 @@
       shareMsg: 'Have a look at these AXIHOME properties: '
     },
     he: {
+      listH1: { ancien: 'דירות יד שנייה', neuf: 'פרויקטים חדשים' },
       h1: 'חיפוש נכס', intro: 'דירות יד שנייה ופרויקטים חדשים שנבחרו על ידי AXIHOME. סננו לפי מה שחשוב לכם, והרשימה מתעדכנת מיד.',
       type: 'סוג נכס', all: 'הכול', neuf: 'פרויקטים חדשים', ancien: 'יד שנייה', ville: 'עיר', villes: 'כל הערים',
       pieces: 'חדרים', piecesAll: 'הכול', budget: 'תקציב', budgetAll: 'כל התקציבים',
@@ -146,8 +153,27 @@
   function delivLabel(d) {
     if (!d) return '';
     if (LANG === 'fr') return String(d).toLowerCase();
-    return String(d).replace(/[a-zéû]+/i, function (w) { var k = MOIS.indexOf(w.toLowerCase()); return k < 0 ? w : MONTHS[LANG][k]; });
+    return delivTr(d, LANG);
   }
+  // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  function delivTr(d, lang) {
+    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+    var L = lang === 'he' ? {
+      m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
+      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
+    } : {
+      m: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
+    };
+    s = s.replace(/^fin\s+/i, L.fin + ' ').replace(/^d[ée]but\s+/i, L.debut + ' ')
+      .replace(/^mi-\s*/i, lang === 'he' ? L.mi + ' ' : L.mi);
+    s = s.replace(/^([a-zéûè]+)(?=\s+20\d\d)/i, function (w) { var k = MO.indexOf(w.toLowerCase()); return k < 0 ? w : L.m[k]; });
+    s = s.replace(/pr[ée]vision/gi, L.prev).replace(/environ\s+(\d+)\s+ans?/gi, function (a, n) { return L.env(n); })
+      .replace(/phase\s+(\d+)/gi, function (a, n) { return L.phase + ' ' + n; });
+    return s;
+  }
+
   function inRange(v, list, code) {
     if (!code) return true;
     for (var i = 0; i < list.length; i++) if (list[i][0] === code) return v != null && v >= list[i][1] && v < (list[i][2] === Infinity ? Infinity : list[i][2] + (list === ROOMS ? 0.01 : 0));
@@ -225,12 +251,17 @@
     KEYS.forEach(function (k) { s[k] = u.get(k) || ''; });
     // « 14+ » tapé tel quel dans une adresse arrive en « 14 » (le + devient une espace).
     s.budget = s.budget.replace(/ +$/, '+');
+    // Pages Seconde main / Projets neufs : type présélectionné ; « tous » = choix explicite de tout voir.
+    if (LIST && !u.has('type')) s.type = LIST;
+    if (s.type === 'tous') s.type = '';
     if (s.budget && !BUDGETS.some(function (b) { return b[0] === s.budget; })) s.budget = '';
     return s;
   }
   function stateQuery(s) {
     var u = new URLSearchParams();
     KEYS.forEach(function (k) { if (s[k]) u.set(k, s[k]); });
+    if (LIST && !s.type) u.set('type', 'tous');
+    if (LIST && s.type === LIST) u.delete('type');
     var str = u.toString(); return str ? '?' + str : '';
   }
   // Renvoie null si le bien ne correspond pas ; sinon, pour un projet, la liste des typologies qui correspondent.
@@ -398,7 +429,8 @@
 
   function pageView(root) {
     var s = readState(), shown = PAGE_SIZE;
-    root.innerHTML = '<h1>' + T.h1 + '</h1><p class="intro">' + T.intro + '</p>' +
+    var h1 = LIST ? T.listH1[LIST] : T.h1;
+    root.innerHTML = '<h1>' + h1 + '</h1><p class="intro">' + T.intro + '</p>' +
       '<div class="axr-f"></div><div class="bar"><div class="count" aria-live="polite"></div><div class="srt"></div></div><div class="list"><p class="msg">' + T.loading + '</p></div>';
     var F = root.querySelector('.axr-f'), L = root.querySelector('.list'), C = root.querySelector('.count'), S = root.querySelector('.srt');
     var moreOpen = !!(s.livraison || s.exterieur);
@@ -485,7 +517,7 @@
     var a = anchor(); if (!a) return false;
     // Accueil : en bas de la première section (sous l'image principale). Page recherche : en tête de la première section.
     if (MODE === 'bar') a.appendChild(root);
-    else a.insertBefore(root, a.firstChild);
+    else { a.insertBefore(root, a.firstChild); if (LIST) a.setAttribute('data-axr-host', ''); }
     return true;
   }
   var started = false;
@@ -493,6 +525,12 @@
     if (started || !anchor()) return;
     started = true;
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    if (LIST) {
+      // Masque la liste Wix d'origine (et le bloc projets-liste.js) : seul le bloc de recherche reste.
+      var hide = document.createElement('style');
+      hide.textContent = 'main section:not([data-axr-host]){display:none!important}[data-axr-host]>:not(#axr){display:none!important}#axl{display:none!important}';
+      document.head.appendChild(hide);
+    }
     var root = document.createElement('div'); root.id = ROOT_ID;
     if (LANG === 'he') root.setAttribute('dir', 'rtl');
     root.style.flexShrink = '0'; // la section Wix est une colonne flex : sans cela le bloc est écrasé
