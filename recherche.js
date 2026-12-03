@@ -569,3 +569,60 @@
   start();
   setTimeout(function () { obs.disconnect(); }, 20000);
 })();
+// Fiches de revente (/properties/<slug>, /en/..., /he/...) : bouton « Partager » flottant en bas à gauche
+// (WhatsApp, Facebook, LinkedIn, copier le lien ; partage natif du téléphone sur mobile).
+// Partage l'adresse propre de la page et son titre, jamais d'adresse exacte en plus.
+(function () {
+  var m = location.pathname.match(/^\/(?:(en|he)\/)?properties\/[^\/?#]+/);
+  if (!m || document.getElementById('axs')) return;
+  var L = m[1] || 'fr';
+  var T = { fr: ['Partager', 'Copier le lien', 'Lien copié'], en: ['Share', 'Copy link', 'Link copied'], he: ['שיתוף', 'העתקת קישור', 'הקישור הועתק'] }[L];
+  var P = {
+    sh: '<path d="M18 16a3 3 0 0 0-2.4 1.2l-6.8-3.4a3 3 0 0 0 0-1.6l6.8-3.4A3 3 0 1 0 15 7c0 .3 0 .5.1.8L8.3 11.2a3 3 0 1 0 0 3.6l6.8 3.4A3 3 0 1 0 18 16z"/>',
+    wa: '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3z"/>',
+    fb: '<path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/>',
+    li: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/>',
+    ln: '<path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a3 3 0 1 1 4.2 4.2l-2.1 2.1-1.4-1.4 2.1-2.1a1 1 0 1 0-1.4-1.4L12 13.4a1 1 0 0 1-1.4 0zm2.8-2.8a1 1 0 0 1 0 1.4l-3.5 3.5a3 3 0 1 1-4.2-4.2l2.1-2.1 1.4 1.4-2.1 2.1a1 1 0 1 0 1.4 1.4l3.5-3.5a1 1 0 0 1 1.4 0z"/>'
+  };
+  function ic(k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + P[k] + '</svg>'; }
+  function go() {
+    if (document.getElementById('axs') || !document.body) return;
+    var url = location.origin + location.pathname, u = encodeURIComponent(url);
+    var title = String(document.title || '').replace(/\s*\|\s*Axihome\s*$/i, '');
+    var txt = encodeURIComponent(title + ' | AXIHOME\n' + url);
+    var st = document.createElement('style');
+    st.textContent = [
+      '#axs{position:fixed;left:20px;bottom:20px;z-index:9998;font:500 14px oktah-round,Onest,Arial,sans-serif}',
+      '#axs>button{display:flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:30px;border:1px solid #DADFE5;background:#fff;color:#00050B;cursor:pointer;font:inherit;box-shadow:0 4px 14px rgba(0,5,11,.12)}',
+      '#axs svg{width:18px;height:18px;fill:currentColor}',
+      '#axs .m{position:absolute;bottom:52px;left:0;display:none;flex-direction:column;gap:4px;background:#fff;border:1px solid #DADFE5;border-radius:16px;padding:8px;box-shadow:0 8px 24px rgba(0,5,11,.15);min-width:190px}',
+      '#axs.on .m{display:flex}',
+      '#axs .m a,#axs .m button{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:#00050B;text-decoration:none;background:none;border:0;cursor:pointer;font:inherit;text-align:start}',
+      '#axs .m a:hover,#axs .m button:hover{background:#F0F4F8}',
+      '#axs .ok{color:#1F7A45}',
+      '@media (max-width:750px){#axs{left:12px;bottom:78px}#axs>button{height:40px;padding:0 14px}}'
+    ].join('\n');
+    document.head.appendChild(st);
+    var d = document.createElement('div'); d.id = 'axs'; if (L === 'he') d.setAttribute('dir', 'rtl');
+    d.innerHTML = '<button type="button" aria-expanded="false">' + ic('sh') + T[0] + '</button><div class="m">' +
+      '<a href="https://wa.me/?text=' + txt + '" target="_blank" rel="noopener">' + ic('wa') + 'WhatsApp</a>' +
+      '<a href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener">' + ic('fb') + 'Facebook</a>' +
+      '<a href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener">' + ic('li') + 'LinkedIn</a>' +
+      '<button type="button" class="cp">' + ic('ln') + '<span>' + T[1] + '</span></button></div>';
+    var b = d.firstChild, cp = d.querySelector('.cp');
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ title: title + ' | AXIHOME', url: url }).catch(function () {}); return; }
+      var on = d.classList.toggle('on'); b.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (e) { if (!d.contains(e.target)) d.classList.remove('on'); });
+    cp.addEventListener('click', function () {
+      var sp = cp.querySelector('span');
+      var done = function () { sp.textContent = T[2]; cp.classList.add('ok'); setTimeout(function () { sp.textContent = T[1]; cp.classList.remove('ok'); }, 2500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
+    });
+    document.body.appendChild(d);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  setTimeout(go, 3000);
+})();

@@ -541,8 +541,8 @@
         setTimeout(function () { if (ok.parentNode) ok.parentNode.removeChild(ok); }, 2500);
       };
       if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ title: title + ' | AXIHOME', url: url }).catch(function () {}); return; }
-      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt(T.copy, url); });
-      else prompt(T.copy, url);
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
+
     });
     // Demandes : défilement vers le formulaire et message pré-rempli
     root.addEventListener('click', function (e) {
