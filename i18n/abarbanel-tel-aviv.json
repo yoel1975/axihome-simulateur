@@ -1,436 +1,436 @@
 {
- "project": {
-  "en": {
-   "g1Title": "Bank guarantee",
-   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
-   "g3Title": "Compensation for delays",
-   "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
-   "g4Title": "Guarantees after delivery",
-   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
-   "title": "Abarbanel Street — new development of 69 apartments between Florentin and Neve Tzedek",
-   "subtitle": "Two modern 9-storey buildings where Florentin meets Neve Tzedek, a few minutes' walk from Rothschild Boulevard and about ten minutes from the beach: from 1-bedroom apartments to penthouses with large terraces. Works started, delivery expected late 2029.",
-   "cityLine": "TEL AVIV · FLORENTIN / NEVE TZEDEK",
-   "badge": "New development · Works started · Expected delivery late 2029",
-   "address": "Abarbanel St, Tel Aviv",
-   "priceFromDisplay": "₪4,074,393",
-   "priceNote": "Price incl. VAT, parking extra (₪450,000 per space)",
-   "deliveryDisplay": "Late 2029 (expected)",
-   "floorsDisplay": "2 buildings of 9 storeys",
-   "typologiesDisplay": "1 to 4 bedrooms and penthouses",
-   "unitsDisplay": "69 apartments",
-   "pricingDisplay": "0% index-linking, optional parking",
-   "progressDisplay": "Works under way",
-   "description": "A new development of two modern 9-storey buildings on Abarbanel Street, where two of Tel Aviv's most sought-after neighbourhoods meet: lively, creative Florentin and Neve Tzedek, the city's oldest neighbourhood with its alleys, galleries and cafés. The first building has 50 apartments and the second 19, 69 homes in total, from 1-bedroom apartments to penthouses, with underground parking. The ground floors house shops and open onto a landscaped garden. Rothschild Boulevard is a few minutes' walk away and the beach about ten minutes. Works have started; delivery is expected in about three years, in late 2029.",
-   "locationText": "Abarbanel Street, where Florentin meets Neve Tzedek. Rothschild Boulevard is a few minutes' walk away and the beach about 10 minutes on foot; the Suzanne Dellal Centre, the Shlush Bridge promenade, the Jaffa flea market and the Carmel Market are nearby.",
-   "neighborhoodText": "Neve Tzedek with its alleys, boutiques and cafés, Florentin and its nightlife, Rothschild Boulevard, Charles Clore beach and Jaffa within walking distance.",
-   "opinion": "New developments are rare where Neve Tzedek meets Florentin, one of Tel Aviv's most sought-after areas, within walking distance of Rothschild and the sea. Prices in the developer's price list are around ₪60,000 to ₪65,000/m² for upper-floor apartments (weighted area, terrace counted at half) and around ₪96,000/m² for the penthouses with terrace. The 20/80 payment with no index-linking leaves 80% of the price to be paid on delivery, expected in late 2029. Parking is optional (₪450,000 per space).",
-   "amenities": "• Two modern 9-storey buildings: 50 apartments on one side, 19 on the other\n• Underground parking (optional spaces)\n• Landscaped garden at the foot of the buildings\n• Ground-floor shops\n• Residents' gym\n• High-end finishes, underfloor heating\n• Safe room (Mamad) in every apartment\n• Balconies on the upper floors, large terraces for the 9th-floor penthouses",
-   "guaranteesShort": "On every payment\nWorks started\nSet by law\n1 to 7 years, then 3 years",
-   "g2Title": "Works started",
-   "g2Text": "Construction has started. Delivery is expected in about three years, in late 2029.",
-   "pay1Title": "20 / 80",
-   "pay1Text": "20% at signing, 80% on delivery, no index-linking: the price you sign is the price you pay.",
-   "pay2Title": "Optional parking",
-   "pay2Text": "Underground parking spaces are sold separately, ₪450,000 per space according to the developer's price list.",
-   "galleryTitles": [
-    "The two 9-storey buildings from the street, artist's impression",
-    "The façade and glazed ground floor at dusk, artist's impression",
-    "The development between Florentin and Neve Tzedek, the sea and Jaffa at sunset, artist's impression",
-    "The development at twilight, the sea on the horizon, artist's impression",
-    "The top floors and penthouses in the evening, artist's impression",
-    "Penthouse terrace with a sea view, artist's impression",
-    "The landscaped garden at the foot of the buildings, artist's impression",
-    "The garden and ground-floor shops in the evening, artist's impression",
-    "View towards the sea and Jaffa from the neighbourhood heights, artist's impression",
-    "The neighbourhood and the Tel Aviv towers at night, artist's impression",
-    "Neighbourhood map: Neve Tzedek, Florentin, Rothschild Boulevard and the beach"
-   ]
+  "project": {
+    "en": {
+      "g1Title": "Bank guarantee",
+      "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+      "g3Title": "Compensation for delays",
+      "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+      "g4Title": "Guarantees after delivery",
+      "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
+      "title": "Abarbanel Street — new development of 69 apartments between Florentin and Neve Tzedek",
+      "subtitle": "Two modern 9-storey buildings where Florentin meets Neve Tzedek, a few minutes' walk from Rothschild Boulevard and about ten minutes from the beach: from 1-bedroom apartments to penthouses with large terraces. Works started, delivery expected late 2029.",
+      "cityLine": "TEL AVIV · FLORENTIN / NEVE TZEDEK",
+      "badge": "New development · Works started · Expected delivery late 2029",
+      "address": "Abarbanel St, Tel Aviv",
+      "priceFromDisplay": "₪4,074,393",
+      "priceNote": "Price incl. VAT, parking extra (₪450,000 per space)",
+      "deliveryDisplay": "Late 2029 (expected)",
+      "floorsDisplay": "2 buildings of 9 storeys",
+      "typologiesDisplay": "1 to 4 bedrooms and penthouses",
+      "unitsDisplay": "69 apartments",
+      "pricingDisplay": "0% index-linking, optional parking",
+      "progressDisplay": "Works under way",
+      "description": "A new development of two modern 9-storey buildings on Abarbanel Street, where two of Tel Aviv's most sought-after neighbourhoods meet: lively, creative Florentin and Neve Tzedek, the city's oldest neighbourhood with its alleys, galleries and cafés. The first building has 50 apartments and the second 19, 69 homes in total, from 1-bedroom apartments to penthouses, with underground parking. The ground floors house shops and open onto a landscaped garden. Rothschild Boulevard is a few minutes' walk away and the beach about ten minutes. Works have started; delivery is expected in about three years, in late 2029.",
+      "locationText": "Abarbanel Street, where Florentin meets Neve Tzedek. Rothschild Boulevard is a few minutes' walk away and the beach about 10 minutes on foot; the Suzanne Dellal Centre, the Shlush Bridge promenade, the Jaffa flea market and the Carmel Market are nearby.",
+      "neighborhoodText": "Neve Tzedek with its alleys, boutiques and cafés, Florentin and its nightlife, Rothschild Boulevard, Charles Clore beach and Jaffa within walking distance.",
+      "opinion": "New developments are rare where Neve Tzedek meets Florentin, one of Tel Aviv's most sought-after areas, within walking distance of Rothschild and the sea. Prices in the developer's price list are around ₪60,000 to ₪65,000/m² for upper-floor apartments (weighted area, terrace counted at half) and around ₪96,000/m² for the penthouses with terrace. The 20/80 payment with no index-linking leaves 80% of the price to be paid on delivery, expected in late 2029. Parking is optional (₪450,000 per space).",
+      "amenities": "• Two modern 9-storey buildings: 50 apartments on one side, 19 on the other\n• Underground parking (optional spaces)\n• Landscaped garden at the foot of the buildings\n• Ground-floor shops\n• Residents' gym\n• High-end finishes, underfloor heating\n• Safe room (Mamad) in every apartment\n• Balconies on the upper floors, large terraces for the 9th-floor penthouses",
+      "guaranteesShort": "On every payment\nWorks started\nSet by law\n1 to 7 years, then 3 years",
+      "g2Title": "Works started",
+      "g2Text": "Construction has started. Delivery is expected in about three years, in late 2029.",
+      "pay1Title": "20 / 80",
+      "pay1Text": "20% at signing, 80% on delivery, no index-linking: the price you sign is the price you pay.",
+      "pay2Title": "Optional parking",
+      "pay2Text": "Underground parking spaces are sold separately, ₪450,000 per space according to the developer's price list.",
+      "galleryTitles": [
+        "The two 9-storey buildings from the street, artist's impression",
+        "The façade and glazed ground floor at dusk, artist's impression",
+        "The development between Florentin and Neve Tzedek, the sea and Jaffa at sunset, artist's impression",
+        "The development at twilight, the sea on the horizon, artist's impression",
+        "The top floors and penthouses in the evening, artist's impression",
+        "Penthouse terrace with a sea view, artist's impression",
+        "The landscaped garden at the foot of the buildings, artist's impression",
+        "The garden and ground-floor shops in the evening, artist's impression",
+        "View towards the sea and Jaffa from the neighbourhood heights, artist's impression",
+        "The neighbourhood and the Tel Aviv towers at night, artist's impression",
+        "Neighbourhood map: Neve Tzedek, Florentin, Rothschild Boulevard and the beach"
+      ]
+    },
+    "he": {
+      "g1Title": "ערבות בנקאית",
+      "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+      "g3Title": "פיצוי על איחור",
+      "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
+      "g4Title": "אחריות לאחר המסירה",
+      "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
+      "title": "רחוב אברבנאל — פרויקט חדש של 69 דירות בין פלורנטין לנווה צדק",
+      "subtitle": "שני בניינים מודרניים בני 9 קומות במפגש פלורנטין ונווה צדק, כמה דקות הליכה משדרות רוטשילד וכעשר דקות מהחוף: מדירות 2 חדרים ועד פנטהאוזים עם מרפסות גדולות. העבודות החלו, מסירה צפויה בסוף 2029.",
+      "cityLine": "תל אביב · פלורנטין / נווה צדק",
+      "badge": "פרויקט חדש · העבודות החלו · מסירה צפויה בסוף 2029",
+      "address": "רחוב אברבנאל, תל אביב",
+      "priceFromDisplay": "4,074,393 ₪",
+      "priceNote": "המחיר כולל מע\"מ, חניה בתוספת (450,000 ₪ למקום)",
+      "deliveryDisplay": "סוף 2029 (הערכה)",
+      "floorsDisplay": "2 בניינים בני 9 קומות",
+      "typologiesDisplay": "2 עד 5 חדרים ופנטהאוזים",
+      "unitsDisplay": "69 דירות",
+      "pricingDisplay": "0% הצמדה, חניה אופציונלית",
+      "progressDisplay": "העבודות בביצוע",
+      "description": "פרויקט חדש של שני בניינים מודרניים בני 9 קומות ברחוב אברבנאל, בנקודת המפגש של שתיים מהשכונות המבוקשות בתל אביב: פלורנטין התוססת והיצירתית, ונווה צדק, השכונה הוותיקה בעיר עם הסמטאות, הגלריות ובתי הקפה. בבניין הראשון 50 דירות ובשני 19, 69 דירות בסך הכול, מדירות 2 חדרים ועד פנטהאוזים, עם חניון תת-קרקעי. בקומות הקרקע חנויות הפונות לגינה מגוננת. שדרות רוטשילד במרחק כמה דקות הליכה והחוף כעשר דקות. העבודות החלו; המסירה צפויה בעוד כשלוש שנים, בסוף 2029.",
+      "locationText": "רחוב אברבנאל, במפגש פלורנטין ונווה צדק. שדרות רוטשילד במרחק כמה דקות הליכה והחוף כ-10 דקות הליכה; מרכז סוזן דלל, טיילת גשר שלוש, שוק הפשפשים ביפו ושוק הכרמל בקרבת מקום.",
+      "neighborhoodText": "נווה צדק עם הסמטאות, הבוטיקים ובתי הקפה, פלורנטין וחיי הלילה שלה, שדרות רוטשילד, חוף צ'רלס קלור ויפו במרחק הליכה.",
+      "opinion": "פרויקטים חדשים נדירים במפגש נווה צדק ופלורנטין, מהאזורים המבוקשים בתל אביב, במרחק הליכה מרוטשילד ומהים. המחירים במחירון היזם עומדים על כ-60,000 עד 65,000 ₪ למ\"ר לדירות בקומות (שטח משוקלל, מרפסת מחושבת בחצי) ועל כ-96,000 ₪ למ\"ר לפנטהאוזים עם מרפסת. תשלום 20/80 ללא הצמדה משאיר 80% מהמחיר לתשלום במסירה, הצפויה בסוף 2029. החניה אופציונלית (450,000 ₪ למקום).",
+      "amenities": "• שני בניינים מודרניים בני 9 קומות: 50 דירות בצד אחד, 19 בצד השני\n• חניון תת-קרקעי (מקומות חניה כאופציה)\n• גינה מגוננת למרגלות הבניינים\n• חנויות בקומת הקרקע\n• חדר כושר לדיירים\n• מפרט גבוה, חימום תת-רצפתי\n• ממ\"ד בכל דירה\n• מרפסות בקומות, מרפסות גדולות לפנטהאוזים בקומה 9",
+      "guaranteesShort": "על כל תשלום\nהעבודות החלו\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+      "g2Title": "העבודות החלו",
+      "g2Text": "הבנייה החלה. המסירה צפויה בעוד כשלוש שנים, בסוף 2029.",
+      "pay1Title": "20 / 80",
+      "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה: המחיר שנחתם הוא המחיר שמשלמים.",
+      "pay2Title": "חניה אופציונלית",
+      "pay2Text": "מקומות החניה בחניון התת-קרקעי נמכרים בנפרד, 450,000 ₪ למקום לפי מחירון היזם.",
+      "galleryTitles": [
+        "שני הבניינים בני 9 הקומות מצד הרחוב, הדמיה",
+        "החזית וקומת הקרקע המזוגגת בשעת בין ערביים, הדמיה",
+        "הפרויקט בין פלורנטין לנווה צדק, הים ויפו בשקיעה, הדמיה",
+        "הפרויקט בדמדומים, הים באופק, הדמיה",
+        "הקומות העליונות והפנטהאוזים בערב, הדמיה",
+        "מרפסת פנטהאוז עם נוף לים, הדמיה",
+        "הגינה המגוננת למרגלות הבניינים, הדמיה",
+        "הגינה והחנויות בקומת הקרקע בערב, הדמיה",
+        "מבט לים וליפו מגבהי השכונה, הדמיה",
+        "השכונה ומגדלי תל אביב בלילה, הדמיה",
+        "מפת השכונה: נווה צדק, פלורנטין, שדרות רוטשילד והחוף"
+      ]
+    }
   },
-  "he": {
-   "g1Title": "ערבות בנקאית",
-   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
-   "g3Title": "פיצוי על איחור",
-   "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
-   "g4Title": "אחריות לאחר המסירה",
-   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
-   "title": "רחוב אברבנאל — פרויקט חדש של 69 דירות בין פלורנטין לנווה צדק",
-   "subtitle": "שני בניינים מודרניים בני 9 קומות במפגש פלורנטין ונווה צדק, כמה דקות הליכה משדרות רוטשילד וכעשר דקות מהחוף: מדירות 2 חדרים ועד פנטהאוזים עם מרפסות גדולות. העבודות החלו, מסירה צפויה בסוף 2029.",
-   "cityLine": "תל אביב · פלורנטין / נווה צדק",
-   "badge": "פרויקט חדש · העבודות החלו · מסירה צפויה בסוף 2029",
-   "address": "רחוב אברבנאל, תל אביב",
-   "priceFromDisplay": "4,074,393 ₪",
-   "priceNote": "המחיר כולל מע\"מ, חניה בתוספת (450,000 ₪ למקום)",
-   "deliveryDisplay": "סוף 2029 (הערכה)",
-   "floorsDisplay": "2 בניינים בני 9 קומות",
-   "typologiesDisplay": "2 עד 5 חדרים ופנטהאוזים",
-   "unitsDisplay": "69 דירות",
-   "pricingDisplay": "0% הצמדה, חניה אופציונלית",
-   "progressDisplay": "העבודות בביצוע",
-   "description": "פרויקט חדש של שני בניינים מודרניים בני 9 קומות ברחוב אברבנאל, בנקודת המפגש של שתיים מהשכונות המבוקשות בתל אביב: פלורנטין התוססת והיצירתית, ונווה צדק, השכונה הוותיקה בעיר עם הסמטאות, הגלריות ובתי הקפה. בבניין הראשון 50 דירות ובשני 19, 69 דירות בסך הכול, מדירות 2 חדרים ועד פנטהאוזים, עם חניון תת-קרקעי. בקומות הקרקע חנויות הפונות לגינה מגוננת. שדרות רוטשילד במרחק כמה דקות הליכה והחוף כעשר דקות. העבודות החלו; המסירה צפויה בעוד כשלוש שנים, בסוף 2029.",
-   "locationText": "רחוב אברבנאל, במפגש פלורנטין ונווה צדק. שדרות רוטשילד במרחק כמה דקות הליכה והחוף כ-10 דקות הליכה; מרכז סוזן דלל, טיילת גשר שלוש, שוק הפשפשים ביפו ושוק הכרמל בקרבת מקום.",
-   "neighborhoodText": "נווה צדק עם הסמטאות, הבוטיקים ובתי הקפה, פלורנטין וחיי הלילה שלה, שדרות רוטשילד, חוף צ'רלס קלור ויפו במרחק הליכה.",
-   "opinion": "פרויקטים חדשים נדירים במפגש נווה צדק ופלורנטין, מהאזורים המבוקשים בתל אביב, במרחק הליכה מרוטשילד ומהים. המחירים במחירון היזם עומדים על כ-60,000 עד 65,000 ₪ למ\"ר לדירות בקומות (שטח משוקלל, מרפסת מחושבת בחצי) ועל כ-96,000 ₪ למ\"ר לפנטהאוזים עם מרפסת. תשלום 20/80 ללא הצמדה משאיר 80% מהמחיר לתשלום במסירה, הצפויה בסוף 2029. החניה אופציונלית (450,000 ₪ למקום).",
-   "amenities": "• שני בניינים מודרניים בני 9 קומות: 50 דירות בצד אחד, 19 בצד השני\n• חניון תת-קרקעי (מקומות חניה כאופציה)\n• גינה מגוננת למרגלות הבניינים\n• חנויות בקומת הקרקע\n• חדר כושר לדיירים\n• מפרט גבוה, חימום תת-רצפתי\n• ממ\"ד בכל דירה\n• מרפסות בקומות, מרפסות גדולות לפנטהאוזים בקומה 9",
-   "guaranteesShort": "על כל תשלום\nהעבודות החלו\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
-   "g2Title": "העבודות החלו",
-   "g2Text": "הבנייה החלה. המסירה צפויה בעוד כשלוש שנים, בסוף 2029.",
-   "pay1Title": "20 / 80",
-   "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה: המחיר שנחתם הוא המחיר שמשלמים.",
-   "pay2Title": "חניה אופציונלית",
-   "pay2Text": "מקומות החניה בחניון התת-קרקעי נמכרים בנפרד, 450,000 ₪ למקום לפי מחירון היזם.",
-   "galleryTitles": [
-    "שני הבניינים בני 9 הקומות מצד הרחוב, הדמיה",
-    "החזית וקומת הקרקע המזוגגת בשעת בין ערביים, הדמיה",
-    "הפרויקט בין פלורנטין לנווה צדק, הים ויפו בשקיעה, הדמיה",
-    "הפרויקט בדמדומים, הים באופק, הדמיה",
-    "הקומות העליונות והפנטהאוזים בערב, הדמיה",
-    "מרפסת פנטהאוז עם נוף לים, הדמיה",
-    "הגינה המגוננת למרגלות הבניינים, הדמיה",
-    "הגינה והחנויות בקומת הקרקע בערב, הדמיה",
-    "מבט לים וליפו מגבהי השכונה, הדמיה",
-    "השכונה ומגדלי תל אביב בלילה, הדמיה",
-    "מפת השכונה: נווה צדק, פלורנטין, שדרות רוטשילד והחוף"
-   ]
+  "typologies": {
+    "abarbanel-tel-aviv-ph-5p-j": {
+      "en": {
+        "title": "4-bedroom penthouse of 144 m² with terrace",
+        "orientation": "North, east and south",
+        "parking": "North building (50 apartments) · Large living room, 4 bedrooms, terrace of about 66 m² with a space planned for a jacuzzi · Optional parking",
+        "exteriorLabel": "Terrace",
+        "floorsDisplay": "9th floor (top floor)",
+        "galleryTitles": [
+          "Floor plan, 4-bedroom penthouse J",
+          "The top floors and penthouses in the evening, artist's impression"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 5 חדרים של 144 מ\"ר עם מרפסת",
+        "orientation": "צפון, מזרח ודרום",
+        "parking": "בניין צפוני (50 דירות) · סלון גדול, 4 חדרי שינה, מרפסת של כ-66 מ\"ר עם מקום מתוכנן לג'קוזי · חניה כאופציה",
+        "exteriorLabel": "מרפסת גג",
+        "floorsDisplay": "קומה 9 (קומה עליונה)",
+        "galleryTitles": [
+          "תוכנית פנטהאוז 5 חדרים J",
+          "הקומות העליונות והפנטהאוזים בערב, הדמיה"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-ph-4p-k": {
+      "en": {
+        "title": "3-bedroom penthouse with a 155 m² terrace",
+        "orientation": "East, west and south",
+        "parking": "North building (50 apartments) · 3 bedrooms, 2 bathrooms, huge terrace of about 155 m² with a space planned for a jacuzzi · Optional parking",
+        "exteriorLabel": "Terrace",
+        "floorsDisplay": "9th floor (top floor)",
+        "galleryTitles": [
+          "Floor plan, 3-bedroom penthouse K and its 155 m² terrace",
+          "Penthouse terrace with a sea view, artist's impression"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 4 חדרים עם מרפסת של 155 מ\"ר",
+        "orientation": "מזרח, מערב ודרום",
+        "parking": "בניין צפוני (50 דירות) · 3 חדרי שינה, 2 חדרי רחצה, מרפסת ענקית של כ-155 מ\"ר עם מקום מתוכנן לג'קוזי · חניה כאופציה",
+        "exteriorLabel": "מרפסת גג",
+        "floorsDisplay": "קומה 9 (קומה עליונה)",
+        "galleryTitles": [
+          "תוכנית פנטהאוז 4 חדרים K והמרפסת של 155 מ\"ר",
+          "מרפסת פנטהאוז עם נוף לים, הדמיה"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-ph-4p-f": {
+      "en": {
+        "title": "3-bedroom penthouse, 4 aspects",
+        "orientation": "4 aspects",
+        "parking": "South building (19 apartments) · 3 bedrooms, 2 bathrooms, terrace of about 42 m² · Optional parking",
+        "exteriorLabel": "Terrace",
+        "floorsDisplay": "9th floor (top floor)",
+        "galleryTitles": [
+          "Floor plan, 3-bedroom penthouse F",
+          "The top floors and penthouses in the evening, artist's impression"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 4 חדרים, 4 כיווני אוויר",
+        "orientation": "4 כיווני אוויר",
+        "parking": "בניין דרומי (19 דירות) · 3 חדרי שינה, 2 חדרי רחצה, מרפסת של כ-42 מ\"ר · חניה כאופציה",
+        "exteriorLabel": "מרפסת גג",
+        "floorsDisplay": "קומה 9 (קומה עליונה)",
+        "galleryTitles": [
+          "תוכנית פנטהאוז 4 חדרים F",
+          "הקומות העליונות והפנטהאוזים בערב, הדמיה"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-ph-3p-g": {
+      "en": {
+        "title": "2-bedroom penthouse with terrace",
+        "orientation": "North, west and south",
+        "parking": "South building (19 apartments) · Living room opening onto a terrace of about 22 m², 2 bedrooms · Optional parking",
+        "exteriorLabel": "Terrace",
+        "floorsDisplay": "9th floor (top floor)",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom penthouse G",
+          "Penthouse terrace with a sea view, artist's impression"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 3 חדרים עם מרפסת",
+        "orientation": "צפון, מערב ודרום",
+        "parking": "בניין דרומי (19 דירות) · סלון הפתוח למרפסת של כ-22 מ\"ר, 2 חדרי שינה · חניה כאופציה",
+        "exteriorLabel": "מרפסת גג",
+        "floorsDisplay": "קומה 9 (קומה עליונה)",
+        "galleryTitles": [
+          "תוכנית פנטהאוז 3 חדרים G",
+          "מרפסת פנטהאוז עם נוף לים, הדמיה"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-5p-a": {
+      "en": {
+        "title": "4-bedroom apartment of 133 m²",
+        "orientation": "North-east / south-east",
+        "parking": "South building (19 apartments) · Large living room with island kitchen, 4 bedrooms, 2 bathrooms and guest toilet, 14 m² balcony · Price depends on the floor (1st: ₪8,391,877; 7th: ₪8,857,144) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 7th floor",
+        "galleryTitles": [
+          "Floor plan, 4-bedroom apartment A"
+        ]
+      },
+      "he": {
+        "title": "5 חדרים של 133 מ\"ר",
+        "orientation": "צפון-מזרח / דרום-מזרח",
+        "parking": "בניין דרומי (19 דירות) · סלון גדול עם מטבח אי, 4 חדרי שינה, 2 חדרי רחצה ושירותי אורחים, מרפסת של 14 מ\"ר · המחיר לפי הקומה (קומה 1: 8,391,877 ₪; קומה 7: 8,857,144 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 1 עד 7",
+        "galleryTitles": [
+          "תוכנית 5 חדרים A"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-5p-d": {
+      "en": {
+        "title": "4-bedroom apartment, garden side",
+        "orientation": "South-east / south-west",
+        "parking": "South building (19 apartments) · Large living room, 4 bedrooms, 2 bathrooms, 14 m² balcony · Price depends on the floor (2nd: ₪8,125,611; 8th: ₪8,510,418) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "2nd to 8th floor",
+        "galleryTitles": [
+          "Floor plan, 4-bedroom apartment D"
+        ]
+      },
+      "he": {
+        "title": "5 חדרים לכיוון הגינה",
+        "orientation": "דרום-מזרח / דרום-מערב",
+        "parking": "בניין דרומי (19 דירות) · סלון גדול, 4 חדרי שינה, 2 חדרי רחצה, מרפסת של 14 מ\"ר · המחיר לפי הקומה (קומה 2: 8,125,611 ₪; קומה 8: 8,510,418 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 2 עד 8",
+        "galleryTitles": [
+          "תוכנית 5 חדרים D"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-4p-e": {
+      "en": {
+        "title": "3-bedroom apartment on the 8th floor with a 31 m² terrace",
+        "orientation": "South-east and north-east",
+        "parking": "South building (19 apartments) · Living room with kitchen, 3 bedrooms including a master suite, terrace of about 31 m² · On the plan, the apartment is the upper part (labelled \"דירת 4 חדרים, 107.20 מ\"ר\") · Optional parking",
+        "exteriorLabel": "Terrace",
+        "floorsDisplay": "8th floor",
+        "galleryTitles": [
+          "Floor plan of the 8th floor of the south building: 3-bedroom apartment E (107 m²) is the upper part of the plan"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים בקומה 8 עם מרפסת של 31 מ\"ר",
+        "orientation": "דרום-מזרח וצפון-מזרח",
+        "parking": "בניין דרומי (19 דירות) · סלון עם מטבח, 3 חדרי שינה כולל סוויטת הורים, מרפסת של כ-31 מ\"ר · בתוכנית, הדירה היא החלק העליון (\"דירת 4 חדרים, 107.20 מ\"ר\") · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומה 8",
+        "galleryTitles": [
+          "תוכנית קומה 8 בבניין הדרומי: דירת 4 החדרים E (107 מ\"ר) היא החלק העליון של התוכנית"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-3p-e": {
+      "en": {
+        "title": "Large 2-bedroom apartment of 94 m², garden side",
+        "orientation": "South-west, garden side",
+        "parking": "North building (50 apartments) · Very large living room, 2 bedrooms, 2 bathrooms · Price depends on the floor (1st: ₪5,867,423; 8th: ₪6,236,289) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 8th floor",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom apartment E, garden side"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים גדולה של 94 מ\"ר לכיוון הגינה",
+        "orientation": "דרום-מערב, לכיוון הגינה",
+        "parking": "בניין צפוני (50 דירות) · סלון גדול מאוד, 2 חדרי שינה, 2 חדרי רחצה · המחיר לפי הקומה (קומה 1: 5,867,423 ₪; קומה 8: 6,236,289 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 1 עד 8",
+        "galleryTitles": [
+          "תוכנית 3 חדרים E לכיוון הגינה"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-3p-a": {
+      "en": {
+        "title": "2-bedroom apartment of 90 m²",
+        "orientation": "North-east",
+        "parking": "North building (50 apartments) · Through living room, 2 bedrooms, 2 bathrooms · Price depends on the floor (1st: ₪5,683,655; 7th: ₪5,996,039) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 7th floor",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom apartment A"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים של 90 מ\"ר",
+        "orientation": "צפון-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון לכל רוחב הדירה, 2 חדרי שינה, 2 חדרי רחצה · המחיר לפי הקומה (קומה 1: 5,683,655 ₪; קומה 7: 5,996,039 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 1 עד 7",
+        "galleryTitles": [
+          "תוכנית 3 חדרים A"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-3p-c": {
+      "en": {
+        "title": "2-bedroom apartment with 2 bathrooms",
+        "orientation": "North-east / south-east",
+        "parking": "North building (50 apartments) · Large living room, 2 bedrooms including a master suite, 2 bathrooms · Price depends on the floor (1st: ₪5,574,101; 7th: ₪5,880,300) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 7th floor",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom apartment C"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים עם 2 חדרי רחצה",
+        "orientation": "צפון-מזרח / דרום-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון גדול, 2 חדרי שינה כולל סוויטת הורים, 2 חדרי רחצה · המחיר לפי הקומה (קומה 1: 5,574,101 ₪; קומה 7: 5,880,300 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 1 עד 7",
+        "galleryTitles": [
+          "תוכנית 3 חדרים C"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-3p-g": {
+      "en": {
+        "title": "2-bedroom apartment on the 8th floor with a large balcony",
+        "orientation": "North-east",
+        "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, bathroom, balcony of about 15 m² · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "8th floor",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom apartment G on the 8th floor"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים בקומה 8 עם מרפסת גדולה",
+        "orientation": "צפון-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, חדר רחצה, מרפסת של כ-15 מ\"ר · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומה 8",
+        "galleryTitles": [
+          "תוכנית 3 חדרים G בקומה 8"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-3p-f": {
+      "en": {
+        "title": "2-bedroom apartment, garden side",
+        "orientation": "South-west and south-east",
+        "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, 2 bathrooms, garden-side balcony · Price depends on the floor (1st: ₪4,862,000; 8th: ₪5,166,000) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 8th floor",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom apartment F, garden side"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים לכיוון הגינה",
+        "orientation": "דרום-מערב ודרום-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, 2 חדרי רחצה, מרפסת לכיוון הגינה · המחיר לפי הקומה (קומה 1: 4,862,000 ₪; קומה 8: 5,166,000 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 1 עד 8",
+        "galleryTitles": [
+          "תוכנית 3 חדרים F לכיוון הגינה"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-3p-i": {
+      "en": {
+        "title": "2-bedroom apartment on the 8th floor with a large balcony",
+        "orientation": "North-east",
+        "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, bathroom, balcony of about 15 m² · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "8th floor",
+        "galleryTitles": [
+          "Floor plan, 2-bedroom apartment I on the 8th floor"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים בקומה 8 עם מרפסת גדולה",
+        "orientation": "צפון-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, חדר רחצה, מרפסת של כ-15 מ\"ר · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומה 8",
+        "galleryTitles": [
+          "תוכנית 3 חדרים I בקומה 8"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-2p-b": {
+      "en": {
+        "title": "1-bedroom apartment with balcony",
+        "orientation": "North-east",
+        "parking": "North building (50 apartments) · Large living room with open kitchen, 1 bedroom with walk-in closet, bathroom · Price depends on the floor (1st: ₪4,543,351; 7th: ₪4,791,363) · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 7th floor",
+        "galleryTitles": [
+          "Floor plan, 1-bedroom apartment B"
+        ]
+      },
+      "he": {
+        "title": "2 חדרים עם מרפסת",
+        "orientation": "צפון-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון גדול עם מטבח פתוח, חדר שינה עם חדר ארונות, חדר רחצה · המחיר לפי הקומה (קומה 1: 4,543,351 ₪; קומה 7: 4,791,363 ₪) · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומות 1 עד 7",
+        "galleryTitles": [
+          "תוכנית 2 חדרים B"
+        ]
+      }
+    },
+    "abarbanel-tel-aviv-2p-h": {
+      "en": {
+        "title": "1-bedroom apartment on the 8th floor with a large balcony",
+        "orientation": "North-east",
+        "parking": "North building (50 apartments) · Living room with open kitchen, 1 bedroom, bathroom, balcony of about 15 m² · Optional parking",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "8th floor",
+        "galleryTitles": [
+          "Floor plan, 1-bedroom apartment H on the 8th floor"
+        ]
+      },
+      "he": {
+        "title": "2 חדרים בקומה 8 עם מרפסת גדולה",
+        "orientation": "צפון-מזרח",
+        "parking": "בניין צפוני (50 דירות) · סלון עם מטבח פתוח, חדר שינה, חדר רחצה, מרפסת של כ-15 מ\"ר · חניה כאופציה",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "קומה 8",
+        "galleryTitles": [
+          "תוכנית 2 חדרים H בקומה 8"
+        ]
+      }
+    }
   }
- },
- "typologies": {
-  "abarbanel-tel-aviv-ph-5p-j": {
-   "en": {
-    "title": "4-bedroom penthouse of 144 m² with terrace",
-    "orientation": "North, east and south",
-    "parking": "North building (50 apartments) · Large living room, 4 bedrooms, terrace of about 66 m² with a space planned for a jacuzzi · Optional parking",
-    "exteriorLabel": "Terrace",
-    "floorsDisplay": "9th floor (top floor)",
-    "galleryTitles": [
-     "Floor plan, 4-bedroom penthouse J",
-     "The top floors and penthouses in the evening, artist's impression"
-    ]
-   },
-   "he": {
-    "title": "פנטהאוז 5 חדרים של 144 מ\"ר עם מרפסת",
-    "orientation": "צפון, מזרח ודרום",
-    "parking": "בניין צפוני (50 דירות) · סלון גדול, 4 חדרי שינה, מרפסת של כ-66 מ\"ר עם מקום מתוכנן לג'קוזי · חניה כאופציה",
-    "exteriorLabel": "מרפסת גג",
-    "floorsDisplay": "קומה 9 (קומה עליונה)",
-    "galleryTitles": [
-     "תוכנית פנטהאוז 5 חדרים J",
-     "הקומות העליונות והפנטהאוזים בערב, הדמיה"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-ph-4p-k": {
-   "en": {
-    "title": "3-bedroom penthouse with a 155 m² terrace",
-    "orientation": "East, west and south",
-    "parking": "North building (50 apartments) · 3 bedrooms, 2 bathrooms, huge terrace of about 155 m² with a space planned for a jacuzzi · Optional parking",
-    "exteriorLabel": "Terrace",
-    "floorsDisplay": "9th floor (top floor)",
-    "galleryTitles": [
-     "Floor plan, 3-bedroom penthouse K and its 155 m² terrace",
-     "Penthouse terrace with a sea view, artist's impression"
-    ]
-   },
-   "he": {
-    "title": "פנטהאוז 4 חדרים עם מרפסת של 155 מ\"ר",
-    "orientation": "מזרח, מערב ודרום",
-    "parking": "בניין צפוני (50 דירות) · 3 חדרי שינה, 2 חדרי רחצה, מרפסת ענקית של כ-155 מ\"ר עם מקום מתוכנן לג'קוזי · חניה כאופציה",
-    "exteriorLabel": "מרפסת גג",
-    "floorsDisplay": "קומה 9 (קומה עליונה)",
-    "galleryTitles": [
-     "תוכנית פנטהאוז 4 חדרים K והמרפסת של 155 מ\"ר",
-     "מרפסת פנטהאוז עם נוף לים, הדמיה"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-ph-4p-f": {
-   "en": {
-    "title": "3-bedroom penthouse, 4 aspects",
-    "orientation": "4 aspects",
-    "parking": "South building (19 apartments) · 3 bedrooms, 2 bathrooms, terrace of about 42 m² · Optional parking",
-    "exteriorLabel": "Terrace",
-    "floorsDisplay": "9th floor (top floor)",
-    "galleryTitles": [
-     "Floor plan, 3-bedroom penthouse F",
-     "The top floors and penthouses in the evening, artist's impression"
-    ]
-   },
-   "he": {
-    "title": "פנטהאוז 4 חדרים, 4 כיווני אוויר",
-    "orientation": "4 כיווני אוויר",
-    "parking": "בניין דרומי (19 דירות) · 3 חדרי שינה, 2 חדרי רחצה, מרפסת של כ-42 מ\"ר · חניה כאופציה",
-    "exteriorLabel": "מרפסת גג",
-    "floorsDisplay": "קומה 9 (קומה עליונה)",
-    "galleryTitles": [
-     "תוכנית פנטהאוז 4 חדרים F",
-     "הקומות העליונות והפנטהאוזים בערב, הדמיה"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-ph-3p-g": {
-   "en": {
-    "title": "2-bedroom penthouse with terrace",
-    "orientation": "North, west and south",
-    "parking": "South building (19 apartments) · Living room opening onto a terrace of about 22 m², 2 bedrooms · Optional parking",
-    "exteriorLabel": "Terrace",
-    "floorsDisplay": "9th floor (top floor)",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom penthouse G",
-     "Penthouse terrace with a sea view, artist's impression"
-    ]
-   },
-   "he": {
-    "title": "פנטהאוז 3 חדרים עם מרפסת",
-    "orientation": "צפון, מערב ודרום",
-    "parking": "בניין דרומי (19 דירות) · סלון הפתוח למרפסת של כ-22 מ\"ר, 2 חדרי שינה · חניה כאופציה",
-    "exteriorLabel": "מרפסת גג",
-    "floorsDisplay": "קומה 9 (קומה עליונה)",
-    "galleryTitles": [
-     "תוכנית פנטהאוז 3 חדרים G",
-     "מרפסת פנטהאוז עם נוף לים, הדמיה"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-5p-a": {
-   "en": {
-    "title": "4-bedroom apartment of 133 m²",
-    "orientation": "North-east / south-east",
-    "parking": "South building (19 apartments) · Large living room with island kitchen, 4 bedrooms, 2 bathrooms and guest toilet, 14 m² balcony · Price depends on the floor (1st: ₪8,391,877; 7th: ₪8,857,144) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "1st to 7th floor",
-    "galleryTitles": [
-     "Floor plan, 4-bedroom apartment A"
-    ]
-   },
-   "he": {
-    "title": "5 חדרים של 133 מ\"ר",
-    "orientation": "צפון-מזרח / דרום-מזרח",
-    "parking": "בניין דרומי (19 דירות) · סלון גדול עם מטבח אי, 4 חדרי שינה, 2 חדרי רחצה ושירותי אורחים, מרפסת של 14 מ\"ר · המחיר לפי הקומה (קומה 1: 8,391,877 ₪; קומה 7: 8,857,144 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 1 עד 7",
-    "galleryTitles": [
-     "תוכנית 5 חדרים A"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-5p-d": {
-   "en": {
-    "title": "4-bedroom apartment, garden side",
-    "orientation": "South-east / south-west",
-    "parking": "South building (19 apartments) · Large living room, 4 bedrooms, 2 bathrooms, 14 m² balcony · Price depends on the floor (2nd: ₪8,125,611; 8th: ₪8,510,418) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "2nd to 8th floor",
-    "galleryTitles": [
-     "Floor plan, 4-bedroom apartment D"
-    ]
-   },
-   "he": {
-    "title": "5 חדרים לכיוון הגינה",
-    "orientation": "דרום-מזרח / דרום-מערב",
-    "parking": "בניין דרומי (19 דירות) · סלון גדול, 4 חדרי שינה, 2 חדרי רחצה, מרפסת של 14 מ\"ר · המחיר לפי הקומה (קומה 2: 8,125,611 ₪; קומה 8: 8,510,418 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 2 עד 8",
-    "galleryTitles": [
-     "תוכנית 5 חדרים D"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-4p-e": {
-   "en": {
-    "title": "3-bedroom apartment on the 8th floor with a 31 m² terrace",
-    "orientation": "Façade",
-    "parking": "South building (19 apartments) · Living room with kitchen, 3 bedrooms including a master suite, terrace of about 31 m² · On the plan, the apartment is the upper part (labelled \"דירת 4 חדרים, 107.20 מ\"ר\") · Optional parking",
-    "exteriorLabel": "Terrace",
-    "floorsDisplay": "8th floor",
-    "galleryTitles": [
-     "Floor plan of the 8th floor of the south building: 3-bedroom apartment E (107 m²) is the upper part of the plan"
-    ]
-   },
-   "he": {
-    "title": "4 חדרים בקומה 8 עם מרפסת של 31 מ\"ר",
-    "orientation": "חזית",
-    "parking": "בניין דרומי (19 דירות) · סלון עם מטבח, 3 חדרי שינה כולל סוויטת הורים, מרפסת של כ-31 מ\"ר · בתוכנית, הדירה היא החלק העליון (\"דירת 4 חדרים, 107.20 מ\"ר\") · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומה 8",
-    "galleryTitles": [
-     "תוכנית קומה 8 בבניין הדרומי: דירת 4 החדרים E (107 מ\"ר) היא החלק העליון של התוכנית"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-3p-e": {
-   "en": {
-    "title": "Large 2-bedroom apartment of 94 m², garden side",
-    "orientation": "South-west, garden side",
-    "parking": "North building (50 apartments) · Very large living room, 2 bedrooms, 2 bathrooms · Price depends on the floor (1st: ₪5,867,423; 8th: ₪6,236,289) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "1st to 8th floor",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom apartment E, garden side"
-    ]
-   },
-   "he": {
-    "title": "3 חדרים גדולה של 94 מ\"ר לכיוון הגינה",
-    "orientation": "דרום-מערב, לכיוון הגינה",
-    "parking": "בניין צפוני (50 דירות) · סלון גדול מאוד, 2 חדרי שינה, 2 חדרי רחצה · המחיר לפי הקומה (קומה 1: 5,867,423 ₪; קומה 8: 6,236,289 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 1 עד 8",
-    "galleryTitles": [
-     "תוכנית 3 חדרים E לכיוון הגינה"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-3p-a": {
-   "en": {
-    "title": "2-bedroom apartment of 90 m²",
-    "orientation": "North-east",
-    "parking": "North building (50 apartments) · Through living room, 2 bedrooms, 2 bathrooms · Price depends on the floor (1st: ₪5,683,655; 7th: ₪5,996,039) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "1st to 7th floor",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom apartment A"
-    ]
-   },
-   "he": {
-    "title": "3 חדרים של 90 מ\"ר",
-    "orientation": "צפון-מזרח",
-    "parking": "בניין צפוני (50 דירות) · סלון לכל רוחב הדירה, 2 חדרי שינה, 2 חדרי רחצה · המחיר לפי הקומה (קומה 1: 5,683,655 ₪; קומה 7: 5,996,039 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 1 עד 7",
-    "galleryTitles": [
-     "תוכנית 3 חדרים A"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-3p-c": {
-   "en": {
-    "title": "2-bedroom apartment with 2 bathrooms",
-    "orientation": "North-east / south-east",
-    "parking": "North building (50 apartments) · Large living room, 2 bedrooms including a master suite, 2 bathrooms · Price depends on the floor (1st: ₪5,574,101; 7th: ₪5,880,300) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "1st to 7th floor",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom apartment C"
-    ]
-   },
-   "he": {
-    "title": "3 חדרים עם 2 חדרי רחצה",
-    "orientation": "צפון-מזרח / דרום-מזרח",
-    "parking": "בניין צפוני (50 דירות) · סלון גדול, 2 חדרי שינה כולל סוויטת הורים, 2 חדרי רחצה · המחיר לפי הקומה (קומה 1: 5,574,101 ₪; קומה 7: 5,880,300 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 1 עד 7",
-    "galleryTitles": [
-     "תוכנית 3 חדרים C"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-3p-g": {
-   "en": {
-    "title": "2-bedroom apartment on the 8th floor with a large balcony",
-    "orientation": "North-east",
-    "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, bathroom, balcony of about 15 m² · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "8th floor",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom apartment G on the 8th floor"
-    ]
-   },
-   "he": {
-    "title": "3 חדרים בקומה 8 עם מרפסת גדולה",
-    "orientation": "צפון-מזרח",
-    "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, חדר רחצה, מרפסת של כ-15 מ\"ר · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומה 8",
-    "galleryTitles": [
-     "תוכנית 3 חדרים G בקומה 8"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-3p-f": {
-   "en": {
-    "title": "2-bedroom apartment, garden side",
-    "orientation": "Garden side",
-    "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, 2 bathrooms, garden-side balcony · Price depends on the floor (1st: ₪4,862,000; 8th: ₪5,166,000) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "1st to 8th floor",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom apartment F, garden side"
-    ]
-   },
-   "he": {
-    "title": "3 חדרים לכיוון הגינה",
-    "orientation": "לכיוון הגינה",
-    "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, 2 חדרי רחצה, מרפסת לכיוון הגינה · המחיר לפי הקומה (קומה 1: 4,862,000 ₪; קומה 8: 5,166,000 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 1 עד 8",
-    "galleryTitles": [
-     "תוכנית 3 חדרים F לכיוון הגינה"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-3p-i": {
-   "en": {
-    "title": "2-bedroom apartment on the 8th floor with a large balcony",
-    "orientation": "North-east",
-    "parking": "North building (50 apartments) · Living room with kitchen, 2 bedrooms, bathroom, balcony of about 15 m² · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "8th floor",
-    "galleryTitles": [
-     "Floor plan, 2-bedroom apartment I on the 8th floor"
-    ]
-   },
-   "he": {
-    "title": "3 חדרים בקומה 8 עם מרפסת גדולה",
-    "orientation": "צפון-מזרח",
-    "parking": "בניין צפוני (50 דירות) · סלון עם מטבח, 2 חדרי שינה, חדר רחצה, מרפסת של כ-15 מ\"ר · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומה 8",
-    "galleryTitles": [
-     "תוכנית 3 חדרים I בקומה 8"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-2p-b": {
-   "en": {
-    "title": "1-bedroom apartment with balcony",
-    "orientation": "North-east",
-    "parking": "North building (50 apartments) · Large living room with open kitchen, 1 bedroom with walk-in closet, bathroom · Price depends on the floor (1st: ₪4,543,351; 7th: ₪4,791,363) · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "1st to 7th floor",
-    "galleryTitles": [
-     "Floor plan, 1-bedroom apartment B"
-    ]
-   },
-   "he": {
-    "title": "2 חדרים עם מרפסת",
-    "orientation": "צפון-מזרח",
-    "parking": "בניין צפוני (50 דירות) · סלון גדול עם מטבח פתוח, חדר שינה עם חדר ארונות, חדר רחצה · המחיר לפי הקומה (קומה 1: 4,543,351 ₪; קומה 7: 4,791,363 ₪) · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומות 1 עד 7",
-    "galleryTitles": [
-     "תוכנית 2 חדרים B"
-    ]
-   }
-  },
-  "abarbanel-tel-aviv-2p-h": {
-   "en": {
-    "title": "1-bedroom apartment on the 8th floor with a large balcony",
-    "orientation": "North-east",
-    "parking": "North building (50 apartments) · Living room with open kitchen, 1 bedroom, bathroom, balcony of about 15 m² · Optional parking",
-    "exteriorLabel": "Balcony",
-    "floorsDisplay": "8th floor",
-    "galleryTitles": [
-     "Floor plan, 1-bedroom apartment H on the 8th floor"
-    ]
-   },
-   "he": {
-    "title": "2 חדרים בקומה 8 עם מרפסת גדולה",
-    "orientation": "צפון-מזרח",
-    "parking": "בניין צפוני (50 דירות) · סלון עם מטבח פתוח, חדר שינה, חדר רחצה, מרפסת של כ-15 מ\"ר · חניה כאופציה",
-    "exteriorLabel": "מרפסת",
-    "floorsDisplay": "קומה 8",
-    "galleryTitles": [
-     "תוכנית 2 חדרים H בקומה 8"
-    ]
-   }
-  }
- }
 }
