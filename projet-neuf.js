@@ -27,7 +27,7 @@
       lots: 'Obtenir plus d\'infos et les lots disponibles', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
-      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé',
+      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié',
       short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²'
     },
     en: {
@@ -46,7 +46,7 @@
       lots: 'Get more info and available units', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
-      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back',
+      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied',
       short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²'
     },
     he: {
@@ -65,7 +65,7 @@
       lots: 'לפרטים נוספים ודירות פנויות', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
-      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי',
+      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק',
       short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר'
     }
   }[LANG];
@@ -116,6 +116,11 @@
     '#axp .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:6px 18px;text-align:center;border-radius:30px;font-size:15px;font-weight:500;border:1.5px solid var(--bord);color:var(--bord);background:#fff;cursor:pointer;font-family:inherit;line-height:1.25}',
     '#axp .btn.full{background:var(--bord);color:#fff}',
     '#axp .btn.wa{border-color:#1F8F4E;color:#1F8F4E}',
+    '#axp .share{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px;padding-top:14px;border-top:1px solid var(--line);font-size:14px}',
+    '#axp .share span{margin-inline-end:auto}',
+    '#axp .share a,#axp .share button{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;padding:0}',
+    '#axp .share svg{width:18px;height:18px;fill:currentColor}',
+    '#axp .share .ok{font-size:12.5px;color:#1F7A45}',
     '#axp section{margin-top:56px}',
     '#axp .vids{display:flex;flex-wrap:wrap;gap:20px}#axp .vids figure{margin:0;width:300px;max-width:100%}#axp .vids video{width:100%;aspect-ratio:9/16;background:#000;border-radius:16px;display:block;object-fit:cover}#axp .vids figcaption{font-size:14px;margin-top:8px;color:var(--txt)}',
     '#axp section>h2,#axp .two h2{font-size:32px;margin-bottom:6px}',
@@ -276,6 +281,24 @@
     doc: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'
   };
+  // Icônes de partage (formes simplifiées, remplies)
+  var SHI = {
+    wa: '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3z"/>',
+    fb: '<path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/>',
+    li: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/>',
+    ln: '<path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a3 3 0 1 1 4.2 4.2l-2.1 2.1-1.4-1.4 2.1-2.1a1 1 0 1 0-1.4-1.4L12 13.4a1 1 0 0 1-1.4 0zm2.8-2.8a1 1 0 0 1 0 1.4l-3.5 3.5a3 3 0 1 1-4.2-4.2l2.1-2.1 1.4 1.4-2.1 2.1a1 1 0 1 0 1.4 1.4l3.5-3.5a1 1 0 0 1 1.4 0z"/>'
+  };
+  function shi(k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + SHI[k] + '</svg>'; }
+  // Bloc « Partager » : adresse propre de la page (sans paramètres) et nom du projet seulement, jamais d'adresse exacte.
+  function shareRow(title) {
+    var url = location.origin + location.pathname, u = encodeURIComponent(url);
+    var txt = encodeURIComponent(title + ' | AXIHOME\n' + url);
+    return '<div class="share" data-url="' + esc(url) + '" data-title="' + esc(title) + '"><span>' + T.share + '</span>' +
+      '<a href="https://wa.me/?text=' + txt + '" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">' + shi('wa') + '</a>' +
+      '<a href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">' + shi('fb') + '</a>' +
+      '<a href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">' + shi('li') + '</a>' +
+      '<button type="button" class="cp" aria-label="' + T.copy + '" title="' + T.copy + '">' + shi('ln') + '</button></div>';
+  }
   function svg(k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICON[k] + '</svg>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function img(src, w, h, mode) {
@@ -371,6 +394,7 @@
     h += '<a class="btn" href="#axp-contact" data-msg="' + esc(T.helpMsg(name)) + '">' + T.help + '</a>';
     h += '<a class="btn wa" href="' + esc(waHref) + '" target="_blank" rel="noopener">WhatsApp</a>';
     h += '<a class="btn full" href="#axp-contact" data-msg="' + esc(T.plansMsg(name)) + '">' + T.plans + '</a>';
+    h += shareRow(String(p.title || name));
     h += '</div></div>';
 
     h += '<section><div class="box"><h2 style="font-size:30px">' + T.key + '</h2>' + uline() + '<div class="facts">';
@@ -506,6 +530,19 @@
     if (more) more.querySelector('button').addEventListener('click', function () {
       root._all = true; more.hidden = true;
       root.querySelectorAll('.typo[data-more]').forEach(function (c) { c.hidden = false; });
+    });
+    // Partage : « Copier le lien » ouvre le partage du téléphone quand il existe, sinon copie l'adresse
+    var cp = root.querySelector('.share .cp');
+    if (cp) cp.addEventListener('click', function () {
+      var box = cp.parentNode, url = box.getAttribute('data-url'), title = box.getAttribute('data-title');
+      var done = function () {
+        var ok = box.querySelector('.ok') || box.appendChild(document.createElement('em'));
+        ok.className = 'ok'; ok.textContent = T.copied;
+        setTimeout(function () { if (ok.parentNode) ok.parentNode.removeChild(ok); }, 2500);
+      };
+      if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ title: title + ' | AXIHOME', url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
+
     });
     // Demandes : défilement vers le formulaire et message pré-rempli
     root.addEventListener('click', function (e) {
