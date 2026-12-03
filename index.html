@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Simulateur AXIHOME</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Onest:wght@400;500;600&family=Varela+Round&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Onest:wght@400;500;600&family=Varela+Round&display=swap">
 <style>
 /* Layout: une colonne étroite façon fiche de bien ; deux simulateurs dépliables puis demande d'accompagnement */
 :root{
@@ -110,8 +110,9 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .lang button{background:transparent;color:#4F4F4F;padding:5px 10px;font-size:13px;font-weight:600;border-radius:999px;align-self:auto}
 .lang button[aria-pressed=true]{background:#00050B;color:#fff}
 [dir=rtl] .eyebrow{letter-spacing:0}
-html[lang=he]{--body:"Assistant",system-ui,-apple-system,"Segoe UI",sans-serif}
-#pprice,#propSize{unicode-bidi:isolate}
+html[lang=he]{--display:"Assistant",system-ui,sans-serif;--body:"Assistant",system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=he] h3{font-weight:700}
+#pprice{unicode-bidi:isolate;direction:ltr}#propSize{unicode-bidi:isolate}
 </style>
 </head>
 <body>
