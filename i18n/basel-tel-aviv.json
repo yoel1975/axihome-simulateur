@@ -1,0 +1,162 @@
+{
+ "project": {
+  "en": {
+   "g1Title": "Bank guarantee",
+   "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+   "g3Title": "Compensation for delays",
+   "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
+   "guaranteesShort": "On every payment\nPermit granted\nSet by law\n1 to 7 years, then 3 years",
+   "g2Title": "Permit granted",
+   "title": "Basel Street — boutique building reinforced and extended near Basel Square, Tel Aviv's Old North",
+   "subtitle": "A few steps from Basel Square, Dizengoff and Nordau Boulevard: large 3- and 4-bedroom apartments and a penthouse with a rooftop pool, 2 parking spaces per apartment. Permit granted, delivery expected in June 2030",
+   "cityLine": "TEL AVIV · OLD NORTH",
+   "badge": "New apartments · Permit granted · Expected delivery June 2030",
+   "address": "Basel St, Tel Aviv",
+   "priceFromDisplay": "₪9,100,000",
+   "priceNote": "Price incl. VAT, 2 parking spaces included",
+   "deliveryDisplay": "June 2030 (expected)",
+   "floorsDisplay": "6 storeys + roof",
+   "typologiesDisplay": "3- and 4-bedroom apartments and penthouse",
+   "unitsDisplay": "Boutique building",
+   "pricingDisplay": "20/80, 0% index-linking",
+   "progressDisplay": "Permit granted",
+   "description": "A boutique building on Basel Street, in Tel Aviv's Old North, a short walk from Basel Square (Kikar Basel). This TAMA 38/1 project reinforces and extends the existing building and creates new apartments on the upper floors: large, bright 3- and 4-bedroom apartments, and a top-floor penthouse with its own roof terrace and private pool. Fully renovated façade, redesigned lobby, new lift and robotic parking with 2 spaces per apartment. The building permit has been granted; works are due to start in early 2027, with delivery expected in June 2030.",
+   "locationText": "Basel Street, in Tel Aviv's Old North, right by Basel Square. According to the developer, on foot: cafés in 3 to 4 minutes, community centre in 4 minutes, pharmacy in 6 minutes, bakery in 7 minutes, Dizengoff Street in 9 minutes, supermarket in 10 minutes and Hilton Beach in under 17 minutes. Hayarkon Park, Nordau Boulevard, Ibn Gabirol Street and Tel Aviv Port are close by.",
+   "neighborhoodText": "Basel Square with its cafés, bakeries and designer boutiques, North Dizengoff, tree-lined Nordau Boulevard, Hayarkon Park, beaches and the port within walking distance, well-regarded schools and a calm neighbourhood life.",
+   "opinion": "New developments are rare around Basel Square, one of the most sought-after corners of the Old North. Prices are high but in line with the area: about ₪75,000/m² for the 140 m² 4-bedroom apartment and ₪80,000/m² for the 113.5 m² 3-bedroom apartment, slightly below the nearby new project on Zangwill Street (about ₪84,000/m²). The penthouse (about ₪116,000/m², excluding 138 m² of terraces and roof) targets the very top of the market. The 20/80 payment with no index-linking is a real advantage: 80% of the price is only paid on delivery, expected in June 2030. Worth checking before buying: this is an existing building reinforced and extended (TAMA 38/1), not an entirely new build; ask for the scope of works on the common areas and how the robotic parking operates.",
+   "amenities": "• TAMA 38/1 project: seismic reinforcement and extension of the building, new apartments on the upper floors\n• Upscale rendered façade, fully redone entrance lobby\n• Designer 6-person lift, video intercom with keypad\n• Robotic parking: 2 spaces per apartment shown\n• Large double-glazed windows, high ceilings\n• Home automation, three-phase electricity, mini-VRF air conditioning\n• Safe room (Mamad) in every apartment\n• 100x100 or 120x120 porcelain tiles, parquet or laminate in bedrooms\n• Kitchen from a leading manufacturer, Caesarstone worktop\n• Bathrooms: wall-hung WCs, vanity units, Grohe taps or equivalent\n• Central solar hot water\n• Penthouse: roof terrace with private pool and outdoor kitchen",
+   "g2Text": "The building permit has been granted. Works are due to start in early 2027, with delivery expected in June 2030.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% on signing, 80% on delivery, with no index-linking: the price you sign is the price you pay.",
+   "pay2Title": "Parking included",
+   "pay2Text": "Each apartment shown is sold with 2 spaces in the building's robotic parking.",
+   "galleryTitles": [
+    "The reinforced and extended building, artist's impression",
+    "The façade and its balconies, artist's impression",
+    "The penthouse roof terrace and pool, artist's impression",
+    "Kitchen and living room of the penthouse, artist's impression",
+    "Bright living room, artist's impression",
+    "Dining area opening onto the balcony, artist's impression"
+   ]
+  },
+  "he": {
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
+   "guaranteesShort": "על כל תשלום\nהיתר התקבל\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+   "g2Title": "היתר התקבל",
+   "title": "רחוב בזל — בניין בוטיק מחוזק ומורחב ליד כיכר בזל, הצפון הישן של תל אביב",
+   "subtitle": "צעדים ספורים מכיכר בזל, מדיזנגוף ומשדרות נורדאו: דירות 4 ו-5 חדרים גדולות ופנטהאוז עם בריכה על הגג, 2 מקומות חניה לכל דירה. היתר התקבל, מסירה צפויה ביוני 2030",
+   "cityLine": "תל אביב · הצפון הישן",
+   "badge": "דירות חדשות · היתר התקבל · מסירה צפויה ביוני 2030",
+   "address": "רחוב בזל, תל אביב",
+   "priceFromDisplay": "9,100,000 ₪",
+   "priceNote": "המחיר כולל מע\"מ, כולל 2 מקומות חניה",
+   "deliveryDisplay": "יוני 2030 (הערכה)",
+   "floorsDisplay": "6 קומות + גג",
+   "typologiesDisplay": "4 חדרים, 5 חדרים ופנטהאוז",
+   "unitsDisplay": "בניין בוטיק",
+   "pricingDisplay": "20/80, 0% הצמדה",
+   "progressDisplay": "היתר התקבל",
+   "description": "בניין בוטיק ברחוב בזל, בצפון הישן של תל אביב, במרחק הליכה קצר מכיכר בזל. הפרויקט, מסוג תמ\"א 38/1, מחזק ומרחיב את הבניין הקיים ומוסיף דירות חדשות בקומות העליונות: דירות 4 ו-5 חדרים גדולות ומוארות, ופנטהאוז בקומה העליונה עם מרפסת גג ובריכה פרטית. חזית משופצת לחלוטין, לובי מעוצב מחדש, מעלית חדשה וחניון רובוטי עם 2 מקומות לכל דירה. היתר הבנייה התקבל; העבודות צפויות להתחיל בתחילת 2027, והמסירה צפויה ביוני 2030.",
+   "locationText": "רחוב בזל, בצפון הישן של תל אביב, צמוד לכיכר בזל. לפי היזם, בהליכה: בתי קפה ב-3 עד 4 דקות, מרכז קהילתי ב-4 דקות, בית מרקחת ב-6 דקות, מאפייה ב-7 דקות, רחוב דיזנגוף ב-9 דקות, סופרמרקט ב-10 דקות וחוף הילטון בפחות מ-17 דקות. פארק הירקון, שדרות נורדאו, רחוב אבן גבירול ונמל תל אביב קרובים.",
+   "neighborhoodText": "כיכר בזל ובתי הקפה, המאפיות וחנויות המעצבים שלה, דיזנגוף צפון, שדרות נורדאו המוצלות, פארק הירקון, החופים והנמל במרחק הליכה, בתי ספר מוערכים וחיי שכונה שקטים.",
+   "opinion": "פרויקטים חדשים נדירים סביב כיכר בזל, אחת הפינות המבוקשות ביותר בצפון הישן. המחירים גבוהים אך תואמים את האזור: כ-75,000 ₪ למ\"ר לדירת 5 החדרים בשטח 140 מ\"ר וכ-80,000 ₪ למ\"ר לדירת 4 החדרים בשטח 113.5 מ\"ר, מעט פחות מהפרויקט החדש הסמוך ברחוב זנגוויל (כ-84,000 ₪ למ\"ר). הפנטהאוז (כ-116,000 ₪ למ\"ר, לא כולל 138 מ\"ר של מרפסות וגג) פונה לקהל היוקרה העליון. תנאי התשלום 20/80 ללא הצמדה הם יתרון של ממש: 80% מהמחיר משולמים רק במסירה, הצפויה ביוני 2030. חשוב לבדוק לפני הרכישה: מדובר בבניין קיים שמחוזק ומורחב (תמ\"א 38/1) ולא בבנייה חדשה מלאה; בקשו את פירוט העבודות ברכוש המשותף ואת אופן פעולת החניון הרובוטי.",
+   "amenities": "• פרויקט תמ\"א 38/1: חיזוק מפני רעידות אדמה והרחבת הבניין, דירות חדשות בקומות העליונות\n• חזית בטיח במראה יוקרתי, לובי כניסה מחודש לחלוטין\n• מעלית מעוצבת ל-6 נוסעים, אינטרקום עם מסך וקודן\n• חניון רובוטי: 2 מקומות לכל דירה מוצגת\n• ויטרינות רחבות בזיגוג כפול, תקרות גבוהות\n• מערכת חשמל חכם, חשמל תלת-פאזי, מיזוג מיני VRF\n• ממ\"ד בכל דירה\n• ריצוף גרניט פורצלן 100/100 או 120/120, פרקט או למינציה בחדרי השינה\n• מטבח מאחת החברות המובילות, משטח אבן קיסר\n• חדרי רחצה: אסלות תלויות, ארון עם כיור אינטגרלי, ברזי GROHE או שווה ערך\n• מערכת סולרית מרכזית לחימום מים\n• פנטהאוז: מרפסת גג עם בריכה פרטית ומטבח חוץ",
+   "g2Text": "היתר הבנייה התקבל. העבודות צפויות להתחיל בתחילת 2027, והמסירה צפויה ביוני 2030.",
+   "pay1Title": "20 / 80",
+   "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה: המחיר שנחתם הוא המחיר שמשלמים.",
+   "pay2Title": "כולל חניה",
+   "pay2Text": "כל דירה מוצגת נמכרת עם 2 מקומות בחניון הרובוטי של הבניין.",
+   "galleryTitles": [
+    "הבניין המחוזק והמורחב, הדמיה",
+    "החזית והמרפסות, הדמיה",
+    "מרפסת הגג של הפנטהאוז והבריכה, הדמיה",
+    "המטבח והסלון בפנטהאוז, הדמיה",
+    "סלון מואר, הדמיה",
+    "פינת אוכל הפתוחה למרפסת, הדמיה"
+   ]
+  }
+ },
+ "typologies": {
+  "basel-tel-aviv-4p": {
+   "en": {
+    "title": "3-bedroom apartment on the 5th floor",
+    "orientation": "South, west, north",
+    "parking": "2 robotic parking spaces · Balconies of about 20 m² in total · Master suite with dressing room, 2 other bedrooms including the Mamad",
+    "exteriorLabel": "Balconies",
+    "floorsDisplay": "5th",
+    "galleryTitles": [
+     "Floor plan of the 3-bedroom apartment on the 5th floor"
+    ]
+   },
+   "he": {
+    "title": "4 חדרים בקומה 5",
+    "orientation": "דרום, מערב, צפון",
+    "parking": "2 מקומות בחניון רובוטי · מרפסות בשטח כולל של כ-20 מ\"ר · סוויטת הורים עם חדר ארונות, 2 חדרי שינה נוספים כולל הממ\"ד",
+    "exteriorLabel": "מרפסות",
+    "floorsDisplay": "5",
+    "galleryTitles": [
+     "תוכנית דירת 4 חדרים בקומה 5"
+    ]
+   }
+  },
+  "basel-tel-aviv-5p": {
+   "en": {
+    "title": "4-bedroom apartment on the 4th floor",
+    "orientation": "South, east, north",
+    "parking": "2 robotic parking spaces · 2 balconies of about 9 and 7.5 m² · Master suite, 3 other bedrooms including the Mamad, TV corner",
+    "exteriorLabel": "2 balconies",
+    "floorsDisplay": "4th",
+    "galleryTitles": [
+     "Floor plan of the 4-bedroom apartment on the 4th floor"
+    ]
+   },
+   "he": {
+    "title": "5 חדרים בקומה 4",
+    "orientation": "דרום, מזרח, צפון",
+    "parking": "2 מקומות בחניון רובוטי · 2 מרפסות של כ-9 וכ-7.5 מ\"ר · סוויטת הורים, 3 חדרי שינה נוספים כולל הממ\"ד, פינת טלוויזיה",
+    "exteriorLabel": "2 מרפסות",
+    "floorsDisplay": "4",
+    "galleryTitles": [
+     "תוכנית דירת 5 חדרים בקומה 4"
+    ]
+   }
+  },
+  "basel-tel-aviv-penthouse": {
+   "en": {
+    "title": "3-bedroom penthouse with rooftop pool",
+    "orientation": "4 aspects",
+    "parking": "2 robotic parking spaces · Terrace of about 57 m² and roof terrace of about 81 m² with private pool and outdoor kitchen · Master suite, 2 other bedrooms including the Mamad, laundry room",
+    "exteriorLabel": "Terrace and roof with pool",
+    "floorsDisplay": "6th + roof",
+    "galleryTitles": [
+     "Penthouse floor plan: roof terrace and main floor",
+     "Floor plan of the penthouse main floor",
+     "Floor plan of the roof terrace with pool",
+     "The roof terrace and pool, artist's impression",
+     "Kitchen and living room of the penthouse, artist's impression"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים עם בריכה על הגג",
+    "orientation": "4 כיווני אוויר",
+    "parking": "2 מקומות בחניון רובוטי · מרפסת של כ-57 מ\"ר ומרפסת גג של כ-81 מ\"ר עם בריכה פרטית ומטבח חוץ · סוויטת הורים, 2 חדרי שינה נוספים כולל הממ\"ד, חדר כביסה",
+    "exteriorLabel": "מרפסת וגג עם בריכה",
+    "floorsDisplay": "6 + גג",
+    "galleryTitles": [
+     "תוכנית הפנטהאוז: מרפסת הגג והקומה",
+     "תוכנית קומת הפנטהאוז",
+     "תוכנית מרפסת הגג עם הבריכה",
+     "מרפסת הגג והבריכה, הדמיה",
+     "המטבח והסלון בפנטהאוז, הדמיה"
+    ]
+   }
+  }
+ }
+}
