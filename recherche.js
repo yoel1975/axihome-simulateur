@@ -3,6 +3,25 @@
 // (non multilingues : textes EN/HE dans cardTitleEn/He, cityLineEn/He). Les critères sont dans l'adresse :
 // ?type=neuf|ancien&ville=bat-yam&pieces=3&budget=2-3&livraison=2028&exterieur=1&tri=prix-desc
 // Test sans publication : window.AXR_TEST = { mode: 'page' | 'bar', lang: 'fr' | 'en' | 'he' } avant de charger le script.
+// Pages /en et /he : les liens vers le simulateur (menu, boutons) s'ouvrent dans la même langue (?lang=en|he).
+(function () {
+  var m = location.pathname.match(/^\/(en|he)(\/|$)/);
+  if (!m) return;
+  var L = m[1];
+  function fix(a) {
+    try {
+      var u = new URL(a.href);
+      if (u.hostname !== 'simulateur.axihome.co.il' || /\.js$/.test(u.pathname) || u.searchParams.has('lang')) return;
+      u.searchParams.set('lang', L);
+      a.href = u.toString();
+    } catch (e) {}
+  }
+  function all() { document.querySelectorAll('a[href*="simulateur.axihome.co.il"]').forEach(fix); }
+  function onClick(e) { var a = e.target && e.target.closest && e.target.closest('a[href*="simulateur.axihome.co.il"]'); if (a) fix(a); }
+  document.addEventListener('click', onClick, true);
+  document.addEventListener('auxclick', onClick, true);
+  all(); setTimeout(all, 1500); setTimeout(all, 4000);
+})();
 (function () {
   var TEST = window.AXR_TEST || null;
   var path = location.pathname;
