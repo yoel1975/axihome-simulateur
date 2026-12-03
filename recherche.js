@@ -3,11 +3,11 @@
 // (non multilingues : textes EN/HE dans cardTitleEn/He, cityLineEn/He). Les critères sont dans l'adresse :
 // ?type=neuf|ancien&ville=bat-yam&pieces=3&budget=2-3&livraison=2028&exterieur=1&tri=prix-desc
 // Test sans publication : window.AXR_TEST = { mode: 'page' | 'bar', lang: 'fr' | 'en' | 'he' } avant de charger le script.
-// Pages /en et /he : les liens vers le simulateur (menu, boutons) s'ouvrent dans la même langue (?lang=en|he).
+// Toutes les pages : les liens vers le simulateur (menu, boutons) s'ouvrent dans la langue de la page (?lang=fr|en|he).
+// Sans ?lang=fr, le simulateur prendrait la langue du navigateur (ex. hébreu) depuis une page française.
 (function () {
   var m = location.pathname.match(/^\/(en|he)(\/|$)/);
-  if (!m) return;
-  var L = m[1];
+  var L = m ? m[1] : 'fr';
   function fix(a) {
     try {
       var u = new URL(a.href);
