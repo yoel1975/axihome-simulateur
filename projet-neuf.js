@@ -18,7 +18,7 @@
       key: 'L\'essentiel du projet', fDel: 'Livraison prévue', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
       proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
-      pay2: 'Deux façons de payer', pay: 'Paiement', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous',
+      pay2: 'Deux façons de payer', pay: 'Paiement', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
       plan: 'Plan', p3d: 'Images 3D', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
@@ -37,7 +37,7 @@
       key: 'Project at a glance', fDel: 'Expected delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
       proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
-      pay2: 'Two ways to pay', pay: 'Payment', rest: 'Financed balance', apts: 'The apartments', all: 'All',
+      pay2: 'Two ways to pay', pay: 'Payment', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
       plan: 'Plan', p3d: '3D images', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
       area: 'Built area', ext: 'Outdoor space', fromP: 'From', priceL: 'Price',
@@ -56,7 +56,7 @@
       key: 'הפרויקט במבט אחד', fDel: 'מסירה צפויה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
       proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
-      pay2: 'שתי דרכים לשלם', pay: 'תשלום', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול',
+      pay2: 'שתי דרכים לשלם', pay: 'תשלום', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
       plan: 'תוכנית', p3d: 'הדמיות', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
       area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
@@ -156,10 +156,14 @@
     '#axp .pay{display:grid;grid-template-columns:1fr 1fr;gap:16px}#axp .pay .g h3{margin-top:0}',
     '#axp .sched{display:flex;height:46px;border-radius:14px;overflow:hidden;margin:18px 0 10px}',
     '#axp .sched div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}',
-    '#axp .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}',
-    '#axp .chip{border:1.5px solid var(--line);border-radius:30px;padding:9px 18px;font-size:14.5px;color:var(--ink);background:#fff;cursor:pointer;font-family:inherit;white-space:nowrap}',
-    '#axp .chip.on{border-color:var(--ink);background:var(--ink);color:#fff}',
-    '#axp .chip em{font-style:normal;opacity:.65;margin-left:6px;font-size:13px}',
+    '#axp .chips{display:flex;gap:12px;margin-bottom:28px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}#axp .chips::-webkit-scrollbar{display:none}',
+    '#axp .chip{flex:1 0 150px;min-width:150px;max-width:240px;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px 13px;background:var(--card);cursor:pointer;font-family:inherit;text-align:start;position:relative;overflow:hidden;transition:border-color .15s,background .15s,box-shadow .15s}',
+    '#axp .chip .n{display:block;font-weight:700;font-size:16px;color:var(--ink);line-height:1.2;min-height:2.4em}',
+    '#axp .chip .s{display:block;white-space:nowrap;font-size:13px;color:var(--txt);margin-top:6px}',
+    '#axp .chip .p{display:block;white-space:nowrap;font-size:15px;font-weight:700;color:var(--bord);margin-top:3px}',
+    '#axp .chip:hover{border-color:var(--bord);background:#fff}',
+    '#axp .chip.on{border-color:var(--bord);background:#fff;box-shadow:0 6px 16px rgba(159,32,15,.13)}',
+    '#axp .chip.on:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--bord)}',
     '#axp .typo{display:grid;grid-template-columns:1.35fr 1fr;border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-bottom:26px}',
     '#axp .typo[hidden]{display:none}',
     '#axp .car{position:relative;border-right:1px solid var(--line);padding:22px;min-width:0}',
@@ -212,7 +216,6 @@
     '#axp[dir=rtl] .city,#axp[dir=rtl] .f span,#axp[dir=rtl] .ty,#axp[dir=rtl] .dl span{letter-spacing:0}',
     '#axp[dir=rtl] .car{border-right:0;border-left:1px solid var(--line)}',
     '#axp[dir=rtl] .tabs{left:auto;right:34px}#axp[dir=rtl] .count{right:auto;left:34px}',
-    '#axp[dir=rtl] .chip em{margin-left:0;margin-right:6px}',
     '#axp[dir=rtl] .sched{direction:rtl}',
     '@media (max-width:750px){',
     ' #axp{padding:0 16px 10px}',
@@ -250,7 +253,7 @@
     ' #axp .guar h3{grid-column:2;margin:0;font-size:13.5px;line-height:1.2}',
     ' #axp .guar p{display:none}#axp .guar .sh{display:block;grid-column:2;font-size:12px;line-height:1.3}',
     ' #axp .pay{grid-template-columns:1fr}#axp .pay .g{padding:18px}',
-    ' #axp .chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;scrollbar-width:none}#axp .chips::-webkit-scrollbar{display:none}',
+    ' #axp .chips{margin-right:-16px;gap:10px}#axp .chip{flex:0 0 150px;padding:12px 14px}',
     ' #axp .typo{grid-template-columns:1fr;border-radius:18px}',
     ' #axp .car{border-right:0;border-bottom:1px solid var(--line);padding:0}',
     ' #axp .stage{height:250px;border-radius:0;border:0}',
@@ -436,8 +439,13 @@
 
     if (typos.length) {
       h += '<section id="axp-typos"><h2>' + T.apts + '</h2>' + uline();
-      h += '<div class="chips"><button type="button" class="chip on" data-f="all">' + T.all + '</button>' + typos.map(function (t) {
-        return '<button type="button" class="chip" data-f="' + esc(t._id) + '">' + esc(t.title) + (t.priceFrom ? '<em>' + short(t.priceFrom) + '</em>' : '') + '</button>';
+      var minP = Math.min.apply(null, typos.map(function (t) { return t.priceFrom || Infinity; }));
+      var chip = function (f, on, n, s, pr) {
+        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"><span class="n">' + n + '</span>' +
+          (s ? '<span class="s">' + s + '</span>' : '') + (pr ? '<span class="p">' + T.dès + short(pr) + '</span>' : '') + '</button>';
+      };
+      h += '<div class="chips">' + chip('all', true, T.allApts, T.nTypes(typos.length), isFinite(minP) ? minP : 0) + typos.map(function (t) {
+        return chip(t._id, false, esc(t.title), t.interiorAreaMin ? esc(t.interiorAreaMin) + T.m2 + T.liv : '', t.priceFrom);
       }).join('') + '</div>';
       typos.forEach(function (t, n) {
         var slides = [];
