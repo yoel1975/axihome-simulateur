@@ -1,11 +1,11 @@
 {
  "project": {
   "en": {
-   "title": "HaAtsmaut Avenue — contemporary 10-storey building 200 m from the light rail",
+   "title": "Central Bat Yam, by the light rail — contemporary 10-storey building",
    "subtitle": "On Bat Yam's most sought-after avenue, 200 m from the light rail station closest to Tel Aviv: from 2-bedroom garden apartments to penthouses, delivery expected August 2029",
-   "cityLine": "BAT YAM · HAATSMAUT AVENUE",
+   "cityLine": "BAT YAM · CITY CENTRE",
    "badge": "New development · Expected delivery August 2029",
-   "address": "HaAtsmaut Avenue, Bat Yam",
+   "address": "City centre, Bat Yam",
    "priceFromDisplay": "₪2,650,000",
    "priceNote": "The price you sign is the price you pay, parking included",
    "deliveryDisplay": "August 2029 (expected)",
@@ -14,9 +14,9 @@
    "unitsDisplay": "36 apartments",
    "pricingDisplay": "0% index-linking, parking included",
    "progressDisplay": "Permit granted, works not yet started",
-   "description": "A new 10-storey building with contemporary architecture on HaAtsmaut Avenue, Bat Yam's most sought-after avenue, with its tree-lined central promenade, cafés and shops. It has 36 apartments, from 2-bedroom garden apartments to penthouses with a large terrace. The light rail station closest to Tel Aviv is about 200 m away. The building permit has been granted, works have not started yet and delivery is expected in August 2029. Every apartment has its own safe room (Mamad), outdoor space and a parking space.",
-   "locationText": "HaAtsmaut Avenue, Bat Yam's wide tree-lined avenue, with its central promenade, cafés and shops. The light rail station closest to Tel Aviv is about 200 m away: Neve Tzedek in about twelve minutes.",
-   "neighborhoodText": "Light rail about 200 m away, cafés, shops and services on the avenue, schools and parks within walking distance.",
+   "description": "A new 10-storey building with contemporary architecture in central Bat Yam, a sought-after area with cafés and shops. It has 36 apartments, from 2-bedroom garden apartments to penthouses with a large terrace. The light rail to Tel Aviv is about 200 m away. The building permit has been granted, works have not started yet and delivery is expected in August 2029. Every apartment has its own safe room (Mamad), outdoor space and a parking space.",
+   "locationText": "In central Bat Yam, a sought-after area with cafés and shops. The light rail to Tel Aviv is about 200 m away: Neve Tzedek in about twelve minutes.",
+   "neighborhoodText": "Light rail about 200 m away, cafés, shops and services, schools and parks within walking distance.",
    "opinion": "An address on Bat Yam's most sought-after avenue, the light rail to Tel Aviv 200 m away and contemporary architecture: a location that rents and resells well. The 20/80 payment with no index-linking leaves most of the price to be paid on delivery in 2029, which suits a main home planned ahead as well as an investment.",
    "amenities": "• Safe room (Mamad) in every apartment\n• One parking space for every apartment\n• Balcony, private garden or terrace depending on the apartment\n• Mini-central air conditioning, false ceilings included\n• 80×80 porcelain stoneware floors\n• Electric roller shutters (except Mamad and bathrooms)\n• High-end entrance door, quality interior doors\n• Double-glazed aluminium windows\n• Kitchen from a well-known manufacturer\n• Wall-hung toilets\n• Solar water heater\n• Designer entrance lobby, bike and stroller room\n• Pre-wiring for electric vehicle charging\n• Also available, plans on request: 2-bedroom apartments of 79 m² (from ₪2,850,000), other 3-bedroom apartments of 90 to 108 m² (from ₪3,190,000)",
    "guaranteesShort": "On every payment\nBuilding permit granted\nSet by law\n1 to 7 years, then 3 years",
@@ -35,9 +35,7 @@
    "galleryTitles": [
     "The building, artist's impression",
     "The façade in the evening, artist's impression",
-    "The building on the avenue, artist's impression",
-    "The central promenade of HaAtsmaut Avenue (real photo)",
-    "Café on HaAtsmaut Avenue (real photo)",
+    "The building, artist's impression",
     "The light rail to Tel Aviv (real photo)",
     "Bat Yam beach (real photo)"
    ],
@@ -46,11 +44,11 @@
    ]
   },
   "he": {
-   "title": "שדרות העצמאות — בניין חדש ועכשווי בן 10 קומות, 200 מ׳ מהרכבת הקלה",
+   "title": "מרכז בת ים, ליד הרכבת הקלה — בניין חדש ועכשווי בן 10 קומות",
    "subtitle": "בשדרה המבוקשת ביותר בבת ים, 200 מ׳ מתחנת הרכבת הקלה הקרובה לתל אביב: מדירות 3 חדרים עם גינה ועד פנטהאוזים, מסירה צפויה באוגוסט 2029",
-   "cityLine": "בת ים · שדרות העצמאות",
+   "cityLine": "בת ים · מרכז העיר",
    "badge": "פרויקט חדש · מסירה צפויה באוגוסט 2029",
-   "address": "שדרות העצמאות, בת ים",
+   "address": "מרכז העיר, בת ים",
    "priceFromDisplay": "2,650,000 ₪",
    "priceNote": "המחיר שנחתם הוא המחיר שמשלמים, כולל חניה",
    "deliveryDisplay": "אוגוסט 2029 (הערכה)",
@@ -59,9 +57,9 @@
    "unitsDisplay": "36 דירות",
    "pricingDisplay": "0% הצמדה, כולל חניה",
    "progressDisplay": "היתר התקבל, העבודות טרם החלו",
-   "description": "בניין חדש בן 10 קומות באדריכלות עכשווית בשדרות העצמאות, השדרה המבוקשת ביותר בבת ים, עם שדרת העצים המרכזית, בתי הקפה והחנויות. בבניין 36 דירות, מדירות 3 חדרים עם גינה ועד פנטהאוזים עם מרפסת גדולה. תחנת הרכבת הקלה הקרובה לתל אביב במרחק כ-200 מ׳. היתר הבנייה התקבל, העבודות טרם החלו והמסירה צפויה באוגוסט 2029. לכל דירה ממ\"ד, שטח חוץ וחניה.",
-   "locationText": "שדרות העצמאות, השדרה הרחבה והמוריקה של בת ים, עם שדרת הולכי רגל במרכז, בתי קפה וחנויות. תחנת הרכבת הקלה הקרובה לתל אביב במרחק כ-200 מ׳: נווה צדק בכתריסר דקות.",
-   "neighborhoodText": "הרכבת הקלה במרחק כ-200 מ׳, בתי קפה, חנויות ושירותים בשדרה, בתי ספר ופארקים במרחק הליכה.",
+   "description": "בניין חדש בן 10 קומות באדריכלות עכשווית במרכז בת ים, אזור מבוקש עם בתי קפה וחנויות. בבניין 36 דירות, מדירות 3 חדרים עם גינה ועד פנטהאוזים עם מרפסת גדולה. הרכבת הקלה לתל אביב במרחק כ-200 מ׳. היתר הבנייה התקבל, העבודות טרם החלו והמסירה צפויה באוגוסט 2029. לכל דירה ממ\"ד, שטח חוץ וחניה.",
+   "locationText": "במרכז בת ים, אזור מבוקש עם בתי קפה וחנויות. הרכבת הקלה לתל אביב במרחק כ-200 מ׳: נווה צדק בכתריסר דקות.",
+   "neighborhoodText": "הרכבת הקלה במרחק כ-200 מ׳, בתי קפה, חנויות ושירותים, בתי ספר ופארקים במרחק הליכה.",
    "opinion": "כתובת בשדרה המבוקשת ביותר בבת ים, הרכבת הקלה לתל אביב במרחק 200 מ׳ ואדריכלות עכשווית: מיקום שקל להשכיר ולמכור. תשלום 20/80 ללא הצמדה משאיר את רוב המחיר לתשלום במסירה ב-2029, וזה מתאים גם לדירת מגורים שמתכננים מראש וגם להשקעה.",
    "amenities": "• ממ\"ד בכל דירה\n• חניה לכל דירה\n• מרפסת, גינה פרטית או מרפסת גדולה, לפי הדירה\n• מיזוג מיני מרכזי, כולל תקרות מונמכות\n• ריצוף פורצלן 80×80\n• תריסי גלילה חשמליים (למעט ממ\"ד וחדרים רטובים)\n• דלת כניסה מעוצבת, דלתות פנים איכותיות\n• חלונות אלומיניום עם זיגוג כפול\n• מטבח של יצרן מוכר\n• אסלות תלויות\n• דוד שמש\n• לובי כניסה מעוצב, חדר אופניים ועגלות\n• הכנה לעמדת טעינה לרכב חשמלי\n• זמינות גם, תוכניות לפי בקשה: דירות 3 חדרים של 79 מ\"ר (החל מ-2,850,000 ₪), דירות 4 חדרים נוספות של 90 עד 108 מ\"ר (החל מ-3,190,000 ₪)",
    "guaranteesShort": "על כל תשלום\nהיתר בנייה התקבל\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
@@ -80,9 +78,7 @@
    "galleryTitles": [
     "הבניין, הדמיה",
     "החזית בערב, הדמיה",
-    "הבניין בשדרה, הדמיה",
-    "שדרת העצים של שדרות העצמאות (צילום אמיתי)",
-    "בית קפה בשדרות העצמאות (צילום אמיתי)",
+    "הבניין, הדמיה",
     "הרכבת הקלה לתל אביב (צילום אמיתי)",
     "חוף בת ים (צילום אמיתי)"
    ],

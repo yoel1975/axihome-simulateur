@@ -1,11 +1,11 @@
 {
  "project": {
   "en": {
-   "title": "Harav Kook — new 9-storey building, from 1-bedroom apartments to penthouses",
+   "title": "Central Bat Yam — new 9-storey building, from 1-bedroom apartments to penthouses",
    "subtitle": "In central Bat Yam, on a quiet street, 500 m from the sea and 200 m from the light rail",
    "cityLine": "BAT YAM · CITY CENTRE",
    "badge": "New development · Expected delivery end of 2029",
-   "address": "Harav Kook St, Bat Yam",
+   "address": "City centre, Bat Yam",
    "priceFromDisplay": "1,940,000 ₪",
    "priceNote": "The price you sign is the price you pay",
    "deliveryDisplay": "End of 2029 (estimate)",
@@ -13,8 +13,8 @@
    "typologiesDisplay": "1 to 4 bedrooms · gardens · penthouses",
    "unitsDisplay": "39 apartments",
    "pricingDisplay": "0% indexation",
-   "description": "In the heart of Bat Yam, on a quiet street off Balfour Street, the city's main shopping street, a new 9-storey building is under construction. From 1-bedroom apartments to penthouses, including garden apartments, every home has its own safe room (Mamad) and outdoor space: a terrace, a garden or a roof terrace.",
-   "locationText": "A quiet residential street off Balfour Street, Bat Yam's central shopping street. The light rail is 200 m away for a car-free ride to Tel Aviv, and the beach is 500 m away.",
+   "description": "In the heart of Bat Yam, on a quiet street a short walk from the city's main shopping street, a new 9-storey building is under construction. From 1-bedroom apartments to penthouses, including garden apartments, every home has its own safe room (Mamad) and outdoor space: a terrace, a garden or a roof terrace.",
+   "locationText": "A quiet residential street in central Bat Yam, a short walk from the main shopping street. The light rail is 200 m away to reach Tel Aviv without a car, and the beach 500 m.",
    "opinion": "A convenient address in central Bat Yam: a quiet street, the sea and the light rail within walking distance, and only 20% to pay at signing, at a price that is not index-linked.",
    "amenities": "• Safe room (Mamad) in every apartment\n• One underground parking space for every apartment\n• Terrace, private garden or roof terrace depending on the apartment\n• Mini-central air conditioning, dropped ceilings included\n• 80×80 porcelain stoneware floors\n• Electric roller shutters (except Mamad and wet rooms)\n• High-end entrance door, quality interior doors\n• Double-glazed aluminium windows\n• Kitchen by a well-known manufacturer\n• Wall-hung toilets\n• Solar water heater\n• Insulated stone facade\n• Designer entrance lobby, underground parking, bike and stroller room\n• Pre-wiring for electric car charging",
    "guaranteesShort": "On every payment\nSigned price = price paid\nSet by law\n1 to 7 years, then 3 years",
@@ -26,9 +26,9 @@
    "pay1Text": "20% at signing, 80% on delivery.",
    "pay2Title": "25 / 25 / 50",
    "pay2Text": "25% at signing, 25% one year later, 50% on delivery.",
-   "neighborhoodText": "Beach and promenade 500 m away, light rail 200 m away, and the shops, cafés and services of Balfour Street just around the corner.",
+   "neighborhoodText": "Beach and promenade 500 m away, light rail 200 m away, and shops, cafés and services just around the corner.",
    "galleryTitles": [
-    "Harav Kook St, artist's impression",
+    "The building from the street, artist's impression",
     "Street facade, artist's impression",
     "The building, artist's impression"
    ],
@@ -38,11 +38,11 @@
    "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
   },
   "he": {
-   "title": "הרב קוק — בניין חדש בן 9 קומות, מדירות 2 חדרים ועד פנטהאוזים",
+   "title": "מרכז בת ים — בניין חדש בן 9 קומות, מדירות 2 חדרים ועד פנטהאוזים",
    "subtitle": "במרכז בת ים, ברחוב שקט, 500 מ׳ מהים ו-200 מ׳ מהרכבת הקלה",
    "cityLine": "בת ים · מרכז העיר",
    "badge": "פרויקט חדש · מסירה צפויה בסוף 2029",
-   "address": "רחוב הרב קוק, בת ים",
+   "address": "מרכז העיר, בת ים",
    "priceFromDisplay": "1,940,000 ₪",
    "priceNote": "המחיר שנחתם הוא המחיר שמשלמים",
    "deliveryDisplay": "סוף 2029 (הערכה)",
@@ -50,8 +50,8 @@
    "typologiesDisplay": "2 עד 5 חדרים · גינות · פנטהאוזים",
    "unitsDisplay": "39 דירות",
    "pricingDisplay": "0% הצמדה למדד",
-   "description": "בלב בת ים, ברחוב שקט הניצב לרחוב בלפור, רחוב הקניות המרכזי של העיר, נבנה בניין חדש בן 9 קומות. מדירות 2 חדרים ועד פנטהאוזים, כולל דירות גן, לכל דירה ממ\"ד ושטח חוץ: מרפסת, גינה או מרפסת גג.",
-   "locationText": "רחוב מגורים שקט הניצב לרחוב בלפור, רחוב הקניות המרכזי של בת ים. הרכבת הקלה במרחק 200 מ׳ ומגיעה לתל אביב בלי רכב, והחוף במרחק 500 מ׳.",
+   "description": "בלב בת ים, ברחוב שקט צעדים ספורים מרחוב הקניות המרכזי של העיר, נבנה בניין חדש בן 9 קומות. מדירות 2 חדרים ועד פנטהאוזים, כולל דירות גן, לכל דירה ממ\"ד ושטח חוץ: מרפסת, גינה או מרפסת גג.",
+   "locationText": "רחוב מגורים שקט במרכז בת ים, צעדים ספורים מרחוב הקניות המרכזי. הרכבת הקלה במרחק 200 מ׳ ומגיעה לתל אביב בלי רכב, והחוף במרחק 500 מ׳.",
    "opinion": "כתובת נוחה במרכז בת ים: רחוב שקט, הים והרכבת הקלה במרחק הליכה, ורק 20% לתשלום בחתימה, במחיר שאינו צמוד למדד.",
    "amenities": "• ממ\"ד בכל דירה\n• חניה תת-קרקעית לכל דירה\n• מרפסת, גינה פרטית או מרפסת גג, לפי הדירה\n• מיזוג מיני מרכזי, כולל תקרות מונמכות\n• ריצוף פורצלן 80×80\n• תריסי גלילה חשמליים (למעט ממ\"ד וחדרים רטובים)\n• דלת כניסה מעוצבת, דלתות פנים איכותיות\n• חלונות אלומיניום עם זיגוג כפול\n• מטבח של יצרן מוכר\n• אסלות תלויות\n• דוד שמש\n• חזית אבן עם בידוד\n• לובי כניסה מעוצב, חניון תת-קרקעי, חדר אופניים ועגלות\n• הכנה לעמדת טעינה לרכב חשמלי",
    "guaranteesShort": "על כל תשלום\nהמחיר שנחתם = המחיר שמשלמים\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
@@ -63,9 +63,9 @@
    "pay1Text": "20% בחתימה, 80% במסירה.",
    "pay2Title": "25 / 25 / 50",
    "pay2Text": "25% בחתימה, 25% כעבור שנה, 50% במסירה.",
-   "neighborhoodText": "החוף והטיילת במרחק 500 מ׳, הרכבת הקלה במרחק 200 מ׳, והחנויות, בתי הקפה והשירותים של רחוב בלפור ממש קרוב.",
+   "neighborhoodText": "החוף והטיילת במרחק 500 מ׳, הרכבת הקלה במרחק 200 מ׳, וחנויות, בתי קפה ושירותים ממש קרוב.",
    "galleryTitles": [
-    "רחוב הרב קוק, הדמיה",
+    "הבניין מהרחוב, הדמיה",
     "החזית לרחוב, הדמיה",
     "הבניין, הדמיה"
    ],
