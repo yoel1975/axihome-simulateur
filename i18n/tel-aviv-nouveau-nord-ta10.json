@@ -151,7 +151,7 @@
         "exteriorLabel": "Terraces",
         "floorsDisplay": "8th",
         "galleryTitles": [
-          "Plan of the 2.5-bedroom penthouse"
+          "3D view of the 2.5-bedroom penthouse, based on the plan"
         ]
       },
       "he": {
@@ -160,7 +160,7 @@
         "exteriorLabel": "מרפסות",
         "floorsDisplay": "8",
         "galleryTitles": [
-          "תוכנית פנטהאוז 3.5 חדרים"
+          "הדמיית תלת-ממד של פנטהאוז 3.5 חדרים, לפי התוכנית"
         ]
       }
     },
@@ -171,7 +171,8 @@
         "exteriorLabel": "Terraces and roof",
         "floorsDisplay": "8th + roof",
         "galleryTitles": [
-          "Plan of the penthouse with roof terrace"
+          "3D view of the penthouse floor, based on the plan",
+          "3D view of the roof terrace, based on the plan"
         ]
       },
       "he": {
@@ -180,7 +181,8 @@
         "exteriorLabel": "מרפסות וגג",
         "floorsDisplay": "8 + גג",
         "galleryTitles": [
-          "תוכנית פנטהאוז עם גג"
+          "הדמיית תלת-ממד של קומת הפנטהאוז, לפי התוכנית",
+          "הדמיית תלת-ממד של הגג, לפי התוכנית"
         ]
       }
     },
