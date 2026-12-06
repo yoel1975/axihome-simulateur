@@ -1,0 +1,188 @@
+{
+  "project": {
+    "en": {
+      "g1Title": "Bank guarantee",
+      "g1Text": "Every payment you make is covered by a bank guarantee (Sale Law).",
+      "g3Title": "Compensation for delays",
+      "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+      "g4Title": "Guarantees after delivery",
+      "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
+      "guaranteesShort": "On every payment\nPermit granted\nSet by law\n1 to 7 years, then 3 years",
+      "title": "New North — boutique building of 28 homes, from 1-bedroom flats to a penthouse with roof terrace",
+      "subtitle": "In Tel Aviv's New North, a few minutes' walk from Kikar Hamedina and Yarkon Park: 1, 2 and 3-bedroom flats, a garden apartment and penthouses. Permit granted, underground parking included with every home",
+      "cityLine": "TEL AVIV · NEW NORTH",
+      "badge": "New apartments · Permit granted · Parking included",
+      "address": "New North, Tel Aviv",
+      "priceFromDisplay": "₪2,890,000",
+      "priceNote": "Prices incl. VAT, parking included",
+      "deliveryDisplay": "Mid-2030 (forecast)",
+      "floorsDisplay": "8 floors",
+      "typologiesDisplay": "1, 2 and 3-bedroom flats and penthouses",
+      "unitsDisplay": "28 homes",
+      "pricingDisplay": "20/30/50",
+      "progressDisplay": "Permit granted",
+      "description": "A boutique building of only 28 homes over 8 floors, in a green residential area of Tel Aviv's New North. The mix ranges from 1-bedroom flats to a penthouse with a private roof terrace, including family 3-bedroom apartments with large balconies and a garden apartment. High-end finishes, a designed lobby and underground parking: every home is sold with its own space. The building permit has been granted; delivery is expected in about three and a half years.",
+      "locationText": "In Tel Aviv's New North, a residential area popular with families. According to the developer, everything is within walking distance: Yarkon Park for a morning run, the new country club (pool and gym), the cafés and shops of Kikar Hamedina, schools, public gardens and children's activities.",
+      "neighborhoodText": "Yarkon Park, Kikar Hamedina and its shops, cafés and restaurants, schools and public gardens, country club with pool, quiet neighbourhood feel.",
+      "opinion": "For a new-build project with a permit in Tel Aviv, prices are reasonable: about ₪62,800/m² for the 1-bedroom and ₪64,200/m² for the 3-bedroom, parking included, well below the ₪75,000 to ₪80,000/m² of the new projects we offer in the Old North. The garden apartment (about ₪70,200/m² excluding the garden) and the penthouses (₪80,000 to ₪89,000/m² excluding terraces) target a more upscale clientele. The 20/30/50 payment leaves half of the price until delivery. Displayed prices are starting prices: ask for the exact price of the floor you are interested in.",
+      "amenities": "• Boutique building: 28 homes over 8 floors\n• Designed entrance lobby, high-end finishes\n• Underground parking: one space included with every home\n• Safe room (mamad) in every home\n• Balconies of 9 to 18.5 m² depending on the type\n• Garden apartment with a private garden of about 71 m²\n• Penthouses on the 8th floor with two terraces, one with a private roof terrace of about 56 m²",
+      "g2Title": "Permit granted",
+      "g2Text": "The building permit has been granted. Delivery is expected in about three and a half years, around mid-2030.",
+      "pay1Title": "20 / 30 / 50",
+      "pay1Text": "20% on signing, 30% two years later, 50% on delivery: half of the price is only paid when you get the keys.",
+      "pay2Title": "Parking included",
+      "pay2Text": "Every home is sold with an underground parking space, included in the price.",
+      "galleryTitles": [
+        "The 8-storey building in the evening, artist's impression",
+        "The façade and its balconies, artist's impression",
+        "Living room and open kitchen of a 3-bedroom flat, artist's impression",
+        "Penthouse living room with open views, artist's impression",
+        "The penthouse's private roof terrace, artist's impression",
+        "Living room of a garden apartment opening onto the garden, artist's impression"
+      ]
+    },
+    "he": {
+      "g1Title": "ערבות בנקאית",
+      "g1Text": "כל תשלום שלכם מוגן בערבות בנקאית (חוק המכר).",
+      "g3Title": "פיצוי על איחור",
+      "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
+      "g4Title": "אחריות לאחר המסירה",
+      "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
+      "guaranteesShort": "על כל תשלום\nהיתר התקבל\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
+      "title": "הצפון החדש — בניין בוטיק של 28 דירות, מדירת 2 חדרים ועד פנטהאוז עם גג",
+      "subtitle": "בצפון החדש של תל אביב, דקות הליכה מכיכר המדינה ומפארק הירקון: דירות 2, 3 ו-4 חדרים, דירת גן ופנטהאוזים. היתר בנייה התקבל, חניה תת-קרקעית לכל דירה",
+      "cityLine": "תל אביב · הצפון החדש",
+      "badge": "דירות חדשות · היתר בנייה · חניה כלולה",
+      "address": "הצפון החדש, תל אביב",
+      "priceFromDisplay": "⁦2,890,000 ₪⁩",
+      "priceNote": "המחירים כוללים מע\"מ וחניה",
+      "deliveryDisplay": "אמצע 2030 (הערכה)",
+      "floorsDisplay": "8 קומות",
+      "typologiesDisplay": "2, 3 ו-4 חדרים ופנטהאוזים",
+      "unitsDisplay": "28 דירות",
+      "pricingDisplay": "20/30/50",
+      "progressDisplay": "היתר בנייה התקבל",
+      "description": "בניין בוטיק של 28 דירות בלבד ב-8 קומות, באזור מגורים ירוק בצפון החדש של תל אביב. התמהיל כולל דירות 2 חדרים, דירות 4 חדרים משפחתיות עם מרפסת גדולה, דירת גן ופנטהאוז עם גג פרטי. גימור ברמה גבוהה, לובי מעוצב וחניון תת-קרקעי: כל דירה נמכרת עם חניה. היתר הבנייה התקבל; המסירה צפויה בעוד כשלוש שנים וחצי.",
+      "locationText": "בצפון החדש של תל אביב, אזור מגורים מבוקש בקרב משפחות. לדברי היזם, הכול במרחק הליכה: פארק הירקון לריצת בוקר, הקאנטרי החדש (בריכה וחדר כושר), בתי הקפה והחנויות של כיכר המדינה, בתי ספר, גינות וחוגים לילדים.",
+      "neighborhoodText": "פארק הירקון, כיכר המדינה וחנויותיה, בתי קפה ומסעדות, בתי ספר וגינות, קאנטרי עם בריכה, אווירה שכונתית שקטה.",
+      "opinion": "לפרויקט חדש עם היתר בתל אביב, המחירים סבירים: כ-62,800 ₪ למ\"ר לדירת 2 חדרים וכ-64,200 ₪ למ\"ר לדירת 4 חדרים, כולל חניה, נמוך משמעותית מ-75,000 עד 80,000 ₪ למ\"ר בפרויקטים החדשים שאנו משווקים בצפון הישן. דירת הגן (כ-70,200 ₪ למ\"ר ללא הגינה) והפנטהאוזים (80,000 עד 89,000 ₪ למ\"ר ללא המרפסות) פונים לקהל יוקרתי יותר. תנאי התשלום 20/30/50 משאירים מחצית מהמחיר למסירה. המחירים המוצגים הם מחירי \"החל מ\": בקשו את המחיר המדויק לקומה שמעניינת אתכם.",
+      "amenities": "• בניין בוטיק: 28 דירות ב-8 קומות\n• לובי כניסה מעוצב, גימור ברמה גבוהה\n• חניון תת-קרקעי: חניה אחת כלולה לכל דירה\n• ממ\"ד בכל דירה\n• מרפסות של 9 עד 18.5 מ\"ר לפי סוג הדירה\n• דירת גן עם גינה פרטית של כ-71 מ\"ר\n• פנטהאוזים בקומה 8 עם שתי מרפסות, אחד מהם עם גג פרטי של כ-56 מ\"ר",
+      "g2Title": "היתר בנייה התקבל",
+      "g2Text": "היתר הבנייה התקבל. המסירה צפויה בעוד כשלוש שנים וחצי, בסביבות אמצע 2030.",
+      "pay1Title": "20 / 30 / 50",
+      "pay1Text": "20% בחתימה, 30% כעבור שנתיים, 50% במסירה: מחצית מהמחיר משולמת רק בקבלת המפתח.",
+      "pay2Title": "חניה כלולה",
+      "pay2Text": "כל דירה נמכרת עם חניה בחניון התת-קרקעי, כלולה במחיר.",
+      "galleryTitles": [
+        "הבניין בן 8 הקומות בשעות הערב, הדמיה",
+        "החזית והמרפסות, הדמיה",
+        "סלון ומטבח פתוח בדירת 4 חדרים, הדמיה",
+        "סלון הפנטהאוז עם נוף פתוח, הדמיה",
+        "הגג הפרטי של הפנטהאוז, הדמיה",
+        "סלון דירת גן הפתוח לגינה, הדמיה"
+      ]
+    }
+  },
+  "typologies": {
+    "jabotinsky-tel-aviv-2p": {
+      "en": {
+        "title": "1-bedroom flat, floors 1 to 3",
+        "parking": "1 underground parking space · Balcony of about 9 m² · Bedroom is the safe room (mamad)",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "1st to 3rd",
+        "galleryTitles": [
+          "Plan of the 1-bedroom flat"
+        ]
+      },
+      "he": {
+        "title": "דירת 2 חדרים, קומות 1 עד 3",
+        "parking": "חניה אחת בחניון תת-קרקעי · מרפסת של כ-9 מ\"ר · חדר השינה הוא הממ\"ד",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "1 עד 3",
+        "galleryTitles": [
+          "תוכנית דירת 2 חדרים"
+        ]
+      }
+    },
+    "jabotinsky-tel-aviv-3p-jardin": {
+      "en": {
+        "title": "2-bedroom garden apartment",
+        "parking": "1 underground parking space · Private garden of about 71.5 m² with terrace · Master suite, second bedroom is the safe room",
+        "exteriorLabel": "Garden",
+        "floorsDisplay": "Ground floor",
+        "galleryTitles": [
+          "Plan of the 2-bedroom garden apartment"
+        ]
+      },
+      "he": {
+        "title": "דירת גן 3 חדרים",
+        "parking": "חניה אחת בחניון תת-קרקעי · גינה פרטית של כ-71.5 מ\"ר עם דק · סוויטת הורים, חדר שני הוא הממ\"ד",
+        "exteriorLabel": "גינה",
+        "floorsDisplay": "קרקע",
+        "galleryTitles": [
+          "תוכנית דירת גן 3 חדרים"
+        ]
+      }
+    },
+    "jabotinsky-tel-aviv-4p": {
+      "en": {
+        "title": "3-bedroom flat, floors 4 to 7",
+        "parking": "1 underground parking space · Large balcony of about 18.5 m² · Master suite, 2 other bedrooms including the safe room",
+        "exteriorLabel": "Balcony",
+        "floorsDisplay": "4th to 7th",
+        "galleryTitles": [
+          "Plan of the 3-bedroom flat"
+        ]
+      },
+      "he": {
+        "title": "דירת 4 חדרים, קומות 4 עד 7",
+        "parking": "חניה אחת בחניון תת-קרקעי · מרפסת גדולה של כ-18.5 מ\"ר · סוויטת הורים ו-2 חדרי שינה נוספים כולל הממ\"ד",
+        "exteriorLabel": "מרפסת",
+        "floorsDisplay": "4 עד 7",
+        "galleryTitles": [
+          "תוכנית דירת 4 חדרים"
+        ]
+      }
+    },
+    "jabotinsky-tel-aviv-penthouse-3-5p": {
+      "en": {
+        "title": "2.5-bedroom penthouse on the 8th floor",
+        "parking": "1 underground parking space · Two terraces of about 27.5 and 18 m²",
+        "exteriorLabel": "Terraces",
+        "floorsDisplay": "8th",
+        "galleryTitles": [
+          "Plan of the 2.5-bedroom penthouse"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 3.5 חדרים בקומה 8",
+        "parking": "חניה אחת בחניון תת-קרקעי · שתי מרפסות של כ-27.5 ו-18 מ\"ר",
+        "exteriorLabel": "מרפסות",
+        "floorsDisplay": "8",
+        "galleryTitles": [
+          "תוכנית פנטהאוז 3.5 חדרים"
+        ]
+      }
+    },
+    "jabotinsky-tel-aviv-penthouse-toit": {
+      "en": {
+        "title": "3-bedroom penthouse with roof terrace",
+        "parking": "1 underground parking space · Terraces of about 27.5 and 18 m² · Private roof terrace of about 56.5 m² reached by an inner staircase",
+        "exteriorLabel": "Terraces and roof",
+        "floorsDisplay": "8th + roof",
+        "galleryTitles": [
+          "Plan of the penthouse with roof terrace"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 4 חדרים עם גג",
+        "parking": "חניה אחת בחניון תת-קרקעי · מרפסות של כ-27.5 ו-18 מ\"ר · גג פרטי של כ-56.5 מ\"ר עם מדרגות פנימיות",
+        "exteriorLabel": "מרפסות וגג",
+        "floorsDisplay": "8 + גג",
+        "galleryTitles": [
+          "תוכנית פנטהאוז עם גג"
+        ]
+      }
+    }
+  }
+}
