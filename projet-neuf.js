@@ -217,6 +217,8 @@
     '#axp[dir=rtl] .car{border-right:0;border-left:1px solid var(--line)}',
     '#axp[dir=rtl] .tabs{left:auto;right:34px}#axp[dir=rtl] .count{right:auto;left:34px}',
     '#axp[dir=rtl] .sched{direction:rtl}',
+    // Ordinateur : les cartes des types passent à la ligne (pas de défilement horizontal caché) ; mobile : glissé au doigt inchangé.
+    '@media (min-width:751px){#axp .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));overflow:visible;padding-bottom:0}#axp .chip{min-width:0;max-width:none}}',
     '@media (max-width:750px){',
     ' #axp{padding:0 16px 10px}',
     ' #axp .hwrap{margin:0 -16px}',
