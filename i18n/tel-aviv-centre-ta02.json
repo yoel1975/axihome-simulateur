@@ -135,7 +135,8 @@
     "floorsDisplay": "4th and 5th (duplex)",
     "galleryTitles": [
      "Floor plan, 3-bedroom duplex"
-    ]
+    ],
+    "typeLetter": "Duplex"
    },
    "he": {
     "title": "דופלקס 4 חדרים",
@@ -145,7 +146,8 @@
     "floorsDisplay": "4 ו-5 (דופלקס)",
     "galleryTitles": [
      "תוכנית דופלקס 4 חדרים"
-    ]
+    ],
+    "typeLetter": "דופלקס"
    }
   }
  }
