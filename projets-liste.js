@@ -76,14 +76,16 @@
     var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
     var L = lang === 'he' ? {
       m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
-      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
+      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', dev: 'צפי היזם', apr: function (n) { return n + ' חודשים מקבלת ההיתר'; }, env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
     } : {
       m: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
+      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', dev: "developer's estimate", apr: function (n) { return n + ' months after the permit'; }, env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
     };
     s = s.replace(/^fin\s+/i, L.fin + ' ').replace(/^d[ée]but\s+/i, L.debut + ' ')
       .replace(/^mi-\s*/i, lang === 'he' ? L.mi + ' ' : L.mi);
     s = s.replace(/^([a-zéûè]+)(?=\s+20\d\d)/i, function (w) { var k = MO.indexOf(w.toLowerCase()); return k < 0 ? w : L.m[k]; });
+    s = s.replace(/pr[ée]vision du promoteur/gi, L.dev).replace(/(\d+)\s+mois\s+apr[èe]s\s+(?:l[ae]\s+)?permis/gi, function (a, n) { return L.apr(n); })
+      .replace(/\s+:\s*/g, ': ');
     s = s.replace(/pr[ée]vision/gi, L.prev).replace(/environ\s+(\d+)\s+ans?/gi, function (a, n) { return L.env(n); })
       .replace(/phase\s+(\d+)/gi, function (a, n) { return L.phase + ' ' + n; });
     return s;
