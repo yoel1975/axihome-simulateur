@@ -628,3 +628,68 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
   setTimeout(go, 3000);
 })();
+// Fiches de revente : section « Visite vidéo » séparée des photos.
+// Lit le champ CMS Properties.videos ([{src, poster, title}]) ; à défaut, reprend les vidéos de la galerie
+// (wix:video://v1/<id>/...). Lecteur vidéo natif (lecture sur place, aussi sur mobile), placé juste au-dessus du titre « Photos ».
+(function () {
+  var m = location.pathname.match(/^\/(?:(en|he)\/)?properties\/([^\/?#]+)/);
+  if (!m) return;
+  var L = m[1] || 'fr', SLUG = decodeURIComponent(m[2]);
+  var CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1', API = 'https://www.wixapis.com';
+  var TT = { fr: 'Visite vidéo', en: 'Video tour', he: 'סיור וידאו' }[L];
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fromGallery(g) {
+    return (g || []).filter(function (x) { return x && x.type === 'video' && /^wix:video:\/\/v1\//.test(x.src || ''); }).map(function (x) {
+      var id = x.src.replace('wix:video://v1/', '').split('/')[0];
+      var pu = (x.src.match(/posterUri=([^&]+)/) || [])[1];
+      return { src: 'https://video.wixstatic.com/video/' + id + '/480p/mp4/file.mp4', poster: pu ? 'https://static.wixstatic.com/media/' + pu : '' };
+    });
+  }
+  function photosTitle() {
+    var hs = document.querySelectorAll('main h2');
+    for (var i = 0; i < hs.length; i++) if (/^(Photos|תמונות|Gallery|Galerie photos?)$/i.test(hs[i].textContent.trim())) return hs[i];
+    return null;
+  }
+  function render(vids) {
+    var st = document.createElement('style');
+    st.textContent = [
+      '#axv{max-width:980px;margin:0 auto;padding:0 0 36px;text-align:center;font-family:oktah-round,Onest,Arial,sans-serif}',
+      '#axv h2{font-size:32px;font-weight:700;margin:0;color:#00050B}',
+      '#axv .ul{width:160px;height:3px;background:#1F7A8C;margin:14px auto 28px;border-radius:2px}',
+      '#axv .vv{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}',
+      '#axv figure{margin:0;width:320px;max-width:100%}',
+      '#axv video{width:100%;aspect-ratio:9/16;background:#000;border-radius:20px;display:block;object-fit:cover}',
+      '#axv figcaption{font-size:14px;margin-top:8px;color:#4A5563}',
+      '@media (max-width:750px){#axv h2{font-size:26px}#axv figure{width:100%}}'
+    ].join('\n');
+    var root = document.createElement('div'); root.id = 'axv'; if (L === 'he') root.setAttribute('dir', 'rtl');
+    root.innerHTML = '<h2>' + TT + '</h2><div class="ul"></div><div class="vv">' + vids.map(function (v) {
+      return '<figure><video controls playsinline preload="metadata"' + (v.poster ? ' poster="' + esc(v.poster) + '"' : '') + ' src="' + esc(v.src) + '"></video>' +
+        (v.title && v.title !== 'Visite vidéo' ? '<figcaption>' + esc(v.title) + '</figcaption>' : '') + '</figure>';
+    }).join('') + '</div>';
+    function place() {
+      if (root.isConnected) return true;
+      // dans le bloc texte du titre « Photos » : la mise en page Wix (grille) garde alors l'ordre et la hauteur
+      var h = photosTitle(); if (!h || !h.parentNode) return false;
+      if (!document.getElementById('axv-st')) { st.id = 'axv-st'; document.head.appendChild(st); }
+      h.parentNode.insertBefore(root, h); return true;
+    }
+    var t0 = Date.now(), keep = setInterval(function () { if (Date.now() - t0 > 30000) { clearInterval(keep); return; } place(); }, 400);
+    place();
+  }
+  fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CLIENT, grantType: 'anonymous' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (tk) {
+      return fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': tk.access_token },
+        body: JSON.stringify({ dataCollectionId: 'Properties', query: { filter: { _slug: SLUG }, paging: { limit: 1 } } }) });
+    })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      var p = ((j.dataItems || [])[0] || {}).data; if (!p) return;
+      var v = p.videos; if (typeof v === 'string') { try { v = JSON.parse(v); } catch (e) { v = null; } }
+      v = (v || []).filter(function (x) { return x && x.src; });
+      if (!v.length) v = fromGallery(p.gallery);
+      if (v.length) render(v);
+    })
+    .catch(function () {});
+})();
