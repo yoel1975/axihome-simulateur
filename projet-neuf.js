@@ -10,7 +10,7 @@
   var SIM = 'https://simulateur.axihome.co.il/';
 
   // Textes fixes de la page dans les 3 langues (les textes du projet viennent du CMS, voir tr()).
-  var T = {
+  var TT = {
     fr: {
       synth: 'Image de synthèse, non contractuelle', allPh: function (n) { return 'Voir les ' + n + ' photos'; },
       from: 'Appartements à partir de', helpMsg: function (n) { return 'Je souhaite être accompagné(e) pour le projet ' + n + '.'; }, help: 'Être accompagné',
@@ -28,7 +28,11 @@
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
       close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié',
-      short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²'
+      short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²',
+      nLots: function (n) { return n + ' lots disponibles'; }, seeU: 'Voir les étages disponibles et leurs prix',
+      fl: function (f) { return f === 0 ? 'RDC' : f < 0 ? 'Niveau ' + f : f === 1 ? '1er' : f + 'e'; },
+      atFl: function (f) { return f === 0 ? 'rez-de-chaussée' : f < 0 ? 'niveau ' + f : (f === 1 ? '1er' : f + 'e') + ' étage'; },
+      and: ' et ', uLot: 'Lot', uOr: 'Orientation', uExt: 'Extérieur', OR: { N: 'N', S: 'S', E: 'E', O: 'O' }
     },
     en: {
       synth: 'Artist\'s impression, not contractual', allPh: function (n) { return 'See all ' + n + ' photos'; },
@@ -47,7 +51,11 @@
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
       close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied',
-      short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²'
+      short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²',
+      nLots: function (n) { return n + ' units available'; }, seeU: 'See the available floors and prices',
+      fl: function (f) { if (f === 0) return 'Ground'; if (f < 0) return 'Level ' + f; var m = f % 100; return f + (m > 10 && m < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][f % 10] || 'th'); },
+      atFl: function (f) { return f === 0 ? 'ground floor' : f < 0 ? 'level ' + f : this.fl(f) + ' floor'; },
+      and: ' and ', uLot: 'Unit', uOr: 'Facing', uExt: 'Outdoor', OR: { N: 'N', S: 'S', E: 'E', O: 'W' }
     },
     he: {
       synth: 'הדמיה, אינה מחייבת', allPh: function (n) { return 'לכל ' + n + ' התמונות'; },
@@ -66,9 +74,14 @@
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
       close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק',
-      short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר'
+      short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר',
+      nLots: function (n) { return n + ' דירות זמינות'; }, seeU: 'לקומות הזמינות ולמחירים',
+      fl: function (f) { return f === 0 ? 'קרקע' : String(f); },
+      atFl: function (f) { return f === 0 ? 'קומת קרקע' : 'קומה ' + f; },
+      and: ' ו-', uLot: 'דירה', uOr: 'כיוונים', uExt: 'שטח חוץ', OR: { N: 'צ', S: 'ד', E: 'מז', O: 'מע' }
     }
-  }[LANG];
+  };
+  var T = TT[LANG];
   var RTL = LANG === 'he';
   // Traductions EN/HE : fichier i18n/<slug>.json de ce dépôt,
   // { "project": { "en": {champ: texte}, "he": {...} }, "typologies": { "<_id>": { "en": {...}, "he": {...} } } }.
@@ -195,6 +208,15 @@
     '#axp .avail{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#1F7A45;margin-bottom:18px}',
     '#axp .avail:before{content:"";width:8px;height:8px;border-radius:50%;background:#2FA866}',
     '#axp .btns{display:flex;flex-direction:column;gap:10px;margin-top:auto}',
+    '#axp .nl{align-self:flex-start;margin:8px 0 2px;padding:4px 12px;border-radius:999px;background:#E3F4EA;color:#1F7A45;font-size:13px;font-weight:700}',
+    '#axp .units{overflow-x:auto;margin:-6px 0 18px;border:1px solid var(--line);border-radius:10px;background:#fff}',
+    '#axp .units summary{cursor:pointer;padding:10px 14px;font-size:14px;font-weight:700;color:var(--teal);list-style:none}',
+    '#axp .units summary::-webkit-details-marker{display:none}',
+    '#axp .units summary:after{content:"▾";margin-inline-start:8px}#axp .units[open] summary:after{content:"▴"}',
+    '#axp .units table{width:100%;border-collapse:collapse;font-size:14px}',
+    '#axp .units th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;text-align:start;padding:6px 14px;border-top:1px solid var(--line)}',
+    '#axp .units td{padding:7px 14px;border-top:1px solid var(--line);color:var(--ink);white-space:nowrap}',
+    '#axp .units td:last-child,#axp .units th:last-child{text-align:end;font-weight:700}',
     '#axp .more{text-align:center}',
     '#axp .more button{border:1.5px solid var(--ink);border-radius:30px;padding:11px 26px;color:var(--ink);font-size:15px;background:#fff;cursor:pointer;font-family:inherit}',
     '#axp .map{height:360px;border-radius:24px;overflow:hidden;background:#E9EEF2}',
@@ -313,6 +335,35 @@
   }
   function price(n) { return '\u2066' + Math.round(n).toLocaleString(LANG === 'fr' ? 'fr-FR' : 'en-US').replace(/[\u00a0\u202f ]/g, '\u00a0') + '\u00a0₪\u2069'; }
   function short(n) { return T.short(n); }
+  // Lots disponibles d'un appartement type (champ CMS « units » : [{lot, floor, price, area?, ext?, orient?}]).
+  function unitsOf(t) {
+    return (Array.isArray(t.units) ? t.units : []).filter(function (u) { return u && u.floor != null && !isNaN(+u.floor); })
+      .slice().sort(function (a, b) { return (+a.floor - +b.floor) || ((a.price || 0) - (b.price || 0)); });
+  }
+  // « 1er à 5e » si les étages se suivent (3 ou plus), sinon « 1er, 6e et 8e »
+  function floorsTxt(us) {
+    var f = []; us.forEach(function (u) { if (f.indexOf(+u.floor) < 0) f.push(+u.floor); });
+    f.sort(function (a, b) { return a - b; });
+    if (f.length === 1) return T.fl(f[0]);
+    if (f.length > 2 && f[f.length - 1] - f[0] === f.length - 1) return T.fl(f[0]) + T.to + T.fl(f[f.length - 1]);
+    return f.slice(0, -1).map(T.fl).join(', ') + T.and + T.fl(f[f.length - 1]);
+  }
+  function orientTr(o) {
+    o = String(o || '').trim().toUpperCase();
+    if (!/^[NSEO](-[NSEO])*$/.test(o)) return LANG === 'fr' ? String(o) : '';
+    return o.split('-').map(function (c) { return T.OR[c]; }).join('-');
+  }
+  function unitsTable(us) {
+    var hasL = us.some(function (u) { return u.lot; }), hasA = us.some(function (u) { return u.area; }), hasE = us.some(function (u) { return u.ext; }), hasO = us.some(function (u) { return orientTr(u.orient); });
+    var h = '<details class="units"><summary>' + T.seeU + '</summary><table><thead><tr>' + (hasL ? '<th>' + T.uLot + '</th>' : '') + '<th>' + T.floor + '</th>' +
+      (hasA ? '<th>' + T.area + '</th>' : '') + (hasE ? '<th>' + T.uExt + '</th>' : '') + (hasO ? '<th>' + T.uOr + '</th>' : '') + '<th>' + T.priceL + '</th></tr></thead><tbody>';
+    us.forEach(function (u) {
+      var m2 = function (v) { return v ? '\u2066' + esc(String(v).replace('.', LANG === 'fr' ? ',' : '.')) + T.m2 + '\u2069' : ''; };
+      h += '<tr>' + (hasL ? '<td>' + esc(u.lot || '') + '</td>' : '') + '<td>' + esc(T.fl(+u.floor)) + '</td>' + (hasA ? '<td>' + m2(u.area) + '</td>' : '') + (hasE ? '<td>' + m2(u.ext) + '</td>' : '') +
+        (hasO ? '<td>' + esc(orientTr(u.orient)) + '</td>' : '') + '<td>' + (u.price ? price(u.price) : '') + '</td></tr>';
+    });
+    return h + '</tbody></table></details>';
+  }
   // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
   function delivTr(d, lang) {
     var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
@@ -455,8 +506,11 @@
         var slides = [];
         if (t.plan) slides.push({ src: t.plan, plan: true, alt: T.planOf + t.title });
         (t.gallery || []).forEach(function (g) { if (g && g.src) slides.push({ src: g.src, alt: g.alt || g.title || '' }); });
-        var floors = t.floorsDisplay || (t.floorMin === t.floorMax ? String(t.floorMin) : t.floorMin + T.to + t.floorMax);
-        var multi = t.floorMin !== t.floorMax;
+        var us = unitsOf(t), many = us.length > 1, manyF = many && +us[0].floor !== +us[us.length - 1].floor;
+        // Plusieurs étages dans la liste : on les affiche ; sinon on garde le texte du CMS (« 14e et 15e (duplex) », « 9e (dernier étage) »)
+        var floors = manyF ? floorsTxt(us) : (t.floorsDisplay || (t.floorMin === t.floorMax ? String(t.floorMin) : t.floorMin + T.to + t.floorMax));
+        var multi = manyF || t.floorMin !== t.floorMax;
+        var nLots = many ? us.length : (+t.unitsAvailable > 1 ? +t.unitsAvailable : 0);
         var hasPlan = !!t.plan, has3d = slides.length > (hasPlan ? 1 : 0);
         var noun = T.noun(t.rooms);
         h += '<div class="typo" data-id="' + esc(t._id) + '"' + (n > 2 ? ' hidden data-more="1"' : '') + '><div class="car">';
@@ -471,13 +525,17 @@
         }
         h += '</div><div class="det">';
         h += '<div class="ty">' + T.type + esc(t.typeLetter || '') + (t.orientation ? T.orient + esc(lc1(t.orientation)) : '') + '</div>';
+        if (nLots) h += '<div class="nl">' + T.nLots(nLots) + '</div>';
         h += '<h3>' + esc(t.title) + '</h3><div class="dl">';
         if (t.rooms) h += '<div><span>' + T.rooms + '</span><strong>' + esc(t.rooms) + '</strong></div>';
         h += '<div><span>' + (multi ? T.floors : T.floor) + '</span><strong>' + esc(floors) + '</strong></div>';
         if (t.interiorAreaMin) h += '<div><span>' + T.area + '</span><strong>' + esc(t.interiorAreaMin) + T.m2 + '</strong></div>';
         if (t.exteriorAreaMin) h += '<div><span>' + esc(t.exteriorLabel || T.ext) + '</span><strong>' + esc(t.exteriorAreaMin) + T.m2 + '</strong></div>';
         h += '</div>';
-        if (t.priceFrom) h += '<div class="price"><span>' + (/partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (p.pricingDisplay ? ' · ' + esc(p.pricingDisplay) : '') + '</span><b>' + price(t.priceFrom) + '</b></div>';
+        var pMin = many ? us.reduce(function (m, u) { return u.price && (!m || u.price < m.price) ? u : m; }, null) : null;
+        var pFrom = pMin ? pMin.price : t.priceFrom;
+        if (pFrom) h += '<div class="price"><span>' + (many || /partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (pMin && manyF ? ' (' + T.atFl(+pMin.floor) + ')' : '') + (p.pricingDisplay ? ' · ' + esc(p.pricingDisplay) : '') + '</span><b>' + price(pFrom) + '</b></div>';
+        if (many) h += unitsTable(us);
         if (t.parking) h += '<div class="avail">' + esc(t.parking) + '</div>';
         h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">' + esc(T.sim(noun)) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-msg="' + esc(T.lotsMsg(name, t.title, t.typeLetter || '')) + '">' + T.lots + '</a></div>';
