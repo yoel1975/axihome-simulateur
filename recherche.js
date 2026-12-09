@@ -361,7 +361,7 @@
     '#axr .ph{position:relative;min-height:270px;background:#E9EEF2}',
     '#axr .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}',
     '#axr .tag{position:absolute;top:14px;left:14px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;padding:5px 13px;border-radius:20px}',
-    '#axr .tag.n{background:var(--bord);color:#fff}',
+    '#axr .tag.n{background:#087EA7;color:#fff}',
     '#axr .tx{padding:24px 28px;display:flex;flex-direction:column}',
     '#axr .city{font-size:13px;letter-spacing:.12em;text-transform:uppercase}',
     '#axr h2{color:var(--ink);font-weight:700;font-size:26px;line-height:1.2;margin:6px 0 8px}',
