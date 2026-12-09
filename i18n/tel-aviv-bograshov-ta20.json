@@ -1,0 +1,148 @@
+{
+ "project": {
+  "en": {
+   "title": "Tel Aviv, Bograshov area: new-build project near Dizengoff Square, from a 1-bedroom apartment to penthouses with terrace, building permit granted, works starting soon",
+   "subtitle": "Near Dizengoff Square, a renovated and extended building (TAMA 38): from a 1-bedroom apartment to penthouses with terrace. Building permit granted, works starting soon, delivery in about 3 years, staged payments",
+   "cityLine": "TEL AVIV · BOGRASHOV AREA",
+   "badge": "Building permit granted · Bank guarantees · Staged payments",
+   "address": "Bograshov area, Tel Aviv",
+   "priceFromDisplay": "⁦3 550 000 ₪⁩",
+   "priceNote": "Prices include VAT",
+   "deliveryDisplay": "End of 2029 (estimate, about 3 years)",
+   "progressDisplay": "Building permit granted, works starting soon",
+   "floorsDisplay": "Existing building renovated and extended upwards (TAMA 38)",
+   "unitsDisplay": "Apartments on the 4th floor and penthouses on the 5th (top) floor",
+   "typologiesDisplay": "1- to 3-bedroom apartments and 1- and 2-bedroom penthouses",
+   "pricingDisplay": "7% on signing · 13% at 3 months · 4 × 15% every 6 months · 20% on delivery",
+   "pay1Title": "Staged payments",
+   "pay1Text": "7% of the price on signing, 13% three months later, then four payments of 15% every 6 months, and the remaining 20% on handover of the keys.",
+   "pay2Title": "Bank guarantees",
+   "pay2Text": "Each of your payments is covered by a bank guarantee. All prices shown include VAT.",
+   "description": "In the Bograshov area, a stone's throw from Dizengoff Square, an existing building fully renovated and extended upwards under TAMA 38. We offer apartments on the upper floors, from a 1-bedroom apartment to penthouses with terrace. The building permit has been granted, works start soon and delivery is expected in about 3 years; your payments are protected by bank guarantees and spread over the whole construction period.",
+   "locationText": "In the heart of Tel Aviv, a stone's throw from Dizengoff Square and Dizengoff Center: Bograshov beach is about 1 km away (12 to 15 minutes on foot), with Rothschild Boulevard and the Carmel Market a few minutes away.",
+   "neighborhoodText": "The Bograshov area, between Dizengoff Street and the sea: cafés, restaurants, shops and galleries, with Dizengoff Square and the beach within walking distance. A highly sought-after central location where new-build supply is rare.",
+   "amenities": "• Renovated and extended building (TAMA 38): decorated entrance lobby and floor landings, video intercom, bicycle storage, landscaped courtyard (according to the developer)\n• Mini-VRF air conditioning, GROHE fittings, wall-hung toilets, Pandor interior doors, double-glazed aluminium windows with electric roller shutters (according to the developer)\n• Top-floor penthouses with large terraces, one with a private roof terrace\n• Building permit granted, bank guarantees, delivery expected in about 3 years",
+   "opinion": "A very central address, a stone's throw from Dizengoff Square, with payments spread over the whole construction: 20% in the first three months, then 15% every 6 months. The apartments are compact (50 to 86.5 m²) at 67,000 to 71,000 ₪/m² of living space; the penthouses reach 100,000-127,000 ₪/m², with 33.5 to 89 m² of outdoor space. Points to weigh: balconies of only 3 m² for the 1- to 3-bedroom apartments and delivery expected in about 3 years.",
+   "g1Title": "Bank guarantees",
+   "g1Text": "Each of your payments is covered by a bank guarantee (Sale Law).",
+   "g2Title": "Building permit granted",
+   "g2Text": "The building permit has been granted and works are about to start; delivery is expected in about 3 years.",
+   "g3Title": "Compensation for late delivery",
+   "g3Text": "Beyond 60 days of delay after the contractual delivery date, the developer pays you each month compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Guarantees after delivery",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the 'bedek' period), then for a further 3-year guarantee.",
+   "guaranteesShort": "On every payment\nDelivery in about 3 years\nSet by law\n1 to 7 years, then 3 years",
+   "galleryTitles": [
+    "The renovated and extended building, developer's rendering (the promise)"
+   ]
+  },
+  "he": {
+   "title": "תל אביב, אזור בוגרשוב: פרויקט חדש ליד כיכר דיזנגוף, מדירת 2 חדרים ועד פנטהאוזים עם מרפסת, היתר בנייה התקבל, תחילת עבודות בקרוב",
+   "subtitle": "ליד כיכר דיזנגוף, בניין משופץ ומורחב בתמ\"א 38: מדירת 2 חדרים ועד פנטהאוזים עם מרפסת. היתר בנייה התקבל, תחילת עבודות בקרוב, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
+   "cityLine": "תל אביב · אזור בוגרשוב",
+   "badge": "היתר בנייה התקבל · ערבויות בנקאיות · תשלומים מדורגים",
+   "address": "אזור בוגרשוב, תל אביב",
+   "priceFromDisplay": "⁦3 550 000 ₪⁩",
+   "priceNote": "המחירים כוללים מע\"מ",
+   "deliveryDisplay": "סוף 2029 (הערכה, כ-3 שנים)",
+   "progressDisplay": "היתר בנייה התקבל, תחילת עבודות בקרוב",
+   "floorsDisplay": "בניין קיים משופץ ומוגבה (תמ\"א 38)",
+   "unitsDisplay": "דירות בקומה 4 ופנטהאוזים בקומה 5 (העליונה)",
+   "typologiesDisplay": "דירות 2, 3 ו-4 חדרים ופנטהאוזים של 2.5 ו-3 חדרים",
+   "pricingDisplay": "7% בחתימה · 13% לאחר 3 חודשים · 4 × 15% כל 6 חודשים · 20% במסירה",
+   "pay1Title": "תשלומים מדורגים",
+   "pay1Text": "7% מהמחיר בחתימה, 13% שלושה חודשים לאחר מכן, ארבעה תשלומים של 15% כל 6 חודשים, ו-20% הנותרים במסירת המפתח.",
+   "pay2Title": "ערבויות בנקאיות",
+   "pay2Text": "כל תשלום מכוסה בערבות בנקאית. כל המחירים כוללים מע\"מ.",
+   "description": "באזור בוגרשוב, צעדים מכיכר דיזנגוף, בניין קיים שעובר שיפוץ מלא ותוספת קומות במסגרת תמ\"א 38. אנו מציעים דירות בקומות העליונות, מדירת 2 חדרים ועד פנטהאוזים עם מרפסת. היתר הבנייה התקבל, העבודות מתחילות בקרוב והמסירה צפויה בעוד כ-3 שנים; התשלומים מובטחים בערבויות בנקאיות ומפוזרים לאורך כל תקופת הבנייה.",
+   "locationText": "בלב תל אביב, צעדים מכיכר דיזנגוף ומדיזנגוף סנטר: חוף בוגרשוב במרחק כ-1 ק\"מ (12 עד 15 דקות הליכה), שדרות רוטשילד ושוק הכרמל במרחק דקות ספורות.",
+   "neighborhoodText": "אזור בוגרשוב, בין רחוב דיזנגוף לים: בתי קפה, מסעדות, חנויות וגלריות, כיכר דיזנגוף והחוף במרחק הליכה. מיקום מרכזי ומבוקש מאוד, שבו היצע הדירות החדשות נדיר.",
+   "amenities": "• בניין משופץ ומוגבה (תמ\"א 38): לובי כניסה ומבואות קומה מעוצבים, אינטרקום וידאו, חניית אופניים, חצר מגוננת (לפי היזם)\n• מיזוג מיני VRF, ברזים GROHE, אסלות תלויות, דלתות פנים פנדור, חלונות אלומיניום בזיגוג כפול ותריסי גלילה חשמליים (לפי היזם)\n• פנטהאוזים בקומה העליונה עם מרפסות גדולות, אחד מהם עם גג פרטי\n• היתר בנייה התקבל, ערבויות בנקאיות, מסירה צפויה בעוד כ-3 שנים",
+   "opinion": "כתובת מרכזית מאוד, צעדים מכיכר דיזנגוף, עם תשלומים מפוזרים לאורך כל הבנייה: 20% בשלושת החודשים הראשונים ואז 15% כל 6 חודשים. הדירות קומפקטיות (50 עד 86.5 מ\"ר) ונעות בין 67,000 ל-71,000 ₪ למ\"ר בנוי; הפנטהאוזים מגיעים ל-100,000-127,000 ₪ למ\"ר, עם 33.5 עד 89 מ\"ר שטחי חוץ. נקודות לשקול: מרפסות של 3 מ\"ר בלבד בדירות 2 עד 4 החדרים, ומסירה צפויה בעוד כ-3 שנים.",
+   "g1Title": "ערבויות בנקאיות",
+   "g1Text": "כל תשלום מכוסה בערבות בנקאית (חוק המכר).",
+   "g2Title": "היתר בנייה התקבל",
+   "g2Text": "היתר הבנייה התקבל ותחילת העבודות קרובה; המסירה צפויה בעוד כ-3 שנים.",
+   "g3Title": "פיצוי על איחור במסירה",
+   "g3Text": "מעבר ל-60 יום איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי בגובה פי 1.5 משכר דירה דומה, ופי 1.25 החל מהחודש ה-9.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק מחייב את היזם לתקן ליקויים לאחר המסירה: 1 עד 7 שנים לפי הרכיב (תקופת בדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "guaranteesShort": "על כל תשלום\nמסירה בעוד כ-3 שנים\nקבועים בחוק\n1 עד 7 שנים, ואז 3 שנים",
+   "galleryTitles": [
+    "הבניין המשופץ והמוגבה, הדמיית היזם (ההבטחה)"
+   ]
+  }
+ },
+ "typologies": {
+  "bograshov-ta20-2p": {
+   "en": {
+    "title": "1-bedroom (2 rooms), 50 m² with balcony, 4th floor",
+    "floorsDisplay": "4th floor",
+    "exteriorLabel": "Balcony",
+    "parking": "3 m² balcony off the living room · Living room with open kitchen · Bedroom-mamad (safe room) · Shower room · Developer's finishes"
+   },
+   "he": {
+    "title": "2 חדרים, 50 מ\"ר עם מרפסת, קומה 4",
+    "floorsDisplay": "קומה 4",
+    "exteriorLabel": "מרפסת",
+    "parking": "מרפסת 3 מ\"ר בהמשך לסלון · סלון עם מטבח פתוח · חדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
+   }
+  },
+  "bograshov-ta20-3p": {
+   "en": {
+    "title": "2-bedroom (3 rooms), 63 m² with balcony, 4th floor",
+    "floorsDisplay": "4th floor",
+    "exteriorLabel": "Balcony",
+    "parking": "3 m² balcony off the living room · Living room with open kitchen · Master bedroom and bedroom-mamad (safe room) · Shower room · Developer's finishes"
+   },
+   "he": {
+    "title": "3 חדרים, 63 מ\"ר עם מרפסת, קומה 4",
+    "floorsDisplay": "קומה 4",
+    "exteriorLabel": "מרפסת",
+    "parking": "מרפסת 3 מ\"ר בהמשך לסלון · סלון עם מטבח פתוח · חדר הורים וחדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
+   }
+  },
+  "bograshov-ta20-4p": {
+   "en": {
+    "title": "3-bedroom (4 rooms), 86.5 m² with balcony, 4th floor",
+    "floorsDisplay": "4th floor",
+    "exteriorLabel": "Balcony",
+    "parking": "3 m² balcony off the living room · Living room and open kitchen with dining area · Master bedroom, second bedroom and bedroom-mamad (safe room) · 2 bathrooms · Developer's finishes"
+   },
+   "he": {
+    "title": "4 חדרים, 86.5 מ\"ר עם מרפסת, קומה 4",
+    "floorsDisplay": "קומה 4",
+    "exteriorLabel": "מרפסת",
+    "parking": "מרפסת 3 מ\"ר בהמשך לסלון · סלון ומטבח פתוח עם פינת אוכל · חדר הורים, חדר שינה נוסף וחדר שינה ממ\"ד · 2 חדרי רחצה · מפרט היזם"
+   }
+  },
+  "bograshov-ta20-penthouse-2-5p": {
+   "en": {
+    "title": "1-bedroom penthouse with study (2.5 rooms), 52.5 m² with 33.5 m² terrace, 5th (top) floor",
+    "floorsDisplay": "5th (top) floor",
+    "exteriorLabel": "Terrace",
+    "parking": "33.5 m² terrace in front of the living room · Living room with open kitchen · Study (half room) and bedroom-mamad (safe room) · Shower room · Developer's finishes"
+   },
+   "he": {
+    "title": "פנטהאוז 2.5 חדרים, 52.5 מ\"ר עם מרפסת 33.5 מ\"ר, קומה 5 (עליונה)",
+    "floorsDisplay": "קומה 5 (עליונה)",
+    "exteriorLabel": "מרפסת",
+    "parking": "מרפסת 33.5 מ\"ר מול הסלון · סלון עם מטבח פתוח · חדר עבודה (חצי חדר) וחדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
+   }
+  },
+  "bograshov-ta20-penthouse-3p": {
+   "en": {
+    "title": "2-bedroom penthouse (3 rooms), 72.5 m² with 39 m² terrace and 50 m² private roof terrace, 5th (top) floor",
+    "floorsDisplay": "5th (top) floor + private roof",
+    "exteriorLabel": "Terrace and roof",
+    "parking": "39 m² terrace along the living room and master bedroom · 50 m² private roof terrace reached by an internal staircase · Large living room with open kitchen · Master bedroom and bedroom-mamad (safe room) · 2 bathrooms · Developer's finishes"
+   },
+   "he": {
+    "title": "פנטהאוז 3 חדרים, 72.5 מ\"ר עם מרפסת 39 מ\"ר וגג פרטי 50 מ\"ר, קומה 5 (עליונה)",
+    "floorsDisplay": "קומה 5 (עליונה) + גג פרטי",
+    "exteriorLabel": "מרפסת וגג",
+    "parking": "מרפסת 39 מ\"ר לאורך הסלון וחדר ההורים · גג פרטי 50 מ\"ר עם מדרגות פנימיות · סלון גדול עם מטבח פתוח · חדר הורים וחדר שינה ממ\"ד · 2 חדרי רחצה · מפרט היזם"
+   }
+  }
+ }
+}
