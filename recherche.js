@@ -174,12 +174,21 @@
   }
   function delivLabel(d) {
     if (!d) return '';
-    if (LANG === 'fr') return String(d).toLowerCase();
+    if (LANG === 'fr') return noPrev(d).trim().toLowerCase();
     return delivTr(d, LANG);
   }
   // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  // Retire les mentions « prévision / prévue / estimated / expected / משוער / צפוי » collées aux dates de livraison (demande Yoel 09/12/2026).
+  function noPrev(s) {
+    return String(s == null ? '' : s).replace(/\s*\((?=[^()]*(?:pr[ée]vision|estimat|expected|צפי|משוער))[^()]*\)/gi, '')
+      .replace(/\b([Ll])ivraison pr[ée]vue\b/g, '$1ivraison')
+      .replace(/\b(Expected|Estimated) (delivery|handover)\b/g, function (m, a, b) { return b.charAt(0).toUpperCase() + b.slice(1); })
+      .replace(/\b(?:expected|estimated) (delivery|handover)\b/g, '$1')
+      .replace(/\b([Dd]elivery|[Hh]andover) expected\b/g, '$1')
+      .replace(/(אכלוס) (?:משוער|צפוי)/g, '$1').replace(/(מסירה) (?:משוערת|צפויה)/g, '$1').replace(/צפי מסירה/g, 'מסירה');
+  }
   function delivTr(d, lang) {
-    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var s = noPrev(d).trim(); if (!s || lang === 'fr') return s;
     var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
     var L = lang === 'he' ? {
       m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
