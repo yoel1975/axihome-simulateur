@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Old North Tel Aviv: new apartments and a penthouse with pool",
+   "title": "New development near Ibn Gabirol, Tel Aviv: penthouse with pool",
    "subtitle": "In the Old North, near Ibn Gabirol Street: a building being reinforced and extended upward (TAMA 38/1), from a 2-bedroom apartment to a penthouse with private roof and pool. Building permit granted, delivery in about 3 years, staged payments",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "Permit granted · Bank guarantees · Staged payments",
@@ -34,10 +34,11 @@
    "guaranteesShort": "On every payment\nDelivery in about 3 years\nSet by law\n1 to 7 years, then 3 years",
    "galleryTitles": [
     "The building after the works, developer's computer-generated image (the promise)"
-   ]
+   ],
+   "metaDescription": "New development in Tel Aviv's Old North, near Ibn Gabirol Street: from 2-bedroom flats to a penthouse with private roof and pool (TAMA 38/1). Permit granted."
   },
   "he": {
-   "title": "הצפון הישן, תל אביב: דירות חדשות ופנטהאוז עם בריכה",
+   "title": "דירות מקבלן ליד אבן גבירול, תל אביב: פנטהאוז עם בריכה",
    "subtitle": "בצפון הישן, ליד רחוב אבן גבירול: בניין בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "היתר התקבל · ערבויות בנקאיות · תשלומים מדורגים",
@@ -70,7 +71,8 @@
    "guaranteesShort": "על כל תשלום\nמסירה בעוד כ-3 שנים\nקבועים בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "galleryTitles": [
     "הבניין לאחר העבודות, הדמיית היזם (ההבטחה)"
-   ]
+   ],
+   "metaDescription": "דירות מקבלן בצפון הישן של תל אביב, ליד רחוב אבן גבירול: מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה (תמ״א 38/1). היתר בנייה התקבל."
   }
  },
  "typologies": {

@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Tel Aviv, Bograshov area: new-build project near Dizengoff Square, from a 1-bedroom apartment to penthouses with terrace, building permit granted, works starting soon",
+   "title": "New development in Bograshov, Tel Aviv: 1-bed to penthouse",
    "subtitle": "Near Dizengoff Square, a renovated and extended building (TAMA 38): from a 1-bedroom apartment to penthouses with terrace. Building permit granted, works starting soon, delivery in about 3 years, staged payments",
    "cityLine": "TEL AVIV · BOGRASHOV AREA",
    "badge": "Building permit granted · Bank guarantees · Staged payments",
@@ -34,10 +34,11 @@
    "guaranteesShort": "On every payment\nDelivery in about 3 years\nSet by law\n1 to 7 years, then 3 years",
    "galleryTitles": [
     "The renovated and extended building, developer's rendering (the promise)"
-   ]
+   ],
+   "metaDescription": "New development in Tel Aviv's Bograshov area, near Dizengoff Square: from 1-bedroom flats to penthouses with terrace (TAMA 38). Permit granted."
   },
   "he": {
-   "title": "תל אביב, אזור בוגרשוב: פרויקט חדש ליד כיכר דיזנגוף, מדירת 2 חדרים ועד פנטהאוזים עם מרפסת, היתר בנייה התקבל, תחילת עבודות בקרוב",
+   "title": "דירות מקבלן באזור בוגרשוב, תל אביב: 2 חדרים עד פנטהאוז",
    "subtitle": "ליד כיכר דיזנגוף, בניין משופץ ומורחב בתמ\"א 38: מדירת 2 חדרים ועד פנטהאוזים עם מרפסת. היתר בנייה התקבל, תחילת עבודות בקרוב, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
    "cityLine": "תל אביב · אזור בוגרשוב",
    "badge": "היתר בנייה התקבל · ערבויות בנקאיות · תשלומים מדורגים",
@@ -70,7 +71,8 @@
    "guaranteesShort": "על כל תשלום\nמסירה בעוד כ-3 שנים\nקבועים בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "galleryTitles": [
     "הבניין המשופץ והמוגבה, הדמיית היזם (ההבטחה)"
-   ]
+   ],
+   "metaDescription": "דירות מקבלן באזור בוגרשוב בתל אביב, ליד כיכר דיזנגוף: מדירת 2 חדרים ועד פנטהאוזים עם מרפסת (תמ״א 38). היתר בנייה התקבל."
   }
  },
  "typologies": {

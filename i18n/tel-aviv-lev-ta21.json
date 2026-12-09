@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "New-build project in Lev Tel Aviv: from a 1-bedroom apartment to a penthouse with pool",
+   "title": "New development in Lev Tel Aviv: 1-bed to penthouse with pool",
    "subtitle": "In the heart of Lev Tel Aviv, near Gan Meir park: a new boutique building of 16 apartments designed by Bar Orian Architects, with a wellness floor, parking and storage. From a 1-bedroom apartment to a penthouse with a rooftop pool",
    "cityLine": "TEL AVIV · LEV TEL AVIV (CITY CENTRE)",
    "badge": "Boutique building · Wellness floor · Delivery in about 3 years",
@@ -40,10 +40,11 @@
    ],
    "videoTitles": [
     "The building and its wellness floor (excerpt from the developer's film)"
-   ]
+   ],
+   "metaDescription": "New development in Lev Tel Aviv, near Gan Meir park: 16 apartments from 1-bedroom flats to a penthouse with rooftop pool, wellness floor, parking and storage."
   },
   "he": {
-   "title": "פרויקט חדש בלב תל אביב: מדירת 2 חדרים ועד פנטהאוז עם בריכה",
+   "title": "דירות מקבלן בלב תל אביב: 2 חדרים עד פנטהאוז עם בריכה",
    "subtitle": "בלב תל אביב, ליד גן מאיר: בניין בוטיק חדש של 16 דירות בתכנון בר אוריין אדריכלים, עם קומת וולנס, חניה ומחסנים. מדירת 2 חדרים ועד פנטהאוז עם בריכה על הגג",
    "cityLine": "תל אביב · לב העיר",
    "badge": "בניין בוטיק · קומת וולנס · מסירה בעוד כ-3 שנים",
@@ -82,7 +83,8 @@
    ],
    "videoTitles": [
     "הבניין וקומת הוולנס (קטע מסרט היזם)"
-   ]
+   ],
+   "metaDescription": "דירות מקבלן בלב תל אביב, ליד גן מאיר: 16 דירות, מדירת 2 חדרים ועד פנטהאוז עם בריכה על הגג, קומת וולנס, חניה ומחסן."
   }
  },
  "typologies": {

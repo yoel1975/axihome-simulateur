@@ -1,7 +1,7 @@
 {
   "project": {
     "en": {
-      "title": "Old North Tel Aviv: new-build programme a 10-minute walk from the sea, from a 2-bedroom apartment to penthouses with private roof terraces, building permit granted, delivery in about 3 years",
+      "title": "New development near Milano Square, Tel Aviv: 10 min to the sea",
       "subtitle": "In the Old North, near Milano Square, a 10-minute walk from the sea: an existing building reinforced and extended upwards (TAMA 38/1), from a 2-bedroom apartment to penthouses with private roof terraces. Building permit granted, delivery in about 3 years, staged payments",
       "cityLine": "TEL AVIV · OLD NORTH",
       "badge": "Building permit granted · Bank guarantees · Staged payments",
@@ -34,10 +34,11 @@
       "pay2Text": "Each of your payments is covered by a bank guarantee. All prices shown include VAT.",
       "galleryTitles": [
         "The building after the works, developer's computer-generated image"
-      ]
+      ],
+      "metaDescription": "New development in Tel Aviv's Old North, near Milano Square, a 10-minute walk from the sea: from 2-bedroom flats to penthouses with roof terrace. Permit OK."
     },
     "he": {
-      "title": "הצפון הישן, תל אביב: פרויקט חדש 10 דקות הליכה מהים, מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי, היתר בנייה התקבל, מסירה בעוד כ-3 שנים",
+      "title": "דירות מקבלן ליד כיכר מילאנו, תל אביב: 10 דקות מהים",
       "subtitle": "בצפון הישן, ליד כיכר מילאנו, 10 דקות הליכה מהים: בניין קיים בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
       "cityLine": "תל אביב · הצפון הישן",
       "badge": "היתר בנייה התקבל · ערבויות בנקאיות · תשלומים מדורגים",
@@ -70,7 +71,8 @@
       "pay2Text": "כל תשלום מכוסה בערבות בנקאית. כל המחירים המוצגים כוללים מע\"מ.",
       "galleryTitles": [
         "הבניין לאחר העבודות, הדמיית היזם"
-      ]
+      ],
+      "metaDescription": "דירות מקבלן בצפון הישן של תל אביב, ליד כיכר מילאנו, 10 דקות הליכה מהים: מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל."
     }
   },
   "typologies": {

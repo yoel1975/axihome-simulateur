@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Kerem HaTeimanim, Tel Aviv: new-build project a 5-minute walk from the beach, from a 3-bedroom apartment to penthouses with a large terrace or private roof terrace, building permit granted, delivery in about 3 years",
+   "title": "New development in Kerem HaTeimanim, Tel Aviv: 3-bed to penthouse",
    "subtitle": "In the heart of Kerem HaTeimanim, a 5-minute walk from the beach and the Carmel Market: a small new building, from a 3-bedroom apartment to penthouses with a terrace or roof terrace. Building permit granted, delivery in about 3 years, staged payments",
    "cityLine": "TEL AVIV · KEREM HATEIMANIM",
    "badge": "Building permit granted · Bank guarantees · Staged payments",
@@ -34,10 +34,11 @@
    "guaranteesShort": "On every payment\nDelivery in about 3 years\nSet by law\n1 to 7 years, then 3 years",
    "galleryTitles": [
     "The building, developer's rendering (the promise)"
-   ]
+   ],
+   "metaDescription": "New development in Kerem HaTeimanim, Tel Aviv, a 5-minute walk from the beach: from 3-bedroom flats to penthouses with roof terrace. Permit granted."
   },
   "he": {
-   "title": "כרם התימנים, תל אביב: פרויקט חדש 5 דקות הליכה מהים, מדירת 4 חדרים ועד פנטהאוזים עם מרפסת גדולה או גג פרטי, היתר בנייה התקבל, מסירה בעוד כ-3 שנים",
+   "title": "דירות מקבלן בכרם התימנים, תל אביב: 4 חדרים עד פנטהאוז",
    "subtitle": "בלב כרם התימנים, 5 דקות הליכה מהים ומשוק הכרמל: בניין חדש וקטן, מדירת 4 חדרים ועד פנטהאוזים עם מרפסת או גג. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
    "cityLine": "תל אביב · כרם התימנים",
    "badge": "היתר בנייה התקבל · ערבויות בנקאיות · תשלומים מדורגים",
@@ -70,7 +71,8 @@
    "guaranteesShort": "על כל תשלום\nמסירה בעוד כ-3 שנים\nקבועים בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "galleryTitles": [
     "הבניין, הדמיית היזם (ההבטחה)"
-   ]
+   ],
+   "metaDescription": "דירות מקבלן בכרם התימנים, תל אביב, 5 דקות הליכה מהים: מדירת 4 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל."
   }
  },
  "typologies": {
