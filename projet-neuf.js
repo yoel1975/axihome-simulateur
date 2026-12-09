@@ -19,7 +19,7 @@
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
       proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
       pay2: 'Deux façons de payer', pay: 'Paiement', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
-      plan: 'Plan', p3d: 'Images 3D', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
+      plan: 'Plan', p3d: 'Images 3D', pho: 'Photos', real: 'Photo de l\'appartement, état actuel', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
       noun: function (r) { return r ? String(r).replace('.', ',') + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
@@ -42,7 +42,7 @@
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
       proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
       pay2: 'Two ways to pay', pay: 'Payment', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
-      plan: 'Plan', p3d: '3D images', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
+      plan: 'Plan', p3d: '3D images', pho: 'Photos', real: 'Photo of the apartment, current state', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
       area: 'Built area', ext: 'Outdoor space', fromP: 'From', priceL: 'Price',
       noun: function (r) { return !r ? 'apartment' : r - 1 >= 1 ? (r - 1) + '-bedroom apartment' : 'studio'; }, sim: function (n) { return 'Simulate financing for this ' + n; },
@@ -65,7 +65,7 @@
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
       proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
       pay2: 'שתי דרכים לשלם', pay: 'תשלום', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
-      plan: 'תוכנית', p3d: 'הדמיות', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
+      plan: 'תוכנית', p3d: 'הדמיות', pho: 'תמונות', real: 'צילום הדירה, מצב נוכחי', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
       area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
       noun: function (r) { return r ? 'דירת ' + r + ' חדרים' : 'דירה'; }, sim: function (n) { return 'סימולציית מימון ל' + n; },
@@ -186,6 +186,8 @@
     '#axp .slide img{width:100%;height:100%;object-fit:cover}',
     '#axp .slide.plan img{object-fit:contain;padding:8px}',
     '#axp .slide .lbl{bottom:12px}',
+    '#axp .slide.vid{background:#000}#axp .slide.vid video{width:100%;height:100%;object-fit:contain;display:block}',
+    '#axp .thumbs button{position:relative}#axp .thumbs button b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;background:rgba(0,5,11,.35)}',
     '#axp .tabs{position:absolute;top:34px;left:34px;display:flex;background:#fff;border-radius:20px;border:1px solid var(--line);padding:3px;z-index:2}',
     '#axp .tabs button{font-size:13px;padding:5px 14px;border-radius:16px;border:0;background:none;cursor:pointer;font-family:inherit;color:var(--txt)}',
     '#axp .tabs button.on{background:var(--ink);color:#fff}',
@@ -480,23 +482,33 @@
       }).join('') + '</div>';
       typos.forEach(function (t, n) {
         var slides = [];
+        // Galerie de l'appartement type : élément { kind: "plan" } = plan supplémentaire (toit, niveau 2),
+        // { kind: "photo" } = photo réelle de l'appartement (pas d'étiquette « image de synthèse »), sinon image de synthèse.
+        // Champ « videos » [{src, poster, title}] : vidéos de l'appartement, après les plans.
         if (t.plan) slides.push({ src: t.plan, plan: true, alt: T.planOf + t.title });
-        (t.gallery || []).forEach(function (g) { if (g && g.src) slides.push({ src: g.src, alt: g.alt || g.title || '' }); });
+        var tg = (t.gallery || []).filter(function (g) { return g && g.src; });
+        tg.forEach(function (g) { if (g.kind === 'plan') slides.push({ src: g.src, plan: true, alt: g.alt || g.title || '' }); });
+        var tv = t.videos; if (typeof tv === 'string') { try { tv = JSON.parse(tv); } catch (e) { tv = []; } }
+        (tv || []).forEach(function (v, i) { if (v && v.src) slides.push({ video: v.src, poster: v.poster || '', alt: (t.videoTitles || [])[i] || v.title || '' }); });
+        tg.forEach(function (g) { if (g.kind !== 'plan') slides.push({ src: g.src, photo: g.kind === 'photo', alt: g.alt || g.title || '' }); });
+        var nPlans = slides.filter(function (s) { return s.plan; }).length;
+        var realP = slides.some(function (s) { return s.photo || s.video; });
         var us = unitsOf(t), many = us.length > 1, manyF = many && +us[0].floor !== +us[us.length - 1].floor;
         // Plusieurs étages dans la liste : on les affiche ; sinon on garde le texte du CMS (« 14e et 15e (duplex) », « 9e (dernier étage) »)
         var floors = manyF ? floorsTxt(us) : (t.floorsDisplay || (t.floorMin === t.floorMax ? String(t.floorMin) : t.floorMin + T.to + t.floorMax));
         var multi = manyF || t.floorMin !== t.floorMax;
         var more = multi ? T.moreF : (many || +t.unitsAvailable > 1 ? T.moreL : '');
-        var hasPlan = !!t.plan, has3d = slides.length > (hasPlan ? 1 : 0);
+        var hasPlan = !!t.plan, has3d = slides.length > nPlans;
         var noun = T.noun(t.rooms);
         h += '<div class="typo" data-id="' + esc(t._id) + '"' + (n > 2 ? ' hidden data-more="1"' : '') + '><div class="car">';
-        if (hasPlan && has3d) h += '<div class="tabs"><button type="button" class="on" data-go="0">' + T.plan + '</button><button type="button" data-go="1">' + T.p3d + '</button></div>';
+        if (hasPlan && has3d) h += '<div class="tabs"><button type="button" class="on" data-go="0">' + T.plan + '</button><button type="button" data-go="' + nPlans + '">' + (realP ? T.pho : T.p3d) + '</button></div>';
         h += '<div class="stage">' + slides.map(function (s) {
-          return '<div class="slide' + (s.plan ? ' plan' : '') + '"><img src="' + esc(img(s.src, s.plan ? 900 : 1000, s.plan ? 900 : 760, s.plan ? 'fit' : 'fill')) + '" alt="' + esc(s.alt) + '" loading="lazy">' + (s.plan ? '' : '<span class="lbl">' + T.synth + '</span>') + '</div>';
+          if (s.video) return '<div class="slide vid"><video controls playsinline muted preload="none"' + (s.poster ? ' poster="' + esc(s.poster) + '"' : '') + ' src="' + esc(s.video) + '" aria-label="' + esc(s.alt) + '"></video></div>';
+          return '<div class="slide' + (s.plan ? ' plan' : '') + '"><img src="' + esc(img(s.src, s.plan ? 900 : 1000, s.plan ? 900 : 760, s.plan ? 'fit' : 'fill')) + '" alt="' + esc(s.alt) + '" loading="lazy">' + (s.plan ? '' : '<span class="lbl">' + (s.photo ? T.real : T.synth) + '</span>') + '</div>';
         }).join('') + '</div>';
         if (slides.length > 1) {
           h += '<button type="button" class="arrow l" aria-label="' + T.prev + '">‹</button><button type="button" class="arrow r" aria-label="' + T.next + '">›</button><div class="count">1 / ' + slides.length + '</div>';
-          h += '<div class="thumbs">' + slides.map(function (s, i) { return '<button type="button"' + (i ? '' : ' class="on"') + ' data-go="' + i + '"><img src="' + esc(img(s.src, 160, 112, 'fill')) + '" alt="" loading="lazy"></button>'; }).join('') + '</div>';
+          h += '<div class="thumbs">' + slides.map(function (s, i) { return '<button type="button"' + (i ? '' : ' class="on"') + ' data-go="' + i + '">' + (s.video ? (s.poster ? '<img src="' + esc(s.poster) + '" alt="" loading="lazy">' : '') + '<b>▶</b>' : '<img src="' + esc(img(s.src, 160, 112, 'fill')) + '" alt="" loading="lazy">') + '</button>'; }).join('') + '</div>';
           h += '<div class="dots">' + slides.map(function (_, i) { return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>';
         }
         h += '</div><div class="det">';
@@ -552,7 +564,7 @@
         var cnt = c.querySelector('.count'); if (cnt) cnt.textContent = (k + 1) + ' / ' + n;
         c.querySelectorAll('.thumbs button').forEach(function (b, i) { b.className = i === k ? 'on' : ''; });
         c.querySelectorAll('.dots i').forEach(function (b, i) { b.className = i === k ? 'on' : ''; });
-        var tb = c.querySelectorAll('.tabs button'); if (tb.length) { tb[0].className = k === 0 ? 'on' : ''; tb[1].className = k > 0 ? 'on' : ''; }
+        var tb = c.querySelectorAll('.tabs button'); if (tb.length) { var np = +tb[1].getAttribute('data-go') || 1; tb[0].className = k < np ? 'on' : ''; tb[1].className = k >= np ? 'on' : ''; }
       };
       st.addEventListener('scroll', function () { clearTimeout(st._t); st._t = setTimeout(sync, 60); }, { passive: true });
       c.querySelectorAll('[data-go]').forEach(function (b) { b.addEventListener('click', function () { go(+b.getAttribute('data-go')); }); });
