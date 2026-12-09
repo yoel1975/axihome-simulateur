@@ -33,12 +33,12 @@
       "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then a further 3-year warranty.",
       "guaranteesShort": "Set by law\nDelivery August 2027\nSet by law\n1 to 7 years, then 3 years",
       "galleryTitles": [
-        "The project, developer's computer-generated image",
+        "The building, developer's computer-generated image (the promise)",
         "The building on site in December 2026, at the finishing stage (actual photo)",
-        "The project, developer's computer-generated image",
-        "The project, developer's computer-generated image",
-        "The project, developer's computer-generated image",
-        "The project, developer's computer-generated image"
+        "The facade, developer's computer-generated image",
+        "Interior, developer's computer-generated image",
+        "Interior, developer's computer-generated image",
+        "Interior, developer's computer-generated image"
       ]
     },
     "he": {
@@ -74,12 +74,12 @@
       "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתחות: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
       "guaranteesShort": "קבועה בחוק\nמסירה אוגוסט 2027\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
       "galleryTitles": [
-        "הפרויקט, הדמיית היזם",
+        "הבניין, הדמיית היזם (ההבטחה)",
         "הבניין בשטח בדצמבר 2026, בשלב הגמרים (צילום אמיתי)",
-        "הפרויקט, הדמיית היזם",
-        "הפרויקט, הדמיית היזם",
-        "הפרויקט, הדמיית היזם",
-        "הפרויקט, הדמיית היזם"
+        "החזית, הדמיית היזם",
+        "פנים, הדמיית היזם",
+        "פנים, הדמיית היזם",
+        "פנים, הדמיית היזם"
       ]
     }
   },
@@ -199,10 +199,18 @@
         "exteriorLabel": "Terrace",
         "parking": "18 m² terrace extending the living room · Open view of the Tel Aviv towers · Living room over 9 m wide, kitchen with island, guest toilet · Master suite with shower room and walk-in closet, safe-room bedroom, two more bedrooms and a study · Second shower room, laundry room · Developer's finishes",
         "galleryTitles": [
-          "Open view of the Tel Aviv towers from the living room",
+          "Living area opening onto the terrace, view of the towers",
+          "Living room, finishing works",
+          "Living room and 18 m² terrace",
+          "Living area",
+          "Kitchen area, finishing works",
           "Bedroom",
           "Bedroom",
-          "Bedroom"
+          "Bedroom",
+          "Master suite and shower room, finishing works",
+          "Shower room, finishing works",
+          "Bedroom corridor",
+          "Entrance and corridor"
         ]
       },
       "he": {
@@ -211,10 +219,18 @@
         "exteriorLabel": "מרפסת",
         "parking": "מרפסת 18 מ\"ר בהמשך הסלון · נוף פתוח למגדלי תל אביב · סלון ברוחב של יותר מ-9 מ', מטבח עם אי, שירותי אורחים · יחידת הורים עם חדר רחצה וחדר ארונות, ממ\"ד כחדר שינה, שני חדרי שינה נוספים וחדר עבודה · חדר רחצה נוסף, חדר כביסה · מפרט היזם",
         "galleryTitles": [
-          "נוף פתוח למגדלי תל אביב מהסלון",
+          "חלל המגורים הפתוח למרפסת, נוף למגדלים",
+          "הסלון, בשלב גמרים",
+          "הסלון והמרפסת של 18 מ\"ר",
+          "חלל המגורים",
+          "אזור המטבח, בשלב גמרים",
           "חדר שינה",
           "חדר שינה",
-          "חדר שינה"
+          "חדר שינה",
+          "יחידת ההורים וחדר הרחצה, בשלב גמרים",
+          "חדר רחצה, בשלב גמרים",
+          "מסדרון החדרים",
+          "כניסה ומסדרון"
         ]
       }
     },
@@ -228,7 +244,14 @@
           "Private roof plan with pool",
           "Living space with over 18 m of frontage, finishing works",
           "Living room opening onto the 55 m² terrace and the view of the towers",
-          "8 m pool on the private roof, panoramic view of the towers"
+          "Living room and 55 m² terrace",
+          "Access to the terrace",
+          "Bedroom with a view of the city",
+          "Bedroom",
+          "Bathroom, finishing works",
+          "Private staircase to the roof",
+          "8 m pool on the private roof, panoramic view of the towers",
+          "108 m² private roof, finishing works"
         ]
       },
       "he": {
@@ -240,7 +263,14 @@
           "תוכנית הגג הצמוד עם הבריכה",
           "חלל מגורים בחזית של יותר מ-18 מ', בשלב גמרים",
           "הסלון הפתוח למרפסת של 55 מ\"ר ולנוף המגדלים",
-          "בריכה באורך 8 מ' על הגג הצמוד, נוף פנורמי למגדלים"
+          "הסלון והמרפסת של 55 מ\"ר",
+          "יציאה למרפסת",
+          "חדר שינה עם נוף לעיר",
+          "חדר שינה",
+          "חדר רחצה, בשלב גמרים",
+          "מדרגות פרטיות לגג",
+          "בריכה באורך 8 מ' על הגג הצמוד, נוף פנורמי למגדלים",
+          "גג צמוד של 108 מ\"ר, בשלב גמרים"
         ]
       }
     }
