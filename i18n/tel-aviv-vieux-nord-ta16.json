@@ -1,0 +1,136 @@
+{
+ "project": {
+  "en": {
+   "title": "Old North Tel Aviv: new apartments and a penthouse with pool",
+   "subtitle": "In the Old North, near Ibn Gabirol Street: a building being reinforced and extended upward (TAMA 38/1), from a 2-bedroom apartment to a penthouse with private roof and pool. Building permit granted, delivery in about 3 years, staged payments",
+   "cityLine": "TEL AVIV · OLD NORTH",
+   "badge": "Permit granted · Bank guarantees · Staged payments",
+   "address": "Old North, near Ibn Gabirol Street, Tel Aviv",
+   "priceFromDisplay": "₪4,090,000",
+   "priceNote": "Price incl. VAT",
+   "deliveryDisplay": "End of 2029 (estimate, about 3 years)",
+   "progressDisplay": "Building permit granted",
+   "floorsDisplay": "4-storey building reinforced and extended by 2.5 floors",
+   "unitsDisplay": "Apartments offered on floors 4 to 6, in the new part",
+   "typologiesDisplay": "2- and 3-bedroom apartments and a 4-bedroom penthouse with pool",
+   "pricingDisplay": "7% on signing · 13% after 3 months · 4 × 15% every 6 months · 20% on delivery",
+   "pay1Title": "Staged payments",
+   "pay1Text": "7% of the price on signing, 13% three months later, then four payments of 15% every 6 months, and the remaining 20% on handover.",
+   "pay2Title": "Bank guarantees",
+   "pay2Text": "Each of your payments is covered by a bank guarantee. All prices shown include VAT.",
+   "description": "In Tel Aviv's Old North, near Ibn Gabirol Street, a 4-storey building is being reinforced and extended by two and a half floors (TAMA 38/1). We offer new apartments in the added floors, from a 2-bedroom apartment to a penthouse with private roof and pool, each with a safe room (mamad). The building permit has been granted and delivery is expected in about 3 years; your payments are protected by bank guarantees and spread over the construction period.",
+   "locationText": "In the Old North, a short walk from Ibn Gabirol Street and its shops, about ten minutes on foot from Kikar HaMedina.",
+   "neighborhoodText": "The Old North (HaTsafon HaYashan): tree-lined streets, cafés and local shops, Ibn Gabirol Street, Kikar HaMedina, Yarkon Park and the northern Tel Aviv beaches. A sought-after family neighbourhood.",
+   "amenities": "• Existing building reinforced and extended by 2.5 floors (TAMA 38/1): the apartments offered are in the new part\n• Safe room (mamad) in every apartment\n• Top-floor penthouse with terrace and private roof with pool\n• Mini-VRF air conditioning, GROHE fittings, wall-hung toilets, aluminium double glazing with electric shutters (according to the developer)\n• Permit granted, bank guarantees, delivery expected in about 3 years",
+   "opinion": "New apartments in the Old North with payments spread over the whole construction: only 20% in the first three months, then 15% every 6 months. The 2- and 3-bedroom apartments come out at around 60,000 to 61,000 ₪/m² of living space, and the penthouse (about 90,600 ₪/m²) adds 133 m² of outdoor space with a private roof and its pool. Points to weigh: this is an upward extension of an existing building (TAMA 38), delivery is only expected in about 3 years, and the 67.5 m² 2-bedroom has no balcony.",
+   "g1Title": "Bank guarantees",
+   "g1Text": "Each of your payments is covered by a bank guarantee (Sale Law).",
+   "g2Title": "Permit granted",
+   "g2Text": "The building permit has been granted; delivery is expected in about 3 years.",
+   "g3Title": "Compensation for delays",
+   "g3Text": "If delivery is more than 60 days late versus the contract date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Post-delivery warranties",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty.",
+   "guaranteesShort": "On every payment\nDelivery in about 3 years\nSet by law\n1 to 7 years, then 3 years",
+   "galleryTitles": [
+    "The building after the works, developer's computer-generated image (the promise)"
+   ]
+  },
+  "he": {
+   "title": "הצפון הישן, תל אביב: דירות חדשות ופנטהאוז עם בריכה",
+   "subtitle": "בצפון הישן, ליד רחוב אבן גבירול: בניין בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
+   "cityLine": "תל אביב · הצפון הישן",
+   "badge": "היתר התקבל · ערבויות בנקאיות · תשלומים מדורגים",
+   "address": "הצפון הישן, ליד רחוב אבן גבירול, תל אביב",
+   "priceFromDisplay": "⁦4 090 000 ₪⁩",
+   "priceNote": "המחיר כולל מע\"מ",
+   "deliveryDisplay": "סוף 2029 (הערכה, כ-3 שנים)",
+   "progressDisplay": "היתר בנייה התקבל",
+   "floorsDisplay": "בניין בן 4 קומות בחיזוק ותוספת של 2.5 קומות",
+   "unitsDisplay": "דירות מוצעות בקומות 4 עד 6, בחלק החדש",
+   "typologiesDisplay": "דירות 3 ו-4 חדרים ופנטהאוז 5 חדרים עם בריכה",
+   "pricingDisplay": "7% בחתימה · 13% לאחר 3 חודשים · 4 × 15% כל 6 חודשים · 20% במסירה",
+   "pay1Title": "תשלומים מדורגים",
+   "pay1Text": "7% מהמחיר בחתימה, 13% שלושה חודשים לאחר מכן, ארבעה תשלומים של 15% כל 6 חודשים, ו-20% הנותרים במסירת המפתח.",
+   "pay2Title": "ערבויות בנקאיות",
+   "pay2Text": "כל תשלום שלכם מובטח בערבות בנקאית. כל המחירים כוללים מע\"מ.",
+   "description": "בצפון הישן של תל אביב, ליד רחוב אבן גבירול, בניין בן 4 קומות עובר חיזוק ותוספת של שתיים וחצי קומות (תמ\"א 38/1). אנו מציעים דירות חדשות בקומות הנוספות, מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה, בכל דירה ממ\"ד. היתר הבנייה התקבל והמסירה צפויה בעוד כ-3 שנים; התשלומים מובטחים בערבויות בנקאיות ופרוסים לאורך תקופת הבנייה.",
+   "locationText": "בצפון הישן, צעדים מרחוב אבן גבירול והחנויות שלו, כעשר דקות הליכה מכיכר המדינה.",
+   "neighborhoodText": "הצפון הישן: רחובות מוצלים, בתי קפה וחנויות שכונתיות, רחוב אבן גבירול, כיכר המדינה, פארק הירקון והחופים של צפון תל אביב. שכונה משפחתית ומבוקשת.",
+   "amenities": "• בניין קיים בחיזוק ותוספת של 2.5 קומות (תמ\"א 38/1): הדירות המוצעות בחלק החדש\n• ממ\"ד בכל דירה\n• פנטהאוז בקומה העליונה עם מרפסת וגג פרטי עם בריכה\n• מיזוג מיני-VRF, ברזים GROHE, אסלות תלויות, חלונות אלומיניום עם זיגוג כפול ותריסים חשמליים (לפי היזם)\n• היתר התקבל, ערבויות בנקאיות, מסירה צפויה בעוד כ-3 שנים",
+   "opinion": "דירות חדשות בצפון הישן עם תשלומים הפרוסים לאורך כל הבנייה: 20% בלבד בשלושת החודשים הראשונים, ולאחר מכן 15% כל 6 חודשים. דירות 3 ו-4 החדרים יוצאות כ-60,000 עד 61,000 ₪ למ\"ר, והפנטהאוז (כ-90,600 ₪ למ\"ר) מוסיף 133 מ\"ר שטחי חוץ עם גג פרטי ובריכה. נקודות לשקול: מדובר בתוספת קומות לבניין קיים (תמ\"א 38), המסירה צפויה רק בעוד כ-3 שנים, ולדירת 3 החדרים בשטח 67.5 מ\"ר אין מרפסת.",
+   "g1Title": "ערבויות בנקאיות",
+   "g1Text": "כל תשלום מובטח בערבות בנקאית (חוק המכר).",
+   "g2Title": "היתר התקבל",
+   "g2Text": "היתר הבנייה התקבל; המסירה צפויה בעוד כ-3 שנים.",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה בחוזה, היזם משלם לכם פיצוי חודשי בגובה 1.5 משכר הדירה של דירה דומה, ו-1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר המסירה: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "guaranteesShort": "על כל תשלום\nמסירה בעוד כ-3 שנים\nקבועים בחוק\n1 עד 7 שנים, ואז 3 שנים",
+   "galleryTitles": [
+    "הבניין לאחר העבודות, הדמיית היזם (ההבטחה)"
+   ]
+  }
+ },
+ "typologies": {
+  "emmanuel-haromi-tel-aviv-3p-4e": {
+   "en": {
+    "title": "2-bedroom apartment (3 rooms), 67.5 m², 4th floor",
+    "floorsDisplay": "4th floor",
+    "parking": "Living room and open kitchen over 8 m wide · Master bedroom and safe room (mamad) · Shower room · No balcony · Developer's finishes"
+   },
+   "he": {
+    "title": "3 חדרים, 67.5 מ\"ר, קומה 4",
+    "floorsDisplay": "קומה 4",
+    "parking": "סלון ומטבח פתוח ברוחב של יותר מ-8 מ' · חדר הורים וממ\"ד · חדר רחצה · ללא מרפסת · מפרט היזם"
+   }
+  },
+  "emmanuel-haromi-tel-aviv-3p-5e": {
+   "en": {
+    "title": "2-bedroom apartment (3 rooms), 83 m², 5th floor",
+    "floorsDisplay": "5th floor",
+    "parking": "Large living area with open kitchen over 5.5 m wide · Master bedroom and safe room (mamad) · 2 bathrooms · Laundry area · Developer's finishes"
+   },
+   "he": {
+    "title": "3 חדרים, 83 מ\"ר, קומה 5",
+    "floorsDisplay": "קומה 5",
+    "parking": "חלל מגורים גדול עם מטבח פתוח ברוחב של יותר מ-5.5 מ' · חדר הורים וממ\"ד · 2 חדרי רחצה · פינת כביסה · מפרט היזם"
+   }
+  },
+  "emmanuel-haromi-tel-aviv-4p-4e": {
+   "en": {
+    "title": "3-bedroom apartment (4 rooms), 94.5 m² with a 9 m² balcony, 4th floor",
+    "floorsDisplay": "4th floor",
+    "exteriorLabel": "Balcony",
+    "parking": "9 m² balcony off the living room · Living room and open kitchen · Master bedroom, safe room (mamad) and third bedroom · 2 bathrooms · Laundry area · Developer's finishes"
+   },
+   "he": {
+    "title": "4 חדרים, 94.5 מ\"ר עם מרפסת 9 מ\"ר, קומה 4",
+    "floorsDisplay": "קומה 4",
+    "exteriorLabel": "מרפסת",
+    "parking": "מרפסת 9 מ\"ר בהמשך לסלון · סלון ומטבח פתוח · חדר הורים, ממ\"ד וחדר שינה שלישי · 2 חדרי רחצה · פינת כביסה · מפרט היזם"
+   }
+  },
+  "emmanuel-haromi-tel-aviv-penthouse": {
+   "en": {
+    "title": "4-bedroom penthouse (5 rooms), 144 m² with a 42 m² terrace and a 91 m² private roof with pool, 6th and top floor",
+    "floorsDisplay": "6th and top floor + private roof",
+    "exteriorLabel": "Terrace and roof",
+    "parking": "42 m² L-shaped terrace on two sides · 91 m² private roof with pool and summer kitchen, reached by a private staircase · Living area with over 10 m of frontage and open kitchen · Master suite with bathroom, safe room (mamad) and two more bedrooms · 2 bathrooms and guest WC · Laundry room · Developer's finishes",
+    "galleryTitles": [
+     "Plan of the private roof with pool"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 5 חדרים, 144 מ\"ר עם מרפסת 42 מ\"ר וגג פרטי 91 מ\"ר עם בריכה, קומה 6 ואחרונה",
+    "floorsDisplay": "קומה 6 ואחרונה + גג פרטי",
+    "exteriorLabel": "מרפסת וגג",
+    "parking": "מרפסת 42 מ\"ר בצורת L בשתי חזיתות · גג פרטי 91 מ\"ר עם בריכה ומטבח קיץ, עלייה במדרגות פרטיות · חלל מגורים עם חזית של יותר מ-10 מ' ומטבח פתוח · יחידת הורים עם חדר רחצה, ממ\"ד ושני חדרי שינה נוספים · 2 חדרי רחצה ושירותי אורחים · חדר כביסה · מפרט היזם",
+    "galleryTitles": [
+     "תוכנית הגג הפרטי עם הבריכה"
+    ]
+   }
+  }
+ }
+}
