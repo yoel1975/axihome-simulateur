@@ -682,6 +682,17 @@
         var typos = res[1].filter(function (t) { return !/masqu|hidden|attente/i.test(t.status || ''); })
           .map(function (t) { var x = tr(t, (IT[t._id] || {})[LANG]); x.priceTypeFr = t.priceType; return x; });
         if (IP && p.title) document.title = p.title + ' | Axihome';
+        // Méta-description EN/HE : seulement si le fichier i18n du projet fournit "metaDescription"
+        if (IP && IP.metaDescription) {
+          var setMeta = function (attr, key, val) {
+            var m = document.querySelector('meta[' + attr + '="' + key + '"]');
+            if (!m) { m = document.createElement('meta'); m.setAttribute(attr, key); document.head.appendChild(m); }
+            m.setAttribute('content', val);
+          };
+          setMeta('name', 'description', IP.metaDescription);
+          setMeta('property', 'og:description', IP.metaDescription);
+          if (p.title) setMeta('property', 'og:title', p.title + ' | Axihome');
+        }
         var waA = document.querySelector('header a[href*="whatsapp"], header a[href*="wa.me"]') || document.querySelector('a[href*="whatsapp"], a[href*="wa.me"]');
         var out = render(p, typos, waA && waA.href);
         root.innerHTML = out.html; root.style.minHeight = ''; root.removeAttribute('aria-busy');
