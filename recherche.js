@@ -45,7 +45,8 @@
   // ---------- Textes ----------
   var T = {
     fr: {
-      listH1: { ancien: 'Appartements de seconde main', neuf: 'Projets neufs' },
+      listH1: { ancien: 'Appartements de seconde main', neuf: 'Projets neufs en Israël : Tel Aviv, Bat Yam, Givatayim' },
+      listIntro: { ancien: 'Appartements à la revente à Tel Aviv et Bat Yam, sélectionnés et visités par AXIHOME. Affinez avec les filtres.', neuf: 'Programmes neufs à Tel Aviv, Bat Yam et Givatayim, sélectionnés par AXIHOME : appartements neufs sur plan, garantie bancaire, suivi en français. Affinez avec les filtres.' },
       h1: 'Rechercher un bien', intro: 'Appartements en revente et projets neufs sélectionnés par AXIHOME. Affinez avec les filtres : la liste se met à jour aussitôt.',
       type: 'Type de bien', all: 'Tous', neuf: 'Projets neufs', ancien: 'Revente', ville: 'Ville', villes: 'Toutes les villes',
       pieces: 'Pièces', piecesAll: 'Toutes', budget: 'Budget', budgetAll: 'Tous les budgets',
@@ -71,7 +72,8 @@
       shareMsg: 'Regarde cette sélection de biens AXIHOME : '
     },
     en: {
-      listH1: { ancien: 'Resale apartments', neuf: 'New developments' },
+      listH1: { ancien: 'Resale apartments', neuf: 'New developments in Israel: Tel Aviv, Bat Yam, Givatayim' },
+      listIntro: { ancien: 'Resale apartments in Tel Aviv and Bat Yam, selected and visited by AXIHOME. Narrow down with the filters.', neuf: 'New developments in Tel Aviv, Bat Yam and Givatayim, selected by AXIHOME: off-plan apartments, bank guarantee, support in English. Narrow down with the filters.' },
       h1: 'Find a property', intro: 'Resale apartments and new developments selected by AXIHOME. Narrow down with the filters: the list updates instantly.',
       type: 'Property type', all: 'All', neuf: 'New developments', ancien: 'Resale', ville: 'City', villes: 'All cities',
       pieces: 'Bedrooms', piecesAll: 'Any', budget: 'Budget', budgetAll: 'Any budget',
@@ -97,7 +99,8 @@
       shareMsg: 'Have a look at these AXIHOME properties: '
     },
     he: {
-      listH1: { ancien: 'דירות יד שנייה', neuf: 'פרויקטים חדשים' },
+      listH1: { ancien: 'דירות יד שנייה', neuf: 'דירות חדשות מקבלן בתל אביב, בת ים וגבעתיים' },
+      listIntro: { ancien: 'דירות יד שנייה למכירה בתל אביב ובבת ים, שנבחרו ונבדקו על ידי AXIHOME. סננו לפי מה שחשוב לכם.', neuf: 'דירות מקבלן בתל אביב, בבת ים ובגבעתיים, שנבחרו על ידי AXIHOME: דירות על הנייר עם ערבות בנקאית וליווי אישי. סננו לפי מה שחשוב לכם.' },
       h1: 'חיפוש נכס', intro: 'דירות יד שנייה ופרויקטים חדשים שנבחרו על ידי AXIHOME. סננו לפי מה שחשוב לכם, והרשימה מתעדכנת מיד.',
       type: 'סוג נכס', all: 'הכול', neuf: 'פרויקטים חדשים', ancien: 'יד שנייה', ville: 'עיר', villes: 'כל הערים',
       pieces: 'חדרים', piecesAll: 'הכול', budget: 'תקציב', budgetAll: 'כל התקציבים',
@@ -451,7 +454,7 @@
   function pageView(root) {
     var s = readState(), shown = PAGE_SIZE;
     var h1 = LIST ? T.listH1[LIST] : T.h1;
-    root.innerHTML = '<h1>' + h1 + '</h1><p class="intro">' + T.intro + '</p>' +
+    root.innerHTML = '<h1>' + h1 + '</h1><p class="intro">' + (LIST && T.listIntro ? T.listIntro[LIST] : T.intro) + '</p>' +
       '<div class="axr-f"></div><div class="bar"><div class="count" aria-live="polite"></div><div class="srt"></div></div><div class="list"><p class="msg">' + T.loading + '</p></div>';
     var F = root.querySelector('.axr-f'), L = root.querySelector('.list'), C = root.querySelector('.count'), S = root.querySelector('.srt');
     var moreOpen = !!(s.livraison || s.exterieur);

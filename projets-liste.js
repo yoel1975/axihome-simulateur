@@ -151,7 +151,8 @@
   function anchor() { var main = document.querySelector('main'); return main && main.querySelector('section'); }
   var started = false;
   function start() {
-    if (started) return; var first = anchor(); if (!first) return;
+    // Si recherche.js gère cette page (AXR_LIST_PAGES), il masque ce bloc : on ne le crée pas, pour éviter un 2e H1.
+    if (started || window.AXR_LIST_PAGES) return; var first = anchor(); if (!first) return;
     started = true;
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var root = document.createElement('div'); root.id = 'axl'; root.style.minHeight = '70vh';
@@ -171,6 +172,7 @@
         ]);
       })
       .then(function (res) {
+        if (window.AXR_LIST_PAGES) { clearInterval(keep); root.remove(); return; }
         var projects = res[0].filter(function (p) { return !hidden(p.status); });
         var typos = res[1].filter(function (t) { return !hidden(t.status); });
         var h = '<h1>' + T.h1 + '</h1><p class="intro">' + T.intro + '</p><div class="count">' + T.count(projects.length) + '</div>';
