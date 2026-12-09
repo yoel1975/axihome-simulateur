@@ -174,12 +174,21 @@
   }
   function delivLabel(d) {
     if (!d) return '';
-    if (LANG === 'fr') return String(d).toLowerCase();
+    if (LANG === 'fr') return noPrev(d).trim().toLowerCase();
     return delivTr(d, LANG);
   }
   // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  // Retire les mentions « prévision / prévue / estimated / expected / משוער / צפוי » collées aux dates de livraison (demande Yoel 09/12/2026).
+  function noPrev(s) {
+    return String(s == null ? '' : s).replace(/\s*\((?=[^()]*(?:pr[ée]vision|estimat|expected|צפי|משוער))[^()]*\)/gi, '')
+      .replace(/\b([Ll])ivraison pr[ée]vue\b/g, '$1ivraison')
+      .replace(/\b(Expected|Estimated) (delivery|handover)\b/g, function (m, a, b) { return b.charAt(0).toUpperCase() + b.slice(1); })
+      .replace(/\b(?:expected|estimated) (delivery|handover)\b/g, '$1')
+      .replace(/\b([Dd]elivery|[Hh]andover) expected\b/g, '$1')
+      .replace(/(אכלוס) (?:משוער|צפוי)/g, '$1').replace(/(מסירה) (?:משוערת|צפויה)/g, '$1').replace(/צפי מסירה/g, 'מסירה');
+  }
   function delivTr(d, lang) {
-    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var s = noPrev(d).trim(); if (!s || lang === 'fr') return s;
     var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
     var L = lang === 'he' ? {
       m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
@@ -352,7 +361,7 @@
     '#axr .ph{position:relative;min-height:270px;background:#E9EEF2}',
     '#axr .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}',
     '#axr .tag{position:absolute;top:14px;left:14px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;padding:5px 13px;border-radius:20px}',
-    '#axr .tag.n{background:var(--bord);color:#fff}',
+    '#axr .tag.n{background:#087EA7;color:#fff}',
     '#axr .tx{padding:24px 28px;display:flex;flex-direction:column}',
     '#axr .city{font-size:13px;letter-spacing:.12em;text-transform:uppercase}',
     '#axr h2{color:var(--ink);font-weight:700;font-size:26px;line-height:1.2;margin:6px 0 8px}',

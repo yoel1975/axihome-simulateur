@@ -2,13 +2,13 @@
  "project": {
   "en": {
    "title": "Central Bat Yam — new 10-storey building on a quiet street",
-   "subtitle": "One of the most beautiful streets in central Bat Yam, about 600 m from the sea: from 1-bedroom garden apartments to 4-bedroom top-floor apartments, expected delivery mid-2027",
+   "subtitle": "One of the most beautiful streets in central Bat Yam, about 600 m from the sea: from 1-bedroom garden apartments to 4-bedroom top-floor apartments, delivery mid-2027",
    "cityLine": "BAT YAM · CITY CENTRE",
-   "badge": "New development · Finishing works under way · Expected delivery mid-2027",
+   "badge": "New development · Finishing works under way · Delivery mid-2027",
    "address": "City centre, Bat Yam",
    "priceFromDisplay": "2,500,000 ₪",
    "priceNote": "The price you sign is the price you pay, parking included",
-   "deliveryDisplay": "Mid-2027 (estimate)",
+   "deliveryDisplay": "Mid-2027",
    "floorsDisplay": "10 floors",
    "typologiesDisplay": "1 to 4 bedrooms · garden · top floor",
    "unitsDisplay": "34 apartments",
@@ -44,9 +44,9 @@
   },
   "he": {
    "title": "מרכז בת ים — בניין חדש בן 10 קומות ברחוב שקט",
-   "subtitle": "מהרחובות היפים במרכז בת ים, כ-600 מ׳ מהים: מדירות 2 חדרים עם גינה ועד דירות 5 חדרים בקומה העליונה, מסירה צפויה באמצע 2027",
+   "subtitle": "מהרחובות היפים במרכז בת ים, כ-600 מ׳ מהים: מדירות 2 חדרים עם גינה ועד דירות 5 חדרים בקומה העליונה, מסירה באמצע 2027",
    "cityLine": "בת ים · מרכז העיר",
-   "badge": "פרויקט חדש · עבודות גמר בביצוע · מסירה צפויה באמצע 2027",
+   "badge": "פרויקט חדש · עבודות גמר בביצוע · מסירה באמצע 2027",
    "address": "מרכז העיר, בת ים",
    "priceFromDisplay": "2,500,000 ₪",
    "priceNote": "המחיר שנחתם הוא המחיר שמשלמים, כולל חניה",

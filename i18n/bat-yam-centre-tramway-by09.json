@@ -2,13 +2,13 @@
  "project": {
   "en": {
    "title": "Central Bat Yam, by the light rail — contemporary 10-storey building",
-   "subtitle": "On Bat Yam's most sought-after avenue, 200 m from the light rail station closest to Tel Aviv: from 2-bedroom garden apartments to penthouses, delivery expected August 2029",
+   "subtitle": "On Bat Yam's most sought-after avenue, 200 m from the light rail station closest to Tel Aviv: from 2-bedroom garden apartments to penthouses, delivery August 2029",
    "cityLine": "BAT YAM · CITY CENTRE",
-   "badge": "New development · Expected delivery August 2029",
+   "badge": "New development · Delivery August 2029",
    "address": "City centre, Bat Yam",
    "priceFromDisplay": "₪2,650,000",
    "priceNote": "The price you sign is the price you pay, parking included",
-   "deliveryDisplay": "August 2029 (expected)",
+   "deliveryDisplay": "August 2029",
    "floorsDisplay": "10 storeys",
    "typologiesDisplay": "2 and 3 bedrooms · garden · penthouses",
    "unitsDisplay": "36 apartments",
@@ -45,9 +45,9 @@
   },
   "he": {
    "title": "מרכז בת ים, ליד הרכבת הקלה — בניין חדש ועכשווי בן 10 קומות",
-   "subtitle": "בשדרה המבוקשת ביותר בבת ים, 200 מ׳ מתחנת הרכבת הקלה הקרובה לתל אביב: מדירות 3 חדרים עם גינה ועד פנטהאוזים, מסירה צפויה באוגוסט 2029",
+   "subtitle": "בשדרה המבוקשת ביותר בבת ים, 200 מ׳ מתחנת הרכבת הקלה הקרובה לתל אביב: מדירות 3 חדרים עם גינה ועד פנטהאוזים, מסירה באוגוסט 2029",
    "cityLine": "בת ים · מרכז העיר",
-   "badge": "פרויקט חדש · מסירה צפויה באוגוסט 2029",
+   "badge": "פרויקט חדש · מסירה באוגוסט 2029",
    "address": "מרכז העיר, בת ים",
    "priceFromDisplay": "2,650,000 ₪",
    "priceNote": "המחיר שנחתם הוא המחיר שמשלמים, כולל חניה",

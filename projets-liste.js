@@ -67,12 +67,21 @@
     he: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר']
   };
   function month(d) {
-    if (LANG === 'fr' || !MONTHS[LANG]) return lc1(d);
+    if (LANG === 'fr' || !MONTHS[LANG]) return lc1(noPrev(d).trim());
     return delivTr(d, LANG);
   }
   // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  // Retire les mentions « prévision / prévue / estimated / expected / משוער / צפוי » collées aux dates de livraison (demande Yoel 09/12/2026).
+  function noPrev(s) {
+    return String(s == null ? '' : s).replace(/\s*\((?=[^()]*(?:pr[ée]vision|estimat|expected|צפי|משוער))[^()]*\)/gi, '')
+      .replace(/\b([Ll])ivraison pr[ée]vue\b/g, '$1ivraison')
+      .replace(/\b(Expected|Estimated) (delivery|handover)\b/g, function (m, a, b) { return b.charAt(0).toUpperCase() + b.slice(1); })
+      .replace(/\b(?:expected|estimated) (delivery|handover)\b/g, '$1')
+      .replace(/\b([Dd]elivery|[Hh]andover) expected\b/g, '$1')
+      .replace(/(אכלוס) (?:משוער|צפוי)/g, '$1').replace(/(מסירה) (?:משוערת|צפויה)/g, '$1').replace(/צפי מסירה/g, 'מסירה');
+  }
   function delivTr(d, lang) {
-    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var s = noPrev(d).trim(); if (!s || lang === 'fr') return s;
     var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
     var L = lang === 'he' ? {
       m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
@@ -112,7 +121,7 @@
   function card(p, typos) {
     var name = LANG === 'en' && p.cardTitleEn ? p.cardTitleEn : LANG === 'he' && p.cardTitleHe ? p.cardTitleHe : String(p.title || '').split(' — ')[0];
     if (LANG !== 'fr') name = name.split(/ — |: /)[0];
-    var sub = LANG === 'en' ? p.cardSubEn : LANG === 'he' ? p.cardSubHe : p.subtitle;
+    var sub = noPrev(LANG === 'en' ? p.cardSubEn : LANG === 'he' ? p.cardSubHe : p.subtitle);
     var city = LANG === 'en' ? p.cityLineEn : LANG === 'he' ? p.cityLineHe : p.cityLine;
     var href = PRE + '/projets/' + encodeURIComponent(p._slug || p._id);
     var pic = p.image || (p.gallery && p.gallery[0] && p.gallery[0].src);

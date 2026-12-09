@@ -2,13 +2,13 @@
  "project": {
   "en": {
    "title": "Bat Yam, near the beach — new 10-storey building facing the light rail",
-   "subtitle": "300 m from the sea and facing the light rail: from 2-bedroom apartments to duplex penthouses, expected delivery June 2028",
+   "subtitle": "300 m from the sea and facing the light rail: from 2-bedroom apartments to duplex penthouses, delivery June 2028",
    "cityLine": "BAT YAM · NEAR THE SEA",
-   "badge": "New development · Expected delivery June 2028",
+   "badge": "New development · Delivery June 2028",
    "address": "Near the beach, Bat Yam",
    "priceFromDisplay": "2,800,000 ₪",
    "priceNote": "The price you sign is the price you pay, parking included",
-   "deliveryDisplay": "June 2028 (estimate)",
+   "deliveryDisplay": "June 2028",
    "floorsDisplay": "10 floors above shops",
    "typologiesDisplay": "2 to 4 bedrooms · gardens · duplex penthouses",
    "unitsDisplay": "37 apartments",
@@ -44,9 +44,9 @@
   },
   "he": {
    "title": "בת ים, קרוב לים — בניין חדש בן 10 קומות מול הרכבת הקלה",
-   "subtitle": "300 מ׳ מהים ומול הרכבת הקלה: מדירות 3 חדרים ועד פנטהאוזים דופלקס, מסירה צפויה ביוני 2028",
+   "subtitle": "300 מ׳ מהים ומול הרכבת הקלה: מדירות 3 חדרים ועד פנטהאוזים דופלקס, מסירה ביוני 2028",
    "cityLine": "בת ים · ליד הים",
-   "badge": "פרויקט חדש · מסירה צפויה ביוני 2028",
+   "badge": "פרויקט חדש · מסירה ביוני 2028",
    "address": "קרוב לים, בת ים",
    "priceFromDisplay": "2,800,000 ₪",
    "priceNote": "המחיר שנחתם הוא המחיר שמשלמים, כולל חניה",

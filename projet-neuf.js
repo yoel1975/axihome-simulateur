@@ -15,7 +15,7 @@
       synth: 'Image de synthèse, non contractuelle', allPh: function (n) { return 'Voir les ' + n + ' photos'; },
       from: 'Appartements à partir de', helpMsg: function (n) { return 'Je souhaite être accompagné(e) pour le projet ' + n + '.'; }, help: 'Être accompagné',
       plansMsg: function (n) { return 'Merci de m\'envoyer les plans et les prix du projet ' + n + '.'; }, plans: 'Recevoir les plans et les prix',
-      key: 'L\'essentiel du projet', fDel: 'Livraison prévue', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
+      key: 'L\'essentiel du projet', fDel: 'Livraison', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
       proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
       pay2: 'Deux façons de payer', pay: 'Paiement', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
@@ -38,7 +38,7 @@
       synth: 'Artist\'s impression, not contractual', allPh: function (n) { return 'See all ' + n + ' photos'; },
       from: 'Apartments from', helpMsg: function (n) { return 'I would like AXIHOME to assist me with the ' + n + ' project.'; }, help: 'Get personal guidance',
       plansMsg: function (n) { return 'Please send me the floor plans and prices for the ' + n + ' project.'; }, plans: 'Get the floor plans and prices',
-      key: 'Project at a glance', fDel: 'Expected delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
+      key: 'Project at a glance', fDel: 'Delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
       proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
       pay2: 'Two ways to pay', pay: 'Payment', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
@@ -61,7 +61,7 @@
       synth: 'הדמיה, אינה מחייבת', allPh: function (n) { return 'לכל ' + n + ' התמונות'; },
       from: 'דירות החל מ-', helpMsg: function (n) { return 'אשמח לליווי של AXIHOME בפרויקט ' + n + '.'; }, help: 'לליווי אישי',
       plansMsg: function (n) { return 'אשמח לקבל את התוכניות והמחירים של פרויקט ' + n + '.'; }, plans: 'לקבלת תוכניות ומחירים',
-      key: 'הפרויקט במבט אחד', fDel: 'מסירה צפויה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
+      key: 'הפרויקט במבט אחד', fDel: 'מסירה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
       proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
       pay2: 'שתי דרכים לשלם', pay: 'תשלום', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
@@ -343,8 +343,17 @@
     return T.fl(f[0]) + T.and + T.fl(f[1]);
   }
   // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
+  // Retire les mentions « prévision / prévue / estimated / expected / משוער / צפוי » collées aux dates de livraison (demande Yoel 09/12/2026).
+  function noPrev(s) {
+    return String(s == null ? '' : s).replace(/\s*\((?=[^()]*(?:pr[ée]vision|estimat|expected|צפי|משוער))[^()]*\)/gi, '')
+      .replace(/\b([Ll])ivraison pr[ée]vue\b/g, '$1ivraison')
+      .replace(/\b(Expected|Estimated) (delivery|handover)\b/g, function (m, a, b) { return b.charAt(0).toUpperCase() + b.slice(1); })
+      .replace(/\b(?:expected|estimated) (delivery|handover)\b/g, '$1')
+      .replace(/\b([Dd]elivery|[Hh]andover) expected\b/g, '$1')
+      .replace(/(אכלוס) (?:משוער|צפוי)/g, '$1').replace(/(מסירה) (?:משוערת|צפויה)/g, '$1').replace(/צפי מסירה/g, 'מסירה');
+  }
   function delivTr(d, lang) {
-    var s = String(d || '').trim(); if (!s || lang === 'fr') return s;
+    var s = noPrev(d).trim(); if (!s || lang === 'fr') return s;
     var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
     var L = lang === 'he' ? {
       m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
@@ -413,7 +422,7 @@
     h += '<div class="hwrap"><div class="hero">';
     for (var i = 0; i < heroN; i++) {
       h += '<div class="ph" data-lb="' + i + '"><img src="' + esc(img(gal[i].src, i ? 640 : 1300, i ? 460 : 940)) + '" alt="' + esc(gal[i].alt || gal[i].title || name) + '"' + (i ? ' loading="lazy"' : '') + '>';
-      if (i === 0 && p.badge) h += '<span class="badge">' + esc(p.badge) + '</span>';
+      if (i === 0 && p.badge) h += '<span class="badge">' + esc(noPrev(p.badge)) + '</span>';
       if (i === 0) h += '<span class="lbl">' + T.synth + '</span><button type="button" class="all" data-lb="0">' + T.allPh(gal.length) + '</button>';
       h += '</div>';
     }
@@ -422,7 +431,7 @@
     h += '<div class="head"><div>';
     if (p.cityLine) h += '<div class="city">' + esc(p.cityLine) + '</div>';
     h += '<h1>' + esc(p.title) + '</h1>';
-    if (p.subtitle) h += '<div class="sub">' + esc(p.subtitle) + '</div>';
+    if (p.subtitle) h += '<div class="sub">' + esc(noPrev(p.subtitle)) + '</div>';
     if (p.address) h += '<div class="addr">' + esc(p.address) + '</div>';
     if (p.priceFromDisplay) h += '<div class="from">' + T.from + '<b dir="ltr">' + esc(p.priceFromDisplay) + '</b></div>';
     if (p.priceNote) h += '<div class="pnote">' + esc(p.priceNote) + '</div>';
