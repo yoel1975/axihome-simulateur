@@ -1,7 +1,7 @@
 {
   "project": {
     "en": {
-      "title": "New North, near Yehuda HaMaccabi Street — new boutique building, from a 4-bedroom apartment to penthouses, delivery in about a year",
+      "title": "New development near Yehuda HaMaccabi, Tel Aviv: 4-bedroom",
       "subtitle": "On a quiet, sought-after street in the New North, near Yehuda HaMaccabi Street: a new 5-storey boutique building, from a 4-bedroom apartment to penthouses with terraces, each with an underground parking space. Delivery in about a year, 40% on signing and 60% on delivery",
       "cityLine": "TEL AVIV · NEW NORTH",
       "badge": "Delivery in about a year · Parking included · 40/60",
@@ -38,10 +38,11 @@
         "Living room opening onto the terrace, computer-generated image",
         "Open kitchen and dining area, computer-generated image",
         "Living area and terrace, computer-generated image"
-      ]
+      ],
+      "metaDescription": "New development in Tel Aviv's New North, near Yehuda HaMaccabi Street: 4-bedroom flats and penthouses with terrace. Parking included, 40% on signing."
     },
     "he": {
-      "title": "הצפון החדש, ליד רחוב יהודה המכבי — בניין בוטיק חדש, מדירת 5 חדרים ועד פנטהאוזים, מסירה בעוד כשנה",
+      "title": "דירות מקבלן ליד יהודה המכבי, תל אביב: 5 חדרים ופנטהאוזים",
       "subtitle": "ברחוב שקט ומבוקש בצפון החדש, ליד רחוב יהודה המכבי: בניין בוטיק חדש בן 5 קומות, מדירת 5 חדרים ועד פנטהאוזים עם מרפסות גג, לכל דירה חניה תת-קרקעית. מסירה בעוד כשנה, 40% בחתימה ו-60% במסירה",
       "cityLine": "תל אביב · הצפון החדש",
       "badge": "מסירה בעוד כשנה · חניה כלולה · 40/60",
@@ -78,7 +79,8 @@
         "סלון הפתוח למרפסת, הדמיה",
         "מטבח פתוח ופינת אוכל, הדמיה",
         "חלל המגורים והמרפסת, הדמיה"
-      ]
+      ],
+      "metaDescription": "דירות מקבלן בצפון החדש של תל אביב, ליד רחוב יהודה המכבי: דירות 5 חדרים ופנטהאוזים עם מרפסת. חניה כלולה, 40% בחתימה."
     }
   },
   "typologies": {

@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Tel Aviv city centre, near Habima and Dizengoff Square — new 2-bedroom apartment in a renovated and extended building, finishing stage, delivery July 2027",
+   "title": "New 2-bedroom apartment near Habima, Tel Aviv: delivery 2027",
    "subtitle": "In the heart of Tel Aviv, near Habima and Dizengoff Square: a new 2-bedroom apartment in a reinforced and extended building (TAMA 38). Finishing stage, delivery July 2027, 20% on signing and 80% on delivery",
    "cityLine": "TEL AVIV · CITY CENTRE",
    "badge": "Finishing stage · Delivery July 2027 · 20/80",
@@ -37,10 +37,11 @@
     "Entrance lobby, developer's rendering",
     "Common areas, developer's rendering",
     "Lobby and staircase, developer's rendering"
-   ]
+   ],
+   "metaDescription": "New 2-bedroom apartment in central Tel Aviv, near Habima and Dizengoff Square (TAMA 38). Finishing stage, delivery July 2027, 20% on signing, 80% on delivery."
   },
   "he": {
-   "title": "מרכז תל אביב, ליד הבימה וכיכר דיזנגוף — דירת 3 חדרים חדשה בבניין משופץ ומורחב, בשלב גמרים, מסירה יולי 2027",
+   "title": "דירה מקבלן ליד הבימה, תל אביב: 3 חדרים, מסירה 2027",
    "subtitle": "בלב תל אביב, ליד הבימה וכיכר דיזנגוף: דירת 3 חדרים חדשה בבניין שעובר חיזוק ותוספת קומות (תמ\"א 38). בשלב גמרים, מסירה ביולי 2027, 20% בחתימה ו-80% במסירה",
    "cityLine": "תל אביב · מרכז העיר",
    "badge": "בשלב גמרים · מסירה יולי 2027 · 20/80",
@@ -76,7 +77,8 @@
     "לובי הכניסה, הדמיית היזם",
     "שטחים משותפים, הדמיית היזם",
     "לובי וחדר מדרגות, הדמיית היזם"
-   ]
+   ],
+   "metaDescription": "דירת 3 חדרים מקבלן במרכז תל אביב, ליד הבימה וכיכר דיזנגוף (תמ״א 38). שלב גמרים, מסירה ביולי 2027, 20% בחתימה ו-80% במסירה."
   }
  },
  "typologies": {

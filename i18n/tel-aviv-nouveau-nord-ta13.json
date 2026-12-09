@@ -1,7 +1,7 @@
 {
   "project": {
     "en": {
-      "title": "New North, near Kikar HaMedina — new apartments and a penthouse with pool at the finishing stage, delivery 2027",
+      "title": "New development near Kikar HaMedina, Tel Aviv: delivery 2027",
       "subtitle": "New building at the finishing stage near Kikar HaMedina: from 3-bedroom apartments to a penthouse with private roof and pool. Delivery August 2027, 40% on signing and 60% on delivery",
       "cityLine": "TEL AVIV · NEW NORTH",
       "badge": "Finishing works · Delivery August 2027",
@@ -39,10 +39,11 @@
         "Interior, developer's computer-generated image",
         "Interior, developer's computer-generated image",
         "Interior, developer's computer-generated image"
-      ]
+      ],
+      "metaDescription": "New development in Tel Aviv's New North, near Kikar HaMedina: from 3-bedroom flats to a 230 m² penthouse with pool. Finishing stage, delivery Aug 2027, 40/60."
     },
     "he": {
-      "title": "הצפון החדש, ליד כיכר המדינה — דירות חדשות ופנטהאוז עם בריכה בשלב גמרים, מסירה 2027",
+      "title": "דירות מקבלן ליד כיכר המדינה, תל אביב: מסירה 2027",
       "subtitle": "בניין חדש בשלב גמרים ליד כיכר המדינה: מדירות 4 חדרים ועד פנטהאוז עם גג צמוד ובריכה. מסירה באוגוסט 2027, 40% בחתימה ו-60% במסירה",
       "cityLine": "תל אביב · הצפון החדש",
       "badge": "שלב גמרים · מסירה אוגוסט 2027",
@@ -80,7 +81,8 @@
         "פנים, הדמיית היזם",
         "פנים, הדמיית היזם",
         "פנים, הדמיית היזם"
-      ]
+      ],
+      "metaDescription": "דירות מקבלן בצפון החדש של תל אביב, ליד כיכר המדינה: מדירת 4 חדרים ועד פנטהאוז 230 מ״ר עם בריכה. שלב גמרים, מסירה באוגוסט 2027, 40/60."
     }
   },
   "typologies": {

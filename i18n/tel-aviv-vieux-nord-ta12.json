@@ -1,7 +1,7 @@
 {
   "project": {
     "en": {
-      "title": "Old North, near Ben Gurion Boulevard — new boutique building under construction, apartments with gardens",
+      "title": "New development near Ben Gurion Blvd, Tel Aviv: garden flats",
       "subtitle": "On a quiet street in the Old North, a 10-minute walk from the beach: from garden apartments to a penthouse with a pool, parking and storage included. Delivery August 2028, no price indexation",
       "cityLine": "TEL AVIV · OLD NORTH",
       "badge": "Under construction · Delivery August 2028 · Parking and storage included",
@@ -39,10 +39,11 @@
         "Private garden of a garden apartment, computer-generated image",
         "Kitchen, computer-generated image",
         "Bedroom, computer-generated image"
-      ]
+      ],
+      "metaDescription": "New development in Tel Aviv's Old North, near Ben Gurion Blvd: from 3-bedroom garden flats to a penthouse with pool. Parking and storage, delivery Aug 2028."
     },
     "he": {
-      "title": "הצפון הישן, ליד שדרות בן גוריון — בניין בוטיק חדש בבנייה, דירות עם גינה",
+      "title": "דירות מקבלן ליד שד׳ בן גוריון, תל אביב: דירות גן 4 חדרים",
       "subtitle": "ברחוב שקט בצפון הישן, 10 דקות הליכה מהים: מדירת גן של 4 חדרים ועד פנטהאוז עם בריכה, כולל חניה ומחסן. מסירה באוגוסט 2028, ללא הצמדה",
       "cityLine": "תל אביב · הצפון הישן",
       "badge": "בבנייה · מסירה אוגוסט 2028 · חניה ומחסן כלולים",
@@ -80,7 +81,8 @@
         "גינה פרטית של דירת גן, הדמיה",
         "מטבח, הדמיה",
         "חדר שינה, הדמיה"
-      ]
+      ],
+      "metaDescription": "דירות מקבלן בצפון הישן של תל אביב, ליד שדרות בן גוריון: מדירות גן 4 חדרים ועד פנטהאוז עם בריכה. חניה ומחסן, מסירה באוגוסט 2028."
     }
   },
   "typologies": {
