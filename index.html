@@ -771,7 +771,7 @@ function update(){
   const mark = m>0 ? '<i class="cmark" style="inset-inline-start:'+w(m)+'"></i>' : '';
   const amt = v => '<bdi dir="ltr">'+(v<0?'− ':'')+fmt(Math.abs(v))+'</bdi>';
   const row = (lbl, v, cls, gap) => '<div class="crow"><div class="ctop"><span>'+lbl+'</span><strong>'+amt(v)+t('per_month')+'</strong></div>'
-    + '<div class="ctrack"><span class="cfill '+cls+'" style="width:'+w(v)+'"></span>'+(cls==='rent'?mark:'')+'</div>'+(gap||'')+'</div>';
+    + '<div class="ctrack" aria-hidden="true"><span class="cfill '+cls+'" style="width:'+w(v)+'"></span>'+(cls==='rent'?mark:'')+'</div>'+(gap||'')+'</div>';
   const gapTxt = v => { if (m<=0) return ''; const d = v-m;
     return d>=0 ? '<div class="cgap ok">'+t('cov_ok', amt(d))+'</div>'
       : '<div class="cgap">'+t('cov_ko', amt(-d))+'<small>'+t('cov_part', pc(Math.max(0,Math.round(v/m*100))))+'</small></div>'; };
