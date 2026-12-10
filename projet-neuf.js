@@ -166,7 +166,7 @@
     '#axp .g p{font-size:14px}#axp .g .sh{display:none}',
     '#axp .g .ic{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center}',
     '#axp .g .ic svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.7}',
-    '#axp .pay{display:grid;grid-template-columns:1fr 1fr;gap:16px}#axp .paynote{margin:16px 0 0;font-size:15px;font-style:italic;opacity:.8}#axp .pay .g h3{margin-top:0}',
+    '#axp .pay{display:grid;grid-template-columns:1fr 1fr;gap:16px}#axp .paynote{margin:16px 0 0;font-size:15px;opacity:.8}#axp .pay .g h3{margin-top:0}',
     '#axp .sched{display:flex;height:46px;border-radius:14px;overflow:hidden;margin:18px 0 10px}',
     '#axp .sched div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}',
     '#axp .chips{display:flex;gap:12px;margin-bottom:28px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}#axp .chips::-webkit-scrollbar{display:none}',
