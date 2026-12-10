@@ -1,11 +1,11 @@
 {
   "project": {
     "en": {
-      "title": "New development near Milano Square, Tel Aviv: 10 min to the sea",
-      "subtitle": "In the Old North, near Milano Square, a 10-minute walk from the sea: an existing building reinforced and extended upwards (TAMA 38/1), from a 2-bedroom apartment to penthouses with private roof terraces. Building permit granted, delivery in about 3 years, staged payments",
+      "title": "New development near Basel Square, Tel Aviv: 10 min to the sea",
+      "subtitle": "In the Old North, near Basel Square, a 10-minute walk from the sea: an existing building reinforced and extended upwards (TAMA 38/1), from a 2-bedroom apartment to penthouses with private roof terraces. Building permit granted, delivery in about 3 years, staged payments",
       "cityLine": "TEL AVIV · OLD NORTH",
       "badge": "Building permit granted · Bank guarantees · Staged payments",
-      "address": "Old North, near Milano Square, Tel Aviv",
+      "address": "Old North, near Basel Square, Tel Aviv",
       "priceFromDisplay": "⁦4 515 000 ₪⁩",
       "priceNote": "Prices include VAT · parking included with the penthouses",
       "deliveryDisplay": "End of 2029",
@@ -14,8 +14,8 @@
       "unitsDisplay": "Apartments offered on the 5th floor and penthouses on the 6th floor, in the new part",
       "typologiesDisplay": "2- and 4-bedroom apartments and penthouses with roof terraces",
       "pricingDisplay": "7% on signing · 13% at 3 months · 4 × 15% every 6 months · 20% on delivery",
-      "description": "In Tel Aviv's Old North, near Milano Square, a 10-minute walk from the sea, a 5-level building is being reinforced and extended by one and a half floors (TAMA 38/1). We offer new apartments in the added part, from a 2-bedroom apartment to penthouses with a private roof terrace. The building permit has been granted and delivery is expected in about 3 years; your payments are protected by bank guarantees and spread over the whole construction period.",
-      "locationText": "In the Old North, near Milano Square and Ibn Gabirol and Yehuda HaMaccabi streets, a few minutes from HaYarkon Park and a 10-minute walk from the sea.",
+      "description": "In Tel Aviv's Old North, near Basel Square, a 10-minute walk from the sea, a 5-level building is being reinforced and extended by one and a half floors (TAMA 38/1). We offer new apartments in the added part, from a 2-bedroom apartment to penthouses with a private roof terrace. The building permit has been granted and delivery is expected in about 3 years; your payments are protected by bank guarantees and spread over the whole construction period.",
+      "locationText": "In the Old North, near Basel Square and Ibn Gabirol and Yehuda HaMaccabi streets, a few minutes from HaYarkon Park and a 10-minute walk from the sea.",
       "neighborhoodText": "The Old North (HaTsafon HaYashan): tree-lined streets, cafés and local shops, Ibn Gabirol Street, HaYarkon Park, the port and the northern Tel Aviv beaches. A sought-after, family-friendly neighbourhood.",
       "amenities": "• Existing building reinforced and extended by one and a half floors (TAMA 38/1): the apartments offered are in the new part\n• Penthouses on the top floor with a private roof terrace reached by an internal staircase, space provided for a jacuzzi\n• Building (according to the developer): prestigious entrance lobby, designed landings, intercom and CCTV, designer mailboxes, bicycle storage, landscaped courtyard\n• Apartments (according to the developer): porcelain tiles, three-layer parquet in the master bedroom, wall-hung toilets, GROHE fittings, designer kitchen, mini-VRF air conditioning, three-phase power, armoured front door, Pandoor interior doors, double-glazed aluminium windows and electric shutters\n• Building permit granted, bank guarantees, delivery expected in about 3 years",
       "opinion": "A new-build programme in the Old North with payments spread over the whole construction: only 20% in the first three months, then 15% every 6 months. The 2- and 4-bedroom apartments come out at about 57,700 to 61,600 ₪/m² (balcony counted at half), in line with our other projects in the area; the penthouses (about 70,000 to 72,000 ₪/m², balconies and roof counted at half) add a private roof, large balconies and a parking space. Points to weigh: this is an extension of an existing building (TAMA 38), the 2- and 4-bedroom apartments are sold without parking, and delivery is only expected in about 3 years.",
@@ -35,14 +35,14 @@
       "galleryTitles": [
         "The building after the works, developer's computer-generated image"
       ],
-      "metaDescription": "New development in Tel Aviv's Old North, near Milano Square, a 10-minute walk from the sea: from 2-bedroom flats to penthouses with roof terrace. Permit OK."
+      "metaDescription": "New development in Tel Aviv's Old North, near Basel Square, a 10-minute walk from the sea: from 2-bedroom flats to penthouses with roof terrace. Permit OK."
     },
     "he": {
-      "title": "דירות מקבלן ליד כיכר מילאנו, תל אביב: 10 דקות מהים",
-      "subtitle": "בצפון הישן, ליד כיכר מילאנו, 10 דקות הליכה מהים: בניין קיים בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
+      "title": "דירות מקבלן ליד כיכר בזל, תל אביב: 10 דקות מהים",
+      "subtitle": "בצפון הישן, ליד כיכר בזל, 10 דקות הליכה מהים: בניין קיים בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
       "cityLine": "תל אביב · הצפון הישן",
       "badge": "היתר בנייה התקבל · ערבויות בנקאיות · תשלומים מדורגים",
-      "address": "הצפון הישן, ליד כיכר מילאנו, תל אביב",
+      "address": "הצפון הישן, ליד כיכר בזל, תל אביב",
       "priceFromDisplay": "⁦4 515 000 ₪⁩",
       "priceNote": "המחירים כוללים מע\"מ · חניה כלולה בפנטהאוזים",
       "deliveryDisplay": "סוף 2029 (הערכה, כ-3 שנים)",
@@ -51,8 +51,8 @@
       "unitsDisplay": "דירות בקומה 5 ופנטהאוזים בקומה 6, בחלק החדש",
       "typologiesDisplay": "דירות 3 ו-5 חדרים ופנטהאוזים 3.5 ו-5 חדרים עם גג",
       "pricingDisplay": "7% בחתימה · 13% לאחר 3 חודשים · 4 × 15% כל 6 חודשים · 20% במסירה",
-      "description": "בצפון הישן של תל אביב, ליד כיכר מילאנו, 10 דקות הליכה מהים, בניין בן 5 מפלסים עובר חיזוק ותוספת של קומה וחצי (תמ\"א 38/1). אנו מציעים דירות חדשות בחלק הנוסף, מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר הבנייה התקבל והמסירה צפויה בעוד כ-3 שנים; התשלומים מוגנים בערבויות בנקאיות ופרוסים לאורך כל תקופת הבנייה.",
-      "locationText": "בצפון הישן, ליד כיכר מילאנו והרחובות אבן גבירול ויהודה המכבי, דקות ספורות מפארק הירקון ו-10 דקות הליכה מהים.",
+      "description": "בצפון הישן של תל אביב, ליד כיכר בזל, 10 דקות הליכה מהים, בניין בן 5 מפלסים עובר חיזוק ותוספת של קומה וחצי (תמ\"א 38/1). אנו מציעים דירות חדשות בחלק הנוסף, מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר הבנייה התקבל והמסירה צפויה בעוד כ-3 שנים; התשלומים מוגנים בערבויות בנקאיות ופרוסים לאורך כל תקופת הבנייה.",
+      "locationText": "בצפון הישן, ליד כיכר בזל והרחובות אבן גבירול ויהודה המכבי, דקות ספורות מפארק הירקון ו-10 דקות הליכה מהים.",
       "neighborhoodText": "הצפון הישן: רחובות מוצלים, בתי קפה וחנויות שכונתיות, רחוב אבן גבירול, פארק הירקון, הנמל וחופי צפון תל אביב. שכונה משפחתית ומבוקשת.",
       "amenities": "• בניין קיים בחיזוק ותוספת קומה וחצי (תמ\"א 38/1): הדירות המוצעות בחלק החדש\n• פנטהאוזים בקומה העליונה עם גג פרטי ומדרגות פנימיות, מקום מוכן לג'קוזי\n• בניין (לפי היזם): לובי כניסה מפואר, קומות מעוצבות, אינטרקום ומצלמות אבטחה, תיבות דואר מעוצבות, חניית אופניים, חצר מגוננת\n• דירות (לפי היזם): ריצוף פורצלן, פרקט תלת-שכבתי בחדר ההורים, אסלות תלויות, ברזי GROHE, מטבח מעוצב, מיני מרכזי VRF, חשמל תלת-פאזי, דלת כניסה ממוגנת, דלתות פנים פנדור, חלונות אלומיניום בזיגוג כפול ותריסים חשמליים\n• היתר בנייה התקבל, ערבויות בנקאיות, מסירה צפויה בעוד כ-3 שנים",
       "opinion": "פרויקט חדש בצפון הישן עם תשלומים פרוסים לאורך כל הבנייה: רק 20% בשלושת החודשים הראשונים, ואחר כך 15% כל 6 חודשים. דירות 3 ו-5 החדרים יוצאות בכ-57,700 עד 61,600 ₪ למ\"ר (מרפסת מחושבת בחצי), בטווח של שאר הפרויקטים שלנו באזור; הפנטהאוזים (כ-70,000 עד 72,000 ₪ למ\"ר, מרפסות וגג מחושבים בחצי) מוסיפים גג פרטי, מרפסות גדולות וחניה. נקודות לשקול: מדובר בתוספת לבניין קיים (תמ\"א 38), דירות 3 ו-5 החדרים נמכרות ללא חניה, והמסירה צפויה רק בעוד כ-3 שנים.",
@@ -72,7 +72,7 @@
       "galleryTitles": [
         "הבניין לאחר העבודות, הדמיית היזם"
       ],
-      "metaDescription": "דירות מקבלן בצפון הישן של תל אביב, ליד כיכר מילאנו, 10 דקות הליכה מהים: מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל."
+      "metaDescription": "דירות מקבלן בצפון הישן של תל אביב, ליד כיכר בזל, 10 דקות הליכה מהים: מדירת 3 חדרים ועד פנטהאוזים עם גג פרטי. היתר בנייה התקבל."
     }
   },
   "typologies": {
