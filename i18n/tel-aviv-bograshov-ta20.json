@@ -7,7 +7,7 @@
    "badge": "Building permit granted · Bank guarantees · Staged payments",
    "address": "Bograshov area, Tel Aviv",
    "priceFromDisplay": "⁦3 550 000 ₪⁩",
-   "priceNote": "Prices include VAT",
+   "priceNote": "Prices include VAT · no parking",
    "deliveryDisplay": "End of 2029",
    "progressDisplay": "Building permit granted, works starting soon",
    "floorsDisplay": "Existing building renovated and extended upwards (TAMA 38)",
@@ -44,7 +44,7 @@
    "badge": "היתר בנייה התקבל · ערבויות בנקאיות · תשלומים מדורגים",
    "address": "אזור בוגרשוב, תל אביב",
    "priceFromDisplay": "⁦3 550 000 ₪⁩",
-   "priceNote": "המחירים כוללים מע\"מ",
+   "priceNote": "המחירים כוללים מע\"מ · ללא חניה",
    "deliveryDisplay": "סוף 2029 (הערכה, כ-3 שנים)",
    "progressDisplay": "היתר בנייה התקבל, תחילת עבודות בקרוב",
    "floorsDisplay": "בניין קיים משופץ ומוגבה (תמ\"א 38)",
@@ -81,13 +81,13 @@
     "title": "1-bedroom (2 rooms), 50 m² with balcony, 4th floor",
     "floorsDisplay": "4th floor",
     "exteriorLabel": "Balcony",
-    "parking": "3 m² balcony off the living room · Living room with open kitchen · Bedroom-mamad (safe room) · Shower room · Developer's finishes"
+    "parking": "No parking space · 3 m² balcony off the living room · Living room with open kitchen · Bedroom-mamad (safe room) · Shower room · Developer's finishes"
    },
    "he": {
     "title": "2 חדרים, 50 מ\"ר עם מרפסת, קומה 4",
     "floorsDisplay": "קומה 4",
     "exteriorLabel": "מרפסת",
-    "parking": "מרפסת 3 מ\"ר בהמשך לסלון · סלון עם מטבח פתוח · חדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
+    "parking": "ללא חניה · מרפסת 3 מ\"ר בהמשך לסלון · סלון עם מטבח פתוח · חדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
    }
   },
   "bograshov-ta20-3p": {
@@ -95,13 +95,13 @@
     "title": "2-bedroom (3 rooms), 63 m² with balcony, 4th floor",
     "floorsDisplay": "4th floor",
     "exteriorLabel": "Balcony",
-    "parking": "3 m² balcony off the living room · Living room with open kitchen · Master bedroom and bedroom-mamad (safe room) · Shower room · Developer's finishes"
+    "parking": "No parking space · 3 m² balcony off the living room · Living room with open kitchen · Master bedroom and bedroom-mamad (safe room) · Shower room · Developer's finishes"
    },
    "he": {
     "title": "3 חדרים, 63 מ\"ר עם מרפסת, קומה 4",
     "floorsDisplay": "קומה 4",
     "exteriorLabel": "מרפסת",
-    "parking": "מרפסת 3 מ\"ר בהמשך לסלון · סלון עם מטבח פתוח · חדר הורים וחדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
+    "parking": "ללא חניה · מרפסת 3 מ\"ר בהמשך לסלון · סלון עם מטבח פתוח · חדר הורים וחדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
    }
   },
   "bograshov-ta20-4p": {
@@ -109,13 +109,13 @@
     "title": "3-bedroom (4 rooms), 86.5 m² with balcony, 4th floor",
     "floorsDisplay": "4th floor",
     "exteriorLabel": "Balcony",
-    "parking": "3 m² balcony off the living room · Living room and open kitchen with dining area · Master bedroom, second bedroom and bedroom-mamad (safe room) · 2 bathrooms · Developer's finishes"
+    "parking": "No parking space · 3 m² balcony off the living room · Living room and open kitchen with dining area · Master bedroom, second bedroom and bedroom-mamad (safe room) · 2 bathrooms · Developer's finishes"
    },
    "he": {
     "title": "4 חדרים, 86.5 מ\"ר עם מרפסת, קומה 4",
     "floorsDisplay": "קומה 4",
     "exteriorLabel": "מרפסת",
-    "parking": "מרפסת 3 מ\"ר בהמשך לסלון · סלון ומטבח פתוח עם פינת אוכל · חדר הורים, חדר שינה נוסף וחדר שינה ממ\"ד · 2 חדרי רחצה · מפרט היזם"
+    "parking": "ללא חניה · מרפסת 3 מ\"ר בהמשך לסלון · סלון ומטבח פתוח עם פינת אוכל · חדר הורים, חדר שינה נוסף וחדר שינה ממ\"ד · 2 חדרי רחצה · מפרט היזם"
    }
   },
   "bograshov-ta20-penthouse-2-5p": {
@@ -123,13 +123,13 @@
     "title": "1-bedroom penthouse with study (2.5 rooms), 52.5 m² with 33.5 m² terrace, 5th (top) floor",
     "floorsDisplay": "5th (top) floor",
     "exteriorLabel": "Terrace",
-    "parking": "33.5 m² terrace in front of the living room · Living room with open kitchen · Study (half room) and bedroom-mamad (safe room) · Shower room · Developer's finishes"
+    "parking": "No parking space · 33.5 m² terrace in front of the living room · Living room with open kitchen · Study (half room) and bedroom-mamad (safe room) · Shower room · Developer's finishes"
    },
    "he": {
     "title": "פנטהאוז 2.5 חדרים, 52.5 מ\"ר עם מרפסת 33.5 מ\"ר, קומה 5 (עליונה)",
     "floorsDisplay": "קומה 5 (עליונה)",
     "exteriorLabel": "מרפסת",
-    "parking": "מרפסת 33.5 מ\"ר מול הסלון · סלון עם מטבח פתוח · חדר עבודה (חצי חדר) וחדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
+    "parking": "ללא חניה · מרפסת 33.5 מ\"ר מול הסלון · סלון עם מטבח פתוח · חדר עבודה (חצי חדר) וחדר שינה ממ\"ד · חדר רחצה · מפרט היזם"
    }
   },
   "bograshov-ta20-penthouse-3p": {
@@ -137,13 +137,13 @@
     "title": "2-bedroom penthouse (3 rooms), 72.5 m² with 39 m² terrace and 50 m² private roof terrace, 5th (top) floor",
     "floorsDisplay": "5th (top) floor + private roof",
     "exteriorLabel": "Terrace and roof",
-    "parking": "39 m² terrace along the living room and master bedroom · 50 m² private roof terrace reached by an internal staircase · Large living room with open kitchen · Master bedroom and bedroom-mamad (safe room) · 2 bathrooms · Developer's finishes"
+    "parking": "No parking space · 39 m² terrace along the living room and master bedroom · 50 m² private roof terrace reached by an internal staircase · Large living room with open kitchen · Master bedroom and bedroom-mamad (safe room) · 2 bathrooms · Developer's finishes"
    },
    "he": {
     "title": "פנטהאוז 3 חדרים, 72.5 מ\"ר עם מרפסת 39 מ\"ר וגג פרטי 50 מ\"ר, קומה 5 (עליונה)",
     "floorsDisplay": "קומה 5 (עליונה) + גג פרטי",
     "exteriorLabel": "מרפסת וגג",
-    "parking": "מרפסת 39 מ\"ר לאורך הסלון וחדר ההורים · גג פרטי 50 מ\"ר עם מדרגות פנימיות · סלון גדול עם מטבח פתוח · חדר הורים וחדר שינה ממ\"ד · 2 חדרי רחצה · מפרט היזם"
+    "parking": "ללא חניה · מרפסת 39 מ\"ר לאורך הסלון וחדר ההורים · גג פרטי 50 מ\"ר עם מדרגות פנימיות · סלון גדול עם מטבח פתוח · חדר הורים וחדר שינה ממ\"ד · 2 חדרי רחצה · מפרט היזם"
    }
   }
  }
