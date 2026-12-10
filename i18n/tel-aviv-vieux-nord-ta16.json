@@ -7,7 +7,7 @@
    "badge": "Permit granted · Bank guarantees · Staged payments",
    "address": "Old North, near Ibn Gabirol Street, Tel Aviv",
    "priceFromDisplay": "₪4,090,000",
-   "priceNote": "Price incl. VAT",
+   "priceNote": "Price incl. VAT · no parking",
    "deliveryDisplay": "End of 2029",
    "progressDisplay": "Building permit granted",
    "floorsDisplay": "4-storey building reinforced and extended by 2.5 floors",
@@ -44,7 +44,7 @@
    "badge": "היתר התקבל · ערבויות בנקאיות · תשלומים מדורגים",
    "address": "הצפון הישן, ליד רחוב אבן גבירול, תל אביב",
    "priceFromDisplay": "⁦4 090 000 ₪⁩",
-   "priceNote": "המחיר כולל מע\"מ",
+   "priceNote": "המחיר כולל מע\"מ · ללא חניה",
    "deliveryDisplay": "סוף 2029 (הערכה, כ-3 שנים)",
    "progressDisplay": "היתר בנייה התקבל",
    "floorsDisplay": "בניין בן 4 קומות בחיזוק ותוספת של 2.5 קומות",
@@ -80,24 +80,24 @@
    "en": {
     "title": "2-bedroom apartment (3 rooms), 67.5 m², 4th floor",
     "floorsDisplay": "4th floor",
-    "parking": "Living room and open kitchen over 8 m wide · Master bedroom and safe room (mamad) · Shower room · No balcony · Developer's finishes"
+    "parking": "No parking space · Living room and open kitchen over 8 m wide · Master bedroom and safe room (mamad) · Shower room · No balcony · Developer's finishes"
    },
    "he": {
     "title": "3 חדרים, 67.5 מ\"ר, קומה 4",
     "floorsDisplay": "קומה 4",
-    "parking": "סלון ומטבח פתוח ברוחב של יותר מ-8 מ' · חדר הורים וממ\"ד · חדר רחצה · ללא מרפסת · מפרט היזם"
+    "parking": "ללא חניה · סלון ומטבח פתוח ברוחב של יותר מ-8 מ' · חדר הורים וממ\"ד · חדר רחצה · ללא מרפסת · מפרט היזם"
    }
   },
   "emmanuel-haromi-tel-aviv-3p-5e": {
    "en": {
     "title": "2-bedroom apartment (3 rooms), 83 m², 5th floor",
     "floorsDisplay": "5th floor",
-    "parking": "Large living area with open kitchen over 5.5 m wide · Master bedroom and safe room (mamad) · 2 bathrooms · Laundry area · Developer's finishes"
+    "parking": "No parking space · Large living area with open kitchen over 5.5 m wide · Master bedroom and safe room (mamad) · 2 bathrooms · Laundry area · Developer's finishes"
    },
    "he": {
     "title": "3 חדרים, 83 מ\"ר, קומה 5",
     "floorsDisplay": "קומה 5",
-    "parking": "חלל מגורים גדול עם מטבח פתוח ברוחב של יותר מ-5.5 מ' · חדר הורים וממ\"ד · 2 חדרי רחצה · פינת כביסה · מפרט היזם"
+    "parking": "ללא חניה · חלל מגורים גדול עם מטבח פתוח ברוחב של יותר מ-5.5 מ' · חדר הורים וממ\"ד · 2 חדרי רחצה · פינת כביסה · מפרט היזם"
    }
   },
   "emmanuel-haromi-tel-aviv-4p-4e": {
@@ -105,13 +105,13 @@
     "title": "3-bedroom apartment (4 rooms), 94.5 m² with a 9 m² balcony, 4th floor",
     "floorsDisplay": "4th floor",
     "exteriorLabel": "Balcony",
-    "parking": "9 m² balcony off the living room · Living room and open kitchen · Master bedroom, safe room (mamad) and third bedroom · 2 bathrooms · Laundry area · Developer's finishes"
+    "parking": "No parking space · 9 m² balcony off the living room · Living room and open kitchen · Master bedroom, safe room (mamad) and third bedroom · 2 bathrooms · Laundry area · Developer's finishes"
    },
    "he": {
     "title": "4 חדרים, 94.5 מ\"ר עם מרפסת 9 מ\"ר, קומה 4",
     "floorsDisplay": "קומה 4",
     "exteriorLabel": "מרפסת",
-    "parking": "מרפסת 9 מ\"ר בהמשך לסלון · סלון ומטבח פתוח · חדר הורים, ממ\"ד וחדר שינה שלישי · 2 חדרי רחצה · פינת כביסה · מפרט היזם"
+    "parking": "ללא חניה · מרפסת 9 מ\"ר בהמשך לסלון · סלון ומטבח פתוח · חדר הורים, ממ\"ד וחדר שינה שלישי · 2 חדרי רחצה · פינת כביסה · מפרט היזם"
    }
   },
   "emmanuel-haromi-tel-aviv-penthouse": {
@@ -119,7 +119,7 @@
     "title": "4-bedroom penthouse (5 rooms), 144 m² with a 42 m² terrace and a 91 m² private roof with pool, 6th and top floor",
     "floorsDisplay": "6th and top floor + private roof",
     "exteriorLabel": "Terrace and roof",
-    "parking": "42 m² L-shaped terrace on two sides · 91 m² private roof with pool and summer kitchen, reached by a private staircase · Living area with over 10 m of frontage and open kitchen · Master suite with bathroom, safe room (mamad) and two more bedrooms · 2 bathrooms and guest WC · Laundry room · Developer's finishes",
+    "parking": "No parking space · 42 m² L-shaped terrace on two sides · 91 m² private roof with pool and summer kitchen, reached by a private staircase · Living area with over 10 m of frontage and open kitchen · Master suite with bathroom, safe room (mamad) and two more bedrooms · 2 bathrooms and guest WC · Laundry room · Developer's finishes",
     "galleryTitles": [
      "Plan of the private roof with pool"
     ]
@@ -128,7 +128,7 @@
     "title": "פנטהאוז 5 חדרים, 144 מ\"ר עם מרפסת 42 מ\"ר וגג פרטי 91 מ\"ר עם בריכה, קומה 6 ואחרונה",
     "floorsDisplay": "קומה 6 ואחרונה + גג פרטי",
     "exteriorLabel": "מרפסת וגג",
-    "parking": "מרפסת 42 מ\"ר בצורת L בשתי חזיתות · גג פרטי 91 מ\"ר עם בריכה ומטבח קיץ, עלייה במדרגות פרטיות · חלל מגורים עם חזית של יותר מ-10 מ' ומטבח פתוח · יחידת הורים עם חדר רחצה, ממ\"ד ושני חדרי שינה נוספים · 2 חדרי רחצה ושירותי אורחים · חדר כביסה · מפרט היזם",
+    "parking": "ללא חניה · מרפסת 42 מ\"ר בצורת L בשתי חזיתות · גג פרטי 91 מ\"ר עם בריכה ומטבח קיץ, עלייה במדרגות פרטיות · חלל מגורים עם חזית של יותר מ-10 מ' ומטבח פתוח · יחידת הורים עם חדר רחצה, ממ\"ד ושני חדרי שינה נוספים · 2 חדרי רחצה ושירותי אורחים · חדר כביסה · מפרט היזם",
     "galleryTitles": [
      "תוכנית הגג הפרטי עם הבריכה"
     ]
