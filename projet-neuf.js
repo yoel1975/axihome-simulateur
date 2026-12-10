@@ -27,7 +27,7 @@
       lots: 'Obtenir plus d\'infos et les lots disponibles', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
-      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié',
+      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement',
       short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²',
       moreF: 'Autres étages disponibles', moreL: 'Plusieurs lots disponibles',
       fl: function (f) { return f === 0 ? 'RDC' : f < 0 ? 'Niveau ' + f : f === 1 ? '1er' : f + 'e'; },
@@ -50,7 +50,7 @@
       lots: 'Get more info and available units', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
-      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied',
+      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment',
       short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²',
       moreF: 'Other floors available', moreL: 'More units available',
       fl: function (f) { if (f === 0) return 'Ground'; if (f < 0) return 'Level ' + f; var m = f % 100; return f + (m > 10 && m < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][f % 10] || 'th'); },
@@ -73,7 +73,7 @@
       lots: 'לפרטים נוספים ודירות פנויות', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
-      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק',
+      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו',
       short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר',
       moreF: 'קומות נוספות זמינות', moreL: 'דירות נוספות זמינות',
       fl: function (f) { return f === 0 ? 'קרקע' : String(f); },
@@ -134,6 +134,7 @@
     '#axp .share a,#axp .share button{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;padding:0}',
     '#axp .share svg{width:18px;height:18px;fill:currentColor}',
     '#axp .share .ok{font-size:12.5px;color:#1F7A45}',
+    '#axp .tshare{margin-top:14px;padding-top:12px;font-size:13.5px;color:var(--txt)}#axp .tshare a,#axp .tshare button{width:34px;height:34px}#axp .tshare svg{width:16px;height:16px}',
     '#axp section{margin-top:56px}',
     '#axp .vids{display:flex;flex-wrap:wrap;gap:20px}#axp .vids figure{margin:0;width:300px;max-width:100%}#axp .vids video{width:100%;aspect-ratio:9/16;background:#000;border-radius:16px;display:block;object-fit:cover}#axp .vids figcaption{font-size:14px;margin-top:8px;color:var(--txt)}',
     '#axp section>h2,#axp .two h2{font-size:32px;margin-bottom:6px}',
@@ -310,6 +311,15 @@
     ln: '<path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a3 3 0 1 1 4.2 4.2l-2.1 2.1-1.4-1.4 2.1-2.1a1 1 0 1 0-1.4-1.4L12 13.4a1 1 0 0 1-1.4 0zm2.8-2.8a1 1 0 0 1 0 1.4l-3.5 3.5a3 3 0 1 1-4.2-4.2l2.1-2.1 1.4 1.4-2.1 2.1a1 1 0 1 0 1.4 1.4l3.5-3.5a1 1 0 0 1 1.4 0z"/>'
   };
   function shi(k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + SHI[k] + '</svg>'; }
+  // Lien direct vers un appartement type : ?type=<8 premiers caractères de l'identifiant> (stable, indépendant de la langue)
+  function typeKey(id) { return String(id || '').replace(/-/g, '').slice(0, 8); }
+  function typeUrl(id) { return location.origin + location.pathname + '?type=' + typeKey(id); }
+  function typeShare(title, id) {
+    var url = typeUrl(id), txt = encodeURIComponent(title + ' | AXIHOME\n' + url);
+    return '<div class="share tshare" data-url="' + esc(url) + '" data-title="' + esc(title) + '"><span>' + T.shareT + '</span>' +
+      '<a href="https://wa.me/?text=' + txt + '" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">' + shi('wa') + '</a>' +
+      '<button type="button" class="cp" aria-label="' + T.copy + '" title="' + T.copy + '">' + shi('ln') + '</button></div>';
+  }
   // Bloc « Partager » : adresse propre de la page (sans paramètres) et nom du projet seulement, jamais d'adresse exacte.
   function shareRow(title) {
     var url = location.origin + location.pathname, u = encodeURIComponent(url);
@@ -535,6 +545,7 @@
         if (t.parking) h += '<div class="avail">' + esc(t.parking) + '</div>';
         h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">' + esc(T.sim(noun)) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-msg="' + esc(T.lotsMsg(name, t.title, t.typeLetter || '')) + '">' + T.lots + '</a></div>';
+        h += typeShare(name + ' · ' + t.title, t._id);
         h += '</div></div>';
       });
       if (typos.length > 3) h += '<div class="more"><button type="button">' + T.more(typos.length - 3) + '</button></div>';
@@ -598,8 +609,7 @@
       root.querySelectorAll('.typo[data-more]').forEach(function (c) { c.hidden = false; });
     });
     // Partage : « Copier le lien » ouvre le partage du téléphone quand il existe, sinon copie l'adresse
-    var cp = root.querySelector('.share .cp');
-    if (cp) cp.addEventListener('click', function () {
+    root.querySelectorAll('.share .cp').forEach(function (cp) { cp.addEventListener('click', function () {
       var box = cp.parentNode, url = box.getAttribute('data-url'), title = box.getAttribute('data-title');
       var done = function () {
         var ok = box.querySelector('.ok') || box.appendChild(document.createElement('em'));
@@ -609,7 +619,19 @@
       if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ title: title + ' | AXIHOME', url: url }).catch(function () {}); return; }
       if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
 
-    });
+    }); });
+    // Lien direct ?type=… : sélectionne l'appartement type et fait défiler jusqu'à lui
+    var want = (location.search.match(/[?&]type=([0-9a-z-]+)/i) || [])[1];
+    if (want) {
+      want = want.replace(/-/g, '').toLowerCase();
+      var hit = [].filter.call(chips, function (c) { var f = c.getAttribute('data-f'); return f !== 'all' && want.length >= 6 && typeKey(f).toLowerCase().indexOf(want.slice(0, 8)) === 0; })[0];
+      if (hit) {
+        hit.click();
+        var go = function () { var sec = document.getElementById('axp-typos'); if (sec && sec.isConnected) sec.scrollIntoView({ block: 'start' }); };
+        // Wix peut encore bouger la page juste après le chargement : on recale deux fois
+        setTimeout(go, 300); setTimeout(go, 1500);
+      }
+    }
     // Demandes : défilement vers le formulaire et message pré-rempli
     root.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href="#axp-contact"]');
