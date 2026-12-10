@@ -7,7 +7,7 @@
    "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
    "g4Title": "Guarantees after delivery",
    "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
-   "title": "Old North, near Hilton Beach — contemporary building with 14 apartments",
+   "title": "New development near Hilton Beach, Tel Aviv: garden duplexes",
    "subtitle": "On one of the most sought-after streets in the Old North, near the Hilton hotel and beach: from 1-bedroom flats to a garden duplex, the last units available. Under construction, delivery in about 18 months, 15% / 85% payment with no index-linking.",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "New development · Under construction · Delivery mid-2028",
@@ -37,7 +37,8 @@
     "Floor plan, 3-bedroom garden duplex: garden level and lower level",
     "Floor plan, 1-bedroom apartment on the 1st floor",
     "Floor plan, 1-bedroom apartment on the 2nd floor"
-   ]
+   ],
+   "metaDescription": "A new building with contemporary architecture on a quiet, tree-lined street among the most prized in Tel Aviv's Old North. Floor plans and prices on request."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -46,7 +47,7 @@
    "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
    "g4Title": "אחריות לאחר המסירה",
    "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
-   "title": "הצפון הישן, ליד חוף הילטון — בניין עכשווי עם 14 דירות",
+   "title": "דירות חדשות ליד חוף הילטון, תל אביב: דופלקסים עם גינה",
    "subtitle": "באחד הרחובות המבוקשים בצפון הישן, ליד מלון הילטון וחוף הילטון: מדירות 2 חדרים ועד דופלקס גן, הדירות האחרונות. בבנייה, מסירה בעוד כ-18 חודשים, תשלום 15% / 85% ללא הצמדה.",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "פרויקט חדש · בבנייה · מסירה באמצע 2028",
@@ -76,7 +77,8 @@
     "תוכנית דופלקס גן 4 חדרים: קומת הגן והמפלס התחתון",
     "תוכנית דירת 2 חדרים בקומה 1",
     "תוכנית דירת 2 חדרים בקומה 2"
-   ]
+   ],
+   "metaDescription": "בניין חדש באדריכלות עכשווית ברחוב שקט ומוריק מהמבוקשים בצפון הישן של תל אביב, כמה דקות הליכה ממלון הילטון, מהחוף ומהטיילת. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Kiryat HaTarbut — large new development by the park, from 1-bedroom apartments to penthouses",
+   "title": "New development in Kiryat HaTarbut, Bat Yam: 1-bed to penthouse",
    "subtitle": "Phase 2 of a 14-building development in Kiryat HaTarbut, in the upper part of Bat Yam: from 1-bedroom apartments to penthouses, delivery December 2027",
    "cityLine": "BAT YAM · KIRYAT HATARBUT",
    "badge": "New development · Phase 2 · Delivery December 2027",
@@ -52,10 +52,11 @@
    "videoTitles": [
     "Phase 1, already delivered (real video)",
     "Phase 1, already delivered (real video)"
-   ]
+   ],
+   "metaDescription": "A large new development of 14 buildings in Bat Yam's cultural district (Kiryat HaTarbut), on the highest point of the city. Floor plans and prices on request."
   },
   "he": {
-   "title": "קריית התרבות — פרויקט מגורים חדש וגדול ליד הפארק, מדירות 2 חדרים ועד פנטהאוזים",
+   "title": "פרויקט חדש בקריית התרבות, בת ים: 2 חדרים עד פנטהאוז",
    "subtitle": "שלב ב' בפרויקט של 14 בניינים בקריית התרבות, בחלק הגבוה של בת ים: מדירות 2 חדרים ועד פנטהאוזים, מסירה בדצמבר 2027",
    "cityLine": "בת ים · קריית התרבות",
    "badge": "פרויקט חדש · שלב ב' · מסירה בדצמבר 2027",
@@ -106,7 +107,8 @@
    "videoTitles": [
     "שלב 1, שכבר נמסר (סרטון אמיתי)",
     "שלב 1, שכבר נמסר (סרטון אמיתי)"
-   ]
+   ],
+   "metaDescription": "פרויקט מגורים חדש וגדול של 14 בניינים בשכונת קריית התרבות בבת ים, בנקודה הגבוהה ביותר בעיר. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

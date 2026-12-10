@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Bat Yam, near the beach — new 10-storey building facing the light rail",
+   "title": "New development in Bat Yam, 300 m from the sea: facing the light rail",
    "subtitle": "300 m from the sea and facing the light rail: from 2-bedroom apartments to duplex penthouses, delivery June 2028",
    "cityLine": "BAT YAM · NEAR THE SEA",
    "badge": "New development · Delivery June 2028",
@@ -40,10 +40,11 @@
    "g3Title": "Compensation for late delivery",
    "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
    "g4Title": "Guarantees after delivery",
-   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty.",
+   "metaDescription": "A new 10-storey building above shops in Bat Yam, under construction. Floor plans and prices on request."
   },
   "he": {
-   "title": "בת ים, קרוב לים — בניין חדש בן 10 קומות מול הרכבת הקלה",
+   "title": "פרויקט חדש בבת ים, 300 מ׳ מהים: מול הרכבת הקלה",
    "subtitle": "300 מ׳ מהים ומול הרכבת הקלה: מדירות 3 חדרים ועד פנטהאוזים דופלקס, מסירה ביוני 2028",
    "cityLine": "בת ים · ליד הים",
    "badge": "פרויקט חדש · מסירה ביוני 2028",
@@ -82,7 +83,8 @@
    "g3Title": "פיצוי על איחור במסירה",
    "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
    "g4Title": "אחריות לאחר המסירה",
-   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "metaDescription": "בניין חדש בן 10 קומות מעל קומת מסחר בבת ים, בבנייה. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

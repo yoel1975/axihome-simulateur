@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Central Bat Yam near the sea — TAMA 38/1 building nearing completion: 3-bedroom flats and duplex penthouses, handover April 2027",
+   "title": "New development in Bat Yam, 200 m from the beach: duplex penthouses",
    "subtitle": "In the heart of Bat Yam, about 200 m from the beach: from 3-bedroom flats to duplex penthouses with a rooftop terrace. Construction in its final phase, handover April 2027",
    "cityLine": "BAT YAM · CITY CENTRE, NEAR THE SEA",
    "badge": "New development · TAMA 38/1 · Handover April 2027",
@@ -36,10 +36,11 @@
     "The beach, about 200 m away (illustrative image)",
     "Bat Yam promenade in the evening (real photo)",
     "Bat Yam beach (real photo)"
-   ]
+   ],
+   "metaDescription": "In the heart of Bat Yam, about 200 m from the beach and promenade, this TAMA 38/1 project strengthens. Floor plans and prices on request."
   },
   "he": {
-   "title": "מרכז בת ים ליד הים — בניין תמ\"א 38/1 לקראת גמר: דירות 4 חדרים ודופלקסים-פנטהאוז, מסירה באפריל 2027",
+   "title": "פרויקט חדש בבת ים, 200 מ׳ מהחוף: פנטהאוזים דופלקס",
    "subtitle": "בלב בת ים, כ-200 מ' מהחוף: מדירות 4 חדרים ועד דופלקס-פנטהאוז עם מרפסת גג. הבנייה בשלב הסופי, מסירה באפריל 2027",
    "cityLine": "בת ים · מרכז העיר, ליד הים",
    "badge": "פרויקט חדש · תמ\"א 38/1 · מסירה באפריל 2027",
@@ -74,7 +75,8 @@
     "החוף, כ-200 מ' (תמונת אווירה)",
     "הטיילת של בת ים בערב (צילום אמיתי)",
     "החוף של בת ים (צילום אמיתי)"
-   ]
+   ],
+   "metaDescription": "בלב בת ים, כ-200 מ' מהחוף ומהטיילת, פרויקט תמ\"א 38/1 שמחזק, מרחיב ומשפץ לחלוטין בניין קיים: כ-12 דירות קיימות וכ-24 דירות חדשות. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

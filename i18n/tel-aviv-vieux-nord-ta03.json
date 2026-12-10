@@ -11,7 +11,7 @@
    "pay1Text": "20% at signing, 80% on delivery, no index-linking.",
    "pay2Title": "0% index-linking",
    "pay2Text": "Your price is fixed: the price you sign is the price you pay.",
-   "title": "Old North — new boutique building with 11 apartments, from 2-bedroom to a penthouse with pool",
+   "title": "New development in the Old North, Tel Aviv: 11 apartments",
    "subtitle": "In the Old North, one of Tel Aviv's most sought-after neighbourhoods: only 11 apartments, from 2-bedroom apartments to a penthouse with a rooftop pool. Permit granted, delivery early 2029",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "New development · Permit granted · Delivery early 2029",
@@ -38,7 +38,8 @@
     "The penthouse living room opening onto the terrace, artist's impression",
     "Living room and open kitchen of a 2-bedroom apartment, artist's impression",
     "The bright living room of a 2-bedroom apartment, artist's impression"
-   ]
+   ],
+   "metaDescription": "A small new 7-storey building with 11 apartments in the heart of Tel Aviv's Old North. Floor plans and prices on request."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -51,7 +52,7 @@
    "pay1Text": "20% בחתימה, 80% במסירה, ללא הצמדה למדד.",
    "pay2Title": "0% הצמדה",
    "pay2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים.",
-   "title": "הצפון הישן — בניין בוטיק חדש עם 11 דירות, מ-3 חדרים ועד פנטהאוז עם בריכה",
+   "title": "דירות חדשות בצפון הישן, תל אביב: בניין בוטיק של 11 דירות",
    "subtitle": "בצפון הישן, אחת השכונות המבוקשות בתל אביב: 11 דירות בלבד, מדירות 3 חדרים ועד פנטהאוז עם בריכה על הגג. היתר התקבל, מסירה בתחילת 2029",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "פרויקט חדש · היתר התקבל · מסירה בתחילת 2029",
@@ -78,7 +79,8 @@
     "הסלון בפנטהאוז הפתוח למרפסת, הדמיה",
     "סלון ומטבח פתוח בדירת 3 חדרים, הדמיה",
     "הסלון המואר בדירת 3 חדרים, הדמיה"
-   ]
+   ],
+   "metaDescription": "בניין קטן וחדש בן 7 קומות ו-11 דירות בלב הצפון הישן של תל אביב. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

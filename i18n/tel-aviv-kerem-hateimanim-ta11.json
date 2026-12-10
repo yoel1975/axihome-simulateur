@@ -8,7 +8,7 @@
       "g4Title": "Guarantees after delivery",
       "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
       "guaranteesShort": "On every payment\nPermit expected in January\nSet by law\n1 to 7 years, then 3 years",
-      "title": "Kerem HaTeimanim by the sea — renovated and extended building, only 4 apartments for sale",
+      "title": "New apartments in Kerem HaTeimanim, Tel Aviv: only 4 for sale",
       "subtitle": "Between the Yemenite Quarter and the beach, on one of Tel Aviv's most sought-after streets: from 1-bedroom flats to a penthouse with terraces. TAMA 38/1 project, no price indexation",
       "cityLine": "TEL AVIV · KEREM HATEIMANIM",
       "badge": "TAMA 38/1 project · Permit expected in January · 4 apartments",
@@ -36,7 +36,8 @@
         "The renovated and extended building, computer-generated image",
         "Façade and balconies, computer-generated image",
         "Street-side balcony, computer-generated image"
-      ]
+      ],
+      "metaDescription": "In the Yemenite Quarter (Kerem HaTeimanim), about a 2-minute walk from the beach, this TAMA 38/1 project reinforces. Floor plans and prices on request."
     },
     "he": {
       "g1Title": "ערבות בנקאית",
@@ -46,7 +47,7 @@
       "g4Title": "אחריות לאחר המסירה",
       "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
       "guaranteesShort": "על כל תשלום\nהיתר צפוי בינואר\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
-      "title": "כרם התימנים, קו הים — בניין משופץ עם תוספת קומות, 4 דירות בלבד למכירה",
+      "title": "דירות חדשות בכרם התימנים, תל אביב: 4 דירות בלבד",
       "subtitle": "בין כרם התימנים לים, באחד הרחובות המבוקשים בתל אביב: מדירות 2 חדרים ועד פנטהאוז עם מרפסות. פרויקט תמ\"א 38/1, ללא הצמדה למדד",
       "cityLine": "תל אביב · כרם התימנים",
       "badge": "פרויקט תמ\"א 38/1 · היתר צפוי בינואר · 4 דירות",
@@ -74,7 +75,8 @@
         "הבניין המשופץ עם תוספת הקומות, הדמיה",
         "חזית ומרפסות, הדמיה",
         "מרפסת לחזית, הדמיה"
-      ]
+      ],
+      "metaDescription": "בכרם התימנים, כ-2 דקות הליכה מהים, פרויקט תמ\"א 38/1 מחזק, משפץ לחלוטין ומוסיף קומות לבניין קיים קטן. תוכניות ומחירים לפי בקשה."
     }
   },
   "typologies": {

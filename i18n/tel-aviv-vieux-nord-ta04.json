@@ -7,7 +7,7 @@
    "g3Text": "Beyond 60 days of delay on the contractual delivery date, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
    "g4Title": "Guarantees after delivery",
    "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
-   "title": "Old North — new building with 26 apartments, large 4-bedroom flats and a penthouse with pool",
+   "title": "New development near Nordau, Tel Aviv: large 4-bedroom flats",
    "subtitle": "On a small, quiet street in the Old North, a few minutes from Nordau Boulevard and North Dizengoff: large 4-bedroom apartments and a penthouse with pool, parking included. Permit granted, delivery in late 2029",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "New development · Permit granted · Delivery late 2029",
@@ -45,7 +45,8 @@
     "Kitchen and dining room, artist's impression",
     "Terrace and living room of an upper-floor apartment, artist's impression",
     "Master bedroom opening onto the balcony, artist's impression"
-   ]
+   ],
+   "metaDescription": "A new 7-storey building with 26 apartments on a small, quiet street in the west of Tel Aviv's Old North, a short walk from Nordau Boulevard."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -54,7 +55,7 @@
    "g3Text": "מעבר ל-60 ימי איחור ממועד המסירה בחוזה, היזם משלם לכם מדי חודש פיצוי השווה ל-1.5 פעמים שכר הדירה של דירה דומה, ו-1.25 פעמים החל מהחודש התשיעי.",
    "g4Title": "אחריות לאחר המסירה",
    "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
-   "title": "הצפון הישן — בניין חדש עם 26 דירות, דירות 5 חדרים גדולות ופנטהאוז עם בריכה",
+   "title": "דירות חדשות ליד נורדאו, תל אביב: דירות 5 חדרים גדולות",
    "subtitle": "ברחוב קטן ושקט בצפון הישן, דקות ספורות משדרות נורדאו ומדיזנגוף צפון: דירות 5 חדרים גדולות ופנטהאוז עם בריכה, כולל חניה. היתר התקבל, מסירה בסוף 2029",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "פרויקט חדש · היתר התקבל · מסירה בסוף 2029",
@@ -92,7 +93,8 @@
     "מטבח ופינת אוכל, הדמיה",
     "מרפסת וסלון בדירה בקומה גבוהה, הדמיה",
     "חדר השינה הראשי הפתוח למרפסת, הדמיה"
-   ]
+   ],
+   "metaDescription": "בניין חדש בן 7 קומות ו-26 דירות ברחוב קטן ושקט במערב הצפון הישן של תל אביב, במרחק הליכה קצר משדרות נורדאו. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

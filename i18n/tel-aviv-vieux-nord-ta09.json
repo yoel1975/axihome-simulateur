@@ -9,7 +9,7 @@
    "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
    "guaranteesShort": "On every payment\nPermit granted\nSet by law\n1 to 7 years, then 3 years",
    "g2Title": "Permit granted",
-   "title": "Old North — boutique building reinforced and extended, from 2-bedroom apartments to a penthouse with pool",
+   "title": "New development in North Dizengoff, Tel Aviv: 2 to 4 bedrooms",
    "subtitle": "In the Old North, a few steps from North Dizengoff and Nordau Boulevard: 2- to 4-bedroom apartments and a penthouse with a rooftop pool, robotic parking included. Permit granted, delivery in June 2030",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "New apartments · Permit granted · Delivery June 2030",
@@ -39,7 +39,8 @@
     "Kitchen and living room of the penthouse, artist's impression",
     "Bright living room, artist's impression",
     "Dining area opening onto the balcony, artist's impression"
-   ]
+   ],
+   "metaDescription": "A boutique building in one of the most sought-after corners of Tel Aviv's Old North. Floor plans and prices on request."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -50,7 +51,7 @@
    "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
    "guaranteesShort": "על כל תשלום\nהיתר התקבל\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
    "g2Title": "היתר התקבל",
-   "title": "הצפון הישן — בניין בוטיק מחוזק ומורחב, מדירות 3 חדרים ועד פנטהאוז עם בריכה",
+   "title": "דירות חדשות בצפון דיזנגוף, תל אביב: 3 עד 5 חדרים",
    "subtitle": "בצפון הישן, צעדים ספורים מדיזנגוף צפון ומשדרות נורדאו: דירות 3 עד 5 חדרים ופנטהאוז עם בריכה על הגג, כולל חניה רובוטית. היתר התקבל, מסירה ביוני 2030",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "דירות חדשות · היתר התקבל · מסירה ביוני 2030",
@@ -80,7 +81,8 @@
     "המטבח והסלון בפנטהאוז, הדמיה",
     "סלון מואר, הדמיה",
     "פינת אוכל הפתוחה למרפסת, הדמיה"
-   ]
+   ],
+   "metaDescription": "בניין בוטיק באחת הפינות המבוקשות ביותר בצפון הישן של תל אביב. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

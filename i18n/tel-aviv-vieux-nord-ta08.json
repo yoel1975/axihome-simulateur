@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Old North — new boutique building of 23 apartments, a short walk from the sea",
+   "title": "New development in the Old North, Tel Aviv: walk to the sea",
    "subtitle": "A small 6-storey boutique building on a quiet street in the Old North, between Ben Yehuda and Dizengoff: garden apartment, 2-bedroom apartments, a large 4-bedroom apartment and a penthouse. Permit expected shortly, handover in about 3 years, 25/25/50 payment with no index-linking.",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "New development · Permit expected shortly · Handover in about 3 years",
@@ -37,10 +37,11 @@
     "The green façade at dusk, computer-generated image",
     "Living room with city views, computer-generated image",
     "Tel Aviv beach, about a ten-minute walk away"
-   ]
+   ],
+   "metaDescription": "A new 6-storey boutique building with 23 apartments, on a small quiet street in Tel Aviv's Old North. Floor plans and prices on request."
   },
   "he": {
-   "title": "הצפון הישן — בניין בוטיק חדש עם 23 דירות, במרחק הליכה מהים",
+   "title": "דירות חדשות בצפון הישן, תל אביב: במרחק הליכה מהים",
    "subtitle": "בניין בוטיק קטן בן 6 קומות ברחוב שקט בצפון הישן, בין בן יהודה לדיזנגוף: דירת גן, דירות 3 חדרים, דירת 5 חדרים מרווחת ופנטהאוז. היתר בנייה בקרוב, מסירה בעוד כ־3 שנים, תשלומים 25/25/50 ללא הצמדה למדד.",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "פרויקט חדש · היתר בקרוב · מסירה בעוד כ־3 שנים",
@@ -76,7 +77,8 @@
     "החזית הירוקה בשעת דמדומים, הדמיה",
     "סלון עם נוף לעיר, הדמיה",
     "חוף תל אביב, כעשר דקות הליכה"
-   ]
+   ],
+   "metaDescription": "בניין בוטיק חדש בן 6 קומות ו־23 דירות, ברחוב קטן ושקט בצפון הישן של תל אביב. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {
