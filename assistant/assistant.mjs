@@ -173,7 +173,8 @@ function init() {
   document.body.append(btn, panel);
 
   const history = [];   // {role, content} sans le texte de la page
-  let turns = +(sessionStorage.getItem('axa-turns') || 0);
+  let turns = 0;
+  try { turns = +(sessionStorage.getItem('axa-turns') || 0); } catch (e) { /* stockage indisponible */ }
   let busy = false;
 
   function applyTexts() {
@@ -245,7 +246,7 @@ function init() {
       wait.remove();
       history.push({ role: 'assistant', content: text });
       addMsg('assistant', text);
-      turns++; sessionStorage.setItem('axa-turns', String(turns));
+      turns++; try { sessionStorage.setItem('axa-turns', String(turns)); } catch (e) {}
     } catch (e) {
       wait.remove(); history.pop();
       const m = addMsg('assistant', T().err); const box = el('div', { class: 'axa-acts' }); box.appendChild(waLink()); m.appendChild(box);
