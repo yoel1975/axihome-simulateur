@@ -89,7 +89,7 @@ const CSS = `
   background:#00050B;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 15px var(--body);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
 #axa-btn svg{flex:0 0 auto}
 #axa-btn:hover{background:#9F200F}
-#axa{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:51;width:min(400px,calc(100vw - 32px));height:min(620px,calc(100dvh - 100px));
+#axa{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:51;width:min(360px,calc(100vw - 32px));height:min(480px,calc(100dvh - 120px));
   display:flex;flex-direction:column;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.28);overflow:hidden}
 #axa[hidden],#axa-btn[hidden]{display:none}
 #axa header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#F5EBE9;color:#00050B;border-bottom:1px solid #e6d6d2}
@@ -114,7 +114,7 @@ const CSS = `
 .axa-flash{outline:3px solid #FAAC9B !important;outline-offset:4px;border-radius:8px;transition:outline-color .3s}
 #axa.axa-inline{position:static;width:auto;height:min(420px,70vh);margin:18px 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 #axa.axa-inline header button{display:none}
-@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:calc(100dvh - 90px)}#axa-btn span{display:none}#axa-btn{padding:14px}}
+@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:min(72dvh,calc(100dvh - 90px))}#axa-btn span{display:none}#axa-btn{padding:14px}}
 `;
 
 const ICON = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12" cy="10.5" r="1.2" fill="currentColor"/><circle cx="15" cy="10.5" r="1.2" fill="currentColor"/></svg>';
@@ -173,7 +173,10 @@ function init() {
   form.append(input, send);
   const legal = el('p', { class: 'axa-legal' });
   panel.append(head, log, form, legal);
-  const INLINE = !!CFG.inline;
+  // inline: 'auto' = fenêtre flottante, sauf si la page est affichée dans un cadre plus haut que l'écran
+  // (aperçu intégré) : un élément flottant y serait collé tout en bas de la page, hors de vue.
+  const tallFrame = window.innerHeight > (screen.availHeight || screen.height || 0) + 80;
+  const INLINE = CFG.inline === 'auto' ? tallFrame : !!CFG.inline;
   if (INLINE) {
     panel.classList.add('axa-inline'); panel.removeAttribute('hidden'); panel.setAttribute('role', 'region');
     const anchor = document.querySelector('.wrap > header');
