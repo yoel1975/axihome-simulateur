@@ -1,0 +1,8 @@
+name = "axihome-assistant"
+main = "index.mjs"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+MODEL = "claude-opus-5-5"
+# Clé secrète, jamais dans ce fichier : wrangler secret put ANTHROPIC_API_KEY
