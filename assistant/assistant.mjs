@@ -2,6 +2,7 @@
 // Aucune clé d'IA dans la page. Deux façons de répondre :
 //  - production : window.AXI_ASSISTANT = { endpoint: "https://…/chat" } (serveur relais, dossier worker/)
 //  - maquette : window.AXI_ASSISTANT = { ask: async ({system, messages}) => "texte" }
+// Option inline: true : la fenêtre est intégrée dans la page, sous le titre, au lieu d'une bulle flottante.
 // Sans l'une ou l'autre, le bouton n'apparaît pas.
 import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs';
 
@@ -52,7 +53,7 @@ const T = () => UI[lang()];
 function pageSnapshot() {
   const wrap = document.querySelector('.wrap');
   const clone = wrap.cloneNode(true);
-  clone.querySelectorAll('form, .proto, [hidden], script, style').forEach(n => n.remove());
+  clone.querySelectorAll('form, .proto, [hidden], script, style, #axa').forEach(n => n.remove());
   const text = (clone.innerText || clone.textContent || '').split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
   const st = document.querySelector('input[name=status]:checked');
   const stLbl = st ? st.parentElement.textContent.trim() : '';
@@ -111,7 +112,9 @@ const CSS = `
 #axa form button:disabled{opacity:.5;cursor:default}
 #axa .axa-legal{margin:0;padding:0 12px 10px;font-size:11.5px;line-height:1.35;color:var(--muted)}
 .axa-flash{outline:3px solid #FAAC9B !important;outline-offset:4px;border-radius:8px;transition:outline-color .3s}
-@media (max-width:560px){#axa{inset-inline-end:8px;width:calc(100vw - 16px);height:calc(100dvh - 90px)}#axa-btn span{display:none}#axa-btn{padding:14px}}
+#axa.axa-inline{position:static;width:auto;height:min(420px,70vh);margin:18px 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+#axa.axa-inline header button{display:none}
+@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:calc(100dvh - 90px)}#axa-btn span{display:none}#axa-btn{padding:14px}}
 `;
 
 const ICON = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12" cy="10.5" r="1.2" fill="currentColor"/><circle cx="15" cy="10.5" r="1.2" fill="currentColor"/></svg>';
@@ -170,7 +173,12 @@ function init() {
   form.append(input, send);
   const legal = el('p', { class: 'axa-legal' });
   panel.append(head, log, form, legal);
-  document.body.append(btn, panel);
+  const INLINE = !!CFG.inline;
+  if (INLINE) {
+    panel.classList.add('axa-inline'); panel.removeAttribute('hidden'); panel.setAttribute('role', 'region');
+    const anchor = document.querySelector('.wrap > header');
+    anchor ? anchor.after(panel) : document.querySelector('.wrap').prepend(panel);
+  } else document.body.append(btn, panel);
 
   const history = [];   // {role, content} sans le texte de la page
   let turns = 0;
@@ -255,6 +263,7 @@ function init() {
   }
 
   function toggle(open) {
+    if (INLINE) return;
     panel.hidden = !open; btn.hidden = open;
     if (open) { if (!log.childNodes.length) welcome(); setTimeout(() => input.focus(), 50); }
     else btn.focus();
@@ -270,6 +279,7 @@ function init() {
   new MutationObserver(() => { applyTexts(); if (!history.length && !panel.hidden) welcome(); })
     .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   applyTexts();
+  if (INLINE) welcome();
 }
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
