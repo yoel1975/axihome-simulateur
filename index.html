@@ -587,8 +587,15 @@ async function loadTypo(){
   const d = await first(TYPOLOGIES_COLLECTION, {_id:{$eq:TYPO}});
   if (!d || !d.priceFrom) return;
   const pr = d.projectSlug ? await first('Projets', {$or:[{_id:{$eq:d.projectSlug}},{_slug:{$eq:d.projectSlug}}]}) : null;
-  const name = pr && pr.title ? pr.title.split(' — ')[0] : '';
-  ITEM = {title: (name ? name+' · ' : '') + d.title, address: pr && pr.address || '',
+  // Projets et Typologies ne sont pas multilingues : en EN/HE, le nom du projet vient de cardTitleEn/He (comme les cartes du site)
+  // et le titre de la typologie / l'adresse du fichier i18n/<projet>.json de ce dépôt (le même que la fiche projet).
+  let I = null;
+  if (LANG !== 'fr' && d.projectSlug) I = await fetch('i18n/'+encodeURIComponent(d.projectSlug)+'.json').then(r => r.ok ? r.json() : null).catch(() => null);
+  const IT = I && I.typologies && I.typologies[TYPO] && I.typologies[TYPO][LANG] || {};
+  const IP = I && I.project && I.project[LANG] || {};
+  const card = pr && (LANG==='en' ? pr.cardTitleEn : LANG==='he' ? pr.cardTitleHe : '');
+  const name = card || (pr && pr.title ? pr.title.split(' — ')[0] : '');
+  ITEM = {title: (name ? name+' · ' : '') + (IT.title || d.title), address: IP.address || pr && pr.address || '',
     areaDisplay: d.interiorAreaMin ? d.interiorAreaMin+' m²' : '', rooms: d.rooms,
     _projectPath: d.projectSlug ? '/projets/'+d.projectSlug : '', _typo: true};
   P.price = d.priceFrom;
