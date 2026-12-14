@@ -5,3 +5,8 @@ compatibility_date = "2026-12-01"
 [vars]
 MODEL = "claude-opus-5-5"
 # Clé secrète, jamais dans ce fichier : wrangler secret put ANTHROPIC_API_KEY
+
+# Journal anonyme des conversations (30 jours)
+[[kv_namespaces]]
+binding = "LOGS"
+id = "23b8e170d0514c8e98c41ab726a2e72e"

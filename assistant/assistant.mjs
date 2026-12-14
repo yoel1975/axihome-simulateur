@@ -4,7 +4,7 @@
 //  - maquette : window.AXI_ASSISTANT = { ask: async ({system, messages}) => "texte" }
 // Option inline: true : la fenêtre est intégrée dans la page, sous le titre, au lieu d'une bulle flottante.
 // Sans l'une ou l'autre, le bouton n'apparaît pas.
-import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121404';
+import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121405';
 
 const CFG = window.AXI_ASSISTANT || {};
 const WHATSAPP = '972548060794';
@@ -67,6 +67,8 @@ function pageSnapshot() {
     + '\n' + text;
 }
 
+// Identifiant aléatoire de la conversation (non lié à la personne) : permet de relire les échanges dans l'ordre
+const CID = Math.random().toString(36).slice(2, 10);
 async function askBackend(messages) {
   const page = pageSnapshot();
   if (typeof CFG.ask === 'function') {
@@ -77,7 +79,7 @@ async function askBackend(messages) {
   }
   const r = await fetch(CFG.endpoint, {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ lang: lang(), page, messages })
+    body: JSON.stringify({ lang: lang(), cid: CID, page, messages })
   });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const j = await r.json();
