@@ -652,14 +652,17 @@
     };
     var save = function (o) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
     var pFr = root.getAttribute('data-pfr') || '', pLoc = root.getAttribute('data-ploc') || '';
+    // Lien du projet sans langue ni https (le champ caché garde l'URL complète de la page d'envoi à part)
+    var pUrl = 'axihome.co.il' + location.pathname.replace(/^\/(en|he)(?=\/)/, '');
     var mine = {};
     root.querySelectorAll('.pick input[data-int]').forEach(function (x) { mine[x.getAttribute('data-int')] = x; });
     var refresh = function () {
       var st = load(), groups = {}, order = [], others = [];
       for (var k in st) {
         var it = st[k];
-        if (!groups[it.p]) { groups[it.p] = []; order.push(it.p); }
-        groups[it.p].push(it.l);
+        var g = it.p + (it.u ? ' (' + it.u + ')' : '');
+        if (!groups[g]) { groups[g] = []; order.push(g); }
+        groups[g].push(it.l);
         if (!mine[k]) others.push({ id: k, d: it.d || (it.p + ' – ' + it.l) });
       }
       window.axiInterest = order.length ? 'Appartements : ' + order.map(function (p) { return p + ' : ' + groups[p].join(', '); }).join(' ; ') : '';
@@ -674,7 +677,7 @@
     var setInt = function (id, on) {
       root.querySelectorAll('input[data-int]').forEach(function (x) { if (x.getAttribute('data-int') === id) x.checked = on; });
       var st = load(), x = mine[id];
-      if (on && x) st[id] = { p: pFr, l: x.getAttribute('data-fr'), d: pLoc + ' – ' + x.getAttribute('data-loc'), t: Date.now() };
+      if (on && x) st[id] = { p: pFr, u: pUrl, l: x.getAttribute('data-fr'), d: pLoc + ' – ' + x.getAttribute('data-loc'), t: Date.now() };
       else delete st[id];
       save(st); refresh();
     };
