@@ -786,9 +786,11 @@
           if (p.title) setMeta('property', 'og:title', p.title + ' | Axihome');
         }
         var waA = document.querySelector('header a[href*="whatsapp"], header a[href*="wa.me"]') || document.querySelector('a[href*="whatsapp"], a[href*="wa.me"]');
-        var shortN = function (x) { return String(x || '').split(/\s*(?:—|:)\s/)[0].replace(/^(Projet neuf|New development|New project|פרויקט חדש)\s+/i, '').trim(); };
-        root.setAttribute('data-pfr', shortN(res[0][0].title) || SLUG);
-        root.setAttribute('data-ploc', (LANG === 'fr' ? shortN(res[0][0].title) : (LANG === 'en' ? p.cardTitleEn : p.cardTitleHe) || shortN(p.title)) || SLUG);
+        // Nom du projet pour la sélection multi-projets : référence (BY-PROJ-01) + nom court pour Yoel, titre complet pour le visiteur
+        var noPfx = function (x) { return String(x || '').split(' — ')[0].replace(/^(Projet neuf|Programme neuf|פרויקט חדש)\s+/i, '').trim(); };
+        var p0 = res[0][0];
+        root.setAttribute('data-pfr', ((p0.reference ? p0.reference + ' ' : '') + noPfx(p0.title).split(/\s*:\s/)[0]).trim() || SLUG);
+        root.setAttribute('data-ploc', noPfx(p.title) || SLUG);
         var out = render(p, typos, waA && waA.href);
         root.innerHTML = out.html; root.style.minHeight = ''; root.removeAttribute('aria-busy');
         // Le formulaire natif de la page se place juste après « Recevez le dossier complet »
