@@ -231,7 +231,7 @@
     '#axp .pick .o b{display:block;color:var(--ink);font-size:15px;font-weight:600;line-height:1.3}',
     '#axp .pick .o small{display:block;font-size:13px}',
     '#axp[dir=rtl] .pick legend{float:right}',
-    '@media (max-width:750px){#axp .pick{padding:18px 16px;margin:0 -4px 24px}#axp .pick legend{font-size:18px}#axp .pick .opts{grid-template-columns:1fr}}',
+    '@media (max-width:750px){#axp .pick{padding:18px 16px;margin:0 -4px 24px}#axp .pick legend{font-size:18px}#axp .pick .opts{grid-template-columns:1fr 1fr;gap:8px}#axp .pick .o{padding:9px 10px;gap:8px;align-items:flex-start}#axp .pick .o b{font-size:14px}#axp .pick .o small{font-size:12px}#axp .pick input{margin-top:1px}}',
     '#axp-lb{position:fixed;inset:0;background:rgba(0,5,11,.92);z-index:100000;display:flex;align-items:center;justify-content:center}',
     '#axp-lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:8px}',
     '#axp-lb button{position:absolute;background:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer;color:#00050B}',
