@@ -12,3 +12,8 @@ Mise en ligne (tableau de bord Cloudflare, sans outil à installer) :
 
 Garde-fous : origine limitée au simulateur, 30 questions par heure et par adresse IP, questions de 600 caractères au plus,
 12 derniers messages seulement, aucune donnée enregistrée. Crédits API limités au forfait (pas de carte = pas de dépense).
+
+## Journal des conversations (relecture)
+- Espace KV Cloudflare « axihome-assistant-logs », relié au worker sous le nom `LOGS` (Paramètres > Liaisons).
+- Chaque échange est enregistré 30 jours (effacement automatique) : date, identifiant aléatoire de conversation, numéro du message, langue, question et réponse. Ni adresse IP, ni texte de la page ; e-mails et téléphones masqués.
+- Sans liaison `LOGS`, rien n'est enregistré.
