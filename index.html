@@ -69,6 +69,9 @@ input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
 .big{font-family:var(--display);font-size:clamp(30px,7vw,42px);font-variant-numeric:tabular-nums;line-height:1.1}
 .note{font-size:13px;color:var(--muted)}
 .flag{font-size:14px;padding:10px 12px;border-radius:12px;border-inline-start:4px solid var(--warn);background:var(--bg)}
+.flagd summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:10px;justify-content:space-between}.flagd summary::-webkit-details-marker{display:none}
+.flagd summary::after{content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--warn);color:var(--warn);font:700 17px/21px var(--body);text-align:center}
+.flagd[open] summary::after{content:"−"}.flagd p{margin:8px 0 0}.flagd summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
 .flag.ok{border-color:var(--ok)}
 table{width:100%;border-collapse:collapse;font-size:15px}
 td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
@@ -246,7 +249,7 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
       </div>
       <table><tbody id="rentRows"></tbody></table>
       <h3 style="font-family:var(--display);font-size:19px;margin:18px 0 0;padding-top:24px;border-top:2px solid var(--line)" data-i="st_title">Scénario courte durée (type Airbnb)</h3>
-      <div class="flag" data-i-html="st_flag"><strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (<bdi>רע"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</div>
+      <div class="flag" data-i-html="st_flag"><details class="flagd"><summary><strong>Scénario théorique, à vérifier avec un avocat.</strong></summary><p>La Cour suprême (<bdi>רע"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</p></details></div>
       <div class="grid2">
         <div class="field">
           <div class="top"><label for="night" data-i="night_lbl">Prix moyen par nuit</label><output id="nightOut"></output></div>
@@ -317,7 +320,7 @@ fr: {
   gross_lbl:"Rendement brut", gross_sub:"Loyer annuel / prix du bien", net_lbl:"Rendement net estimé",
   viz_rent:"Ce que devient le loyer annuel", lg_net:"Revenu net", lg_maint:"Entretien, gestion", lg_taxr:r=>'Impôt (option '+r+')',
   st_title:"Scénario courte durée (type Airbnb)",
-  st_flag:"<strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (<bdi>רע\"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.",
+  st_flag:"<details class='flagd'><summary><strong>Scénario théorique, à vérifier avec un avocat.</strong></summary><p>La Cour suprême (<bdi>רע\"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</p></details>",
   night_lbl:"Prix moyen par nuit", occ_lbl:"Taux d'occupation", st_gross_lbl:"Rendement brut (CA hors TVA / prix)", st_net_lbl:"Rendement net estimé, avant impôt sur le revenu",
   viz_st:"Ce que devient le chiffre d'affaires annuel", lg_vat:"TVA et commission", lg_charges:"Charges, entretien",
   rent_foot:"Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.",
@@ -381,7 +384,7 @@ en: {
   gross_lbl:"Gross yield", gross_sub:"Annual rent / property price", net_lbl:"Estimated net yield",
   viz_rent:"Where the annual rent goes", lg_net:"Net income", lg_maint:"Maintenance, management", lg_taxr:r=>'Tax ('+r+' option)',
   st_title:"Short-term rental scenario (Airbnb-type)",
-  st_flag:"<strong>Theoretical scenario, to be checked with a lawyer.</strong> Israel's Supreme Court (<bdi>רע\"פ 48804-06-25</bdi>, 2025) ruled that short-term holiday rental is a prohibited use in a residential zone, and courts require a permit and a business licence. The building's bylaws may also forbid it. Income is taxed as a business activity, with VAT, with no exemption and no 10% flat-rate option.",
+  st_flag:"<details class='flagd'><summary><strong>Theoretical scenario, to be checked with a lawyer.</strong></summary><p>Israel's Supreme Court (<bdi>רע\"פ 48804-06-25</bdi>, 2025) ruled that short-term holiday rental is a prohibited use in a residential zone, and courts require a permit and a business licence. The building's bylaws may also forbid it. Income is taxed as a business activity, with VAT, with no exemption and no 10% flat-rate option.</p></details>",
   night_lbl:"Average nightly rate", occ_lbl:"Occupancy rate", st_gross_lbl:"Gross yield (revenue excl. VAT / price)", st_net_lbl:"Estimated net yield, before income tax",
   viz_st:"Where the annual revenue goes", lg_vat:"VAT and commission", lg_charges:"Running costs, maintenance",
   rent_foot:"Net yield calculated on the total investment (price and purchase costs), without a loan. Adjustable AXIHOME assumptions: maintenance, management, short-term management company commission. In a long-term rental, arnona (municipal tax) and routine vaad bayit (building fees) are normally paid by the tenant.",
@@ -444,7 +447,7 @@ he: {
   gross_lbl:"תשואה ברוטו", gross_sub:"שכר דירה שנתי / מחיר הנכס", net_lbl:"תשואה נטו משוערת",
   viz_rent:"לאן הולך שכר הדירה השנתי", lg_net:"הכנסה נטו", lg_maint:"תחזוקה, ניהול", lg_taxr:r=>'מס (מסלול '+r+')',
   st_title:"השכרה לטווח קצר (בסגנון Airbnb)",
-  st_flag:"<strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong> בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.",
+  st_flag:"<details class='flagd'><summary><strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong></summary><p>בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.</p></details>",
   night_lbl:"מחיר ממוצע ללילה", occ_lbl:"שיעור תפוסה", st_gross_lbl:"תשואה ברוטו (הכנסות ללא מע\"מ / מחיר)", st_net_lbl:"תשואה נטו משוערת, לפני מס הכנסה",
   viz_st:"לאן הולכות ההכנסות השנתיות", lg_vat:"מע\"מ ועמלה", lg_charges:"הוצאות שוטפות, תחזוקה",
   rent_foot:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה, ניהול, עמלת חברת הניהול לטווח קצר. בהשכרה לטווח ארוך, הארנונה וועד הבית משולמים בדרך כלל על ידי השוכר.",

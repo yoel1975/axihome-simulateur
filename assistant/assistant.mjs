@@ -13,7 +13,7 @@ const MAX_CHARS = 600;         // longueur maximale d'une question
 
 const UI = {
   fr: {
-    open: 'Une question ? Demandez à l\'assistant', title: 'Assistant AXIHOME', close: 'Fermer',
+    open: 'Une question ? Demandez à l\'assistant', mob: 'Demandez de l\'aide à l\'assistant', title: 'Assistant AXIHOME', close: 'Fermer',
     hello: 'Bonjour ! Je peux vous guider dans le simulateur, expliquer vos résultats ou répondre à vos questions sur l\'achat en Israël.',
     chips: ['Comment utiliser le simulateur ?', 'Expliquez-moi mon résultat', 'Quels frais à l\'achat ?'],
     ph: 'Votre question…', send: 'Envoyer', thinking: 'L\'assistant réfléchit…',
@@ -24,7 +24,7 @@ const UI = {
     limit: 'Vous avez atteint le nombre de questions pour cette visite. Un conseiller peut poursuivre avec vous sur WhatsApp.'
   },
   en: {
-    open: 'Questions? Ask the assistant', title: 'AXIHOME assistant', close: 'Close',
+    open: 'Questions? Ask the assistant', mob: 'Ask the assistant for help', title: 'AXIHOME assistant', close: 'Close',
     hello: 'Hello! I can guide you through the simulator, explain your results or answer your questions about buying in Israel.',
     chips: ['How do I use the simulator?', 'Explain my result', 'What are the buying costs?'],
     ph: 'Your question…', send: 'Send', thinking: 'The assistant is thinking…',
@@ -35,7 +35,7 @@ const UI = {
     limit: 'You have reached the number of questions for this visit. An advisor can continue with you on WhatsApp.'
   },
   he: {
-    open: 'יש שאלה? שאלו את העוזר', title: 'העוזר של AXIHOME', close: 'סגירה',
+    open: 'יש שאלה? שאלו את העוזר', mob: 'קבלו עזרה מהעוזר', title: 'העוזר של AXIHOME', close: 'סגירה',
     hello: 'שלום! אפשר לשאול אותי איך להשתמש בסימולטור, מה המשמעות של התוצאות, או כל שאלה על קניית דירה בישראל.',
     chips: ['איך משתמשים בסימולטור?', 'מה אומרת התוצאה שלי?', 'אילו עלויות יש בקנייה?'],
     ph: 'השאלה שלכם…', send: 'שליחה', thinking: 'העוזר חושב…',
@@ -114,7 +114,11 @@ const CSS = `
 .axa-flash{outline:3px solid #FAAC9B !important;outline-offset:4px;border-radius:8px;transition:outline-color .3s}
 #axa.axa-inline{position:static;width:auto;height:min(420px,70vh);margin:18px 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 #axa.axa-inline header button{display:none}
-@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:min(72dvh,calc(100dvh - 90px))}#axa-btn span{display:none}#axa-btn{padding:14px}}
+#axa-btn small{display:none}
+@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:max(300px,min(46dvh,400px))}
+#axa header{padding:8px 12px}#axa-log{padding:10px;gap:8px}.axa-m{font-size:14px;padding:8px 10px}#axa form{padding:8px}#axa .axa-legal{font-size:10.5px;padding:0 10px 6px}#axa-btn>span{display:none}#axa-btn{padding:14px}
+#axa-btn small{display:block;position:absolute;bottom:calc(100% + 8px);inset-inline-end:0;background:#fff;color:#00050B;border:1px solid #e0cbc6;border-radius:10px;padding:6px 10px;font:600 13px var(--body);white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+#axa-btn small::after{content:"";position:absolute;top:100%;inset-inline-end:18px;border:6px solid transparent;border-top-color:#fff}}
 `;
 
 const ICON = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12" cy="10.5" r="1.2" fill="currentColor"/><circle cx="15" cy="10.5" r="1.2" fill="currentColor"/></svg>';
@@ -159,7 +163,7 @@ function init() {
 
   const btn = el('button', { id: 'axa-btn', type: 'button' });
   btn.innerHTML = ICON;
-  const btnLbl = el('span'); btn.appendChild(btnLbl);
+  const btnLbl = el('span'); const btnMob = el('small', { 'aria-hidden': 'true' }); btn.append(btnLbl, btnMob);
 
   const panel = el('section', { id: 'axa', role: 'dialog', 'aria-modal': 'false', 'aria-labelledby': 'axa-title', hidden: '' });
   const head = el('header');
@@ -190,7 +194,7 @@ function init() {
 
   function applyTexts() {
     const t = T();
-    btnLbl.textContent = t.open; btn.setAttribute('aria-label', t.open);
+    btnLbl.textContent = t.open; btnMob.textContent = t.mob; btn.setAttribute('aria-label', t.open);
     title.textContent = t.title; close.setAttribute('aria-label', t.close);
     input.placeholder = t.ph; send.textContent = t.send; legal.textContent = t.legal;
   }
