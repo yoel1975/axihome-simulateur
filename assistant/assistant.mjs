@@ -4,7 +4,7 @@
 //  - maquette : window.AXI_ASSISTANT = { ask: async ({system, messages}) => "texte" }
 // Option inline: true : la fenêtre est intégrée dans la page, sous le titre, au lieu d'une bulle flottante.
 // Sans l'une ou l'autre, le bouton n'apparaît pas.
-import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs';
+import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121402';
 
 const CFG = window.AXI_ASSISTANT || {};
 const WHATSAPP = '972548060794';
@@ -14,8 +14,8 @@ const MAX_CHARS = 600;         // longueur maximale d'une question
 const UI = {
   fr: {
     open: 'Une question ? Demandez à l\'assistant', mob: 'Demandez de l\'aide à l\'assistant', title: 'Assistant AXIHOME', close: 'Fermer',
-    hello: 'Bonjour ! Je peux vous guider dans le simulateur, expliquer vos résultats ou répondre à vos questions sur l\'achat en Israël.',
-    chips: ['Comment utiliser le simulateur ?', 'Expliquez-moi mon résultat', 'Quels frais à l\'achat ?'],
+    hello: 'Bonjour ! Je peux vous aider sur : le simulateur et vos résultats, les étapes d\'un achat en Israël, la taxe d\'acquisition (y compris pour les olim), le prêt immobilier, l\'impôt sur les loyers, la location courte durée, la revente et la plus-value, la succession et la donation, la rénovation urbaine.',
+    chips: ['Expliquez-moi mon résultat', 'Les étapes d\'un achat', 'Taxe d\'acquisition', 'Avantages olim', 'Impôt sur les loyers', 'Revente et plus-value'],
     ph: 'Votre question…', send: 'Envoyer', thinking: 'L\'assistant réfléchit…',
     legal: 'Réponses indicatives générées par IA, à vérifier. Ni conseil financier, fiscal ou juridique, ni offre de crédit. N\'indiquez pas vos coordonnées ici.',
     see: 'Voir dans le simulateur', wa: 'Écrire à un conseiller sur WhatsApp', form: 'Être accompagné par AXIHOME',
@@ -25,8 +25,8 @@ const UI = {
   },
   en: {
     open: 'Questions? Ask the assistant', mob: 'Ask the assistant for help', title: 'AXIHOME assistant', close: 'Close',
-    hello: 'Hello! I can guide you through the simulator, explain your results or answer your questions about buying in Israel.',
-    chips: ['How do I use the simulator?', 'Explain my result', 'What are the buying costs?'],
+    hello: 'Hello! I can help with: the simulator and your results, the steps of buying in Israel, purchase tax (including for olim), mortgages, tax on rental income, short-term rentals, resale and capital gains tax, inheritance and gifts, urban renewal.',
+    chips: ['Explain my result', 'Steps to buy', 'Purchase tax', 'Olim benefits', 'Tax on rent', 'Resale & capital gains'],
     ph: 'Your question…', send: 'Send', thinking: 'The assistant is thinking…',
     legal: 'Indicative AI-generated answers, to be checked. Not financial, tax or legal advice, nor a loan offer. Do not share your contact details here.',
     see: 'Show in the simulator', wa: 'Message an advisor on WhatsApp', form: 'Get support from AXIHOME',
@@ -36,8 +36,8 @@ const UI = {
   },
   he: {
     open: 'יש שאלה? שאלו את העוזר', mob: 'קבלו עזרה מהעוזר', title: 'העוזר של AXIHOME', close: 'סגירה',
-    hello: 'שלום! אפשר לשאול אותי איך להשתמש בסימולטור, מה המשמעות של התוצאות, או כל שאלה על קניית דירה בישראל.',
-    chips: ['איך משתמשים בסימולטור?', 'מה אומרת התוצאה שלי?', 'אילו עלויות יש בקנייה?'],
+    hello: 'שלום! אפשר לשאול אותי על הסימולטור והתוצאות שלכם, שלבי קניית דירה, מס רכישה (כולל לעולים חדשים), משכנתא, מס על שכר דירה, השכרה לטווח קצר, מס שבח במכירה, ירושה ומתנה, והתחדשות עירונית.',
+    chips: ['מה אומרת התוצאה שלי?', 'שלבי קניית דירה', 'מס רכישה', 'הטבות לעולים', 'מס על שכר דירה', 'מכירה ומס שבח'],
     ph: 'השאלה שלכם…', send: 'שליחה', thinking: 'העוזר חושב…',
     legal: 'תשובות אינדיקטיביות שנוצרו בבינה מלאכותית, יש לבדוק אותן. אין לראות בהן ייעוץ פיננסי, מיסויי או משפטי או הצעת אשראי. אין לכתוב כאן פרטים אישיים.',
     see: 'להצגה בסימולטור', wa: 'לכתוב ליועץ בוואטסאפ', form: 'ליווי של AXIHOME',
