@@ -86,9 +86,11 @@ async function askBackend(messages) {
 
 const CSS = `
 #axa-btn{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;
-  background:#00050B;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 15px var(--body);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+  background:#087EA7;color:#fff;border:2px solid #fff;border-radius:999px;padding:12px 18px;font:600 15px var(--body);box-shadow:0 6px 20px rgba(8,126,167,.45);cursor:pointer;animation:axa-pulse 2s ease-out 1s 3}
 #axa-btn svg{flex:0 0 auto}
-#axa-btn:hover{background:#9F200F}
+#axa-btn:hover{background:#06698C}
+@keyframes axa-pulse{0%{box-shadow:0 6px 20px rgba(8,126,167,.45),0 0 0 0 rgba(8,126,167,.55)}100%{box-shadow:0 6px 20px rgba(8,126,167,.45),0 0 0 16px rgba(8,126,167,0)}}
+@media (prefers-reduced-motion:reduce){#axa-btn{animation:none}}
 #axa{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:51;width:min(360px,calc(100vw - 32px));height:min(480px,calc(100dvh - 120px));
   display:flex;flex-direction:column;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.28);overflow:hidden}
 #axa[hidden],#axa-btn[hidden]{display:none}
