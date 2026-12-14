@@ -14,7 +14,7 @@ const MAX_CHARS = 600;         // longueur maximale d'une question
 const UI = {
   fr: {
     open: 'Une question ? Demandez à l\'assistant', mob: 'Demandez de l\'aide à l\'assistant', title: 'Assistant AXIHOME', close: 'Fermer',
-    hello: 'Bonjour ! Je peux vous aider sur : le simulateur et vos résultats, les étapes d\'un achat en Israël, la taxe d\'acquisition (y compris pour les olim), le prêt immobilier, l\'impôt sur les loyers, la location courte durée, la revente et la plus-value, la succession.',
+    hello: 'Bonjour ! Je peux vous aider sur : le simulateur et vos résultats, les étapes d\'un achat en Israël, la taxe d\'acquisition (y compris pour les olim), le prêt immobilier, l\'impôt sur les loyers, la location courte durée, la revente et la plus-value, la succession et la donation, la rénovation urbaine.',
     chips: ['Expliquez-moi mon résultat', 'Les étapes d\'un achat', 'Taxe d\'acquisition', 'Avantages olim', 'Impôt sur les loyers', 'Revente et plus-value'],
     ph: 'Votre question…', send: 'Envoyer', thinking: 'L\'assistant réfléchit…',
     legal: 'Réponses indicatives générées par IA, à vérifier. Ni conseil financier, fiscal ou juridique, ni offre de crédit. N\'indiquez pas vos coordonnées ici.',
@@ -25,7 +25,7 @@ const UI = {
   },
   en: {
     open: 'Questions? Ask the assistant', mob: 'Ask the assistant for help', title: 'AXIHOME assistant', close: 'Close',
-    hello: 'Hello! I can help with: the simulator and your results, the steps of buying in Israel, purchase tax (including for olim), mortgages, tax on rental income, short-term rentals, resale and capital gains tax, inheritance.',
+    hello: 'Hello! I can help with: the simulator and your results, the steps of buying in Israel, purchase tax (including for olim), mortgages, tax on rental income, short-term rentals, resale and capital gains tax, inheritance and gifts, urban renewal.',
     chips: ['Explain my result', 'Steps to buy', 'Purchase tax', 'Olim benefits', 'Tax on rent', 'Resale & capital gains'],
     ph: 'Your question…', send: 'Send', thinking: 'The assistant is thinking…',
     legal: 'Indicative AI-generated answers, to be checked. Not financial, tax or legal advice, nor a loan offer. Do not share your contact details here.',
@@ -36,7 +36,7 @@ const UI = {
   },
   he: {
     open: 'יש שאלה? שאלו את העוזר', mob: 'קבלו עזרה מהעוזר', title: 'העוזר של AXIHOME', close: 'סגירה',
-    hello: 'שלום! אפשר לשאול אותי על הסימולטור והתוצאות שלכם, שלבי קניית דירה, מס רכישה (כולל לעולים חדשים), משכנתא, מס על שכר דירה, השכרה לטווח קצר, מס שבח במכירה וירושה.',
+    hello: 'שלום! אפשר לשאול אותי על הסימולטור והתוצאות שלכם, שלבי קניית דירה, מס רכישה (כולל לעולים חדשים), משכנתא, מס על שכר דירה, השכרה לטווח קצר, מס שבח במכירה, ירושה ומתנה, והתחדשות עירונית.',
     chips: ['מה אומרת התוצאה שלי?', 'שלבי קניית דירה', 'מס רכישה', 'הטבות לעולים', 'מס על שכר דירה', 'מכירה ומס שבח'],
     ph: 'השאלה שלכם…', send: 'שליחה', thinking: 'העוזר חושב…',
     legal: 'תשובות אינדיקטיביות שנוצרו בבינה מלאכותית, יש לבדוק אותן. אין לראות בהן ייעוץ פיננסי, מיסויי או משפטי או הצעת אשראי. אין לכתוב כאן פרטים אישיים.',
