@@ -1,7 +1,7 @@
 // Serveur relais de l'assistant du simulateur (Cloudflare Worker).
 // Garde la clé de l'IA secrète : la page envoie la question et le texte du simulateur, le serveur ajoute
-// les consignes et appelle Claude. Non déployé : à mettre en ligne seulement avec l'accord d'AXIHOME.
-import Anthropic from '@anthropic-ai/sdk';
+// les consignes et appelle Claude. Appel HTTP direct (sans bibliothèque) pour pouvoir coller le fichier
+// tel quel dans l'éditeur en ligne de Cloudflare ; build.py produit ce fichier avec les consignes intégrées.
 import { SYSTEM_PROMPT } from '../assistant/prompt.mjs';
 
 const ALLOWED_ORIGINS = ['https://simulateur.axihome.co.il'];
@@ -40,22 +40,31 @@ export default {
     const last = msgs[msgs.length - 1];
     last.content = '<page_simulateur>\n' + page + '\n</page_simulateur>\n\n' + last.content;
 
-    const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
     try {
-      const response = await client.beta.messages.create({
-        model: env.MODEL || 'claude-opus-5-5',
-        max_tokens: 2000,
-        output_config: { effort: 'low' },
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
-        system: [{ type: 'text', text: SYSTEM_PROMPT, cache_control: { type: 'ephemeral' } }],
-        messages: msgs
+      const r = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          'x-api-key': env.ANTHROPIC_API_KEY,
+          'anthropic-version': '2026-10-21',
+          'anthropic-beta': 'server-side-fallback-2026-07-01'
+        },
+        body: JSON.stringify({
+          model: env.MODEL || 'claude-opus-5-5',
+          max_tokens: 2000,
+          output_config: { effort: 'low' },
+          fallbacks: 'default',
+          system: [{ type: 'text', text: SYSTEM_PROMPT, cache_control: { type: 'ephemeral' } }],
+          messages: msgs
+        })
       });
+      if (r.status === 429 || r.status === 529) return json({ error: 'busy' }, 503, origin);
+      if (!r.ok) { console.log('upstream', r.status, (await r.text()).slice(0, 300)); return json({ error: 'upstream' }, 502, origin); }
+      const response = await r.json();
       if (response.stop_reason === 'refusal') return json({ error: 'refused' }, 502, origin);
-      const text = response.content.filter(b => b.type === 'text').map(b => b.text).join('\n').trim();
+      const text = (response.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n').trim();
       return json({ text }, 200, origin);
     } catch (err) {
-      if (err instanceof Anthropic.RateLimitError) return json({ error: 'busy' }, 503, origin);
       return json({ error: 'upstream' }, 502, origin);
     }
   }
