@@ -705,3 +705,51 @@
     })
     .catch(function () {});
 })();
+// Fiches de revente : images différentes selon la langue (ex. plans annotés en FR / EN / HE).
+// Champ CMS Properties.mediaByLang = { "<id média FR>": { "en": "<id média EN>", "he": "<id média HE>" } }
+// (id sans extension, ex. "e39aef_3c90...").  La galerie Wix n'est pas traduisible : sur /en et /he, on remplace
+// l'id du média dans les src / srcset / href / style des images (vignettes, galerie, visionneuse plein écran).
+(function () {
+  var m = location.pathname.match(/^\/(en|he)\/properties\/([^\/?#]+)/);
+  if (!m) return;
+  var L = m[1], SLUG = decodeURIComponent(m[2]);
+  var CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1', API = 'https://www.wixapis.com';
+  var ATTRS = ['src', 'srcset', 'href', 'style', 'data-src', 'data-srcset'];
+  function start(map) {
+    var pairs = Object.keys(map).filter(function (k) { return map[k] && map[k][L]; }).map(function (k) { return [k, map[k][L]]; });
+    if (!pairs.length) return;
+    function fixEl(el) {
+      if (!el.getAttribute) return;
+      for (var i = 0; i < ATTRS.length; i++) {
+        var v = el.getAttribute(ATTRS[i]); if (!v) continue;
+        var n = v;
+        for (var j = 0; j < pairs.length; j++) if (n.indexOf(pairs[j][0]) >= 0) n = n.split(pairs[j][0]).join(pairs[j][1]);
+        if (n !== v) el.setAttribute(ATTRS[i], n);
+      }
+    }
+    function fixTree(root) {
+      fixEl(root);
+      if (root.querySelectorAll) root.querySelectorAll('img,source,a,[style],[data-src]').forEach(fixEl);
+    }
+    fixTree(document.body);
+    new MutationObserver(function (ms) {
+      ms.forEach(function (mu) {
+        if (mu.type === 'attributes') fixEl(mu.target);
+        else mu.addedNodes.forEach(function (nd) { if (nd.nodeType === 1) fixTree(nd); });
+      });
+    }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ATTRS });
+  }
+  fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CLIENT, grantType: 'anonymous' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (tk) {
+      return fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': tk.access_token },
+        body: JSON.stringify({ dataCollectionId: 'Properties', query: { filter: { _slug: SLUG }, paging: { limit: 1 } } }) });
+    })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      var p = ((j.dataItems || [])[0] || {}).data; if (!p) return;
+      var mp = p.mediaByLang; if (typeof mp === 'string') { try { mp = JSON.parse(mp); } catch (e) { mp = null; } }
+      if (mp && typeof mp === 'object') start(mp);
+    })
+    .catch(function () {});
+})();
