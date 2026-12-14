@@ -4,7 +4,7 @@
 //  - maquette : window.AXI_ASSISTANT = { ask: async ({system, messages}) => "texte" }
 // Option inline: true : la fenêtre est intégrée dans la page, sous le titre, au lieu d'une bulle flottante.
 // Sans l'une ou l'autre, le bouton n'apparaît pas.
-import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121403';
+import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121404';
 
 const CFG = window.AXI_ASSISTANT || {};
 const WHATSAPP = '972548060794';
@@ -110,7 +110,7 @@ const CSS = `
 .axa-dots{color:var(--muted);font-size:14px}
 #axa form{display:flex;align-items:flex-end;gap:8px;padding:8px 10px;border-top:1px solid var(--line)}
 #axa textarea{flex:1;resize:none;font:16px/1.3 var(--body);height:40px;min-height:40px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);max-height:84px;box-sizing:border-box}
-#axa form button{align-self:flex-end;height:40px;background:#9F200F;color:#fff;border:0;border-radius:12px;padding:0 14px;font:600 14px var(--body);cursor:pointer}
+#axa form button{align-self:flex-end;height:40px;background:#087EA7;color:#fff;border:0;border-radius:12px;padding:0 14px;font:600 14px var(--body);cursor:pointer}
 #axa form button:disabled{opacity:.5;cursor:default}
 #axa .axa-legal{margin:0;padding:0 12px 10px;font-size:11.5px;line-height:1.35;color:var(--muted)}
 .axa-flash{outline:3px solid #FAAC9B !important;outline-offset:4px;border-radius:8px;transition:outline-color .3s}
