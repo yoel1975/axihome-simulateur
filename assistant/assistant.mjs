@@ -115,7 +115,8 @@ const CSS = `
 #axa.axa-inline{position:static;width:auto;height:min(420px,70vh);margin:18px 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 #axa.axa-inline header button{display:none}
 #axa-btn small{display:none}
-@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:min(72dvh,calc(100dvh - 90px))}#axa-btn>span{display:none}#axa-btn{padding:14px}
+@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:max(300px,min(46dvh,400px))}
+#axa header{padding:8px 12px}#axa-log{padding:10px;gap:8px}.axa-m{font-size:14px;padding:8px 10px}#axa form{padding:8px}#axa .axa-legal{font-size:10.5px;padding:0 10px 6px}#axa-btn>span{display:none}#axa-btn{padding:14px}
 #axa-btn small{display:block;position:absolute;bottom:calc(100% + 8px);inset-inline-end:0;background:#fff;color:#00050B;border:1px solid #e0cbc6;border-radius:10px;padding:6px 10px;font:600 13px var(--body);white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 #axa-btn small::after{content:"";position:absolute;top:100%;inset-inline-end:18px;border:6px solid transparent;border-top-color:#fff}}
 `;
