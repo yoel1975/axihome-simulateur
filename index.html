@@ -814,5 +814,8 @@ applyLang();
 update();
 loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; applyLang(); update(); });
 </script>
+<!-- Assistant IA : bulle flottante, réponses via le serveur relais Cloudflare (voir worker/README.md) -->
+<script>window.AXI_ASSISTANT = { endpoint: "https://axihome-assistant.yoel-a70.workers.dev/chat" };</script>
+<script type="module" src="assistant/assistant.mjs"></script>
 </body>
 </html>
