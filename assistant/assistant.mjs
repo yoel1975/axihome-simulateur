@@ -4,7 +4,7 @@
 //  - maquette : window.AXI_ASSISTANT = { ask: async ({system, messages}) => "texte" }
 // Option inline: true : la fenêtre est intégrée dans la page, sous le titre, au lieu d'une bulle flottante.
 // Sans l'une ou l'autre, le bouton n'apparaît pas.
-import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs';
+import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121401';
 
 const CFG = window.AXI_ASSISTANT || {};
 const WHATSAPP = '972548060794';
