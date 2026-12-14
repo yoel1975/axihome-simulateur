@@ -293,7 +293,7 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
     <div id="leadMsg" class="note" aria-live="polite"></div>
   </form>
 
-  <p class="legal" data-i="legal">Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.</p>
+  <p class="legal" data-i="legal">Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » prolongé jusqu'au 10/02/2027 ; barème olim pour une alyah depuis le 15/08/2024). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 14/12/2026.</p>
 </div>
 
 <script>
@@ -326,7 +326,7 @@ fr: {
   rent_foot:"Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.",
   cta_title:"Être accompagné par AXIHOME", cta_sub:"Recevez cette simulation et un premier échange avec un conseiller, sans engagement.",
   f_name:"Nom complet", f_phone:"Téléphone", f_email:"E-mail", f_consent:"J'accepte qu'AXIHOME conserve ces informations pour me recontacter au sujet de mon projet.", f_submit:"Envoyer ma simulation",
-  legal:"Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.",
+  legal:"Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » prolongé jusqu'au 10/02/2027 ; barème olim pour une alyah depuis le 15/08/2024). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 14/12/2026.",
   // Textes calculés
   down_out:(p,a)=>p+' · '+a,
   down_note:(p,a,l)=>'Apport minimum pour votre situation : '+p+' ('+a+'), soit un financement bancaire de '+l+' au plus.',
@@ -334,7 +334,7 @@ fr: {
   pti_ok:(r,c)=>'La mensualité représente '+r+' de votre revenu, sous le plafond de '+c+'.',
   pti_ko:(r,c)=>'La mensualité représente '+r+' de votre revenu : au-delà du plafond de '+c+', une banque refusera ce montage. Augmentez l\'apport ou la durée.',
   row_price:'Prix du bien', row_tax:'Taxe d\'acquisition (Mas Rechisha)', tax_tbd:'Barème en cours de mise à jour, contactez-nous',
-  tax_oleh:'Barème logement unique, montant maximal : le régime olim peut réduire la taxe, à vérifier avec votre avocat',
+  tax_oleh:'Barème olim (alyah depuis le 15/08/2024, logement unique, une seule fois), sous réserve d\'éligibilité : à vérifier avec votre avocat',
   tax_single:'Barème logement unique', tax_extra_nr:'Barème logement supplémentaire, à confirmer par votre avocat', tax_extra:'Barème logement supplémentaire',
   row_agency:'Honoraires d\'agence', row_lawyer:'Honoraires d\'avocat', plus_vat:(r,v)=>r+' + TVA '+v,
   row_reno:'Rénovation', row_furn:'Ameublement', total:'Total',
@@ -359,7 +359,7 @@ fr: {
   cov_noloan:'Pas de crédit dans ce montage : tout le loyer net vous reste.',
   cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus haut, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, puis impôt de '+tx+' sur ce revenu. Ce taux est indicatif : l\'option forfaitaire de 10 % est réservée à la location résidentielle longue durée, la courte durée est imposée comme une activité commerciale selon votre situation. La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessus.',
   cash:(e,l)=>'Dont fonds propres à mobiliser : '+e+' (apport et frais), crédit bancaire : '+l+'.',
-  tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.',
+  tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire, prolongée automatiquement jusqu\'au 10/02/2027 en raison des élections. La suite dépendra du prochain gouvernement ; le simulateur sera mis à jour.',
   lead_ok:'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.',
   lead_ko:'Indiquez votre nom, une adresse e-mail valide et cochez la case de consentement.'
 },
@@ -390,14 +390,14 @@ en: {
   rent_foot:"Net yield calculated on the total investment (price and purchase costs), without a loan. Adjustable AXIHOME assumptions: maintenance, management, short-term management company commission. In a long-term rental, arnona (municipal tax) and routine vaad bayit (building fees) are normally paid by the tenant.",
   cta_title:"Get support from AXIHOME", cta_sub:"Receive this simulation and a first conversation with an advisor, with no commitment.",
   f_name:"Full name", f_phone:"Phone", f_email:"Email", f_consent:"I agree that AXIHOME may keep this information to contact me about my project.", f_submit:"Send my simulation",
-  legal:"Indicative simulation only; it is neither tax or legal advice nor a loan offer. Purchase tax calculated using the brackets published for 2026 (thresholds frozen until 15/01/2028; \"additional home\" brackets valid until 31/12/2026). Fees per AXIHOME's schedule; excluding bank and currency exchange fees. Parameters updated on 24/11/2026.",
+  legal:"Indicative simulation only; it is neither tax or legal advice nor a loan offer. Purchase tax calculated using the brackets published for 2026 (thresholds frozen until 15/01/2028; \"additional home\" brackets extended until 10/02/2027; olim brackets for aliyah from 15/08/2024). Fees per AXIHOME's schedule; excluding bank and currency exchange fees. Parameters updated on 14/12/2026.",
   down_out:(p,a)=>p+' · '+a,
   down_note:(p,a,l)=>'Minimum down payment for your situation: '+p+' ('+a+'), i.e. bank financing of '+l+' at most.',
   years_out:y=>y+' years', per_month:' / month',
   pti_ok:(r,c)=>'The monthly payment is '+r+' of your income, below the '+c+' cap.',
   pti_ko:(r,c)=>'The monthly payment is '+r+' of your income: above the '+c+' cap, a bank will refuse this plan. Increase the down payment or the term.',
   row_price:'Property price', row_tax:'Purchase tax (Mas Rechisha)', tax_tbd:'Brackets being updated, please contact us',
-  tax_oleh:'Single-home brackets, maximum amount: the olim scheme may reduce the tax, to be checked with your lawyer',
+  tax_oleh:'Olim brackets (aliyah from 15/08/2024, single home, one time only), subject to eligibility: to be checked with your lawyer',
   tax_single:'Single-home brackets', tax_extra_nr:'Additional-home brackets, to be confirmed by your lawyer', tax_extra:'Additional-home brackets',
   row_agency:'Agency fees', row_lawyer:'Lawyer fees', plus_vat:(r,v)=>r+' + VAT '+v,
   row_reno:'Renovation', row_furn:'Furnishing', total:'Total',
@@ -422,7 +422,7 @@ en: {
   cov_noloan:'No loan in this plan: all the net rent is yours.',
   cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set above, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, then '+tx+' tax on that income. This rate is indicative: the 10% flat-rate option only applies to long-term residential rental; short-term rental is taxed as a business activity depending on your situation. The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning above.',
   cash:(e,l)=>'Including equity to provide: '+e+' (down payment and costs), bank loan: '+l+'.',
-  tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure valid until 31/12/2026. The simulator will be updated as soon as the next rule is published.',
+  tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure, automatically extended until 10/02/2027 because of the elections. What follows depends on the next government; the simulator will be updated.',
   lead_ok:'Preview: in the final version, the simulation and your details will be sent to an AXIHOME advisor. Nothing has been sent.',
   lead_ko:'Please enter your name and a valid email address, and tick the consent box.'
 },
@@ -453,14 +453,14 @@ he: {
   rent_foot:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה, ניהול, עמלת חברת הניהול לטווח קצר. בהשכרה לטווח ארוך, הארנונה וועד הבית משולמים בדרך כלל על ידי השוכר.",
   cta_title:"רוצים שנעבור על זה יחד?", cta_sub:"שלחו לנו את הסימולציה ונחזור אליכם לשיחת היכרות, בלי התחייבות.",
   f_name:"שם מלא", f_phone:"טלפון", f_email:"דוא\"ל", f_consent:"אני מסכים/ה ש-AXIHOME תשמור מידע זה כדי ליצור איתי קשר בנוגע לפרויקט שלי.", f_submit:"שליחת הסימולציה",
-  legal:"סימולציה להמחשה בלבד, אינה מהווה ייעוץ מס או ייעוץ משפטי ואינה הצעת אשראי. מס הרכישה מחושב לפי המדרגות שפורסמו לשנת 2026 (המדרגות מוקפאות עד 15/01/2028; מדרגות \"דירה נוספת\" בתוקף עד 31/12/2026). שכר הטרחה לפי תעריף AXIHOME; לא כולל עמלות בנק והמרת מטבע. הפרמטרים עודכנו ב-24/11/2026.",
+  legal:"סימולציה להמחשה בלבד, אינה מהווה ייעוץ מס או ייעוץ משפטי ואינה הצעת אשראי. מס הרכישה מחושב לפי המדרגות שפורסמו לשנת 2026 (המדרגות מוקפאות עד 15/01/2028; מדרגות \"דירה נוספת\" הוארכו עד 10/02/2027; מדרגות עולים למי שעלה מ-15/08/2024). שכר הטרחה לפי תעריף AXIHOME; לא כולל עמלות בנק והמרת מטבע. הפרמטרים עודכנו ב-14/12/2026.",
   down_out:(p,a)=>p+' · '+a,
   down_note:(p,a,l)=>'הון עצמי מינימלי למצבכם: '+p+' ('+a+'), כלומר מימון בנקאי של '+l+' לכל היותר.',
   years_out:y=>y+' שנים', per_month:' לחודש',
   pti_ok:(r,c)=>'ההחזר החודשי הוא '+r+' מההכנסה, מתחת לתקרה של '+c+'.',
   pti_ko:(r,c)=>'ההחזר החודשי הוא '+r+' מההכנסה: מעל התקרה של '+c+', הבנק יסרב למבנה הזה. הגדילו את ההון העצמי או את התקופה.',
   row_price:'מחיר הנכס', row_tax:'מס רכישה', tax_tbd:'המדרגות מתעדכנות, צרו איתנו קשר',
-  tax_oleh:'מדרגות דירה יחידה, סכום מרבי: הטבת עולים עשויה להפחית את המס, יש לבדוק עם עורך דין',
+  tax_oleh:'מדרגות מס רכישה לעולים (עלייה מ-15/08/2024, דירה יחידה, פעם אחת בלבד), בכפוף לזכאות – יש לבדוק עם עורך דין',
   tax_single:'מדרגות דירה יחידה', tax_extra_nr:'מדרגות דירה נוספת, לאישור עורך הדין', tax_extra:'מדרגות דירה נוספת',
   row_agency:'דמי תיווך', row_lawyer:'שכר טרחת עורך דין', plus_vat:(r,v)=>r+' + מע"מ '+v,
   row_reno:'שיפוץ', row_furn:'ריהוט', total:'סה"כ',
@@ -485,7 +485,7 @@ he: {
   cov_ok:a=>'מכסה את ההחזר, ונשארים לכם '+a+' בחודש', cov_ko:(a,p)=>'לא מכסה: חסרים '+a+' בחודש', cov_part:p=>' (שכר הדירה מכסה '+p+' מההחזר)',
   cov_noloan:'אין משכנתא בתרחיש הזה: כל שכר הדירה נטו נשאר אצלכם.',
   cov_note:(m,tx,c)=>'טווח ארוך: שכר הדירה החודשי אחרי תחזוקה ('+m+') ומס בשיעור קבוע של '+tx+', בלי חודשים ריקים. טווח קצר*: הכנסות לפי המחיר ללילה ושיעור התפוסה שבחרתם למעלה, אחרי מע"מ, עמלת חברת הניהול הכוללת ('+c+'), ארנונה, ועד בית, חשמל, אינטרנט ותחזוקה, ואחר כך מס של '+tx+' על ההכנסה. השיעור הזה הוא הערכה בלבד: מסלול ה-10% חל רק על השכרה למגורים לטווח ארוך, והשכרה לטווח קצר ממוסה כעסק לפי המצב האישי שלכם. חשוב לזכור שחלק מההחזר החודשי הוא החזר קרן, שנשאר שלכם. * תרחיש תיאורטי, ראו את האזהרה המשפטית למעלה.',
-  tax_flag:'מדרגות "דירה נוספת" (8% ואחר כך 10%) הן הוראת שעה בתוקף עד 31/12/2026. הסימולטור יעודכן עם פרסום הכלל הבא.',
+  tax_flag:'מדרגות "דירה נוספת" (8% ואחר כך 10%) הן הוראת שעה שהוארכה אוטומטית עד 10/02/2027 בעקבות הבחירות. ההמשך תלוי בממשלה הבאה, והסימולטור יעודכן בהתאם.',
   lead_ok:'תצוגה מקדימה: בגרסה הסופית, הסימולציה ופרטיכם יועברו ליועץ של AXIHOME. שום דבר לא נשלח.',
   lead_ko:'נא להזין שם, כתובת דוא"ל תקינה ולסמן את תיבת ההסכמה.'
 }
@@ -520,7 +520,9 @@ const P = {
   stOcc: 65, stComm: 20, stClean: 200, stStay: 4, stCharges: 1500, stMaint: 5, stFurn: 60000, ltMaint: 5, ltMgmt: 0, rentTax: 10,
   tax: {
     single: [[0,1978745,0],[1978745,2347040,3.5],[2347040,6055070,5],[6055070,20183565,8],[20183565,Infinity,10]],
-    extra:  [[0,6055070,8],[6055070,Infinity,10]]
+    extra:  [[0,6055070,8],[6055070,Infinity,10]],
+    // olim (alyah depuis le 15/08/2024), logement unique, prix plafonné : source Kol Zchut, valable jusqu'au 15/01/2028
+    oleh:   [[0,1978745,0],[1978745,6055070,0.5],[6055070,20183565,8]], olehCap: 20183565
   }
 };
 const $ = id => document.getElementById(id);
@@ -639,6 +641,8 @@ async function loadFromCMS(){
     const s = br(d=>d.buyerStatus==='resident'&&d.acquisitionType==='single_or_replacement');
     const e = br(d=>d.buyerStatus==='resident'&&d.acquisitionType==='investment');
     const n = br(d=>d.buyerStatus==='non_resident');
+    const o = br(d=>d.buyerStatus==='oleh');
+    if (o.length) P.tax.oleh = o;
     if (s.length) P.tax.single = s;
     P.tax.extra = e.length ? e : null;
     P.tax.nonres = n.length ? n : P.tax.extra;
@@ -662,6 +666,7 @@ async function loadFromCMS(){
 }
 function purchaseTax(price, st){
   if (!singleLike(st) && !P.tax.extra) return NaN;
+  if (st==='oleh' && P.tax.oleh && price <= P.tax.olehCap) return P.tax.oleh.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
   const tb = singleLike(st) ? P.tax.single : (st==='nonres' ? (P.tax.nonres||P.tax.extra) : P.tax.extra);
   return tb.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
 }
@@ -819,6 +824,6 @@ loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.i
 </script>
 <!-- Assistant IA : bulle flottante, réponses via le serveur relais Cloudflare (voir worker/README.md) -->
 <script>window.AXI_ASSISTANT = { endpoint: "https://axihome-assistant.yoel-a70.workers.dev/chat" };</script>
-<script type="module" src="assistant/assistant.mjs?v=2026121401"></script>
+<script type="module" src="assistant/assistant.mjs?v=2026121402"></script>
 </body>
 </html>
