@@ -4,7 +4,7 @@
 //  - maquette : window.AXI_ASSISTANT = { ask: async ({system, messages}) => "texte" }
 // Option inline: true : la fenêtre est intégrée dans la page, sous le titre, au lieu d'une bulle flottante.
 // Sans l'une ou l'autre, le bouton n'apparaît pas.
-import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121402';
+import { SYSTEM_PROMPT, TARGETS } from './prompt.mjs?v=2026121403';
 
 const CFG = window.AXI_ASSISTANT || {};
 const WHATSAPP = '972548060794';
@@ -86,16 +86,18 @@ async function askBackend(messages) {
 
 const CSS = `
 #axa-btn{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;
-  background:#00050B;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 15px var(--body);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+  background:#087EA7;color:#fff;border:2px solid #fff;border-radius:999px;padding:12px 18px;font:600 15px var(--body);box-shadow:0 6px 20px rgba(8,126,167,.45);cursor:pointer;animation:axa-pulse 2s ease-out 1s 3}
 #axa-btn svg{flex:0 0 auto}
-#axa-btn:hover{background:#9F200F}
+#axa-btn:hover{background:#06698C}
+@keyframes axa-pulse{0%{box-shadow:0 6px 20px rgba(8,126,167,.45),0 0 0 0 rgba(8,126,167,.55)}100%{box-shadow:0 6px 20px rgba(8,126,167,.45),0 0 0 16px rgba(8,126,167,0)}}
+@media (prefers-reduced-motion:reduce){#axa-btn{animation:none}}
 #axa{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:51;width:min(360px,calc(100vw - 32px));height:min(480px,calc(100dvh - 120px));
   display:flex;flex-direction:column;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.28);overflow:hidden}
 #axa[hidden],#axa-btn[hidden]{display:none}
 #axa header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#F5EBE9;color:#00050B;border-bottom:1px solid #e6d6d2}
 #axa header strong{font:600 16px var(--display);flex:1}
 #axa header button{background:transparent;border:0;font-size:22px;line-height:1;color:#00050B;cursor:pointer;padding:4px 8px;border-radius:8px}
-#axa-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+#axa-log{position:relative;flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
 .axa-m{max-width:88%;padding:10px 12px;border-radius:14px;font-size:15px;line-height:1.45;white-space:normal;overflow-wrap:anywhere}
 .axa-m p{margin:0 0 6px}.axa-m p:last-child{margin:0}.axa-m ul{margin:4px 0;padding-inline-start:18px}
 .axa-bot{align-self:flex-start;background:var(--card)}
@@ -106,17 +108,17 @@ const CSS = `
 .axa-chips{display:flex;flex-wrap:wrap;gap:6px}
 .axa-chips button{font:500 13px var(--body);padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
 .axa-dots{color:var(--muted);font-size:14px}
-#axa form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
-#axa textarea{flex:1;resize:none;font:16px var(--body);min-height:44px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);max-height:110px}
-#axa form button{align-self:stretch;min-height:44px;background:#9F200F;color:#fff;border:0;border-radius:12px;padding:0 14px;font:600 14px var(--body);cursor:pointer}
+#axa form{display:flex;align-items:flex-end;gap:8px;padding:8px 10px;border-top:1px solid var(--line)}
+#axa textarea{flex:1;resize:none;font:16px/1.3 var(--body);height:40px;min-height:40px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);max-height:84px;box-sizing:border-box}
+#axa form button{align-self:flex-end;height:40px;background:#9F200F;color:#fff;border:0;border-radius:12px;padding:0 14px;font:600 14px var(--body);cursor:pointer}
 #axa form button:disabled{opacity:.5;cursor:default}
 #axa .axa-legal{margin:0;padding:0 12px 10px;font-size:11.5px;line-height:1.35;color:var(--muted)}
 .axa-flash{outline:3px solid #FAAC9B !important;outline-offset:4px;border-radius:8px;transition:outline-color .3s}
 #axa.axa-inline{position:static;width:auto;height:min(420px,70vh);margin:18px 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 #axa.axa-inline header button{display:none}
 #axa-btn small{display:none}
-@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:max(300px,min(46dvh,400px))}
-#axa header{padding:8px 12px}#axa-log{padding:10px;gap:8px}.axa-m{font-size:14px;padding:8px 10px}#axa form{padding:8px}#axa .axa-legal{font-size:10.5px;padding:0 10px 6px}#axa-btn>span{display:none}#axa-btn{padding:14px}
+@media (max-width:560px){#axa:not(.axa-inline){inset-inline-end:8px;width:calc(100vw - 16px);height:max(320px,min(50dvh,430px))}
+#axa header{padding:6px 10px 6px 12px}#axa header strong{font-size:15px}#axa header button{padding:2px 8px}#axa-log{padding:10px;gap:8px}.axa-m{font-size:14px;padding:8px 10px}#axa form{padding:6px 8px}#axa .axa-legal{font-size:10px;line-height:1.25;padding:0 10px 5px}#axa-btn>span{display:none}#axa-btn{padding:14px}
 #axa-btn small{display:block;position:absolute;bottom:calc(100% + 8px);inset-inline-end:0;background:#fff;color:#00050B;border:1px solid #e0cbc6;border-radius:10px;padding:6px 10px;font:600 13px var(--body);white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 #axa-btn small::after{content:"";position:absolute;top:100%;inset-inline-end:18px;border:6px solid transparent;border-top-color:#fff}}
 `;
@@ -260,7 +262,9 @@ function init() {
       const text = await askBackend(history.slice(-12));
       wait.remove();
       history.push({ role: 'assistant', content: text });
-      addMsg('assistant', text);
+      const ans = addMsg('assistant', text);
+      // Montrer le début de la réponse (et non les boutons qui la terminent)
+      log.scrollTop = Math.max(0, ans.offsetTop - 8);
       turns++; try { sessionStorage.setItem('axa-turns', String(turns)); } catch (e) {}
     } catch (e) {
       wait.remove(); history.pop();
@@ -279,9 +283,9 @@ function init() {
   btn.addEventListener('click', () => toggle(true));
   close.addEventListener('click', () => toggle(false));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) toggle(false); });
-  form.addEventListener('submit', e => { e.preventDefault(); const q = input.value; input.value = ''; ask(q); });
+  form.addEventListener('submit', e => { e.preventDefault(); const q = input.value; input.value = ''; input.style.height = ''; ask(q); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
-  input.addEventListener('input', () => { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 110) + 'px'; });
+  input.addEventListener('input', () => { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight + 2, 84) + 'px'; });
   // Le simulateur change de langue sans recharger : on suit l'attribut lang de la page
   new MutationObserver(() => { applyTexts(); if (!history.length && !panel.hidden) welcome(); })
     .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
