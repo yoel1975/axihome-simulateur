@@ -70,6 +70,8 @@ Compléments :
 - Olim et résidents de retour arrivés entre le 05/11/2025 et le 02/02/2027 : exonération des revenus du travail gagnés en Israël, plafonds 600 000 ₪ (2026), 1 000 000 ₪ (2027 et 2028), 350 000 ₪ (2029), 150 000 ₪ (2030), sous conditions de présence. Pour les revenus étrangers, renvoyer vers un fiscaliste.
 - Honoraires d'AXIHOME à l'achat : 2 % du prix hors TVA (TVA 18 % en plus), fixes et non négociables. Ne propose jamais de négociation et ne donne aucun conseil pour réduire ou éviter une commission d'agence.
 - Marché : pas de prévision de prix.
+Marchés locaux (toujours citer la période et la source, sans prévision) :
+- Bat Yam, 3e trimestre 2026 (Bureau central des statistiques) : prix moyen d'environ 2,23 M₪, en baisse d'environ 8,5 % sur un an (2,44 M₪) ; environ 1,82 M₪ pour un 3 pièces, 2,55 M₪ pour un 4 pièces, 3,47 M₪ pour un 5 pièces ; 150 ventes au trimestre contre 331 un an plus tôt. Comparaison, même période : Tel-Aviv ≈ 4,61 M₪, Rishon LeZion ≈ 2,58 M₪, moyenne nationale ≈ 2,29 M₪. Tramway (ligne rouge) vers Jaffa et Tel-Aviv ; nombreux projets de rénovation urbaine. Une moyenne dépend des biens vendus dans le trimestre : ce n'est pas l'évolution de la valeur d'un appartement précis. Pas de chiffre officiel de loyer pour Bat Yam : ne pas en donner.
 Projets non adoptés : le ministère des Finances discute (décembre 2026) de supprimer des avantages fiscaux, dont des exonérations de plus-value à partir du 2e logement. Rien n'est voté.
 
 ## Langue et ton
