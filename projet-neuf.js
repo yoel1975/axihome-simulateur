@@ -776,6 +776,12 @@
         if (!p) { dead = true; root.remove(); return; }
         var typos = res[1].filter(function (t) { return !/masqu|hidden|attente/i.test(t.status || ''); })
           .map(function (t) { var x = tr(t, (IT[t._id] || {})[LANG]); x.priceTypeFr = t.priceType; x.titleFr = t.title; return x; });
+        // Projet masqué (statut « Masqué… ») : page accessible par lien privé seulement, on demande à Google de ne pas l'indexer
+        if (/masqu|hidden|attente/i.test((res[0][0] || {}).status || '')) {
+          var rb = document.querySelector('meta[name="robots"]');
+          if (!rb) { rb = document.createElement('meta'); rb.setAttribute('name', 'robots'); document.head.appendChild(rb); }
+          rb.setAttribute('content', 'noindex, nofollow');
+        }
         if (IP && p.title) document.title = p.title + ' | Axihome';
         // Méta-description EN/HE : seulement si le fichier i18n du projet fournit "metaDescription"
         if (IP && IP.metaDescription) {
