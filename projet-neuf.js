@@ -19,7 +19,7 @@
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
       proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
       pay2: 'Conditions de paiement', pay: 'Conditions de paiement', payNote: 'Le calendrier de paiement est négociable avec le promoteur et peut être adapté à vos capacités financières.', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
-      plan: 'Plan', p3d: 'Images 3D', pho: 'Photos', real: 'Photo de l\'appartement, état actuel', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
+      plan: 'Plan', p3d: 'Images 3D', pho: 'Photos', real: 'Photo de l\'appartement, état actuel', model: 'Photo de l\'appartement témoin', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
       noun: function (r) { return r ? String(r).replace('.', ',') + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
@@ -42,7 +42,7 @@
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
       proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
       pay2: 'Payment terms', pay: 'Payment terms', payNote: 'The payment schedule is negotiable with the developer and can be adapted to your financial capacity.', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
-      plan: 'Plan', p3d: '3D images', pho: 'Photos', real: 'Photo of the apartment, current state', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
+      plan: 'Plan', p3d: '3D images', pho: 'Photos', real: 'Photo of the apartment, current state', model: 'Photo of the model apartment', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
       area: 'Built area', ext: 'Outdoor space', fromP: 'From', priceL: 'Price',
       noun: function (r) { return !r ? 'apartment' : r - 1 >= 1 ? (r - 1) + '-bedroom apartment' : 'studio'; }, sim: function (n) { return 'Simulate financing for this ' + n; },
@@ -65,7 +65,7 @@
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
       proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
       pay2: 'תנאי תשלום', pay: 'תנאי תשלום', payNote: 'פריסת התשלומים פתוחה למשא ומתן מול היזם, וניתן להתאים אותה ליכולות הכלכליות שלכם.', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
-      plan: 'תוכנית', p3d: 'הדמיות', pho: 'תמונות', real: 'צילום הדירה, מצב נוכחי', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
+      plan: 'תוכנית', p3d: 'הדמיות', pho: 'תמונות', real: 'צילום הדירה, מצב נוכחי', model: 'צילום הדירה לדוגמה', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
       area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
       noun: function (r) { return r ? 'דירת ' + r + ' חדרים' : 'דירה'; }, sim: function (n) { return 'סימולציית מימון ל' + n; },
@@ -511,14 +511,14 @@
       typos.forEach(function (t, n) {
         var slides = [];
         // Galerie de l'appartement type : élément { kind: "plan" } = plan supplémentaire (toit, niveau 2),
-        // { kind: "photo" } = photo réelle de l'appartement (pas d'étiquette « image de synthèse »), sinon image de synthèse.
+        // { kind: "photo" } = photo réelle de l'appartement (étiquette « état actuel »), { kind: "temoin" } = photo de l'appartement témoin, sinon image de synthèse.
         // Champ « videos » [{src, poster, title}] : vidéos de l'appartement, après les plans.
         if (t.plan) slides.push({ src: t.plan, plan: true, alt: T.planOf + t.title });
         var tg = (t.gallery || []).filter(function (g) { return g && g.src; });
         tg.forEach(function (g) { if (g.kind === 'plan') slides.push({ src: g.src, plan: true, alt: g.alt || g.title || '' }); });
         var tv = t.videos; if (typeof tv === 'string') { try { tv = JSON.parse(tv); } catch (e) { tv = []; } }
         (tv || []).forEach(function (v, i) { if (v && v.src) slides.push({ video: v.src, poster: v.poster || '', alt: (t.videoTitles || [])[i] || v.title || '' }); });
-        tg.forEach(function (g) { if (g.kind !== 'plan') slides.push({ src: g.src, photo: g.kind === 'photo', alt: g.alt || g.title || '' }); });
+        tg.forEach(function (g) { if (g.kind !== 'plan') slides.push({ src: g.src, photo: g.kind === 'photo' || g.kind === 'temoin', temoin: g.kind === 'temoin', alt: g.alt || g.title || '' }); });
         var nPlans = slides.filter(function (s) { return s.plan; }).length;
         var realP = slides.some(function (s) { return s.photo || s.video; });
         var us = unitsOf(t), many = us.length > 1, manyF = many && +us[0].floor !== +us[us.length - 1].floor;
@@ -532,7 +532,7 @@
         if (hasPlan && has3d) h += '<div class="tabs"><button type="button" class="on" data-go="0">' + T.plan + '</button><button type="button" data-go="' + nPlans + '">' + (realP ? T.pho : T.p3d) + '</button></div>';
         h += '<div class="stage">' + slides.map(function (s) {
           if (s.video) return '<div class="slide vid"><video controls playsinline muted preload="none"' + (s.poster ? ' poster="' + esc(s.poster) + '"' : '') + ' src="' + esc(s.video) + '" aria-label="' + esc(s.alt) + '"></video></div>';
-          return '<div class="slide' + (s.plan ? ' plan' : '') + '"><img src="' + esc(img(s.src, s.plan ? 900 : 1000, s.plan ? 900 : 760, s.plan ? 'fit' : 'fill')) + '" alt="' + esc(s.alt) + '" loading="lazy">' + (s.plan ? '' : '<span class="lbl">' + (s.photo ? T.real : T.synth) + '</span>') + '</div>';
+          return '<div class="slide' + (s.plan ? ' plan' : '') + '"><img src="' + esc(img(s.src, s.plan ? 900 : 1000, s.plan ? 900 : 760, s.plan ? 'fit' : 'fill')) + '" alt="' + esc(s.alt) + '" loading="lazy">' + (s.plan ? '' : '<span class="lbl">' + (s.temoin ? T.model : s.photo ? T.real : T.synth) + '</span>') + '</div>';
         }).join('') + '</div>';
         if (slides.length > 1) {
           h += '<button type="button" class="arrow l" aria-label="' + T.prev + '">‹</button><button type="button" class="arrow r" aria-label="' + T.next + '">›</button><div class="count">1 / ' + slides.length + '</div>';
