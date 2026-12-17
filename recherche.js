@@ -5,6 +5,16 @@
 // Test sans publication : window.AXR_TEST = { mode: 'page' | 'bar', lang: 'fr' | 'en' | 'he' } avant de charger le script.
 // Toutes les pages : les liens vers le simulateur (menu, boutons) s'ouvrent dans la langue de la page (?lang=fr|en|he).
 // Sans ?lang=fr, le simulateur prendrait la langue du navigateur (ex. hébreu) depuis une page française.
+// Accueil (FR/EN/HE), téléphone uniquement : la photo du haut (élément Wix #comp-mpavwxrz) prend toute la largeur
+// de l'écran, sans marges ni coins arrondis. Ordinateur et tablette inchangés.
+(function () {
+  if (document.getElementById('ax-hero-mobile')) return;
+  var st = document.createElement('style');
+  st.id = 'ax-hero-mobile';
+  st.textContent = '@media (max-width:767px){#comp-mpavwxrz{width:100%!important;margin-left:0!important;margin-right:0!important;--border-radius:0px!important}' +
+    '#comp-mpavwxrz [class*="_image3_"]{border-radius:0!important}}';
+  document.head.appendChild(st);
+})();
 (function () {
   var m = location.pathname.match(/^\/(en|he)(\/|$)/);
   var L = m ? m[1] : 'fr';
