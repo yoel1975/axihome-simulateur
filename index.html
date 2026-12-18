@@ -142,6 +142,12 @@ button.ghost:hover{background:var(--wine);color:#fff}
   .printHead{display:block;font-size:12px;color:var(--muted)}
   details.stbox:not([open]){display:none!important}
 }
+.pdfing .site nav,.pdfing .lang,.pdfing .back,.pdfing #lead,.pdfing .tools,.pdfing #axa-btn,.pdfing #axa,.pdfing .proto,.pdfing input[type=range],.pdfing .status label:has(input:not(:checked)),.pdfing details.stbox:not([open]),.pdfing summary .chev,.pdfing .stplus,.pdfing .flagd summary::after{display:none!important}
+.pdfing .wrap{width:auto;max-width:none;padding:0 0 8px;gap:12px}
+.pdfing .printHead{display:block;font-size:12px;color:var(--muted)}
+.pdfing,.pdfing body{--bg:#fff;--fg:#00050B;--muted:#4F4F4F;--card:#F0F4F8;--card2:#F5EBE9;--teal:#087EA7;--wine:#9F200F;--salmon:#FAAC9B;--line:#d9e1e8;--ok:#1f7a4d;--warn:#9a5b00;color-scheme:light}
+.pdfing .bar span{transition:none}
+.tools button.link{background:none;color:var(--muted);padding:0;font-weight:500;text-decoration:underline;align-self:center}
 .lang{display:flex;gap:2px;border:1.5px solid #e0cbc6;border-radius:999px;padding:2px;background:#fff}
 .lang button{background:transparent;color:#4F4F4F;padding:5px 10px;font-size:13px;font-weight:600;border-radius:999px;align-self:auto}
 .lang button[aria-pressed=true]{background:#00050B;color:#fff}
@@ -338,8 +344,9 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
   </details>
 
   <div class="tools">
-    <button type="button" class="ghost" id="printBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg><span data-i="print_btn">Télécharger en PDF ou imprimer</span></button>
-    <span class="note" data-i="print_hint">Dans la fenêtre d'impression, choisissez « Enregistrer au format PDF ».</span>
+    <button type="button" class="ghost" id="printBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg><span data-i="print_btn">Télécharger le PDF</span></button>
+    <button type="button" class="link" id="printLink" data-i="print_link">Imprimer</button>
+    <span class="note" id="pdfMsg" aria-live="polite"></span>
   </div>
 
   <form class="cta" id="lead" novalidate>
@@ -401,7 +408,7 @@ fr: {
   pay_flag:(a,d,g)=>'Le versement à la signature ('+a+') dépasse votre apport ('+d+'). Comme le crédit n\'est en général pas disponible ce jour-là, prévoyez '+g+' de fonds propres en plus ou un prêt relais, ou négociez un premier versement plus bas.',
   pay_foot:'Indicatif : le montant exact se fixe dans le contrat, avec votre avocat. Le reste du prix se paie ensuite selon le calendrier convenu, en partie avec le crédit.',
   aria_pay:(a,b,c,d)=>'Prix payé : signature '+a+', permis '+b+', reste de l\'apport '+c+', crédit '+d,
-  print_btn:'Télécharger en PDF ou imprimer', print_hint:'Dans la fenêtre d\'impression, choisissez « Enregistrer au format PDF ».', print_head:(d,u)=>'Simulation AXIHOME du '+d+' · '+u,
+  print_btn:'Télécharger le PDF', print_link:'Imprimer', pdf_wait:'Préparation du PDF…', pdf_file:'simulation-axihome', print_head:(d,u)=>'Simulation AXIHOME du '+d+' · '+u,
   cov_note_lt:(m,tx)=>'Loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. La mensualité comprend aussi du capital remboursé, qui reste à vous.',
   st_title:"Scénario courte durée (type Airbnb)",
   st_flag:"<details class='flagd'><summary><strong>Scénario théorique, à vérifier avec un avocat.</strong></summary><p>La Cour suprême (<bdi>רע\"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</p></details>",
@@ -488,7 +495,7 @@ en: {
   pay_flag:(a,d,g)=>'The payment at signing ('+a+') is higher than your down payment ('+d+'). As the mortgage is usually not available that day, plan '+g+' of extra equity or a bridging loan, or negotiate a lower first payment.',
   pay_foot:'Indicative: the exact amount is set in the contract, with your lawyer. The rest of the price is then paid on the agreed schedule, partly with the mortgage.',
   aria_pay:(a,b,c,d)=>'Price paid: signing '+a+', permit '+b+', rest of down payment '+c+', loan '+d,
-  print_btn:'Download as PDF or print', print_hint:'In the print window, choose "Save as PDF".', print_head:(d,u)=>'AXIHOME simulation of '+d+' · '+u,
+  print_btn:'Download the PDF', print_link:'Print', pdf_wait:'Preparing the PDF…', pdf_file:'axihome-simulation', print_head:(d,u)=>'AXIHOME simulation of '+d+' · '+u,
   cov_note_lt:(m,tx)=>'Monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. The mortgage payment also repays capital, which stays yours.',
   st_title:"Short-term rental scenario (Airbnb-type)",
   st_flag:"<details class='flagd'><summary><strong>Theoretical scenario, to be checked with a lawyer.</strong></summary><p>Israel's Supreme Court (<bdi>רע\"פ 48804-06-25</bdi>, 2025) ruled that short-term holiday rental is a prohibited use in a residential zone, and courts require a permit and a business licence. The building's bylaws may also forbid it. Income is taxed as a business activity, with VAT, with no exemption and no 10% flat-rate option.</p></details>",
@@ -574,7 +581,7 @@ he: {
   pay_flag:(a,d,g)=>'התשלום בחתימה ('+a+') גבוה מההון העצמי שבחרתם ('+d+'). מכיוון שהמשכנתא בדרך כלל לא זמינה ביום החתימה, צריך עוד '+g+' מהון עצמי או הלוואת גישור, או לסגור על תשלום ראשון נמוך יותר.',
   pay_foot:'להמחשה בלבד: הסכום המדויק נקבע בחוזה, יחד עם עורך הדין. את יתרת המחיר משלמים בהמשך לפי לוח הזמנים שסוכם, בחלקה מהמשכנתא.',
   aria_pay:(a,b,c,d)=>'תשלום המחיר: בחתימה '+a+', היתר '+b+', יתרת הון עצמי '+c+', משכנתא '+d,
-  print_btn:'הורדה כ-PDF או הדפסה', print_hint:'בחלון ההדפסה בחרו "שמירה כ-PDF".', print_head:(d,u)=>'סימולציית AXIHOME מתאריך '+d+' · '+u,
+  print_btn:'הורדת PDF', print_link:'הדפסה', pdf_wait:'מכינים את ה-PDF…', pdf_file:'axihome-simulation', print_head:(d,u)=>'סימולציית AXIHOME מתאריך '+d+' · '+u,
   cov_note_lt:(m,tx)=>'שכר הדירה החודשי אחרי תחזוקה ('+m+') ומס בשיעור קבוע של '+tx+', בלי חודשים ריקים. חשוב לזכור שחלק מההחזר החודשי הוא החזר קרן, שנשאר שלכם.',
   st_title:"השכרה לטווח קצר (בסגנון Airbnb)",
   st_flag:"<details class='flagd'><summary><strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong></summary><p>בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.</p></details>",
@@ -981,16 +988,57 @@ document.querySelectorAll('.lang button').forEach(btn => btn.addEventListener('c
 $('stBox').addEventListener('toggle', update);
 // Le drapeau doit être posé avant le recalcul : écouteurs en phase de capture et dès la prise en main du curseur
 ['pointerdown','keydown','input'].forEach(ev => $('sig').addEventListener(ev, () => { $('sig').dataset.user = '1'; }, true));
-// PDF / impression : on déplie toutes les rubriques le temps de l'impression, puis on remet l'affichage de l'internaute
-$('printBtn').addEventListener('click', () => {
+// PDF / impression : on déplie toutes les rubriques (sauf la courte durée si elle est fermée), puis on remet l'affichage de l'internaute
+function openForOutput(){
   const all = [...document.querySelectorAll('.wrap details')].filter(d => $('stBox').open || !$('stBox').contains(d)), was = all.map(d => d.open);
   all.forEach(d => d.open = true);
   const u = new URL(location.href); u.searchParams.set('lang', LANG);
   $('printHead').textContent = t('print_head', new Date().toLocaleDateString(LOCALE[LANG]), u.href);
   update();
-  const restore = () => { all.forEach((d,i) => d.open = was[i]); update(); window.removeEventListener('afterprint', restore); };
-  window.addEventListener('afterprint', restore);
+  return () => { all.forEach((d,i) => d.open = was[i]); update(); };
+}
+$('printLink').addEventListener('click', () => {
+  const restore = openForOutput();
+  const done = () => { restore(); window.removeEventListener('afterprint', done); };
+  window.addEventListener('afterprint', done);
   window.print();
+});
+// Téléchargement direct d'un fichier PDF (html2pdf.js, MIT, copie locale dans vendor/, chargée au premier clic)
+let pdfLib = null;
+const loadPdfLib = () => pdfLib || (pdfLib = new Promise((ok, ko) => {
+  const sc = document.createElement('script'); sc.src = 'vendor/html2pdf.bundle.min.js';
+  sc.onload = () => ok(window.html2pdf); sc.onerror = ko; document.head.appendChild(sc);
+}));
+$('printBtn').addEventListener('click', async () => {
+  const btn = $('printBtn'); if (btn.disabled) return;
+  btn.disabled = true; $('pdfMsg').textContent = t('pdf_wait');
+  // html2pdf copie la page dans le même document : la copie des boutons radio « statut » (même name) décoche l'original.
+  // On mémorise le statut choisi pour le remettre ensuite.
+  const stv = status();
+  const keepStatus = () => { const r = document.querySelector('.wrap input[name=status][value="'+stv+'"]'); if (r) r.checked = true; };
+  let restore = null;
+  try {
+    const h2p = await loadPdfLib();
+    restore = openForOutput();
+    document.documentElement.classList.add('pdfing'); update();
+    const day = new Date().toISOString().slice(0,10);
+    await h2p().set({
+      margin: [10,10,12,10], filename: t('pdf_file')+'-'+day+'.pdf',
+      image: {type:'jpeg', quality:0.92},
+      html2canvas: {scale:2, useCORS:true, backgroundColor:'#ffffff', windowWidth:720},
+      jsPDF: {unit:'mm', format:'a4', orientation:'portrait'},
+      pagebreak: {mode:['avoid-all','css'], avoid:['.result','.viz','tr','.cover','.flag','.field','summary','h3','p','.note','.grid2','.legend']}
+    }).from(document.querySelector('.wrap')).save();
+  } catch (e) {
+    // Si la génération échoue (ancien navigateur), on ouvre l'impression : « Enregistrer au format PDF »
+    document.documentElement.classList.remove('pdfing'); keepStatus(); if (restore) { restore(); restore = null; }
+    $('printLink').click();
+  } finally {
+    document.documentElement.classList.remove('pdfing');
+    keepStatus();
+    if (restore) restore();
+    btn.disabled = false; $('pdfMsg').textContent = '';
+  }
 });
 $('lead').addEventListener('submit',e=>{
   e.preventDefault();
