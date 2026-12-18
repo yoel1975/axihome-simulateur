@@ -1,11 +1,11 @@
 {
  "project": {
   "en": {
-   "title": "New development near Ibn Gabirol, Tel Aviv: penthouse with pool",
-   "subtitle": "In the Old North, near Ibn Gabirol Street: a building being reinforced and extended upward (TAMA 38/1), from a 2-bedroom apartment to a penthouse with private roof and pool. Building permit granted, delivery in about 3 years, staged payments",
+   "title": "New development near Basel Square, Tel Aviv: penthouse with pool",
+   "subtitle": "In the Old North, near Basel Square: a building being reinforced and extended upward (TAMA 38/1), from a 2-bedroom apartment to a penthouse with private roof and pool. Building permit granted, delivery in about 3 years, staged payments",
    "cityLine": "TEL AVIV · OLD NORTH",
    "badge": "Permit granted · Bank guarantees · Staged payments",
-   "address": "Old North, near Ibn Gabirol Street, Tel Aviv",
+   "address": "Old North, near Basel Square, Tel Aviv",
    "priceFromDisplay": "₪4,090,000",
    "priceNote": "Price incl. VAT · no parking",
    "deliveryDisplay": "End of 2029",
@@ -18,9 +18,9 @@
    "pay1Text": "7% of the price on signing, 13% three months later, then four payments of 15% every 6 months, and the remaining 20% on handover.",
    "pay2Title": "Bank guarantees",
    "pay2Text": "Each of your payments is covered by a bank guarantee. All prices shown include VAT.",
-   "description": "In Tel Aviv's Old North, near Ibn Gabirol Street, a 4-storey building is being reinforced and extended by two and a half floors (TAMA 38/1). We offer new apartments in the added floors, from a 2-bedroom apartment to a penthouse with private roof and pool, each with a safe room (mamad). The building permit has been granted and delivery is expected in about 3 years; your payments are protected by bank guarantees and spread over the construction period.",
-   "locationText": "In the Old North, a short walk from Ibn Gabirol Street and its shops, about ten minutes on foot from Kikar HaMedina.",
-   "neighborhoodText": "The Old North (HaTsafon HaYashan): tree-lined streets, cafés and local shops, Ibn Gabirol Street, Kikar HaMedina, Yarkon Park and the northern Tel Aviv beaches. A sought-after family neighbourhood.",
+   "description": "In Tel Aviv's Old North, near Basel Square, a 4-storey building is being reinforced and extended by two and a half floors (TAMA 38/1). We offer new apartments in the added floors, from a 2-bedroom apartment to a penthouse with private roof and pool, each with a safe room (mamad). The building permit has been granted and delivery is expected in about 3 years; your payments are protected by bank guarantees and spread over the construction period.",
+   "locationText": "In the Old North, a short walk from Basel Square and its cafés and shops, about ten minutes on foot from Kikar HaMedina.",
+   "neighborhoodText": "The Old North (HaTsafon HaYashan): tree-lined streets, cafés and local shops, Basel Square, Kikar HaMedina, Yarkon Park and the northern Tel Aviv beaches. A sought-after family neighbourhood.",
    "amenities": "• Existing building reinforced and extended by 2.5 floors (TAMA 38/1): the apartments offered are in the new part\n• Safe room (mamad) in every apartment\n• Top-floor penthouse with terrace and private roof with pool\n• Mini-VRF air conditioning, GROHE fittings, wall-hung toilets, aluminium double glazing with electric shutters (according to the developer)\n• Permit granted, bank guarantees, delivery expected in about 3 years",
    "opinion": "New apartments in the Old North with payments spread over the whole construction: only 20% in the first three months, then 15% every 6 months. The 2- and 3-bedroom apartments come out at around 57,000 to 61,000 ₪/m² (balcony counted at half), and the penthouse, with 133 m² of outdoor space including a private roof and its pool, at around 63,900 ₪/m² with that outdoor space counted at half, and at one third beyond two-thirds of the living area. Points to weigh: this is an upward extension of an existing building (TAMA 38), delivery is only expected in about 3 years, and the 67.5 m² 2-bedroom has no balcony.",
    "g1Title": "Bank guarantees",
@@ -35,14 +35,14 @@
    "galleryTitles": [
     "The building after the works, developer's computer-generated image (the promise)"
    ],
-   "metaDescription": "New development in Tel Aviv's Old North, near Ibn Gabirol Street: from 2-bedroom flats to a penthouse with private roof and pool (TAMA 38/1). Permit granted."
+   "metaDescription": "New development in Tel Aviv's Old North, near Basel Square: from 2-bedroom flats to a penthouse with private roof and pool (TAMA 38/1). Permit granted."
   },
   "he": {
-   "title": "דירות חדשות ליד אבן גבירול, תל אביב: פנטהאוז עם בריכה",
-   "subtitle": "בצפון הישן, ליד רחוב אבן גבירול: בניין בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
+   "title": "דירות חדשות ליד כיכר באזל, תל אביב: פנטהאוז עם בריכה",
+   "subtitle": "בצפון הישן, ליד כיכר באזל: בניין בחיזוק ותוספת קומות (תמ\"א 38/1), מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה. היתר בנייה התקבל, מסירה בעוד כ-3 שנים, תשלומים מדורגים",
    "cityLine": "תל אביב · הצפון הישן",
    "badge": "היתר התקבל · ערבויות בנקאיות · תשלומים מדורגים",
-   "address": "הצפון הישן, ליד רחוב אבן גבירול, תל אביב",
+   "address": "הצפון הישן, ליד כיכר באזל, תל אביב",
    "priceFromDisplay": "⁦4 090 000 ₪⁩",
    "priceNote": "המחיר כולל מע\"מ · ללא חניה",
    "deliveryDisplay": "סוף 2029 (הערכה, כ-3 שנים)",
@@ -55,9 +55,9 @@
    "pay1Text": "7% מהמחיר בחתימה, 13% שלושה חודשים לאחר מכן, ארבעה תשלומים של 15% כל 6 חודשים, ו-20% הנותרים במסירת המפתח.",
    "pay2Title": "ערבויות בנקאיות",
    "pay2Text": "כל תשלום שלכם מובטח בערבות בנקאית. כל המחירים כוללים מע\"מ.",
-   "description": "בצפון הישן של תל אביב, ליד רחוב אבן גבירול, בניין בן 4 קומות עובר חיזוק ותוספת של שתיים וחצי קומות (תמ\"א 38/1). אנו מציעים דירות חדשות בקומות הנוספות, מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה, בכל דירה ממ\"ד. היתר הבנייה התקבל והמסירה צפויה בעוד כ-3 שנים; התשלומים מובטחים בערבויות בנקאיות ופרוסים לאורך תקופת הבנייה.",
-   "locationText": "בצפון הישן, צעדים מרחוב אבן גבירול והחנויות שלו, כעשר דקות הליכה מכיכר המדינה.",
-   "neighborhoodText": "הצפון הישן: רחובות מוצלים, בתי קפה וחנויות שכונתיות, רחוב אבן גבירול, כיכר המדינה, פארק הירקון והחופים של צפון תל אביב. שכונה משפחתית ומבוקשת.",
+   "description": "בצפון הישן של תל אביב, ליד כיכר באזל, בניין בן 4 קומות עובר חיזוק ותוספת של שתיים וחצי קומות (תמ\"א 38/1). אנו מציעים דירות חדשות בקומות הנוספות, מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה, בכל דירה ממ\"ד. היתר הבנייה התקבל והמסירה צפויה בעוד כ-3 שנים; התשלומים מובטחים בערבויות בנקאיות ופרוסים לאורך תקופת הבנייה.",
+   "locationText": "בצפון הישן, צעדים מכיכר באזל, בתי הקפה והחנויות שלה, כעשר דקות הליכה מכיכר המדינה.",
+   "neighborhoodText": "הצפון הישן: רחובות מוצלים, בתי קפה וחנויות שכונתיות, כיכר באזל, כיכר המדינה, פארק הירקון והחופים של צפון תל אביב. שכונה משפחתית ומבוקשת.",
    "amenities": "• בניין קיים בחיזוק ותוספת של 2.5 קומות (תמ\"א 38/1): הדירות המוצעות בחלק החדש\n• ממ\"ד בכל דירה\n• פנטהאוז בקומה העליונה עם מרפסת וגג פרטי עם בריכה\n• מיזוג מיני-VRF, ברזים GROHE, אסלות תלויות, חלונות אלומיניום עם זיגוג כפול ותריסים חשמליים (לפי היזם)\n• היתר התקבל, ערבויות בנקאיות, מסירה צפויה בעוד כ-3 שנים",
    "opinion": "דירות חדשות בצפון הישן עם תשלומים הפרוסים לאורך כל הבנייה: 20% בלבד בשלושת החודשים הראשונים, ולאחר מכן 15% כל 6 חודשים. דירות 3 ו-4 החדרים יוצאות כ-57,000 עד 61,000 ₪ למ\"ר (מרפסת מחושבת בחצי), והפנטהאוז, עם 133 מ\"ר שטחי חוץ כולל גג פרטי ובריכה, יוצא כ-63,900 ₪ למ\"ר כששטחי החוץ מחושבים בחצי, ובשליש מעבר לשני שלישים משטח הדירה. נקודות לשקול: מדובר בתוספת קומות לבניין קיים (תמ\"א 38), המסירה צפויה רק בעוד כ-3 שנים, ולדירת 3 החדרים בשטח 67.5 מ\"ר אין מרפסת.",
    "g1Title": "ערבויות בנקאיות",
@@ -72,7 +72,7 @@
    "galleryTitles": [
     "הבניין לאחר העבודות, הדמיית היזם (ההבטחה)"
    ],
-   "metaDescription": "דירות חדשות בצפון הישן של תל אביב, ליד רחוב אבן גבירול: מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה (תמ״א 38/1). היתר בנייה התקבל."
+   "metaDescription": "דירות חדשות בצפון הישן של תל אביב, ליד כיכר באזל: מדירת 3 חדרים ועד פנטהאוז עם גג פרטי ובריכה (תמ״א 38/1). היתר בנייה התקבל."
   }
  },
  "typologies": {
