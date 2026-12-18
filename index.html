@@ -119,6 +119,7 @@ details.stbox[open] .stplus{background:var(--wine);color:#fff}
 .stin{display:flex;flex-direction:column;gap:16px;padding-top:14px}
 /* Conditions de paiement */
 .seg-sig{background:var(--teal)}.seg-permit{background:#5BB0CE}.seg-t60{background:var(--wine)}.seg-rest{background:var(--salmon);color:#00050B!important}.seg-bank{background:var(--muted)}
+i.pdot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:8px;vertical-align:0}
 tr.sub td{font-weight:600;border-bottom:2px solid var(--fg)}
 /* Téléchargement PDF / impression */
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
@@ -388,7 +389,7 @@ fr: {
   viz_pay:"Quand sortent vos fonds propres", lg_sig:"Signature", lg_tax60:"Taxe d'acquisition (60 jours)", lg_rest:"Reste des fonds propres", lg_bank:"Crédit bancaire",
   p_sig:p=>'Versement à la signature ('+p+' du prix)', p_agency:r=>'Honoraires d\'agence ('+r+'), dus à la signature', p_lawyer:r=>'Honoraires d\'avocat ('+r+'), dus à la signature',
   p_day:'À prévoir le jour de la signature', p_tax:'Taxe d\'acquisition, à payer dans les 60 jours',
-  p_rest:'Reste de l\'apport, versé avant le déblocage du crédit', p_rest_new:'Reste de l\'apport, selon l\'échéancier du promoteur', p_opt:'Travaux et ameublement', p_total:'Fonds propres totaux',
+  p_rest:'Reste de l\'apport, versé avant le déblocage du crédit', p_rest_new:'Reste de l\'apport, selon l\'échéancier du promoteur', p_opt:'Travaux et ameublement', p_total:'Fonds propres totaux', p_loan:'Crédit bancaire, versé à la remise des clés', p_loan_new:'Crédit bancaire, débloqué au fil des versements',
   sig_note:'En revente, le premier versement se situe en général entre 5 et 15 % du prix ; il se négocie avec le vendeur.',
   sig_note_new:s=>'Échéancier du promoteur : '+s, sig_note_new0:'Projet neuf : dans nos projets, le premier versement est en général de 15 à 20 %, selon le promoteur.',
   pay_intro:'Revente : le bien est disponible, le prix se paie en principe en totalité à la signature. Si vous empruntez, vous versez votre apport à la signature et la banque verse le prêt à la remise des clés, en général 45 jours à 2 mois plus tard, le temps de le mettre en place.',
@@ -470,7 +471,7 @@ en: {
   viz_pay:"When your equity goes out", lg_sig:"Signing", lg_tax60:"Purchase tax (60 days)", lg_rest:"Remaining equity", lg_bank:"Bank loan",
   p_sig:p=>'Payment at signing ('+p+' of the price)', p_agency:r=>'Agency fees ('+r+'), due at signing', p_lawyer:r=>'Lawyer fees ('+r+'), due at signing',
   p_day:'Due on signing day', p_tax:'Purchase tax, payable within 60 days',
-  p_rest:'Rest of the down payment, paid before the loan is released', p_rest_new:'Rest of the down payment, per the developer\'s schedule', p_opt:'Works and furnishing', p_total:'Total equity',
+  p_rest:'Rest of the down payment, paid before the loan is released', p_rest_new:'Rest of the down payment, per the developer\'s schedule', p_opt:'Works and furnishing', p_total:'Total equity', p_loan:'Bank loan, paid at key handover', p_loan_new:'Bank loan, released with the later payments',
   sig_note:'In a resale, the first payment is usually between 5% and 15% of the price; it is negotiated with the seller.',
   sig_note_new:s=>'Developer\'s payment schedule: '+s, sig_note_new0:'New build: in our projects, the first payment is usually 15% to 20%, depending on the developer.',
   pay_intro:'Resale: the property is available, so the price is in principle paid in full at signing. If you take a mortgage, you pay your down payment at signing and the bank pays the loan at key handover, usually 45 days to 2 months later, the time needed to set it up.',
@@ -551,7 +552,7 @@ he: {
   viz_pay:"מתי יוצא ההון העצמי", lg_sig:"בחתימה", lg_tax60:"מס רכישה (תוך 60 יום)", lg_rest:"יתרת ההון העצמי", lg_bank:"משכנתא",
   p_sig:p=>'תשלום בחתימה ('+p+' מהמחיר)', p_agency:r=>'דמי תיווך ('+r+'), משולמים בחתימה', p_lawyer:r=>'שכר טרחת עו"ד ('+r+'), משולם בחתימה',
   p_day:'סה"כ ביום החתימה', p_tax:'מס רכישה, לתשלום תוך 60 יום',
-  p_rest:'יתרת ההון העצמי, לפני שחרור המשכנתא', p_rest_new:'יתרת ההון העצמי, לפי לוח התשלומים של הקבלן', p_opt:'שיפוץ וריהוט', p_total:'סך ההון העצמי',
+  p_rest:'יתרת ההון העצמי, לפני שחרור המשכנתא', p_rest_new:'יתרת ההון העצמי, לפי לוח התשלומים של הקבלן', p_opt:'שיפוץ וריהוט', p_total:'סך ההון העצמי', p_loan:'משכנתא, מועברת במסירת המפתח', p_loan_new:'משכנתא, משתחררת לפי התשלומים',
   sig_note:'ביד שנייה, התשלום הראשון הוא בדרך כלל בין 5% ל-15% מהמחיר, וסוגרים אותו מול המוכר.',
   sig_note_new:s=>'לוח התשלומים של הקבלן: '+s, sig_note_new0:'בפרויקטים שלנו התשלום הראשון הוא בדרך כלל 15%–20%, לפי הקבלן.',
   pay_intro:'ביד שנייה הדירה פנויה, ולכן משלמים בדרך כלל את כל המחיר בחתימה. מי שלוקח משכנתא משלם את ההון העצמי בחתימה, והבנק מעביר את כספי המשכנתא במסירת המפתח, בדרך כלל 45 יום עד חודשיים אחרי החתימה, כדי שיהיה זמן לסגור אותה.',
@@ -936,15 +937,18 @@ function update(){
   $('lgPermit').hidden = !split; $('lgRest').hidden = !(restEq+opt);
   $('sigSub').textContent = isNew ? t('sig_sub') : t('sig_sub_resale');
   // Pas d'étiquette sur un segment trop étroit pour l'afficher (la taxe fait souvent 1 à 2 %)
-  const sp = (cls, v) => seg(cls, v, total, v/total >= 0.05 ? pct(v,total) : '');
+  // Étiquettes en montants, identiques au tableau (pas d'étiquette si le segment est trop étroit pour l'afficher)
+  const sp = (cls, v) => seg(cls, v, total, v/total >= 0.2 ? fmt(v) : '');
   $('vizPay').innerHTML = sp('seg-sig',sigDay) + sp('seg-permit',permitPay) + sp('seg-t60',t2) + sp('seg-rest',restEq+opt) + sp('seg-bank',Math.max(loan,0));
   $('vizPay').setAttribute('aria-label', t('aria_pay', fmt(sigDay), fmt(t2), fmt(restEq+opt), fmt(loan)));
-  const pr2 = (lbl, v, cls) => '<tr'+(cls?' class="'+cls+'"':'')+'><td>'+lbl+'</td><td><bdi dir="ltr">'+fmt(v)+'</bdi></td></tr>';
+  // Pastille de la couleur du diagramme devant chaque montant qui y figure
+  const pr2 = (lbl, v, cls, dot) => '<tr'+(cls?' class="'+cls+'"':'')+'><td>'+(dot?'<i class="pdot '+dot+'"></i>':'')+lbl+'</td><td><bdi dir="ltr">'+fmt(v)+'</bdi></td></tr>';
   $('payRows').innerHTML = pr2(isNew ? t('p_sig', pc(nowPct)) : t('p_down', pc(nowPct)), nowPay) + pr2(t('p_agency', t('plus_vat', pc(P.agency), pc(P.vat))), agency)
-    + pr2(t('p_lawyer', t('plus_vat', pc(P.lawyer), pc(P.vat))), lawyer) + pr2(t('p_day'), sigDay, 'sub')
-    + (split ? pr2(t('p_permit', pc(sigPct-nowPct)), permitPay) : '')
-    + pr2(t('p_tax'), t2) + (isNew || restEq >= 1 ? pr2(isNew ? t('p_rest_new') : t('p_rest'), restEq) : '') + (opt ? pr2(t('p_opt'), opt) : '')
-    + pr2(t('p_total'), equity, 'total');
+    + pr2(t('p_lawyer', t('plus_vat', pc(P.lawyer), pc(P.vat))), lawyer) + pr2(t('p_day'), sigDay, 'sub', 'seg-sig')
+    + (split ? pr2(t('p_permit', pc(sigPct-nowPct)), permitPay, '', 'seg-permit') : '')
+    + pr2(t('p_tax'), t2, '', 'seg-t60') + (isNew || restEq >= 1 ? pr2(isNew ? t('p_rest_new') : t('p_rest'), restEq, '', 'seg-rest') : '') + (opt ? pr2(t('p_opt'), opt, '', 'seg-rest') : '')
+    + pr2(t('p_total'), equity, 'total')
+    + (loan>0 ? pr2(isNew ? t('p_loan_new') : t('p_loan'), loan, '', 'seg-bank') : '');
   const pf = $('payFlag');
   if (sigPay > downAmt + 1){ pf.className='flag'; pf.textContent = t('pay_flag', pc(sigPct), pc(dPct), fmt(sigPay-downAmt)); }
   else { pf.className=''; pf.textContent=''; }
