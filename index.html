@@ -385,13 +385,13 @@ fr: {
   avail_lbl:"Vos fonds propres disponibles (facultatif, ₪)", avail_ph:"ex. 600 000", avail_note:"Indiquez-les pour savoir jusqu'où aller à la signature et quoi négocier.",
   cap_ok:(r,p,m)=>'Vos fonds propres couvrent la signature, il vous reste '+r+'. Vous pourriez verser jusqu\'à '+p+' du prix ('+m+') à la signature.',
   cap_ko:(g,p,m)=>'Il vous manque '+g+' le jour de la signature. Pour que la signature cadre avec vos fonds propres, négociez un paiement à la signature de '+p+' du prix au plus ('+m+').',
-  cap_fees:f=>'Vos fonds propres ne couvrent pas les honoraires dus à la signature ('+f+').',
+  cap_fees:f=>'Vos fonds propres ne couvrent pas les honoraires et la taxe d\'acquisition ('+f+').',
   pay_title:"Conditions de paiement", sig_lbl:"Paiement à la signature (négociable)", sig_rule_resale:"En revente, l'apport se verse en principe en entier à la signature ; un versement en deux temps se négocie avec le vendeur.", sig_rule_gen:"Revente : en principe tout l'apport à la signature. Neuf : en général au minimum 7 % à la signature sans permis de construire, 15 à 20 % avec permis.", pay_intro_gen:"Le montant payé à la signature se négocie avec le vendeur ou le promoteur. Le crédit est versé plus tard : à la remise des clés en revente (en général 45 jours à 2 mois), au fil des versements dans le neuf.", sig_lbl_new:"Paiement au promoteur à la signature (négociable)", sig_rule:"En général, au minimum 7 % à la signature pour un projet qui n'a pas encore son permis de construire, et 15 à 20 % pour un projet qui l'a.", lg_permit:"Permis de construire", p_permit:p=>'Complément à l\'obtention du permis de construire ('+p+')', sig_note_pre:p=>'Ce projet n\'a pas encore son permis : le complément jusqu\'à '+p+' se paie à l\'obtention du permis de construire.',
-  sig_total_lbl:"Fonds propres le jour de la signature", sig_sub:"Premier versement, honoraires d'agence et d'avocat", sig_sub_resale:"Apport personnel, honoraires d'agence et d'avocat", eq_total_lbl:"Fonds propres totaux",
+  sig_total_lbl:"Fonds propres le jour de la signature", sig_sub:"Premier versement, honoraires et taxe d'acquisition (60 jours)", sig_sub_resale:"Apport personnel, honoraires et taxe d'acquisition (60 jours)", eq_total_lbl:"Fonds propres totaux",
   eq_sub:l=>'Le reste est financé par un crédit de '+l+'.', eq_noloan:'Achat sans crédit.',
   viz_pay:"Comment se paie le prix", lg_sig:"Signature", lg_tax60:"Taxe d'acquisition (60 jours)", lg_rest:"Reste de l'apport", lg_bank:"Crédit bancaire",
   p_sig:p=>'Versement à la signature ('+p+' du prix)', p_agency:r=>'Honoraires d\'agence ('+r+'), dus à la signature', p_lawyer:r=>'Honoraires d\'avocat ('+r+'), dus à la signature',
-  p_day:'À prévoir le jour de la signature', p_tax:'Taxe d\'acquisition, à payer dans les 60 jours',
+  p_day:'À prévoir pour la signature (taxe comprise)', p_tax_sig:b=>'Taxe d\'acquisition, à payer dans les 60 jours<small>'+b+'</small>', tax_oleh_short:'Barème olim, sous réserve d\'éligibilité', p_tax:'Taxe d\'acquisition, à payer dans les 60 jours',
   p_rest:'Reste de l\'apport, à verser ensuite selon le contrat', p_rest_new:'Reste de l\'apport, selon l\'échéancier du promoteur', p_opt:'Travaux et ameublement', p_total:'Fonds propres totaux', p_loan:'Crédit bancaire, versé à la remise des clés', p_loan_new:'Crédit bancaire, débloqué au fil des versements',
   sig_note:'En revente, le premier versement se situe en général entre 5 et 15 % du prix ; il se négocie avec le vendeur.',
   sig_note_new:s=>'Échéancier du promoteur : '+s, sig_note_new0:'Projet neuf : dans nos projets, le premier versement est en général de 15 à 20 %, selon le promoteur.',
@@ -472,13 +472,13 @@ en: {
   avail_lbl:"Your available equity (optional, ₪)", avail_ph:"e.g. 600,000", avail_note:"Enter it to see how far you can go at signing and what to negotiate.",
   cap_ok:(r,p,m)=>'Your equity covers the signing, with '+r+' left over. You could pay up to '+p+' of the price ('+m+') at signing.',
   cap_ko:(g,p,m)=>'You are '+g+' short on signing day. To fit your equity, negotiate a payment at signing of no more than '+p+' of the price ('+m+').',
-  cap_fees:f=>'Your equity does not cover the fees due at signing ('+f+').',
+  cap_fees:f=>'Your equity does not cover the fees and purchase tax ('+f+').',
   pay_title:"Payment terms", sig_lbl:"Payment at signing (negotiable)", sig_rule_resale:"In a resale, the down payment is in principle paid in full at signing; a split payment is negotiated with the seller.", sig_rule_gen:"Resale: in principle the whole down payment at signing. New build: usually at least 7% at signing without a building permit, 15% to 20% with a permit.", pay_intro_gen:"The amount paid at signing is negotiated with the seller or the developer. The mortgage comes later: at key handover in a resale (usually 45 days to 2 months), with the later payments in a new build.", sig_lbl_new:"Payment to the developer at signing (negotiable)", sig_rule:"As a rule, at least 7% at signing for a project that does not yet have its building permit, and 15% to 20% for a project that has it.", lg_permit:"Building permit", p_permit:p=>'Balance when the building permit is granted ('+p+')', sig_note_pre:p=>'This project does not have its permit yet: the balance up to '+p+' is paid when the building permit is granted.',
-  sig_total_lbl:"Equity needed on signing day", sig_sub:"First payment, agency and lawyer fees", sig_sub_resale:"Down payment, agency and lawyer fees", eq_total_lbl:"Total equity",
+  sig_total_lbl:"Equity needed on signing day", sig_sub:"First payment, fees and purchase tax (60 days)", sig_sub_resale:"Down payment, fees and purchase tax (60 days)", eq_total_lbl:"Total equity",
   eq_sub:l=>'The rest is financed by a '+l+' mortgage.', eq_noloan:'Purchase without a mortgage.',
   viz_pay:"How the price is paid", lg_sig:"Signing", lg_tax60:"Purchase tax (60 days)", lg_rest:"Rest of the down payment", lg_bank:"Bank loan",
   p_sig:p=>'Payment at signing ('+p+' of the price)', p_agency:r=>'Agency fees ('+r+'), due at signing', p_lawyer:r=>'Lawyer fees ('+r+'), due at signing',
-  p_day:'Due on signing day', p_tax:'Purchase tax, payable within 60 days',
+  p_day:'Needed for signing (tax included)', p_tax_sig:b=>'Purchase tax, payable within 60 days<small>'+b+'</small>', tax_oleh_short:'Olim brackets, subject to eligibility', p_tax:'Purchase tax, payable within 60 days',
   p_rest:'Rest of the down payment, paid later per the contract', p_rest_new:'Rest of the down payment, per the developer\'s schedule', p_opt:'Works and furnishing', p_total:'Total equity', p_loan:'Bank loan, paid at key handover', p_loan_new:'Bank loan, released with the later payments',
   sig_note:'In a resale, the first payment is usually between 5% and 15% of the price; it is negotiated with the seller.',
   sig_note_new:s=>'Developer\'s payment schedule: '+s, sig_note_new0:'New build: in our projects, the first payment is usually 15% to 20%, depending on the developer.',
@@ -558,13 +558,13 @@ he: {
   avail_lbl:"ההון העצמי שעומד לרשותכם (לא חובה, ₪)", avail_ph:"לדוגמה 600,000", avail_note:"מלאו כדי לדעת כמה אפשר לשלם בחתימה ועל מה לנהל משא ומתן.",
   cap_ok:(r,p,m)=>'ההון העצמי שלכם מכסה את החתימה, ונשארים לכם '+r+'. אפשר לשלם בחתימה עד '+p+' מהמחיר ('+m+').',
   cap_ko:(g,p,m)=>'חסרים לכם '+g+' ביום החתימה. כדי שהחתימה תתאים להון העצמי שלכם, כדאי לסגור על תשלום בחתימה של עד '+p+' מהמחיר ('+m+').',
-  cap_fees:f=>'ההון העצמי שלכם לא מכסה את שכר הטרחה שמשולם בחתימה ('+f+').',
+  cap_fees:f=>'ההון העצמי שלכם לא מכסה את שכר הטרחה ומס הרכישה ('+f+').',
   pay_title:"תנאי תשלום", sig_lbl:"תשלום בחתימה (ניתן למשא ומתן)", sig_rule_resale:"ביד שנייה, בדרך כלל משלמים את כל ההון העצמי בחתימה; פריסה לשני תשלומים סוגרים מול המוכר.", sig_rule_gen:"יד שנייה: בדרך כלל כל ההון העצמי בחתימה. דירה מקבלן: בדרך כלל לפחות 7% בחתימה בפרויקט בלי היתר בנייה, ו-15% עד 20% בפרויקט עם היתר.", pay_intro_gen:"הסכום שמשלמים בחתימה נסגר מול המוכר או הקבלן. המשכנתא מגיעה בהמשך: ביד שנייה במסירת המפתח (בדרך כלל 45 יום עד חודשיים), ובדירה מקבלן בהתאם לתשלומים.", sig_lbl_new:"תשלום לקבלן ביום החתימה (ניתן למשא ומתן)", sig_rule:"בדרך כלל, לפחות 7% בחתימה בפרויקט שעוד אין לו היתר בנייה, ו-15% עד 20% בפרויקט שכבר יש לו היתר.", lg_permit:"היתר בנייה", p_permit:p=>'השלמה עם קבלת היתר הבנייה ('+p+')', sig_note_pre:p=>'לפרויקט הזה עוד אין היתר: ההשלמה עד '+p+' משולמת עם קבלת היתר הבנייה.',
-  sig_total_lbl:"הון עצמי ביום החתימה", sig_sub:"תשלום ראשון, דמי תיווך ושכר טרחת עו\"ד", sig_sub_resale:"הון עצמי, דמי תיווך ושכר טרחת עו\"ד", eq_total_lbl:"סך ההון העצמי הנדרש",
+  sig_total_lbl:"הון עצמי ביום החתימה", sig_sub:"תשלום ראשון, שכר טרחה ומס רכישה (תוך 60 יום)", sig_sub_resale:"הון עצמי, שכר טרחה ומס רכישה (תוך 60 יום)", eq_total_lbl:"סך ההון העצמי הנדרש",
   eq_sub:l=>'את היתרה מממנת משכנתא של '+l+'.', eq_noloan:'רכישה בלי משכנתא.',
   viz_pay:"איך משולם המחיר", lg_sig:"בחתימה", lg_tax60:"מס רכישה (תוך 60 יום)", lg_rest:"יתרת ההון העצמי", lg_bank:"משכנתא",
   p_sig:p=>'תשלום בחתימה ('+p+' מהמחיר)', p_agency:r=>'דמי תיווך ('+r+'), משולמים בחתימה', p_lawyer:r=>'שכר טרחת עו"ד ('+r+'), משולם בחתימה',
-  p_day:'סה"כ ביום החתימה', p_tax:'מס רכישה, לתשלום תוך 60 יום',
+  p_day:'סה"כ לחתימה (כולל מס רכישה)', p_tax_sig:b=>'מס רכישה, לתשלום תוך 60 יום<small>'+b+'</small>', tax_oleh_short:'מדרגות עולים, בכפוף לזכאות', p_tax:'מס רכישה, לתשלום תוך 60 יום',
   p_rest:'יתרת ההון העצמי, בהמשך לפי החוזה', p_rest_new:'יתרת ההון העצמי, לפי לוח התשלומים של הקבלן', p_opt:'שיפוץ וריהוט', p_total:'סך ההון העצמי', p_loan:'משכנתא, מועברת במסירת המפתח', p_loan_new:'משכנתא, משתחררת לפי התשלומים',
   sig_note:'ביד שנייה, התשלום הראשון הוא בדרך כלל בין 5% ל-15% מהמחיר, וסוגרים אותו מול המוכר.',
   sig_note_new:s=>'לוח התשלומים של הקבלן: '+s, sig_note_new0:'בפרויקטים שלנו התשלום הראשון הוא בדרך כלל 15%–20%, לפי הקבלן.',
@@ -939,7 +939,8 @@ function update(){
   if (!sg.dataset.init){ sg.value = P.prePermit ? 7 : (P.paySig || 20); sg.dataset.init='1'; }
   if (!isNew && sg.dataset.user !== '1') sg.value = dPct;
   sg.max = Math.max(50, dPct);
-  const sigPct = +sg.value, sigPay = price*sigPct/100, sigDay = sigPay + agency + lawyer;
+  // Taxe d'acquisition (selon le statut choisi en haut de page) comptée avec la signature : elle se paie dans les 60 jours
+  const sigPct = +sg.value, sigPay = price*sigPct/100, fixedDay = agency + lawyer + t2, sigDay = sigPay + fixedDay;
   $('sigLbl').textContent = isNew ? t('sig_lbl_new') : t('sig_lbl');
   $('sigOut').textContent = t('down_out', pc(sigPct), fmt(sigPay));
   $('sigNote').textContent = isNew ? t('sig_rule') + (P.paySched ? ' '+t('sig_note_new', P.paySched) : '') : GENERIC ? t('sig_rule_gen') : t('sig_rule_resale');
@@ -948,14 +949,14 @@ function update(){
   $('sigSub').textContent = isNew || sigPct < dPct ? t('sig_sub') : t('sig_sub_resale');
   const pr2 = (lbl, v, cls) => '<tr'+(cls?' class="'+cls+'"':'')+'><td>'+lbl+'</td><td><bdi dir="ltr">'+fmt(v)+'</bdi></td></tr>';
   $('payRows').innerHTML = pr2(t('p_sig', pc(sigPct)), sigPay) + pr2(t('p_agency', t('plus_vat', pc(P.agency), pc(P.vat))), agency)
-    + pr2(t('p_lawyer', t('plus_vat', pc(P.lawyer), pc(P.vat))), lawyer) + pr2(t('p_day'), sigDay, 'total');
+    + pr2(t('p_lawyer', t('plus_vat', pc(P.lawyer), pc(P.vat))), lawyer) + pr2(t('p_tax_sig', isNaN(tax) ? t('tax_tbd') : st==='oleh' ? t('tax_oleh_short') : singleLike(st) ? t('tax_single') : t('tax_extra')), t2) + pr2(t('p_day'), sigDay, 'total');
   // Fonds propres disponibles (facultatif) : jusqu'où aller à la signature
   const avail = +$('avail').value || 0, pf = $('payFlag');
   if (avail > 0) {
-    const maxPay = Math.max(0, avail - agency - lawyer), maxPct = Math.floor(maxPay/price*1000)/10;
+    const maxPay = Math.max(0, avail - fixedDay), maxPct = Math.floor(maxPay/price*1000)/10;
     pf.className = 'flag' + (avail >= sigDay ? ' ok' : '');
     pf.textContent = avail >= sigDay ? t('cap_ok', fmt(avail - sigDay), pc(dec(maxPct,1)), fmt(maxPay))
-      : maxPay > 0 ? t('cap_ko', fmt(sigDay - avail), pc(dec(maxPct,1)), fmt(maxPay)) : t('cap_fees', fmt(agency + lawyer));
+      : maxPay > 0 ? t('cap_ko', fmt(sigDay - avail), pc(dec(maxPct,1)), fmt(maxPay)) : t('cap_fees', fmt(fixedDay));
   } else { pf.className=''; pf.textContent=''; }
   $('cash').textContent = t('cash', fmt(total-loan), fmt(loan));
   const tf = $('taxFlag');
