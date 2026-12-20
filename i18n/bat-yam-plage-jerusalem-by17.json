@@ -1,0 +1,440 @@
+{
+  "project": {
+    "en": {
+      "title": "New apartments Bat Yam, second line from the sea, under 200 m away",
+      "metaDescription": "New apartments in Bat Yam, second line from the sea, under 200 m away: 2 new high-end buildings taller than their neighbours, sea views, parking for every flat.",
+      "subtitle": "On the second line, under 200 m from the sea: 2 new high-end buildings standing above every surrounding building, sea views from the west façades, a parking space for every apartment",
+      "cityLine": "BAT YAM · SECOND SEA LINE",
+      "badge": "New development · Off plan · 20/80 payment",
+      "address": "Seafront, Bat Yam",
+      "priceFromDisplay": "⁦2 571 400 ₪⁩",
+      "priceNote": "Price incl. VAT · parking included",
+      "deliveryDisplay": "About 40 months (developer's estimate)",
+      "progressDisplay": "Permit imminent, works expected to start in about 4 months",
+      "floorsDisplay": "2 buildings of 10 and 11 levels",
+      "unitsDisplay": "73 homes, from 2-bedroom flats to penthouses",
+      "typologiesDisplay": "2 to 5 bedrooms, garden flats and penthouses",
+      "pricingDisplay": "20% / 80% on delivery, or 20% / 30% / 50%",
+      "pay1Title": "Two payment options",
+      "pay1Text": "20% on signing and 80% on handover of the keys, or 20% on signing, 30% within 18 months and 50% on handover of the keys.",
+      "pay2Title": "Guarantees",
+      "pay2Text": "All prices include VAT; every payment is covered by a bank guarantee (Sale Law).",
+      "description": "This new development in Bat Yam, on the second line under 200 m from the sea, brings together 2 high-end buildings of 10 and 11 levels and 73 homes, built entirely new: this is not a TAMA 38 renovation. Taller than every surrounding building, they offer sea views from the west façades. From 2-bedroom flats to penthouses, with private gardens on the ground floor, every apartment comes with its own underground parking space. Delivery is expected in about 40 months, with a 20/80 payment.",
+      "locationText": "On the second line from the sea, under 200 m from the beach: the beach and the promenade are a few steps from the buildings. According to the developer, the light rail (Red Line) stations are a few minutes' walk away, and the Ayalon, Komemiyut and Route 20 roads lead quickly to Tel Aviv, Rishon LeZion and Holon.",
+      "neighborhoodText": "Bat Yam's seafront, close to the city centre: promenade, cafés and restaurants, shops, schools and parks, and the light rail to Jaffa and Tel Aviv without a car.",
+      "amenities": "• 2 new buildings of 10 and 11 levels, taller than the neighbouring buildings\n• New high-end construction (not a TAMA 38 renovation), green building standard\n• Prestigious entrance lobby, 2 fast lifts\n• Underground parking: one space for every apartment\n• Mini-central air conditioning, 100 × 100 porcelain tiles, electric shutters\n• Pre-installation for electric car charging",
+      "opinion": "A rare location: new high-end construction facing the sea, in buildings taller than their neighbours, while most new supply on Bat Yam's seafront comes from TAMA 38 projects. Counting outdoor space at half (and at a third beyond 2/3 of the living area), the apartments come to about 32,500 to 36,000 ₪/m², above our other developments near the sea (about 26,000 to 33,000 ₪/m²): the premium is mostly justified on the higher floors on the west side, with a sea view. The 20/80 payment leaves time to arrange financing.",
+      "g1Title": "Bank guarantee",
+      "g1Text": "Each of your payments is covered by a bank guarantee (Sale Law).",
+      "g2Title": "Delivery",
+      "g2Text": "About 40 months (developer's estimate); permit imminent, works expected to start in about 4 months.",
+      "g3Title": "Late-delivery compensation",
+      "g3Text": "Beyond 60 days of delay on the contract delivery date, the developer pays you each month 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+      "g4Title": "Post-delivery warranties",
+      "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of warranty.",
+      "guaranteesShort": "On every payment\nAbout 40 months\nSet by law\n1 to 7 years, then 3 years",
+      "titreLong": "Bat Yam, second line from the sea, under 200 m away: 2 new high-end buildings of 10 and 11 levels, from 2-bedroom flats to penthouses, one parking space per apartment",
+      "galleryTitles": [
+        "The 2 buildings, developer's render (the promise)",
+        "The 2 buildings at sunset, developer's render"
+      ]
+    },
+    "he": {
+      "title": "דירות מקבלן בבת ים, קו שני לים, פחות מ-200 מ׳ מהים",
+      "metaDescription": "דירות מקבלן בבת ים, קו שני לים, פחות מ-200 מ׳ מהים: 2 בניינים חדשים ברמה גבוהה, גבוהים מכל הבניינים בסביבה, נוף לים, חניה לכל דירה.",
+      "subtitle": "בקו שני, פחות מ-200 מ׳ מהים: 2 בניינים חדשים ברמה גבוהה המתנשאים מעל כל הבניינים בסביבה, נוף לים מהחזיתות המערביות, חניה לכל דירה",
+      "cityLine": "בת ים · קו שני לים",
+      "badge": "פרויקט חדש · על הנייר · תשלום 20/80",
+      "address": "קו הים, בת ים",
+      "priceFromDisplay": "⁦2 571 400 ₪⁩",
+      "priceNote": "המחיר כולל מע\"מ · חניה כלולה",
+      "deliveryDisplay": "כ-40 חודשים (הערכת היזם)",
+      "progressDisplay": "היתר בנייה צפוי בקרוב, תחילת עבודות בעוד כ-4 חודשים",
+      "floorsDisplay": "2 בניינים בני 10 ו-11 מפלסים",
+      "unitsDisplay": "73 דירות, מ-3 חדרים ועד פנטהאוז",
+      "typologiesDisplay": "3 עד 6 חדרים, דירות גן ופנטהאוזים",
+      "pricingDisplay": "20% / 80% במסירה, או 20% / 30% / 50%",
+      "pay1Title": "שתי אפשרויות תשלום",
+      "pay1Text": "20% בחתימה ו-80% במסירת המפתח, או 20% בחתימה, 30% בתוך 18 חודשים ו-50% במסירת המפתח.",
+      "pay2Title": "ערבויות",
+      "pay2Text": "כל המחירים כוללים מע\"מ; כל תשלום מגובה בערבות בנקאית (חוק המכר).",
+      "description": "הפרויקט החדש בבת ים, בקו שני פחות מ-200 מ׳ מהים, כולל 2 בניינים ברמה גבוהה בני 10 ו-11 מפלסים ו-73 דירות, בבנייה חדשה לגמרי: זה לא פרויקט תמ\"א 38. הבניינים גבוהים מכל הבניינים בסביבה ומציעים נוף לים מהחזיתות המערביות. מ-3 חדרים ועד פנטהאוז, עם גינות פרטיות בקומת הקרקע, וכל דירה נמסרת עם חניה תת-קרקעית משלה. המסירה צפויה בעוד כ-40 חודשים, בתשלום 20/80.",
+      "locationText": "בקו שני לים, פחות מ-200 מ׳ מהחוף: החוף והטיילת במרחק צעדים מהבניינים. לפי היזם, תחנות הרכבת הקלה (הקו האדום) במרחק דקות הליכה, וכבישי איילון, הקוממיות וכביש 20 מובילים במהירות לתל אביב, ראשון לציון וחולון.",
+      "neighborhoodText": "חוף הים של בת ים, סמוך למרכז העיר: טיילת, בתי קפה ומסעדות, חנויות, בתי ספר ופארקים, והרכבת הקלה ליפו ולתל אביב בלי רכב.",
+      "amenities": "• 2 בניינים חדשים בני 10 ו-11 מפלסים, גבוהים מהבניינים השכנים\n• בנייה חדשה ברמה גבוהה (לא תמ\"א 38), תקן בנייה ירוקה\n• לובי כניסה מפואר, 2 מעליות מהירות\n• חניון תת-קרקעי: חניה לכל דירה\n• מיני מרכזי, ריצוף פורצלן 100×100, תריסים חשמליים\n• הכנה לעמדת טעינה לרכב חשמלי",
+      "opinion": "מיקום נדיר: בנייה חדשה ברמה גבוהה מול הים, בבניינים גבוהים מהשכנים, בזמן שרוב ההיצע החדש על קו הים בבת ים מגיע מפרויקטים של תמ\"א 38. כשהשטח החיצוני נספר בחצי (ובשליש מעבר ל-2/3 משטח הדירה), הדירות יוצאות בכ-⁦32,500⁩ עד ⁦36,000 ₪⁩ למ\"ר, מעל הפרויקטים האחרים שלנו ליד הים (כ-⁦26,000⁩ עד ⁦33,000 ₪⁩ למ\"ר): הפרמיה מוצדקת בעיקר בקומות הגבוהות בצד המערבי, עם נוף לים. תשלום 20/80 משאיר זמן להסדיר מימון.",
+      "g1Title": "ערבות בנקאית",
+      "g1Text": "כל אחד מהתשלומים שלכם מגובה בערבות בנקאית (חוק המכר).",
+      "g2Title": "מסירה",
+      "g2Text": "כ-40 חודשים (הערכת היזם); היתר בנייה צפוי בקרוב, תחילת עבודות בעוד כ-4 חודשים.",
+      "g3Title": "פיצוי על איחור",
+      "g3Text": "מעבר ל-60 ימי איחור במועד המסירה שבחוזה, היזם משלם לכם מדי חודש פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+      "g4Title": "אחריות לאחר המסירה",
+      "g4Text": "החוק מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+      "guaranteesShort": "על כל תשלום\nכ-40 חודשים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
+      "titreLong": "בת ים, קו שני לים, פחות מ-200 מ׳ מהים: 2 בניינים חדשים ברמה גבוהה בני 10 ו-11 מפלסים, מ-3 חדרים ועד פנטהאוז, חניה לכל דירה",
+      "galleryTitles": [
+        "2 הבניינים, הדמיית היזם (ההבטחה)",
+        "2 הבניינים בשקיעה, הדמיית היזם"
+      ]
+    }
+  },
+  "typologies": {
+    "plage-jerusalem-by17-s4-a": {
+      "en": {
+        "title": "2-bedroom apartment of 66 m² with a 12 m² balcony",
+        "floorsDisplay": "From the 2nd floor · other floors available",
+        "parking": "Building A (10 levels) · Facing north-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 66 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "החל מקומה 2 · קומות נוספות זמינות",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-b": {
+      "en": {
+        "title": "2-bedroom apartment of 71 m² with a 12 m² balcony",
+        "floorsDisplay": "On the 1st floor",
+        "parking": "Building A (10 levels) · Facing south-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 71 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "בקומה 1",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-c": {
+      "en": {
+        "title": "2-bedroom apartment of 75 m² with a 12 m² balcony",
+        "floorsDisplay": "From the 1st floor · other floors available",
+        "parking": "Building A (10 levels) · Facing south-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 75 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "החל מקומה 1 · קומות נוספות זמינות",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: דרום-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-g1": {
+      "en": {
+        "title": "2-bedroom apartment of 66 m² with a 69 m² garden",
+        "floorsDisplay": "Ground floor with private garden",
+        "parking": "Building A (10 levels) · Facing north-west · West façade, sea side · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Private garden, developer's render, not contractual",
+          "Living room opening onto the garden, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 66 מ\"ר וגינה 69 מ\"ר",
+        "floorsDisplay": "קומת קרקע עם גינה פרטית",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-g2": {
+      "en": {
+        "title": "2-bedroom apartment of 71 m² with a 55 m² garden",
+        "floorsDisplay": "Ground floor with private garden",
+        "parking": "Building A (10 levels) · Facing south-west · West façade, sea side · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Private garden, developer's render, not contractual",
+          "Living room opening onto the garden, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 71 מ\"ר וגינה 55 מ\"ר",
+        "floorsDisplay": "קומת קרקע עם גינה פרטית",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-c": {
+      "en": {
+        "title": "2-bedroom apartment of 87 m² with a 12 m² balcony",
+        "floorsDisplay": "From the 5th floor · other floors available",
+        "parking": "Building B (11 levels) · Facing north-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 87 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "החל מקומה 5 · קומות נוספות זמינות",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-d": {
+      "en": {
+        "title": "2-bedroom apartment of 87 m² with a 12 m² balcony",
+        "floorsDisplay": "From the 5th floor · other floors available",
+        "parking": "Building B (11 levels) · Facing south-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 87 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "החל מקומה 5 · קומות נוספות זמינות",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-d": {
+      "en": {
+        "title": "3-bedroom apartment of 88 m² with a 12 m² balcony",
+        "floorsDisplay": "From the 1st floor · other floors available",
+        "parking": "Building A (10 levels) · Facing north-east · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים, 88 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "החל מקומה 1 · קומות נוספות זמינות",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון-מזרח · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-mph1": {
+      "en": {
+        "title": "2-bedroom apartment of 87 m² with a 20 m² terrace",
+        "floorsDisplay": "On the 4th floor",
+        "parking": "Building B (11 levels) · Facing north-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 87 מ\"ר ומרפסת גדולה 20 מ\"ר",
+        "floorsDisplay": "בקומה 4",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-mph2": {
+      "en": {
+        "title": "2-bedroom apartment of 87 m² with a 21 m² terrace",
+        "floorsDisplay": "On the 4th floor",
+        "parking": "Building B (11 levels) · Facing south-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 87 מ\"ר ומרפסת גדולה 21 מ\"ר",
+        "floorsDisplay": "בקומה 4",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-a": {
+      "en": {
+        "title": "3-bedroom apartment of 87 m² with a 15 m² balcony",
+        "floorsDisplay": "From the 4th floor · other floors available",
+        "parking": "Building B (11 levels) · Facing north-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים, 87 מ\"ר ומרפסת 15 מ\"ר",
+        "floorsDisplay": "החל מקומה 4 · קומות נוספות זמינות",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-b": {
+      "en": {
+        "title": "2-bedroom apartment of 87 m² with a 15 m² balcony",
+        "floorsDisplay": "On the 5th floor · other floors available",
+        "parking": "Building B (11 levels) · Facing south-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "3 חדרים, 87 מ\"ר ומרפסת 15 מ\"ר",
+        "floorsDisplay": "בקומה 5 · קומות נוספות זמינות",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-b1": {
+      "en": {
+        "title": "3-bedroom apartment of 99 m² with a 12 m² balcony",
+        "floorsDisplay": "On the 1st floor",
+        "parking": "Building B (11 levels) · Facing south-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים, 99 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "בקומה 1",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-a1": {
+      "en": {
+        "title": "3-bedroom apartment of 99 m² with a 12 m² balcony",
+        "floorsDisplay": "On the 1st floor",
+        "parking": "Building B (11 levels) · Facing north-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Kitchen and dining area, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים, 99 מ\"ר ומרפסת 12 מ\"ר",
+        "floorsDisplay": "בקומה 1",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-g1": {
+      "en": {
+        "title": "3-bedroom apartment of 99 m² with a 79 m² garden",
+        "floorsDisplay": "Ground floor with private garden",
+        "parking": "Building B (11 levels) · Facing north-west · West façade, sea side · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Private garden, developer's render, not contractual",
+          "Living room opening onto the garden, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים, 99 מ\"ר וגינה 79 מ\"ר",
+        "floorsDisplay": "קומת קרקע עם גינה פרטית",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-g2": {
+      "en": {
+        "title": "3-bedroom apartment of 99 m² with a 113 m² garden",
+        "floorsDisplay": "Ground floor with private garden",
+        "parking": "Building B (11 levels) · Facing south-west · West façade, sea side · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Private garden, developer's render, not contractual",
+          "Living room opening onto the garden, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "4 חדרים, 99 מ\"ר וגינה 113 מ\"ר",
+        "floorsDisplay": "קומת קרקע עם גינה פרטית",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-ph2": {
+      "en": {
+        "title": "3-bedroom penthouse of 116 m² with a 30 m² terrace",
+        "floorsDisplay": "On the 9th floor",
+        "parking": "Building A (10 levels) · Facing north, west and south · Sea view from the west façade · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Sea-facing terrace, developer's render, not contractual",
+          "Living room, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 4 חדרים, 116 מ\"ר ומרפסת 30 מ\"ר",
+        "floorsDisplay": "בקומה 9",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון, מערב ודרום · נוף לים מהחזית המערבית · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מרפסת מול הים, הדמיית היזם, להמחשה בלבד",
+          "סלון, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s4-ph1": {
+      "en": {
+        "title": "4-bedroom penthouse of 133 m² with a 22 m² terrace",
+        "floorsDisplay": "On the 8th floor",
+        "parking": "Building A (10 levels) · Facing north, south and west · Sea view from the west façade · Living room with open kitchen · 4 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
+        "galleryTitles": [
+          "Sea-facing terrace, developer's render, not contractual",
+          "Living room with sea view, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז 5 חדרים, 133 מ\"ר ומרפסת 22 מ\"ר",
+        "floorsDisplay": "בקומה 8",
+        "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון, דרום ומערב · נוף לים מהחזית המערבית · סלון עם מטבח פתוח · 4 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מרפסת מול הים, הדמיית היזם, להמחשה בלבד",
+          "סלון עם נוף לים, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    },
+    "plage-jerusalem-by17-s6-ph1": {
+      "en": {
+        "title": "5-bedroom duplex penthouse of 169 m² with 81 m² of terraces",
+        "floorsDisplay": "Top floors (9th and 10th)",
+        "parking": "Building B (11 levels) · Facing south, west and north · Sea view from the west façade · Duplex: 145 m² main level (living room, kitchen, 4 bedrooms incl. the mamad safe room, 3 bathrooms) with a 73 m² terrace, plus a 24 m² room with an 8 m² terrace on the second level · One underground parking space",
+        "galleryTitles": [
+          "Sea-facing terrace, developer's render, not contractual",
+          "Living room with sea view, developer's render, not contractual"
+        ]
+      },
+      "he": {
+        "title": "פנטהאוז דופלקס 6 חדרים, 169 מ\"ר ו-81 מ\"ר מרפסות",
+        "floorsDisplay": "הקומות העליונות (9 ו-10)",
+        "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום, מערב וצפון · נוף לים מהחזית המערבית · דופלקס: 145 מ\"ר במפלס הראשי (סלון, מטבח, 4 חדרי שינה כולל ממ\"ד, 3 חדרי רחצה) עם מרפסת 73 מ\"ר, וחדר של 24 מ\"ר עם מרפסת 8 מ\"ר במפלס השני · חניה תת-קרקעית אחת",
+        "galleryTitles": [
+          "מרפסת מול הים, הדמיית היזם, להמחשה בלבד",
+          "סלון עם נוף לים, הדמיית היזם, להמחשה בלבד"
+        ]
+      }
+    }
+  }
+}

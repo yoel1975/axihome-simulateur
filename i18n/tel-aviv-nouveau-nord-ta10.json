@@ -8,7 +8,7 @@
       "g4Title": "Guarantees after delivery",
       "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of guarantee.",
       "guaranteesShort": "On every payment\nPermit granted\nSet by law\n1 to 7 years, then 3 years",
-      "title": "New North — boutique building of 28 homes, from 1-bedroom flats to a penthouse with roof terrace",
+      "title": "New development in the New North, Tel Aviv: 1-bed to penthouse",
       "subtitle": "In Tel Aviv's New North, a few minutes' walk from Kikar Hamedina and Yarkon Park: 1, 2 and 3-bedroom flats, two garden apartments and two penthouses. Permit granted, underground parking included with every home",
       "cityLine": "TEL AVIV · NEW NORTH",
       "badge": "New apartments · Permit granted · Parking included",
@@ -39,7 +39,8 @@
         "Penthouse living room with open views, artist's impression",
         "The penthouse's private roof terrace, artist's impression",
         "Living room of a garden apartment opening onto the garden, artist's impression"
-      ]
+      ],
+      "metaDescription": "A boutique building of only 28 homes over 8 floors, in a green residential area of Tel Aviv's New North. Floor plans and prices on request."
     },
     "he": {
       "g1Title": "ערבות בנקאית",
@@ -49,7 +50,7 @@
       "g4Title": "אחריות לאחר המסירה",
       "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: שנה עד 7 שנים לפי הרכיב (תקופת הבדק), ואז 3 שנות אחריות נוספות.",
       "guaranteesShort": "על כל תשלום\nהיתר התקבל\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
-      "title": "הצפון החדש — בניין בוטיק של 28 דירות, מדירת 2 חדרים ועד פנטהאוז עם גג",
+      "title": "דירות חדשות בצפון החדש, תל אביב: 2 חדרים עד פנטהאוז",
       "subtitle": "בצפון החדש של תל אביב, דקות הליכה מכיכר המדינה ומפארק הירקון: דירות 2, 3 ו-4 חדרים, שתי דירות גן ושני פנטהאוזים. היתר בנייה התקבל, חניה תת-קרקעית לכל דירה",
       "cityLine": "תל אביב · הצפון החדש",
       "badge": "דירות חדשות · היתר בנייה · חניה כלולה",
@@ -80,7 +81,8 @@
         "סלון הפנטהאוז עם נוף פתוח, הדמיה",
         "הגג הפרטי של הפנטהאוז, הדמיה",
         "סלון דירת גן הפתוח לגינה, הדמיה"
-      ]
+      ],
+      "metaDescription": "בניין בוטיק של 28 דירות בלבד ב-8 קומות, באזור מגורים ירוק בצפון החדש של תל אביב. תוכניות ומחירים לפי בקשה."
     }
   },
   "typologies": {

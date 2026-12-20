@@ -5,6 +5,16 @@
 // Test sans publication : window.AXR_TEST = { mode: 'page' | 'bar', lang: 'fr' | 'en' | 'he' } avant de charger le script.
 // Toutes les pages : les liens vers le simulateur (menu, boutons) s'ouvrent dans la langue de la page (?lang=fr|en|he).
 // Sans ?lang=fr, le simulateur prendrait la langue du navigateur (ex. hébreu) depuis une page française.
+// Accueil (FR/EN/HE), téléphone uniquement : la photo du haut (élément Wix #comp-mpavwxrz) prend toute la largeur
+// de l'écran, sans marges ni coins arrondis. Ordinateur et tablette inchangés.
+(function () {
+  if (document.getElementById('ax-hero-mobile')) return;
+  var st = document.createElement('style');
+  st.id = 'ax-hero-mobile';
+  st.textContent = '@media (max-width:767px){#comp-mpavwxrz{width:100%!important;margin-left:0!important;margin-right:0!important;--border-radius:0px!important}' +
+    '#comp-mpavwxrz [class*="_image3_"]{border-radius:0!important}}';
+  document.head.appendChild(st);
+})();
 (function () {
   var m = location.pathname.match(/^\/(en|he)(\/|$)/);
   var L = m ? m[1] : 'fr';
@@ -45,7 +55,7 @@
   // ---------- Textes ----------
   var T = {
     fr: {
-      listH1: { ancien: 'Appartements de seconde main', neuf: 'Projets neufs en Israël : Tel Aviv, Bat Yam, Givatayim' },
+      listH1: { ancien: 'Appartements à vendre à Tel Aviv et Bat Yam', neuf: 'Projets neufs en Israël : Tel Aviv, Bat Yam, Givatayim' },
       listIntro: { ancien: 'Appartements à la revente à Tel Aviv et Bat Yam, sélectionnés et visités par AXIHOME. Affinez avec les filtres.', neuf: 'Programmes neufs à Tel Aviv, Bat Yam et Givatayim, sélectionnés par AXIHOME : appartements neufs sur plan, garantie bancaire, suivi en français. Affinez avec les filtres.' },
       h1: 'Rechercher un bien', intro: 'Appartements en revente et projets neufs sélectionnés par AXIHOME. Affinez avec les filtres : la liste se met à jour aussitôt.',
       type: 'Type de bien', all: 'Tous', neuf: 'Projets neufs', ancien: 'Revente', ville: 'Ville', villes: 'Toutes les villes',
@@ -72,7 +82,7 @@
       shareMsg: 'Regarde cette sélection de biens AXIHOME : '
     },
     en: {
-      listH1: { ancien: 'Resale apartments', neuf: 'New developments in Israel: Tel Aviv, Bat Yam, Givatayim' },
+      listH1: { ancien: 'Apartments for sale in Tel Aviv and Bat Yam', neuf: 'New developments in Israel: Tel Aviv, Bat Yam, Givatayim' },
       listIntro: { ancien: 'Resale apartments in Tel Aviv and Bat Yam, selected and visited by AXIHOME. Narrow down with the filters.', neuf: 'New developments in Tel Aviv, Bat Yam and Givatayim, selected by AXIHOME: off-plan apartments, bank guarantee, support in English. Narrow down with the filters.' },
       h1: 'Find a property', intro: 'Resale apartments and new developments selected by AXIHOME. Narrow down with the filters: the list updates instantly.',
       type: 'Property type', all: 'All', neuf: 'New developments', ancien: 'Resale', ville: 'City', villes: 'All cities',
@@ -99,8 +109,8 @@
       shareMsg: 'Have a look at these AXIHOME properties: '
     },
     he: {
-      listH1: { ancien: 'דירות יד שנייה', neuf: 'דירות חדשות מקבלן בתל אביב, בת ים וגבעתיים' },
-      listIntro: { ancien: 'דירות יד שנייה למכירה בתל אביב ובבת ים, שנבחרו ונבדקו על ידי AXIHOME. סננו לפי מה שחשוב לכם.', neuf: 'דירות מקבלן בתל אביב, בבת ים ובגבעתיים, שנבחרו על ידי AXIHOME: דירות על הנייר עם ערבות בנקאית וליווי אישי. סננו לפי מה שחשוב לכם.' },
+      listH1: { ancien: 'דירות יד שנייה', neuf: 'דירות חדשות ופרויקטים חדשים בתל אביב, בת ים וגבעתיים' },
+      listIntro: { ancien: 'דירות יד שנייה למכירה בתל אביב ובבת ים, שנבחרו ונבדקו על ידי AXIHOME. סננו לפי מה שחשוב לכם.', neuf: 'דירות חדשות ופרויקטים חדשים בתל אביב, בבת ים ובגבעתיים, שנבחרו על ידי AXIHOME: דירות על הנייר עם ערבות בנקאית וליווי אישי. סננו לפי מה שחשוב לכם.' },
       h1: 'חיפוש נכס', intro: 'דירות יד שנייה ופרויקטים חדשים שנבחרו על ידי AXIHOME. סננו לפי מה שחשוב לכם, והרשימה מתעדכנת מיד.',
       type: 'סוג נכס', all: 'הכול', neuf: 'פרויקטים חדשים', ancien: 'יד שנייה', ville: 'עיר', villes: 'כל הערים',
       pieces: 'חדרים', piecesAll: 'הכול', budget: 'תקציב', budgetAll: 'כל התקציבים',
@@ -702,6 +712,54 @@
       v = (v || []).filter(function (x) { return x && x.src; });
       if (!v.length) v = fromGallery(p.gallery);
       if (v.length) render(v);
+    })
+    .catch(function () {});
+})();
+// Fiches de revente : images différentes selon la langue (ex. plans annotés en FR / EN / HE).
+// Champ CMS Properties.mediaByLang = { "<id média FR>": { "en": "<id média EN>", "he": "<id média HE>" } }
+// (id sans extension, ex. "e39aef_3c90...").  La galerie Wix n'est pas traduisible : sur /en et /he, on remplace
+// l'id du média dans les src / srcset / href / style des images (vignettes, galerie, visionneuse plein écran).
+(function () {
+  var m = location.pathname.match(/^\/(en|he)\/properties\/([^\/?#]+)/);
+  if (!m) return;
+  var L = m[1], SLUG = decodeURIComponent(m[2]);
+  var CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1', API = 'https://www.wixapis.com';
+  var ATTRS = ['src', 'srcset', 'href', 'style', 'data-src', 'data-srcset'];
+  function start(map) {
+    var pairs = Object.keys(map).filter(function (k) { return map[k] && map[k][L]; }).map(function (k) { return [k, map[k][L]]; });
+    if (!pairs.length) return;
+    function fixEl(el) {
+      if (!el.getAttribute) return;
+      for (var i = 0; i < ATTRS.length; i++) {
+        var v = el.getAttribute(ATTRS[i]); if (!v) continue;
+        var n = v;
+        for (var j = 0; j < pairs.length; j++) if (n.indexOf(pairs[j][0]) >= 0) n = n.split(pairs[j][0]).join(pairs[j][1]);
+        if (n !== v) el.setAttribute(ATTRS[i], n);
+      }
+    }
+    function fixTree(root) {
+      fixEl(root);
+      if (root.querySelectorAll) root.querySelectorAll('img,source,a,[style],[data-src]').forEach(fixEl);
+    }
+    fixTree(document.body);
+    new MutationObserver(function (ms) {
+      ms.forEach(function (mu) {
+        if (mu.type === 'attributes') fixEl(mu.target);
+        else mu.addedNodes.forEach(function (nd) { if (nd.nodeType === 1) fixTree(nd); });
+      });
+    }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ATTRS });
+  }
+  fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CLIENT, grantType: 'anonymous' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (tk) {
+      return fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': tk.access_token },
+        body: JSON.stringify({ dataCollectionId: 'Properties', query: { filter: { _slug: SLUG }, paging: { limit: 1 } } }) });
+    })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      var p = ((j.dataItems || [])[0] || {}).data; if (!p) return;
+      var mp = p.mediaByLang; if (typeof mp === 'string') { try { mp = JSON.parse(mp); } catch (e) { mp = null; } }
+      if (mp && typeof mp === 'object') start(mp);
     })
     .catch(function () {});
 })();

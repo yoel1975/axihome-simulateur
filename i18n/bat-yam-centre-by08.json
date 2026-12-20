@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Central Bat Yam — new 10-storey building on a quiet street",
+   "title": "New development in Bat Yam, 600 m from the sea: 1 to 4 bedrooms, mid-2027",
    "subtitle": "One of the most beautiful streets in central Bat Yam, about 600 m from the sea: from 1-bedroom garden apartments to 4-bedroom top-floor apartments, delivery mid-2027",
    "cityLine": "BAT YAM · CITY CENTRE",
    "badge": "New development · Finishing works under way · Delivery mid-2027",
@@ -40,10 +40,11 @@
    "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
    "g4Title": "Guarantees after delivery",
    "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty.",
-   "progressDisplay": "Finishing works under way"
+   "progressDisplay": "Finishing works under way",
+   "metaDescription": "A new 10-storey building on a quiet, tree-lined street in central Bat Yam, considered one of the most beautiful in the city. Floor plans and prices on request."
   },
   "he": {
-   "title": "מרכז בת ים — בניין חדש בן 10 קומות ברחוב שקט",
+   "title": "פרויקט חדש בבת ים, 600 מ׳ מהים: 2 עד 5 חדרים, אמצע 2027",
    "subtitle": "מהרחובות היפים במרכז בת ים, כ-600 מ׳ מהים: מדירות 2 חדרים עם גינה ועד דירות 5 חדרים בקומה העליונה, מסירה באמצע 2027",
    "cityLine": "בת ים · מרכז העיר",
    "badge": "פרויקט חדש · עבודות גמר בביצוע · מסירה באמצע 2027",
@@ -82,7 +83,8 @@
    "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
    "g4Title": "אחריות לאחר המסירה",
    "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
-   "progressDisplay": "עבודות גמר בביצוע"
+   "progressDisplay": "עבודות גמר בביצוע",
+   "metaDescription": "בניין חדש בן 10 קומות ברחוב שקט ומוריק במרכז בת ים, הנחשב לאחד היפים בעיר. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

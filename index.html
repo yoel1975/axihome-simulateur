@@ -69,6 +69,9 @@ input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
 .big{font-family:var(--display);font-size:clamp(30px,7vw,42px);font-variant-numeric:tabular-nums;line-height:1.1}
 .note{font-size:13px;color:var(--muted)}
 .flag{font-size:14px;padding:10px 12px;border-radius:12px;border-inline-start:4px solid var(--warn);background:var(--bg)}
+.flagd summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:10px;justify-content:space-between}.flagd summary::-webkit-details-marker{display:none}
+.flagd summary::after{content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--warn);color:var(--warn);font:700 17px/21px var(--body);text-align:center}
+.flagd[open] summary::after{content:"−"}.flagd p{margin:8px 0 0}.flagd summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
 .flag.ok{border-color:var(--ok)}
 table{width:100%;border-collapse:collapse;font-size:15px}
 td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}
@@ -106,6 +109,45 @@ button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .check input{margin-top:4px}
 .legal{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){summary .chev{transition:none}}
+/* Courte durée repliée derrière un « + » : la plupart des acheteurs n'en ont pas besoin */
+details.stbox{background:transparent;padding:18px 0 0;border-radius:0;border-top:2px solid var(--line);margin-top:6px}
+details.stbox>summary{justify-content:flex-start;padding:4px 0}
+.stplus{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--wine);color:var(--wine);display:grid;place-items:center;flex:none;font:700 20px/1 var(--body)}
+details.stbox[open] .stplus{background:var(--wine);color:#fff}
+.sthead{display:flex;flex-direction:column}.sthead strong{font-family:var(--display);font-size:19px;font-weight:400;line-height:1.25}html[lang=he] .sthead strong{font-weight:700}
+.sthead small{font-size:13px;color:var(--muted)}
+.stin{display:flex;flex-direction:column;gap:16px;padding-top:14px}
+/* Conditions de paiement */
+.seg-sig{background:var(--teal)}.seg-permit{background:#5BB0CE}.seg-t60{background:var(--wine)}.seg-rest{background:var(--salmon);color:#00050B!important}.seg-bank{background:var(--muted)}
+/* Fonds propres le jour de la signature : le chiffre qui intéresse le plus l'acheteur */
+.result.key{border:2px solid var(--teal)}
+i.pdot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:8px;vertical-align:0}
+tr.sub td{font-weight:600;border-bottom:2px solid var(--fg)}
+/* Téléchargement PDF / impression */
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+button.ghost{background:transparent;color:var(--wine);border:1.5px solid var(--wine);display:inline-flex;align-items:center;gap:8px;padding:10px 18px}
+button.ghost:hover{background:var(--wine);color:#fff}
+.printHead{display:none}
+@media print{
+  @page{margin:12mm}
+  :root,:root[data-theme],:root:not([data-theme="light"]){--bg:#fff;--fg:#00050B;--muted:#4F4F4F;--card:#F0F4F8;--card2:#F5EBE9;--teal:#087EA7;--wine:#9F200F;--salmon:#FAAC9B;--line:#d9e1e8;--ok:#1f7a4d;--warn:#9a5b00;color-scheme:light}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:12.5px}
+  .site{position:static;border:0}.site nav,.lang,.back,#lead,.tools,#axa-btn,#axa,.proto,input[type=range],.status label:has(input:not(:checked)){display:none!important}
+  .wrap{max-width:none;padding:0;gap:12px}
+  summary .chev,.stplus,.flagd summary::after{display:none}
+  details{padding:0 14px;border-radius:14px}
+  .big{font-size:26px}
+  .result,.viz,tr,.cover,.flag,.field{break-inside:avoid}
+  .printHead{display:block;font-size:12px;color:var(--muted)}
+  details.stbox:not([open]){display:none!important}
+}
+.pdfing .site nav,.pdfing .lang,.pdfing .back,.pdfing #lead,.pdfing .tools,.pdfing #axa-btn,.pdfing #axa,.pdfing .proto,.pdfing input[type=range],.pdfing .status label:has(input:not(:checked)),.pdfing details.stbox:not([open]),.pdfing summary .chev,.pdfing .stplus,.pdfing .flagd summary::after{display:none!important}
+.pdfing .wrap{width:auto;max-width:none;padding:0 0 8px;gap:12px}
+.pdfing .printHead{display:block;font-size:12px;color:var(--muted)}
+.pdfing,.pdfing body{--bg:#fff;--fg:#00050B;--muted:#4F4F4F;--card:#F0F4F8;--card2:#F5EBE9;--teal:#087EA7;--wine:#9F200F;--salmon:#FAAC9B;--line:#d9e1e8;--ok:#1f7a4d;--warn:#9a5b00;color-scheme:light}
+.pdfing .bar span{transition:none}
+.tools button.link{background:none;color:var(--muted);padding:0;font-weight:500;text-decoration:underline;align-self:center}
 .lang{display:flex;gap:2px;border:1.5px solid #e0cbc6;border-radius:999px;padding:2px;background:#fff}
 .lang button{background:transparent;color:#4F4F4F;padding:5px 10px;font-size:13px;font-weight:600;border-radius:999px;align-self:auto}
 .lang button[aria-pressed=true]{background:#00050B;color:#fff}
@@ -135,6 +177,7 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
 </header>
 
 <div class="wrap">
+  <p class="printHead" id="printHead"></p>
   <div class="proto" data-i="loading">Chargement des données du bien…</div>
 
   <header>
@@ -226,6 +269,25 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
     </div>
   </details>
 
+  <details open id="d4">
+    <summary><h2 data-i="pay_title">Conditions de paiement</h2><span class="chev" aria-hidden="true">+</span></summary>
+    <div class="body">
+      <p class="note" style="margin:0" id="payIntro"></p>
+      <div class="field">
+        <div class="top"><label for="sig" id="sigLbl">Versement au vendeur à la signature</label><output id="sigOut"></output></div>
+        <input type="range" id="sig" min="5" max="50" step="1" value="10">
+        <div class="note" id="sigNote"></div>
+      </div>
+      <div class="grid2">
+        <div class="result key" aria-live="polite"><div class="note" data-i="sig_total_lbl">Fonds propres le jour de la signature</div><div class="big" id="sigTotal"></div><div class="note" id="sigSub"></div></div>
+        <div class="field"><label class="note" for="avail" data-i="avail_lbl">Vos fonds propres disponibles (facultatif, ₪)</label><input type="number" id="avail" min="0" step="10000" inputmode="numeric" data-i-ph="avail_ph" placeholder="ex. 600 000"><div class="note" data-i="avail_note">Indiquez-les pour savoir jusqu'où aller à la signature et quoi négocier.</div></div>
+      </div>
+      <table><tbody id="payRows"></tbody></table>
+      <div id="payFlag" aria-live="polite"></div>
+      <p class="note" style="margin:0" data-i="pay_foot">Indicatif : le montant exact se fixe dans le contrat, avec votre avocat. Le reste du prix se paie ensuite selon le calendrier convenu, en partie avec le crédit.</p>
+    </div>
+  </details>
+
   <details class="alt" open id="d3">
     <summary><h2 data-i="rent_title">Potentiel locatif</h2><span class="chev" aria-hidden="true">+</span></summary>
     <div class="body">
@@ -245,8 +307,10 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
         <div class="legend"><span><i class="seg-down"></i><span data-i="lg_net">Revenu net</span></span><span><i class="seg-fee"></i><span data-i="lg_maint">Entretien, gestion</span></span><span><i class="seg-loan"></i><span id="lgTaxR">Impôt (option 10 %)</span></span></div>
       </div>
       <table><tbody id="rentRows"></tbody></table>
-      <h3 style="font-family:var(--display);font-size:19px;margin:18px 0 0;padding-top:24px;border-top:2px solid var(--line)" data-i="st_title">Scénario courte durée (type Airbnb)</h3>
-      <div class="flag" data-i-html="st_flag"><strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (<bdi>רע"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</div>
+      <details class="stbox" id="stBox">
+      <summary><span class="stplus" aria-hidden="true">+</span><span class="sthead"><strong data-i="st_title">Scénario courte durée (type Airbnb)</strong><small data-i="st_hint">Pour les investisseurs : scénario théorique, très encadré par la loi</small></span></summary>
+      <div class="stin">
+      <div class="flag" data-i-html="st_flag"><details class="flagd"><summary><strong>Scénario théorique, à vérifier avec un avocat.</strong></summary><p>La Cour suprême (<bdi>רע"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</p></details></div>
       <div class="grid2">
         <div class="field">
           <div class="top"><label for="night" data-i="night_lbl">Prix moyen par nuit</label><output id="nightOut"></output></div>
@@ -268,7 +332,9 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
         <div class="legend"><span><i class="seg-down"></i><span data-i="lg_net">Revenu net</span></span><span><i class="seg-loan"></i><span data-i="lg_vat">TVA et commission</span></span><span><i class="seg-fee"></i><span data-i="lg_charges">Charges, entretien</span></span></div>
       </div>
       <table><tbody id="stRows"></tbody></table>
-      <p class="note" data-i="rent_foot">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
+      </div>
+      </details>
+      <p class="note" id="rentFoot">Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.</p>
       <div class="cover" id="cover" aria-live="polite">
         <h3 data-i="cov_title">Les loyers couvrent-ils la mensualité ?</h3>
         <div id="coverRows"></div>
@@ -276,6 +342,12 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
       </div>
     </div>
   </details>
+
+  <div class="tools">
+    <button type="button" class="ghost" id="printBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg><span data-i="print_btn">Télécharger le PDF</span></button>
+    <button type="button" class="link" id="printLink" data-i="print_link">Imprimer</button>
+    <span class="note" id="pdfMsg" aria-live="polite"></span>
+  </div>
 
   <form class="cta" id="lead" novalidate>
     <h2 data-i="cta_title">Être accompagné par AXIHOME</h2>
@@ -290,7 +362,7 @@ html[lang=he] h1,html[lang=he] h2,html[lang=he] .big{font-weight:800}html[lang=h
     <div id="leadMsg" class="note" aria-live="polite"></div>
   </form>
 
-  <p class="legal" data-i="legal">Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.</p>
+  <p class="legal" data-i="legal">Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » prolongé jusqu'au 10/02/2027 ; barème olim pour une alyah depuis le 15/08/2024). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 14/12/2026.</p>
 </div>
 
 <script>
@@ -316,14 +388,37 @@ fr: {
   rent_title:"Potentiel locatif", lt_title:"Scénario longue durée", rent_lbl:"Loyer mensuel, location longue durée",
   gross_lbl:"Rendement brut", gross_sub:"Loyer annuel / prix du bien", net_lbl:"Rendement net estimé",
   viz_rent:"Ce que devient le loyer annuel", lg_net:"Revenu net", lg_maint:"Entretien, gestion", lg_taxr:r=>'Impôt (option '+r+')',
+  st_hint:"Pour les investisseurs : scénario théorique, très encadré par la loi",
+  avail_lbl:"Vos fonds propres disponibles (facultatif, ₪)", avail_ph:"ex. 600 000", avail_note:"Indiquez-les pour savoir jusqu'où aller à la signature et quoi négocier.",
+  cap_ok:(r,p,m)=>'Vos fonds propres couvrent la signature, il vous reste '+r+'. Vous pourriez verser jusqu\'à '+p+' du prix ('+m+') à la signature.',
+  cap_ko:(g,p,m)=>'Il vous manque '+g+' le jour de la signature. Pour que la signature cadre avec vos fonds propres, négociez un paiement à la signature de '+p+' du prix au plus ('+m+').',
+  cap_fees:f=>'Vos fonds propres ne couvrent pas les honoraires et la taxe d\'acquisition ('+f+').',
+  pay_title:"Conditions de paiement", sig_lbl:"Paiement à la signature (négociable)", sig_rule_resale:"En revente, l'apport se verse en principe en entier à la signature ; un versement en deux temps se négocie avec le vendeur.", sig_rule_gen:"Revente : en principe tout l'apport à la signature. Neuf : en général au minimum 7 % à la signature sans permis de construire, 15 à 20 % avec permis.", pay_intro_gen:"Le montant payé à la signature se négocie avec le vendeur ou le promoteur. Le crédit est versé plus tard : à la remise des clés en revente (en général 45 jours à 2 mois), au fil des versements dans le neuf.", sig_lbl_new:"Paiement au promoteur à la signature (négociable)", sig_rule:"En général, au minimum 7 % à la signature pour un projet qui n'a pas encore son permis de construire, et 15 à 20 % pour un projet qui l'a.", lg_permit:"Permis de construire", p_permit:p=>'Complément à l\'obtention du permis de construire ('+p+')', sig_note_pre:p=>'Ce projet n\'a pas encore son permis : le complément jusqu\'à '+p+' se paie à l\'obtention du permis de construire.',
+  sig_total_lbl:"Fonds propres le jour de la signature", sig_sub:"Premier versement, honoraires et taxe d'acquisition (60 jours)", sig_sub_resale:"Apport personnel, honoraires et taxe d'acquisition (60 jours)", eq_total_lbl:"Fonds propres totaux",
+  eq_sub:l=>'Le reste est financé par un crédit de '+l+'.', eq_noloan:'Achat sans crédit.',
+  viz_pay:"Comment se paie le prix", lg_sig:"Signature", lg_tax60:"Taxe d'acquisition (60 jours)", lg_rest:"Reste de l'apport", lg_bank:"Crédit bancaire",
+  p_sig:p=>'Versement à la signature ('+p+' du prix)', p_agency:r=>'Honoraires d\'agence ('+r+'), dus à la signature', p_lawyer:r=>'Honoraires d\'avocat ('+r+'), dus à la signature',
+  p_day:'À prévoir pour la signature (taxe comprise)', p_tax_sig:b=>'Taxe d\'acquisition, à payer dans les 60 jours<small>'+b+'</small>', tax_oleh_short:'Barème olim, sous réserve d\'éligibilité', p_tax:'Taxe d\'acquisition, à payer dans les 60 jours',
+  p_rest:'Reste de l\'apport, à verser ensuite selon le contrat', p_rest_new:'Reste de l\'apport, selon l\'échéancier du promoteur', p_opt:'Travaux et ameublement', p_total:'Fonds propres totaux', p_loan:'Crédit bancaire, versé à la remise des clés', p_loan_new:'Crédit bancaire, débloqué au fil des versements',
+  sig_note:'En revente, le premier versement se situe en général entre 5 et 15 % du prix ; il se négocie avec le vendeur.',
+  sig_note_new:s=>'Échéancier du promoteur : '+s, sig_note_new0:'Projet neuf : dans nos projets, le premier versement est en général de 15 à 20 %, selon le promoteur.',
+  pay_intro:'Revente : le bien est disponible, le prix se paie en principe en totalité à la signature. Si vous empruntez, vous versez votre apport à la signature et la banque verse le prêt à la remise des clés, en général 45 jours à 2 mois plus tard, le temps de le mettre en place.',
+  p_down:p=>'Apport personnel, versé à la signature ('+p+' du prix)', eq_sub_resale:l=>'Le crédit de '+l+' est versé au vendeur à la remise des clés.',
+  pay_intro_new:'Projet neuf : vous payez selon l\'échéancier du contrat, et le crédit est débloqué au fil des versements suivants. Au-delà de 7 % du prix, chaque somme versée doit être garantie par le promoteur (loi sur la vente, en général par une garantie bancaire).',
+  pay_flag:(a,d,g)=>'Le versement à la signature ('+a+') dépasse votre apport ('+d+'). Comme le crédit n\'est en général pas disponible ce jour-là, prévoyez '+g+' de fonds propres en plus ou un prêt relais, ou négociez un premier versement plus bas.',
+  pay_foot:'Indicatif : le montant exact se fixe dans le contrat, avec votre avocat. Le reste du prix se paie ensuite selon le calendrier convenu, en partie avec le crédit.',
+  aria_pay:(a,b,c,d)=>'Prix payé : signature '+a+', permis '+b+', reste de l\'apport '+c+', crédit '+d,
+  print_btn:'Télécharger le PDF', print_link:'Imprimer', pdf_wait:'Préparation du PDF…', pdf_file:'simulation-axihome', print_head:(d,u)=>'Simulation AXIHOME du '+d+' · '+u,
+  cov_note_lt:(m,tx)=>'Loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. La mensualité comprend aussi du capital remboursé, qui reste à vous.',
   st_title:"Scénario courte durée (type Airbnb)",
-  st_flag:"<strong>Scénario théorique, à vérifier avec un avocat.</strong> La Cour suprême (<bdi>רע\"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.",
+  st_flag:"<details class='flagd'><summary><strong>Scénario théorique, à vérifier avec un avocat.</strong></summary><p>La Cour suprême (<bdi>רע\"פ 48804-06-25</bdi>, 2025) a jugé que la location de vacances de courte durée est un usage interdit dans une zone d'habitation, et les tribunaux exigent un permis et une licence d'exploitation. Le règlement de copropriété peut aussi l'interdire. Les revenus sont imposés comme une activité commerciale, avec TVA, sans exonération ni option à 10 %.</p></details>",
   night_lbl:"Prix moyen par nuit", occ_lbl:"Taux d'occupation", st_gross_lbl:"Rendement brut (CA hors TVA / prix)", st_net_lbl:"Rendement net estimé, avant impôt sur le revenu",
   viz_st:"Ce que devient le chiffre d'affaires annuel", lg_vat:"TVA et commission", lg_charges:"Charges, entretien",
+  rent_foot_lt:"Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien et gestion. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.",
   rent_foot:"Rendement net calculé sur l'investissement total (prix et frais d'acquisition), hors crédit. Hypothèses AXIHOME révisables : entretien, gestion, commission de la société de gestion courte durée. En location longue durée, l'arnona et le vaad bayit courant sont en principe à la charge du locataire.",
   cta_title:"Être accompagné par AXIHOME", cta_sub:"Recevez cette simulation et un premier échange avec un conseiller, sans engagement.",
   f_name:"Nom complet", f_phone:"Téléphone", f_email:"E-mail", f_consent:"J'accepte qu'AXIHOME conserve ces informations pour me recontacter au sujet de mon projet.", f_submit:"Envoyer ma simulation",
-  legal:"Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » valable jusqu'au 31/12/2026). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 24/11/2026.",
+  legal:"Simulation indicative, ne constitue ni un conseil fiscal ou juridique, ni une offre de crédit. Taxe d'acquisition calculée selon les barèmes publiés pour 2026 (seuils gelés jusqu'au 15/01/2028 ; barème « logement supplémentaire » prolongé jusqu'au 10/02/2027 ; barème olim pour une alyah depuis le 15/08/2024). Honoraires selon le barème AXIHOME ; hors frais bancaires et de change. Paramètres mis à jour le 14/12/2026.",
   // Textes calculés
   down_out:(p,a)=>p+' · '+a,
   down_note:(p,a,l)=>'Apport minimum pour votre situation : '+p+' ('+a+'), soit un financement bancaire de '+l+' au plus.',
@@ -331,7 +426,7 @@ fr: {
   pti_ok:(r,c)=>'La mensualité représente '+r+' de votre revenu, sous le plafond de '+c+'.',
   pti_ko:(r,c)=>'La mensualité représente '+r+' de votre revenu : au-delà du plafond de '+c+', une banque refusera ce montage. Augmentez l\'apport ou la durée.',
   row_price:'Prix du bien', row_tax:'Taxe d\'acquisition (Mas Rechisha)', tax_tbd:'Barème en cours de mise à jour, contactez-nous',
-  tax_oleh:'Barème logement unique, montant maximal : le régime olim peut réduire la taxe, à vérifier avec votre avocat',
+  tax_oleh:'Barème olim (alyah depuis le 15/08/2024, logement unique, une seule fois), sous réserve d\'éligibilité : à vérifier avec votre avocat',
   tax_single:'Barème logement unique', tax_extra_nr:'Barème logement supplémentaire, à confirmer par votre avocat', tax_extra:'Barème logement supplémentaire',
   row_agency:'Honoraires d\'agence', row_lawyer:'Honoraires d\'avocat', plus_vat:(r,v)=>r+' + TVA '+v,
   row_reno:'Rénovation', row_furn:'Ameublement', total:'Total',
@@ -356,7 +451,7 @@ fr: {
   cov_noloan:'Pas de crédit dans ce montage : tout le loyer net vous reste.',
   cov_note:(m,tx,c)=>'Longue durée : loyer mensuel après entretien ('+m+') et impôt forfaitaire de '+tx+', sans période de vacance. Courte durée* : chiffre d\'affaires selon le prix par nuit et le taux d\'occupation choisis plus haut, après TVA, commission de gestion tout compris ('+c+'), arnona, vaad bayit, énergie, internet et entretien, puis impôt de '+tx+' sur ce revenu. Ce taux est indicatif : l\'option forfaitaire de 10 % est réservée à la location résidentielle longue durée, la courte durée est imposée comme une activité commerciale selon votre situation. La mensualité comprend aussi du capital remboursé, qui reste à vous. * Scénario théorique, voir l\'avertissement juridique ci-dessus.',
   cash:(e,l)=>'Dont fonds propres à mobiliser : '+e+' (apport et frais), crédit bancaire : '+l+'.',
-  tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire valable jusqu\'au 31/12/2026. Le simulateur sera mis à jour dès la publication de la règle suivante.',
+  tax_flag:'Le barème « logement supplémentaire » (8 % puis 10 %) est une mesure temporaire, prolongée automatiquement jusqu\'au 10/02/2027 en raison des élections. La suite dépendra du prochain gouvernement ; le simulateur sera mis à jour.',
   lead_ok:'Aperçu : dans la version finale, la simulation et vos coordonnées seront transmises à un conseiller AXIHOME. Rien n\'a été envoyé.',
   lead_ko:'Indiquez votre nom, une adresse e-mail valide et cochez la case de consentement.'
 },
@@ -380,21 +475,44 @@ en: {
   rent_title:"Rental potential", lt_title:"Long-term rental scenario", rent_lbl:"Monthly rent, long-term rental",
   gross_lbl:"Gross yield", gross_sub:"Annual rent / property price", net_lbl:"Estimated net yield",
   viz_rent:"Where the annual rent goes", lg_net:"Net income", lg_maint:"Maintenance, management", lg_taxr:r=>'Tax ('+r+' option)',
+  st_hint:"For investors: a theoretical scenario, tightly restricted by law",
+  avail_lbl:"Your available equity (optional, ₪)", avail_ph:"e.g. 600,000", avail_note:"Enter it to see how far you can go at signing and what to negotiate.",
+  cap_ok:(r,p,m)=>'Your equity covers the signing, with '+r+' left over. You could pay up to '+p+' of the price ('+m+') at signing.',
+  cap_ko:(g,p,m)=>'You are '+g+' short on signing day. To fit your equity, negotiate a payment at signing of no more than '+p+' of the price ('+m+').',
+  cap_fees:f=>'Your equity does not cover the fees and purchase tax ('+f+').',
+  pay_title:"Payment terms", sig_lbl:"Payment at signing (negotiable)", sig_rule_resale:"In a resale, the down payment is in principle paid in full at signing; a split payment is negotiated with the seller.", sig_rule_gen:"Resale: in principle the whole down payment at signing. New build: usually at least 7% at signing without a building permit, 15% to 20% with a permit.", pay_intro_gen:"The amount paid at signing is negotiated with the seller or the developer. The mortgage comes later: at key handover in a resale (usually 45 days to 2 months), with the later payments in a new build.", sig_lbl_new:"Payment to the developer at signing (negotiable)", sig_rule:"As a rule, at least 7% at signing for a project that does not yet have its building permit, and 15% to 20% for a project that has it.", lg_permit:"Building permit", p_permit:p=>'Balance when the building permit is granted ('+p+')', sig_note_pre:p=>'This project does not have its permit yet: the balance up to '+p+' is paid when the building permit is granted.',
+  sig_total_lbl:"Equity needed on signing day", sig_sub:"First payment, fees and purchase tax (60 days)", sig_sub_resale:"Down payment, fees and purchase tax (60 days)", eq_total_lbl:"Total equity",
+  eq_sub:l=>'The rest is financed by a '+l+' mortgage.', eq_noloan:'Purchase without a mortgage.',
+  viz_pay:"How the price is paid", lg_sig:"Signing", lg_tax60:"Purchase tax (60 days)", lg_rest:"Rest of the down payment", lg_bank:"Bank loan",
+  p_sig:p=>'Payment at signing ('+p+' of the price)', p_agency:r=>'Agency fees ('+r+'), due at signing', p_lawyer:r=>'Lawyer fees ('+r+'), due at signing',
+  p_day:'Needed for signing (tax included)', p_tax_sig:b=>'Purchase tax, payable within 60 days<small>'+b+'</small>', tax_oleh_short:'Olim brackets, subject to eligibility', p_tax:'Purchase tax, payable within 60 days',
+  p_rest:'Rest of the down payment, paid later per the contract', p_rest_new:'Rest of the down payment, per the developer\'s schedule', p_opt:'Works and furnishing', p_total:'Total equity', p_loan:'Bank loan, paid at key handover', p_loan_new:'Bank loan, released with the later payments',
+  sig_note:'In a resale, the first payment is usually between 5% and 15% of the price; it is negotiated with the seller.',
+  sig_note_new:s=>'Developer\'s payment schedule: '+s, sig_note_new0:'New build: in our projects, the first payment is usually 15% to 20%, depending on the developer.',
+  pay_intro:'Resale: the property is available, so the price is in principle paid in full at signing. If you take a mortgage, you pay your down payment at signing and the bank pays the loan at key handover, usually 45 days to 2 months later, the time needed to set it up.',
+  p_down:p=>'Down payment, paid at signing ('+p+' of the price)', eq_sub_resale:l=>'The '+l+' mortgage is paid to the seller at key handover.',
+  pay_intro_new:'New build: you pay according to the schedule in the contract, and the mortgage is released with the later payments. Above 7% of the price, every amount you pay must be secured by the developer (Sale Law, usually with a bank guarantee).',
+  pay_flag:(a,d,g)=>'The payment at signing ('+a+') is higher than your down payment ('+d+'). As the mortgage is usually not available that day, plan '+g+' of extra equity or a bridging loan, or negotiate a lower first payment.',
+  pay_foot:'Indicative: the exact amount is set in the contract, with your lawyer. The rest of the price is then paid on the agreed schedule, partly with the mortgage.',
+  aria_pay:(a,b,c,d)=>'Price paid: signing '+a+', permit '+b+', rest of down payment '+c+', loan '+d,
+  print_btn:'Download the PDF', print_link:'Print', pdf_wait:'Preparing the PDF…', pdf_file:'axihome-simulation', print_head:(d,u)=>'AXIHOME simulation of '+d+' · '+u,
+  cov_note_lt:(m,tx)=>'Monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. The mortgage payment also repays capital, which stays yours.',
   st_title:"Short-term rental scenario (Airbnb-type)",
-  st_flag:"<strong>Theoretical scenario, to be checked with a lawyer.</strong> Israel's Supreme Court (<bdi>רע\"פ 48804-06-25</bdi>, 2025) ruled that short-term holiday rental is a prohibited use in a residential zone, and courts require a permit and a business licence. The building's bylaws may also forbid it. Income is taxed as a business activity, with VAT, with no exemption and no 10% flat-rate option.",
+  st_flag:"<details class='flagd'><summary><strong>Theoretical scenario, to be checked with a lawyer.</strong></summary><p>Israel's Supreme Court (<bdi>רע\"פ 48804-06-25</bdi>, 2025) ruled that short-term holiday rental is a prohibited use in a residential zone, and courts require a permit and a business licence. The building's bylaws may also forbid it. Income is taxed as a business activity, with VAT, with no exemption and no 10% flat-rate option.</p></details>",
   night_lbl:"Average nightly rate", occ_lbl:"Occupancy rate", st_gross_lbl:"Gross yield (revenue excl. VAT / price)", st_net_lbl:"Estimated net yield, before income tax",
   viz_st:"Where the annual revenue goes", lg_vat:"VAT and commission", lg_charges:"Running costs, maintenance",
+  rent_foot_lt:"Net yield calculated on the total investment (price and purchase costs), without a loan. Adjustable AXIHOME assumptions: maintenance and management. In a long-term rental, arnona (municipal tax) and routine vaad bayit (building fees) are normally paid by the tenant.",
   rent_foot:"Net yield calculated on the total investment (price and purchase costs), without a loan. Adjustable AXIHOME assumptions: maintenance, management, short-term management company commission. In a long-term rental, arnona (municipal tax) and routine vaad bayit (building fees) are normally paid by the tenant.",
   cta_title:"Get support from AXIHOME", cta_sub:"Receive this simulation and a first conversation with an advisor, with no commitment.",
   f_name:"Full name", f_phone:"Phone", f_email:"Email", f_consent:"I agree that AXIHOME may keep this information to contact me about my project.", f_submit:"Send my simulation",
-  legal:"Indicative simulation only; it is neither tax or legal advice nor a loan offer. Purchase tax calculated using the brackets published for 2026 (thresholds frozen until 15/01/2028; \"additional home\" brackets valid until 31/12/2026). Fees per AXIHOME's schedule; excluding bank and currency exchange fees. Parameters updated on 24/11/2026.",
+  legal:"Indicative simulation only; it is neither tax or legal advice nor a loan offer. Purchase tax calculated using the brackets published for 2026 (thresholds frozen until 15/01/2028; \"additional home\" brackets extended until 10/02/2027; olim brackets for aliyah from 15/08/2024). Fees per AXIHOME's schedule; excluding bank and currency exchange fees. Parameters updated on 14/12/2026.",
   down_out:(p,a)=>p+' · '+a,
   down_note:(p,a,l)=>'Minimum down payment for your situation: '+p+' ('+a+'), i.e. bank financing of '+l+' at most.',
   years_out:y=>y+' years', per_month:' / month',
   pti_ok:(r,c)=>'The monthly payment is '+r+' of your income, below the '+c+' cap.',
   pti_ko:(r,c)=>'The monthly payment is '+r+' of your income: above the '+c+' cap, a bank will refuse this plan. Increase the down payment or the term.',
   row_price:'Property price', row_tax:'Purchase tax (Mas Rechisha)', tax_tbd:'Brackets being updated, please contact us',
-  tax_oleh:'Single-home brackets, maximum amount: the olim scheme may reduce the tax, to be checked with your lawyer',
+  tax_oleh:'Olim brackets (aliyah from 15/08/2024, single home, one time only), subject to eligibility: to be checked with your lawyer',
   tax_single:'Single-home brackets', tax_extra_nr:'Additional-home brackets, to be confirmed by your lawyer', tax_extra:'Additional-home brackets',
   row_agency:'Agency fees', row_lawyer:'Lawyer fees', plus_vat:(r,v)=>r+' + VAT '+v,
   row_reno:'Renovation', row_furn:'Furnishing', total:'Total',
@@ -419,7 +537,7 @@ en: {
   cov_noloan:'No loan in this plan: all the net rent is yours.',
   cov_note:(m,tx,c)=>'Long-term: monthly rent after maintenance ('+m+') and the '+tx+' flat-rate tax, with no vacancy period. Short-term*: revenue from the nightly rate and occupancy set above, after VAT, the all-inclusive management commission ('+c+'), arnona, vaad bayit, utilities, internet and maintenance, then '+tx+' tax on that income. This rate is indicative: the 10% flat-rate option only applies to long-term residential rental; short-term rental is taxed as a business activity depending on your situation. The mortgage payment also repays capital, which stays yours. * Theoretical scenario, see the legal warning above.',
   cash:(e,l)=>'Including equity to provide: '+e+' (down payment and costs), bank loan: '+l+'.',
-  tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure valid until 31/12/2026. The simulator will be updated as soon as the next rule is published.',
+  tax_flag:'The "additional home" brackets (8% then 10%) are a temporary measure, automatically extended until 10/02/2027 because of the elections. What follows depends on the next government; the simulator will be updated.',
   lead_ok:'Preview: in the final version, the simulation and your details will be sent to an AXIHOME advisor. Nothing has been sent.',
   lead_ko:'Please enter your name and a valid email address, and tick the consent box.'
 },
@@ -443,21 +561,44 @@ he: {
   rent_title:"פוטנציאל השכרה", lt_title:"השכרה לטווח ארוך", rent_lbl:"שכר דירה חודשי, השכרה לטווח ארוך",
   gross_lbl:"תשואה ברוטו", gross_sub:"שכר דירה שנתי / מחיר הנכס", net_lbl:"תשואה נטו משוערת",
   viz_rent:"לאן הולך שכר הדירה השנתי", lg_net:"הכנסה נטו", lg_maint:"תחזוקה, ניהול", lg_taxr:r=>'מס (מסלול '+r+')',
+  st_hint:"למשקיעים: תרחיש תיאורטי, עם מגבלות חוקיות משמעותיות",
+  avail_lbl:"ההון העצמי שעומד לרשותכם (לא חובה, ₪)", avail_ph:"לדוגמה 600,000", avail_note:"מלאו כדי לדעת כמה אפשר לשלם בחתימה ועל מה לנהל משא ומתן.",
+  cap_ok:(r,p,m)=>'ההון העצמי שלכם מכסה את החתימה, ונשארים לכם '+r+'. אפשר לשלם בחתימה עד '+p+' מהמחיר ('+m+').',
+  cap_ko:(g,p,m)=>'חסרים לכם '+g+' ביום החתימה. כדי שהחתימה תתאים להון העצמי שלכם, כדאי לסגור על תשלום בחתימה של עד '+p+' מהמחיר ('+m+').',
+  cap_fees:f=>'ההון העצמי שלכם לא מכסה את שכר הטרחה ומס הרכישה ('+f+').',
+  pay_title:"תנאי תשלום", sig_lbl:"תשלום בחתימה (ניתן למשא ומתן)", sig_rule_resale:"ביד שנייה, בדרך כלל משלמים את כל ההון העצמי בחתימה; פריסה לשני תשלומים סוגרים מול המוכר.", sig_rule_gen:"יד שנייה: בדרך כלל כל ההון העצמי בחתימה. דירה מקבלן: בדרך כלל לפחות 7% בחתימה בפרויקט בלי היתר בנייה, ו-15% עד 20% בפרויקט עם היתר.", pay_intro_gen:"הסכום שמשלמים בחתימה נסגר מול המוכר או הקבלן. המשכנתא מגיעה בהמשך: ביד שנייה במסירת המפתח (בדרך כלל 45 יום עד חודשיים), ובדירה מקבלן בהתאם לתשלומים.", sig_lbl_new:"תשלום לקבלן ביום החתימה (ניתן למשא ומתן)", sig_rule:"בדרך כלל, לפחות 7% בחתימה בפרויקט שעוד אין לו היתר בנייה, ו-15% עד 20% בפרויקט שכבר יש לו היתר.", lg_permit:"היתר בנייה", p_permit:p=>'השלמה עם קבלת היתר הבנייה ('+p+')', sig_note_pre:p=>'לפרויקט הזה עוד אין היתר: ההשלמה עד '+p+' משולמת עם קבלת היתר הבנייה.',
+  sig_total_lbl:"הון עצמי ביום החתימה", sig_sub:"תשלום ראשון, שכר טרחה ומס רכישה (תוך 60 יום)", sig_sub_resale:"הון עצמי, שכר טרחה ומס רכישה (תוך 60 יום)", eq_total_lbl:"סך ההון העצמי הנדרש",
+  eq_sub:l=>'את היתרה מממנת משכנתא של '+l+'.', eq_noloan:'רכישה בלי משכנתא.',
+  viz_pay:"איך משולם המחיר", lg_sig:"בחתימה", lg_tax60:"מס רכישה (תוך 60 יום)", lg_rest:"יתרת ההון העצמי", lg_bank:"משכנתא",
+  p_sig:p=>'תשלום בחתימה ('+p+' מהמחיר)', p_agency:r=>'דמי תיווך ('+r+'), משולמים בחתימה', p_lawyer:r=>'שכר טרחת עו"ד ('+r+'), משולם בחתימה',
+  p_day:'סה"כ לחתימה (כולל מס רכישה)', p_tax_sig:b=>'מס רכישה, לתשלום תוך 60 יום<small>'+b+'</small>', tax_oleh_short:'מדרגות עולים, בכפוף לזכאות', p_tax:'מס רכישה, לתשלום תוך 60 יום',
+  p_rest:'יתרת ההון העצמי, בהמשך לפי החוזה', p_rest_new:'יתרת ההון העצמי, לפי לוח התשלומים של הקבלן', p_opt:'שיפוץ וריהוט', p_total:'סך ההון העצמי', p_loan:'משכנתא, מועברת במסירת המפתח', p_loan_new:'משכנתא, משתחררת לפי התשלומים',
+  sig_note:'ביד שנייה, התשלום הראשון הוא בדרך כלל בין 5% ל-15% מהמחיר, וסוגרים אותו מול המוכר.',
+  sig_note_new:s=>'לוח התשלומים של הקבלן: '+s, sig_note_new0:'בפרויקטים שלנו התשלום הראשון הוא בדרך כלל 15%–20%, לפי הקבלן.',
+  pay_intro:'ביד שנייה הדירה פנויה, ולכן משלמים בדרך כלל את כל המחיר בחתימה. מי שלוקח משכנתא משלם את ההון העצמי בחתימה, והבנק מעביר את כספי המשכנתא במסירת המפתח, בדרך כלל 45 יום עד חודשיים אחרי החתימה, כדי שיהיה זמן לסגור אותה.',
+  p_down:p=>'הון עצמי, משולם בחתימה ('+p+' מהמחיר)', eq_sub_resale:l=>'המשכנתא של '+l+' מועברת למוכר במסירת המפתח.',
+  pay_intro_new:'בדירה מקבלן משלמים לפי לוח התשלומים שבחוזה, והמשכנתא משתחררת בהמשך, בהתאם לתשלומים. לפי חוק המכר, הקבלן לא רשאי לקבל יותר מ-7% מהמחיר בלי לתת בטוחה, בדרך כלל ערבות בנקאית.',
+  pay_flag:(a,d,g)=>'התשלום בחתימה ('+a+') גבוה מההון העצמי שבחרתם ('+d+'). מכיוון שהמשכנתא בדרך כלל לא זמינה ביום החתימה, צריך עוד '+g+' מהון עצמי או הלוואת גישור, או לסגור על תשלום ראשון נמוך יותר.',
+  pay_foot:'להמחשה בלבד: הסכום המדויק נקבע בחוזה, יחד עם עורך הדין. את יתרת המחיר משלמים בהמשך לפי לוח הזמנים שסוכם, בחלקה מהמשכנתא.',
+  aria_pay:(a,b,c,d)=>'תשלום המחיר: בחתימה '+a+', היתר '+b+', יתרת הון עצמי '+c+', משכנתא '+d,
+  print_btn:'הורדת PDF', print_link:'הדפסה', pdf_wait:'מכינים את ה-PDF…', pdf_file:'axihome-simulation', print_head:(d,u)=>'סימולציית AXIHOME מתאריך '+d+' · '+u,
+  cov_note_lt:(m,tx)=>'שכר הדירה החודשי אחרי תחזוקה ('+m+') ומס בשיעור קבוע של '+tx+', בלי חודשים ריקים. חשוב לזכור שחלק מההחזר החודשי הוא החזר קרן, שנשאר שלכם.',
   st_title:"השכרה לטווח קצר (בסגנון Airbnb)",
-  st_flag:"<strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong> בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.",
+  st_flag:"<details class='flagd'><summary><strong>תרחיש תיאורטי, יש לבדוק עם עורך דין.</strong></summary><p>בית המשפט העליון (רע\"פ 48804-06-25, 2025) קבע כי השכרה לנופש לטווח קצר היא שימוש אסור באזור מגורים, ובתי המשפט דורשים היתר ורישיון עסק. גם תקנון הבית המשותף עשוי לאסור זאת. ההכנסה ממוסה כפעילות עסקית, עם מע\"מ, ללא פטור וללא מסלול 10%.</p></details>",
   night_lbl:"מחיר ממוצע ללילה", occ_lbl:"שיעור תפוסה", st_gross_lbl:"תשואה ברוטו (הכנסות ללא מע\"מ / מחיר)", st_net_lbl:"תשואה נטו משוערת, לפני מס הכנסה",
   viz_st:"לאן הולכות ההכנסות השנתיות", lg_vat:"מע\"מ ועמלה", lg_charges:"הוצאות שוטפות, תחזוקה",
+  rent_foot_lt:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה וניהול. בהשכרה לטווח ארוך, הארנונה וועד הבית משולמים בדרך כלל על ידי השוכר.",
   rent_foot:"התשואה נטו מחושבת על ההשקעה הכוללת (מחיר ועלויות רכישה), ללא משכנתא. הנחות AXIHOME הניתנות לעדכון: תחזוקה, ניהול, עמלת חברת הניהול לטווח קצר. בהשכרה לטווח ארוך, הארנונה וועד הבית משולמים בדרך כלל על ידי השוכר.",
   cta_title:"רוצים שנעבור על זה יחד?", cta_sub:"שלחו לנו את הסימולציה ונחזור אליכם לשיחת היכרות, בלי התחייבות.",
   f_name:"שם מלא", f_phone:"טלפון", f_email:"דוא\"ל", f_consent:"אני מסכים/ה ש-AXIHOME תשמור מידע זה כדי ליצור איתי קשר בנוגע לפרויקט שלי.", f_submit:"שליחת הסימולציה",
-  legal:"סימולציה להמחשה בלבד, אינה מהווה ייעוץ מס או ייעוץ משפטי ואינה הצעת אשראי. מס הרכישה מחושב לפי המדרגות שפורסמו לשנת 2026 (המדרגות מוקפאות עד 15/01/2028; מדרגות \"דירה נוספת\" בתוקף עד 31/12/2026). שכר הטרחה לפי תעריף AXIHOME; לא כולל עמלות בנק והמרת מטבע. הפרמטרים עודכנו ב-24/11/2026.",
+  legal:"סימולציה להמחשה בלבד, אינה מהווה ייעוץ מס או ייעוץ משפטי ואינה הצעת אשראי. מס הרכישה מחושב לפי המדרגות שפורסמו לשנת 2026 (המדרגות מוקפאות עד 15/01/2028; מדרגות \"דירה נוספת\" הוארכו עד 10/02/2027; מדרגות עולים למי שעלה מ-15/08/2024). שכר הטרחה לפי תעריף AXIHOME; לא כולל עמלות בנק והמרת מטבע. הפרמטרים עודכנו ב-14/12/2026.",
   down_out:(p,a)=>p+' · '+a,
   down_note:(p,a,l)=>'הון עצמי מינימלי למצבכם: '+p+' ('+a+'), כלומר מימון בנקאי של '+l+' לכל היותר.',
   years_out:y=>y+' שנים', per_month:' לחודש',
   pti_ok:(r,c)=>'ההחזר החודשי הוא '+r+' מההכנסה, מתחת לתקרה של '+c+'.',
   pti_ko:(r,c)=>'ההחזר החודשי הוא '+r+' מההכנסה: מעל התקרה של '+c+', הבנק יסרב למבנה הזה. הגדילו את ההון העצמי או את התקופה.',
   row_price:'מחיר הנכס', row_tax:'מס רכישה', tax_tbd:'המדרגות מתעדכנות, צרו איתנו קשר',
-  tax_oleh:'מדרגות דירה יחידה, סכום מרבי: הטבת עולים עשויה להפחית את המס, יש לבדוק עם עורך דין',
+  tax_oleh:'מדרגות מס רכישה לעולים (עלייה מ-15/08/2024, דירה יחידה, פעם אחת בלבד), בכפוף לזכאות – יש לבדוק עם עורך דין',
   tax_single:'מדרגות דירה יחידה', tax_extra_nr:'מדרגות דירה נוספת, לאישור עורך הדין', tax_extra:'מדרגות דירה נוספת',
   row_agency:'דמי תיווך', row_lawyer:'שכר טרחת עורך דין', plus_vat:(r,v)=>r+' + מע"מ '+v,
   row_reno:'שיפוץ', row_furn:'ריהוט', total:'סה"כ',
@@ -482,7 +623,7 @@ he: {
   cov_ok:a=>'מכסה את ההחזר, ונשארים לכם '+a+' בחודש', cov_ko:(a,p)=>'לא מכסה: חסרים '+a+' בחודש', cov_part:p=>' (שכר הדירה מכסה '+p+' מההחזר)',
   cov_noloan:'אין משכנתא בתרחיש הזה: כל שכר הדירה נטו נשאר אצלכם.',
   cov_note:(m,tx,c)=>'טווח ארוך: שכר הדירה החודשי אחרי תחזוקה ('+m+') ומס בשיעור קבוע של '+tx+', בלי חודשים ריקים. טווח קצר*: הכנסות לפי המחיר ללילה ושיעור התפוסה שבחרתם למעלה, אחרי מע"מ, עמלת חברת הניהול הכוללת ('+c+'), ארנונה, ועד בית, חשמל, אינטרנט ותחזוקה, ואחר כך מס של '+tx+' על ההכנסה. השיעור הזה הוא הערכה בלבד: מסלול ה-10% חל רק על השכרה למגורים לטווח ארוך, והשכרה לטווח קצר ממוסה כעסק לפי המצב האישי שלכם. חשוב לזכור שחלק מההחזר החודשי הוא החזר קרן, שנשאר שלכם. * תרחיש תיאורטי, ראו את האזהרה המשפטית למעלה.',
-  tax_flag:'מדרגות "דירה נוספת" (8% ואחר כך 10%) הן הוראת שעה בתוקף עד 31/12/2026. הסימולטור יעודכן עם פרסום הכלל הבא.',
+  tax_flag:'מדרגות "דירה נוספת" (8% ואחר כך 10%) הן הוראת שעה שהוארכה אוטומטית עד 10/02/2027 בעקבות הבחירות. ההמשך תלוי בממשלה הבאה, והסימולטור יעודכן בהתאם.',
   lead_ok:'תצוגה מקדימה: בגרסה הסופית, הסימולציה ופרטיכם יועברו ליועץ של AXIHOME. שום דבר לא נשלח.',
   lead_ko:'נא להזין שם, כתובת דוא"ל תקינה ולסמן את תיבת ההסכמה.'
 }
@@ -517,7 +658,9 @@ const P = {
   stOcc: 65, stComm: 20, stClean: 200, stStay: 4, stCharges: 1500, stMaint: 5, stFurn: 60000, ltMaint: 5, ltMgmt: 0, rentTax: 10,
   tax: {
     single: [[0,1978745,0],[1978745,2347040,3.5],[2347040,6055070,5],[6055070,20183565,8],[20183565,Infinity,10]],
-    extra:  [[0,6055070,8],[6055070,Infinity,10]]
+    extra:  [[0,6055070,8],[6055070,Infinity,10]],
+    // olim (alyah depuis le 15/08/2024), logement unique, prix plafonné : source Kol Zchut, valable jusqu'au 15/01/2028
+    oleh:   [[0,1978745,0],[1978745,6055070,0.5],[6055070,20183565,8]], olehCap: 20183565
   }
 };
 const $ = id => document.getElementById(id);
@@ -587,8 +730,15 @@ async function loadTypo(){
   const d = await first(TYPOLOGIES_COLLECTION, {_id:{$eq:TYPO}});
   if (!d || !d.priceFrom) return;
   const pr = d.projectSlug ? await first('Projets', {$or:[{_id:{$eq:d.projectSlug}},{_slug:{$eq:d.projectSlug}}]}) : null;
-  const name = pr && pr.title ? pr.title.split(' — ')[0] : '';
-  ITEM = {title: (name ? name+' · ' : '') + d.title, address: pr && pr.address || '',
+  // Projets et Typologies ne sont pas multilingues : en EN/HE, le nom du projet vient de cardTitleEn/He (comme les cartes du site)
+  // et le titre de la typologie / l'adresse du fichier i18n/<projet>.json de ce dépôt (le même que la fiche projet).
+  let I = null;
+  if (LANG !== 'fr' && d.projectSlug) I = await fetch('i18n/'+encodeURIComponent(d.projectSlug)+'.json').then(r => r.ok ? r.json() : null).catch(() => null);
+  const IT = I && I.typologies && I.typologies[TYPO] && I.typologies[TYPO][LANG] || {};
+  const IP = I && I.project && I.project[LANG] || {};
+  const card = pr && (LANG==='en' ? pr.cardTitleEn : LANG==='he' ? pr.cardTitleHe : '');
+  const name = card || (pr && pr.title ? pr.title.split(' — ')[0] : '');
+  ITEM = {title: (name ? name+' · ' : '') + (IT.title || d.title), address: IP.address || pr && pr.address || '',
     areaDisplay: d.interiorAreaMin ? d.interiorAreaMin+' m²' : '', rooms: d.rooms,
     _projectPath: d.projectSlug ? '/projets/'+d.projectSlug : '', _typo: true};
   P.price = d.priceFrom;
@@ -597,6 +747,12 @@ async function loadTypo(){
   P.rentMin = d.monthlyRentMin || Math.round(d.priceFrom*0.033/12/100)*100;
   P.rentMax = d.monthlyRentMax || Math.round(P.rentMin*1.2/100)*100;
   P.typoRentEstimated = !d.monthlyRentMin;
+  // Conditions de paiement : premier versement lu dans l'échéancier du projet (« 20% à la signature, 80% à la livraison »)
+  P.paySched = (IP.pay1Text || pr && pr.pay1Text || '').trim();
+  const firstPct = P.paySched.match(/(\d+(?:[.,]\d+)?)\s?%/) || String(IP.pay1Title || pr && pr.pay1Title || '').match(/^\s*(\d+)\s*\/\s*\d+/);
+  P.paySig = firstPct ? parseFloat(firstPct[1].replace(',','.')) : null;
+  // Avant permis (statut du projet, mêmes règles que la fiche projet) : 7 % à la signature, complément au permis de construire
+  P.prePermit = !!(pr && pr.status) && !/livr|finition|constr|obtenu/i.test(pr.status);
 }
 async function loadItem(){
   if (TYPO && TOKEN) return loadTypo();
@@ -629,6 +785,8 @@ async function loadFromCMS(){
     const s = br(d=>d.buyerStatus==='resident'&&d.acquisitionType==='single_or_replacement');
     const e = br(d=>d.buyerStatus==='resident'&&d.acquisitionType==='investment');
     const n = br(d=>d.buyerStatus==='non_resident');
+    const o = br(d=>d.buyerStatus==='oleh');
+    if (o.length) P.tax.oleh = o;
     if (s.length) P.tax.single = s;
     P.tax.extra = e.length ? e : null;
     P.tax.nonres = n.length ? n : P.tax.extra;
@@ -652,6 +810,7 @@ async function loadFromCMS(){
 }
 function purchaseTax(price, st){
   if (!singleLike(st) && !P.tax.extra) return NaN;
+  if (st==='oleh' && P.tax.oleh && price <= P.tax.olehCap) return P.tax.oleh.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
   const tb = singleLike(st) ? P.tax.single : (st==='nonres' ? (P.tax.nonres||P.tax.extra) : P.tax.extra);
   return tb.reduce((s,[a,b,r]) => s + Math.max(0, Math.min(price,b)-a) * r/100, 0);
 }
@@ -765,19 +924,47 @@ function update(){
     + '<tr><td>'+t('st_tax', pc(P.rentTax))+'</td><td><bdi dir="ltr">− '+fmt(stTax)+'</bdi></td></tr>'
     + '<tr class="total"><td>'+t('st_month')+'</td><td><bdi dir="ltr">'+(stAfter<0?'− ':'')+fmt(Math.abs(stAfter/12))+t('per_month')+'</bdi></td></tr>';
   // Comparaison : mensualité du crédit face aux deux loyers nets mensuels, sur la même échelle
-  const ltM = netAfter/12, stM = stAfter/12;
-  const scale = Math.max(m, ltM, stM, 1);
+  const ltM = netAfter/12, stM = stAfter/12, stOpen = $('stBox').open;
+  $('rentFoot').textContent = stOpen ? t('rent_foot') : t('rent_foot_lt');
+  const scale = Math.max(m, ltM, stOpen ? stM : 0, 1);
   const w = v => (Math.max(v,0)/scale*100).toFixed(2)+'%';
   const mark = m>0 ? '<i class="cmark" style="inset-inline-start:'+w(m)+'"></i>' : '';
   const amt = v => '<bdi dir="ltr">'+(v<0?'− ':'')+fmt(Math.abs(v))+'</bdi>';
   const row = (lbl, v, cls, gap) => '<div class="crow"><div class="ctop"><span>'+lbl+'</span><strong>'+amt(v)+t('per_month')+'</strong></div>'
-    + '<div class="ctrack"><span class="cfill '+cls+'" style="width:'+w(v)+'"></span>'+(cls==='rent'?mark:'')+'</div>'+(gap||'')+'</div>';
+    + '<div class="ctrack" aria-hidden="true"><span class="cfill '+cls+'" style="width:'+w(v)+'"></span>'+(cls==='rent'?mark:'')+'</div>'+(gap||'')+'</div>';
   const gapTxt = v => { if (m<=0) return ''; const d = v-m;
     return d>=0 ? '<div class="cgap ok">'+t('cov_ok', amt(d))+'</div>'
       : '<div class="cgap">'+t('cov_ko', amt(-d))+'<small>'+t('cov_part', pc(Math.max(0,Math.round(v/m*100))))+'</small></div>'; };
   $('coverRows').innerHTML = (m>0 ? row(t('cov_pay'), m, 'pay') : '<div class="cgap ok">'+t('cov_noloan')+'</div>')
-    + row(t('cov_lt'), ltM, 'rent', gapTxt(ltM)) + row(t('cov_st'), stM, 'rent', gapTxt(stM));
-  $('coverNote').textContent = t('cov_note', pc(P.ltMaint), pc(P.rentTax), pc(P.stComm));
+    + row(t('cov_lt'), ltM, 'rent', gapTxt(ltM)) + (stOpen ? row(t('cov_st'), stM, 'rent', gapTxt(stM)) : '');
+  $('coverNote').textContent = stOpen ? t('cov_note', pc(P.ltMaint), pc(P.rentTax), pc(P.stComm)) : t('cov_note_lt', pc(P.ltMaint), pc(P.rentTax));
+  // Conditions de paiement : seul compte le montant à disposer le jour de la signature (paiement + honoraires),
+  // et ce que l'internaute peut négocier avec ses fonds propres disponibles
+  const isNew = !!(ITEM && ITEM._typo);
+  const sg = $('sig');
+  // Neuf : part de l'échéancier du projet (7 % avant permis). Revente et menu : suit l'apport tant que l'internaute n'a pas réglé le curseur
+  if (!sg.dataset.init){ sg.value = P.prePermit ? 7 : (P.paySig || 20); sg.dataset.init='1'; }
+  if (!isNew && sg.dataset.user !== '1') sg.value = dPct;
+  sg.max = Math.max(50, dPct);
+  // Taxe d'acquisition (selon le statut choisi en haut de page) comptée avec la signature : elle se paie dans les 60 jours
+  const sigPct = +sg.value, sigPay = price*sigPct/100, fixedDay = agency + lawyer + t2, sigDay = sigPay + fixedDay;
+  $('sigLbl').textContent = isNew ? t('sig_lbl_new') : t('sig_lbl');
+  $('sigOut').textContent = t('down_out', pc(sigPct), fmt(sigPay));
+  $('sigNote').textContent = isNew ? t('sig_rule') + (P.paySched ? ' '+t('sig_note_new', P.paySched) : '') : GENERIC ? t('sig_rule_gen') : t('sig_rule_resale');
+  $('payIntro').textContent = isNew ? t('pay_intro_new') : GENERIC ? t('pay_intro_gen') : t('pay_intro');
+  $('sigTotal').textContent = fmt(sigDay);
+  $('sigSub').textContent = isNew || sigPct < dPct ? t('sig_sub') : t('sig_sub_resale');
+  const pr2 = (lbl, v, cls) => '<tr'+(cls?' class="'+cls+'"':'')+'><td>'+lbl+'</td><td><bdi dir="ltr">'+fmt(v)+'</bdi></td></tr>';
+  $('payRows').innerHTML = pr2(t('p_sig', pc(sigPct)), sigPay) + pr2(t('p_agency', t('plus_vat', pc(P.agency), pc(P.vat))), agency)
+    + pr2(t('p_lawyer', t('plus_vat', pc(P.lawyer), pc(P.vat))), lawyer) + pr2(t('p_tax_sig', isNaN(tax) ? t('tax_tbd') : st==='oleh' ? t('tax_oleh_short') : singleLike(st) ? t('tax_single') : t('tax_extra')), t2) + pr2(t('p_day'), sigDay, 'total');
+  // Fonds propres disponibles (facultatif) : jusqu'où aller à la signature
+  const avail = +$('avail').value || 0, pf = $('payFlag');
+  if (avail > 0) {
+    const maxPay = Math.max(0, avail - fixedDay), maxPct = Math.floor(maxPay/price*1000)/10;
+    pf.className = 'flag' + (avail >= sigDay ? ' ok' : '');
+    pf.textContent = avail >= sigDay ? t('cap_ok', fmt(avail - sigDay), pc(dec(maxPct,1)), fmt(maxPay))
+      : maxPay > 0 ? t('cap_ko', fmt(sigDay - avail), pc(dec(maxPct,1)), fmt(maxPay)) : t('cap_fees', fmt(fixedDay));
+  } else { pf.className=''; pf.textContent=''; }
   $('cash').textContent = t('cash', fmt(total-loan), fmt(loan));
   const tf = $('taxFlag');
   if (st==='investment'||st==='nonres'){ tf.className='flag'; tf.textContent=t('tax_flag'); }
@@ -798,6 +985,61 @@ document.querySelectorAll('.lang button').forEach(btn => btn.addEventListener('c
   applyLang(); update();
   if ((BIEN || TYPO) && TOKEN) { try { await loadItem(); applyLang(); } catch(e) {} }
 }));
+$('stBox').addEventListener('toggle', update);
+// Le drapeau doit être posé avant le recalcul : écouteurs en phase de capture et dès la prise en main du curseur
+['pointerdown','keydown','input'].forEach(ev => $('sig').addEventListener(ev, () => { $('sig').dataset.user = '1'; }, true));
+// PDF / impression : on déplie toutes les rubriques (sauf la courte durée si elle est fermée), puis on remet l'affichage de l'internaute
+function openForOutput(){
+  const all = [...document.querySelectorAll('.wrap details')].filter(d => $('stBox').open || !$('stBox').contains(d)), was = all.map(d => d.open);
+  all.forEach(d => d.open = true);
+  const u = new URL(location.href); u.searchParams.set('lang', LANG);
+  $('printHead').textContent = t('print_head', new Date().toLocaleDateString(LOCALE[LANG]), u.href);
+  update();
+  return () => { all.forEach((d,i) => d.open = was[i]); update(); };
+}
+$('printLink').addEventListener('click', () => {
+  const restore = openForOutput();
+  const done = () => { restore(); window.removeEventListener('afterprint', done); };
+  window.addEventListener('afterprint', done);
+  window.print();
+});
+// Téléchargement direct d'un fichier PDF (html2pdf.js, MIT, copie locale dans vendor/, chargée au premier clic)
+let pdfLib = null;
+const loadPdfLib = () => pdfLib || (pdfLib = new Promise((ok, ko) => {
+  const sc = document.createElement('script'); sc.src = 'vendor/html2pdf.bundle.min.js';
+  sc.onload = () => ok(window.html2pdf); sc.onerror = ko; document.head.appendChild(sc);
+}));
+$('printBtn').addEventListener('click', async () => {
+  const btn = $('printBtn'); if (btn.disabled) return;
+  btn.disabled = true; $('pdfMsg').textContent = t('pdf_wait');
+  // html2pdf copie la page dans le même document : la copie des boutons radio « statut » (même name) décoche l'original.
+  // On mémorise le statut choisi pour le remettre ensuite.
+  const stv = status();
+  const keepStatus = () => { const r = document.querySelector('.wrap input[name=status][value="'+stv+'"]'); if (r) r.checked = true; };
+  let restore = null;
+  try {
+    const h2p = await loadPdfLib();
+    restore = openForOutput();
+    document.documentElement.classList.add('pdfing'); update();
+    const day = new Date().toISOString().slice(0,10);
+    await h2p().set({
+      margin: [10,10,12,10], filename: t('pdf_file')+'-'+day+'.pdf',
+      image: {type:'jpeg', quality:0.92},
+      html2canvas: {scale:2, useCORS:true, backgroundColor:'#ffffff', windowWidth:720},
+      jsPDF: {unit:'mm', format:'a4', orientation:'portrait'},
+      pagebreak: {mode:['avoid-all','css'], avoid:['.result','.viz','tr','.cover','.flag','.field','summary','h3','p','.note','.grid2','.legend']}
+    }).from(document.querySelector('.wrap')).save();
+  } catch (e) {
+    // Si la génération échoue (ancien navigateur), on ouvre l'impression : « Enregistrer au format PDF »
+    document.documentElement.classList.remove('pdfing'); keepStatus(); if (restore) { restore(); restore = null; }
+    $('printLink').click();
+  } finally {
+    document.documentElement.classList.remove('pdfing');
+    keepStatus();
+    if (restore) restore();
+    btn.disabled = false; $('pdfMsg').textContent = '';
+  }
+});
 $('lead').addEventListener('submit',e=>{
   e.preventDefault();
   const ok = $('lname').value.trim() && /\S+@\S+\.\S+/.test($('lemail').value) && $('lconsent').checked;
@@ -805,7 +1047,10 @@ $('lead').addEventListener('submit',e=>{
 });
 applyLang();
 update();
-loadFromCMS().then(() => { ['rent','night'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; applyLang(); update(); });
+loadFromCMS().then(() => { ['rent','night','sig'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; applyLang(); update(); });
 </script>
+<!-- Assistant IA : bulle flottante, réponses via le serveur relais Cloudflare (voir worker/README.md) -->
+<script>window.AXI_ASSISTANT = { endpoint: "https://axihome-assistant.yoel-a70.workers.dev/chat" };</script>
+<script type="module" src="assistant/assistant.mjs?v=2026121405"></script>
 </body>
 </html>

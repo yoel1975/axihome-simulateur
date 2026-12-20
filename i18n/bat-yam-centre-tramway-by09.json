@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Central Bat Yam, by the light rail — contemporary 10-storey building",
+   "title": "New development in Bat Yam near the light rail: 2-bed to penthouse",
    "subtitle": "On Bat Yam's most sought-after avenue, 200 m from the light rail station closest to Tel Aviv: from 2-bedroom garden apartments to penthouses, delivery August 2029",
    "cityLine": "BAT YAM · CITY CENTRE",
    "badge": "New development · Delivery August 2029",
@@ -41,10 +41,11 @@
    ],
    "videoTitles": [
     "The building and apartments, artist's impression video"
-   ]
+   ],
+   "metaDescription": "A new 10-storey building with contemporary architecture in central Bat Yam, a sought-after area with cafés and shops. Floor plans and prices on request."
   },
   "he": {
-   "title": "מרכז בת ים, ליד הרכבת הקלה — בניין חדש ועכשווי בן 10 קומות",
+   "title": "פרויקט חדש בבת ים ליד הרכבת הקלה: 3 חדרים עד פנטהאוז",
    "subtitle": "בשדרה המבוקשת ביותר בבת ים, 200 מ׳ מתחנת הרכבת הקלה הקרובה לתל אביב: מדירות 3 חדרים עם גינה ועד פנטהאוזים, מסירה באוגוסט 2029",
    "cityLine": "בת ים · מרכז העיר",
    "badge": "פרויקט חדש · מסירה באוגוסט 2029",
@@ -84,7 +85,8 @@
    ],
    "videoTitles": [
     "הבניין והדירות, סרטון הדמיה"
-   ]
+   ],
+   "metaDescription": "בניין חדש בן 10 קומות באדריכלות עכשווית במרכז בת ים, אזור מבוקש עם בתי קפה וחנויות. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

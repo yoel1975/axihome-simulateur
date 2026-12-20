@@ -13,7 +13,7 @@
    "pay2Text": "Your price is fixed: the price you sign is the price you pay.",
    "priceNote": "The price you sign is the price you pay, parking included",
    "pricingDisplay": "0% index-linking, parking included",
-   "title": "Central Bat Yam — new 25-storey tower 200 m from the light rail",
+   "title": "New development in Bat Yam: 25-storey tower, 2 and 3 bedrooms",
    "subtitle": "Right in the city centre, on Bat Yam's shopping street, 200 m from the light rail and about 7 minutes from the sea: 2 and 3-bedroom apartments, delivery late 2029",
    "cityLine": "BAT YAM · CITY CENTRE",
    "badge": "New development · Delivery late 2029",
@@ -45,7 +45,8 @@
     "A living room with sea view, artist's impression",
     "Open kitchen and living room with sea-view balcony, artist's impression",
     "A living room with a view of Tel Aviv, artist's impression"
-   ]
+   ],
+   "metaDescription": "A new 25-storey residential tower with 105 apartments in the centre of Bat Yam, surrounded by shops. Floor plans and prices on request."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -60,7 +61,7 @@
    "pay2Text": "המחיר שלכם קבוע: המחיר שנחתם הוא המחיר שמשלמים.",
    "priceNote": "המחיר שנחתם הוא המחיר שמשלמים, כולל חניה",
    "pricingDisplay": "0% הצמדה, כולל חניה",
-   "title": "מרכז בת ים — מגדל חדש בן 25 קומות, 200 מ׳ מהרכבת הקלה",
+   "title": "פרויקט חדש בבת ים: מגדל בן 25 קומות, 3 ו-4 חדרים",
    "subtitle": "במרכז העיר, ברחוב המסחרי של בת ים, 200 מ׳ מהרכבת הקלה וכ-7 דקות מהים: דירות 3 ו-4 חדרים, מסירה בסוף 2029",
    "cityLine": "בת ים · מרכז העיר",
    "badge": "פרויקט חדש · מסירה בסוף 2029",
@@ -92,7 +93,8 @@
     "סלון עם נוף לים, הדמיה",
     "מטבח פתוח וסלון עם מרפסת לים, הדמיה",
     "סלון עם נוף לתל אביב, הדמיה"
-   ]
+   ],
+   "metaDescription": "מגדל מגורים חדש בן 25 קומות ו-105 דירות במרכז בת ים, בין החנויות. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

@@ -1,7 +1,7 @@
 {
  "project": {
   "en": {
-   "title": "Central Tel Aviv — small high-end new building between Dizengoff Square and the sea",
+   "title": "New development in central Tel Aviv near Dizengoff: 2-3 bedrooms",
    "subtitle": "A new building of only 6 floors, in the heart of Tel Aviv: 2 and 3-bedroom apartments, a 3-bedroom duplex and a garden-level apartment",
    "cityLine": "TEL AVIV · CITY CENTRE",
    "badge": "New development · Under construction · Delivery in about 2 years",
@@ -38,10 +38,11 @@
    "g3Title": "Compensation for late delivery",
    "g3Text": "If delivery is more than 60 days later than the date in the contract, the developer pays you a monthly compensation equal to 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
    "g4Title": "Guarantees after delivery",
-   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty."
+   "g4Text": "Israeli law requires the developer to repair defects after the keys are handed over: for 1 to 7 years depending on the item (the \"bedek\" period), followed by a further 3-year warranty.",
+   "metaDescription": "Right in the centre of Tel Aviv, a small new building of only 6 floors and 9 homes, on a street full of character close to the area's cafés and restaurants."
   },
   "he": {
-   "title": "לב תל אביב — בניין בוטיק חדש ויוקרתי בין כיכר דיזנגוף לים",
+   "title": "דירות חדשות במרכז תל אביב ליד דיזנגוף: 3-4 חדרים",
    "subtitle": "בניין חדש בן 6 קומות בלבד, בלב תל אביב: דירות 3 ו-4 חדרים, דופלקס 4 חדרים ודירת גן",
    "cityLine": "תל אביב · מרכז העיר",
    "badge": "פרויקט חדש · בבנייה · מסירה בעוד כשנתיים",
@@ -78,7 +79,8 @@
    "g3Title": "פיצוי על איחור במסירה",
    "g3Text": "באיחור של יותר מ-60 יום ממועד המסירה שבחוזה, היזם משלם לכם פיצוי חודשי בגובה פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
    "g4Title": "אחריות לאחר המסירה",
-   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות."
+   "g4Text": "החוק בישראל מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: במשך שנה עד 7 שנים לפי סוג הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "metaDescription": "בלב תל אביב, בניין בוטיק חדש בן 6 קומות בלבד ו-9 יחידות דיור, ברחוב בעל אופי ליד בתי הקפה והמסעדות של האזור. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

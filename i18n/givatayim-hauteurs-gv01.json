@@ -10,7 +10,7 @@
    "g2Title": "Construction under way",
    "g2Text": "Works have started. Delivery is expected in April 2028.",
    "guaranteesShort": "On every payment\nConstruction under way\nSet by law\n1 to 7 years, then 3 years",
-   "title": "Givatayim heights — new upscale building next door to Tel Aviv",
+   "title": "New development in Givatayim, next to Tel Aviv",
    "subtitle": "A new building of 14 apartments on a quiet, green street in Givatayim: 2-bedroom apartment, 4-bedroom duplex, mini-penthouse and penthouse. 2 parking spaces and a storage room with every apartment. Under construction, delivery in April 2028",
    "cityLine": "GIVATAYIM · NEXT TO TEL AVIV",
    "badge": "New development · Under construction · Delivery April 2028",
@@ -43,7 +43,8 @@
     "Penthouse dining area, render",
     "Garden-level living room opening outside, render",
     "Garden-level living and dining area, render"
-   ]
+   ],
+   "metaDescription": "A new upscale building on one of the quietest and greenest streets in Givatayim, on the heights of the city, just east of Tel Aviv. Floor plans and prices on request."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -55,7 +56,7 @@
    "g2Title": "הבנייה בעיצומה",
    "g2Text": "העבודות החלו. המסירה צפויה באפריל 2028.",
    "guaranteesShort": "על כל תשלום\nהבנייה בעיצומה\nקבוע בחוק\nשנה עד 7 שנים, ואז 3 שנים",
-   "title": "גבעתיים, אזור גבעת קוזלובסקי — בניין חדש ויוקרתי צמוד לתל אביב",
+   "title": "דירות חדשות בגבעתיים, צמוד לתל אביב",
    "subtitle": "בניין חדש של 14 דירות ברחוב שקט וירוק בגבעתיים: דירת 3 חדרים, דופלקס 5 חדרים, מיני פנטהאוז 5.5 חדרים ופנטהאוז. 2 חניות ומחסן לכל דירה. בבנייה, מסירה באפריל 2028",
    "cityLine": "גבעתיים · צמוד לתל אביב",
    "badge": "פרויקט חדש · בבנייה · מסירה באפריל 2028",
@@ -88,7 +89,8 @@
     "פינת האוכל בפנטהאוז, הדמיה",
     "סלון בקומת הגן הפתוח החוצה, הדמיה",
     "סלון ופינת אוכל בקומת הגן, הדמיה"
-   ]
+   ],
+   "metaDescription": "בניין חדש ויוקרתי באחד הרחובות השקטים והירוקים בגבעתיים, בנקודה גבוהה בעיר, ממזרח לתל אביב. תוכניות ומחירים לפי בקשה."
   }
  },
  "typologies": {

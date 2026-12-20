@@ -1,7 +1,7 @@
 {
   "project": {
     "en": {
-      "title": "Bat Yam, near the sea — TAMA 38/1 building: 3 and 4-bedroom flats and penthouses",
+      "title": "New development in Bat Yam near the beach: 3-4 bedrooms, penthouses",
       "subtitle": "A few steps from the beach and the seafront promenade, in south-west Bat Yam: from 3-bedroom flats to penthouses with large terraces, on the upper floors. Handover in December 2028",
       "cityLine": "BAT YAM · NEAR THE SEA",
       "badge": "New project · TAMA 38/1 · Handover December 2028",
@@ -37,10 +37,11 @@
         "The sea and the beach, a few steps away (mood image)",
         "Bat Yam promenade in the evening (real photo)",
         "Bat Yam beach (real photo)"
-      ]
+      ],
+      "metaDescription": "A high-standard TAMA 38/1 project a few steps from Bat Yam beach and the seafront promenade. Floor plans and prices on request."
     },
     "he": {
-      "title": "בת ים, ליד הים — פרויקט תמ\"א 38/1: דירות 4 ו-5 חדרים ופנטהאוזים",
+      "title": "פרויקט חדש בבת ים ליד החוף: 4-5 חדרים ופנטהאוזים",
       "subtitle": "צעדים ספורים מהחוף ומהטיילת, בדרום-מערב בת ים: מדירות 4 חדרים ועד פנטהאוז עם מרפסת גדולה, בקומות הגבוהות. מסירה בדצמבר 2028",
       "cityLine": "בת ים · ליד הים",
       "badge": "פרויקט חדש · תמ\"א 38/1 · מסירה בדצמבר 2028",
@@ -76,7 +77,8 @@
         "הים והחוף, צעדים מהבניין (תמונת אווירה)",
         "טיילת בת ים בערב (צילום אמיתי)",
         "חוף בת ים (צילום אמיתי)"
-      ]
+      ],
+      "metaDescription": "פרויקט תמ\"א 38/1 ברמה גבוהה, צעדים ספורים מחוף בת ים ומטיילת החוף. תוכניות ומחירים לפי בקשה."
     }
   },
   "typologies": {
