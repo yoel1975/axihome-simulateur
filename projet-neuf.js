@@ -34,7 +34,7 @@
       lots: 'Obtenir plus d\'infos et les lots disponibles', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent ?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
-      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return p + ' : ' + (n > 1 ? 'les ' + n + ' appartements que j\'ai sélectionnés' : 'l\'appartement que j\'ai sélectionné') + ' pour vous'; }, agClr: 'Vider',
+      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return p + ' : ' + (n > 1 ? 'les ' + n + ' appartements que j\'ai sélectionnés' : 'l\'appartement que j\'ai sélectionné') + ' pour vous'; }, agClr: 'Vider',
       short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²',
       moreF: 'Autres étages disponibles', moreL: 'Plusieurs lots disponibles',
       fl: function (f) { return f === 0 ? 'RDC' : f < 0 ? 'Niveau ' + f : f === 1 ? '1er' : f + 'e'; },
@@ -57,7 +57,7 @@
       lots: 'Get more info and available units', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
-      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return p + ': ' + (n > 1 ? 'the ' + n + ' apartments' : 'the apartment') + ' I selected for you'; }, agClr: 'Clear',
+      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return p + ': ' + (n > 1 ? 'the ' + n + ' apartments' : 'the apartment') + ' I selected for you'; }, agClr: 'Clear',
       short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²',
       moreF: 'Other floors available', moreL: 'More units available',
       fl: function (f) { if (f === 0) return 'Ground'; if (f < 0) return 'Level ' + f; var m = f % 100; return f + (m > 10 && m < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][f % 10] || 'th'); },
@@ -80,7 +80,7 @@
       lots: 'לפרטים נוספים ודירות פנויות', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
-      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return p + ': ' + (n > 1 ? n + ' הדירות' : 'הדירה') + ' שבחרתי עבורכם'; }, agClr: 'ניקוי',
+      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return p + ': ' + (n > 1 ? n + ' הדירות' : 'הדירה') + ' שבחרתי עבורכם'; }, agClr: 'ניקוי',
       short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר',
       moreF: 'קומות נוספות זמינות', moreL: 'דירות נוספות זמינות',
       fl: function (f) { return f === 0 ? 'קרקע' : String(f); },
@@ -225,6 +225,8 @@
     '#axp .btns{display:flex;flex-direction:column;gap:10px;margin-top:auto}',
     '#axp .nl{align-self:flex-start;margin:8px 0 2px;padding:4px 12px;border-radius:999px;background:#E3F4EA;color:#1F7A45;font-size:13px;font-weight:700}',
     '#axp .more{text-align:center}',
+    '#axp .chip.pk{background:#EAF5FA;border-color:var(--teal)}#axp .chip.pk:before{content:attr(data-pk);position:absolute;top:0;inset-inline-end:0;background:var(--teal);color:#fff;font-size:11px;font-weight:600;padding:3px 9px;border-end-start-radius:10px}#axp .chip.pk{padding-top:24px}',
+    '#axp .typo.pk{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal)}#axp .pkb{display:inline-block;align-self:flex-start;background:var(--teal);color:#fff;font-size:12.5px;font-weight:600;border-radius:999px;padding:4px 12px;margin-bottom:10px}',
     '#axp .more button{border:1.5px solid var(--ink);border-radius:30px;padding:11px 26px;color:var(--ink);font-size:15px;background:#fff;cursor:pointer;font-family:inherit}',
     '#axp .map{height:360px;border-radius:24px;overflow:hidden;background:#E9EEF2}',
     '#axp .map iframe{width:100%;height:100%;border:0}',
@@ -581,7 +583,7 @@
         if (AG) h += '<label class="ag"><input type="checkbox" data-ag="' + esc(t._id) + '" data-t="' + esc(t.title) + '"><span>' + T.agAdd + '</span></label>';
         h += '</div></div>';
       });
-      if (typos.length > 3) h += '<div class="more"><button type="button">' + T.more(typos.length - 3) + '</button></div>';
+      h += '<div class="more"' + (typos.length > 3 ? '' : ' hidden') + '><button type="button">' + T.more(typos.length - 3) + '</button></div>';
       h += '</section>';
     }
 
@@ -642,7 +644,7 @@
         root.querySelectorAll('.typo').forEach(function (c) {
           c.hidden = f === 'all' ? (c.hasAttribute('data-more') && !root._all) : c.getAttribute('data-id') !== f;
         });
-        if (more) more.hidden = f !== 'all' || !!root._all;
+        if (more) more.hidden = f !== 'all' || !!root._all || !root.querySelector('.typo[data-more]');
       });
     });
     if (more) more.querySelector('button').addEventListener('click', function () {
@@ -734,12 +736,22 @@
       var f = c.getAttribute('data-f'), k = typeKey(f).toLowerCase();
       return f !== 'all' && want.some(function (w) { return k.indexOf(w) === 0; });
     });
-    if (hits.length === 1) hits[0].click();
-    else if (hits.length > 1) {
+    // Types sélectionnés : pastilles colorées « Pour vous » placées en premier, leurs fiches affichées en tête,
+    // les autres restent affichées ensuite.
+    if (hits.length) {
       var ids = hits.map(function (c) { return c.getAttribute('data-f'); });
-      chips.forEach(function (x) { x.classList.toggle('on', hits.indexOf(x) >= 0); });
-      root.querySelectorAll('.typo').forEach(function (c) { c.hidden = ids.indexOf(c.getAttribute('data-id')) < 0; });
-      if (more) more.hidden = true;
+      var allC = root.querySelector('.chip[data-f="all"]'), after = allC;
+      hits.forEach(function (c) { c.classList.add('pk'); c.setAttribute('data-pk', T.pkS); after.parentNode.insertBefore(c, after.nextSibling); after = c; });
+      var sec = root.querySelector('#axp-typos'), firstCard = sec.querySelector('.typo');
+      ids.forEach(function (id) {
+        var c = sec.querySelector('.typo[data-id="' + id + '"]'); if (!c) return;
+        c.classList.add('pk'); c.hidden = false; c.removeAttribute('data-more');
+        var det = c.querySelector('.det'); if (det && !det.querySelector('.pkb')) det.insertAdjacentHTML('afterbegin', '<span class="pkb">' + T.pk + '</span>');
+        sec.insertBefore(c, firstCard); if (firstCard === c) firstCard = c.nextSibling;
+      });
+      // Les autres types restent visibles, après ceux sélectionnés
+      sec.querySelectorAll('.typo').forEach(function (c) { c.hidden = false; });
+      root._all = true; if (more) more.hidden = true;
     }
     if (hits.length) {
       var go = function () { var sec = document.getElementById('axp-typos'); if (sec && sec.isConnected) sec.scrollIntoView({ block: 'start' }); };
