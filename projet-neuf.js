@@ -589,7 +589,6 @@
         h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">' + esc(T.sim(noun)) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-int-id="' + esc(t._id) + '" data-msg="' + esc(T.lotsMsg(name, t.title, t.typeLetter || '')) + '">' + T.lots + '</a></div>';
         h += typeShare(name + ' · ' + t.title, t._id);
-        if (AG) h += '<label class="ag"><input type="checkbox" data-ag="' + esc(t._id) + '" data-t="' + esc(t.title) + '"><span>' + T.agAdd + '</span></label>';
         h += '</div></div>';
       });
       h += '<div class="more"' + (typos.length > 3 ? '' : ' hidden') + '><button type="button">' + T.more(typos.length - 3) + '</button></div>';
@@ -713,10 +712,12 @@
       var st = load(), x = mine[id];
       if (on && x) st[id] = { p: pFr, u: pUrl, l: x.getAttribute('data-fr'), d: pLoc + ' – ' + x.getAttribute('data-loc'), t: Date.now() };
       else delete st[id];
-      save(st); refresh();
+      // Mode envoi (agence) : les cases servent à préparer l'envoi, rien n'est gardé dans le navigateur
+      if (!AG) save(st);
+      refresh();
     };
     // État au chargement : cases déjà cochées lors d'une visite précédente
-    (function () { var st = load(); for (var k in mine) if (st[k]) root.querySelectorAll('input[data-int]').forEach(function (x) { if (x.getAttribute('data-int') === k) x.checked = true; }); save(st); refresh(); })();
+    if (!AG) (function () { var st = load(); for (var k in mine) if (st[k]) root.querySelectorAll('input[data-int]').forEach(function (x) { if (x.getAttribute('data-int') === k) x.checked = true; }); save(st); refresh(); })();
     root.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('[data-rm]');
       if (!b) return;
@@ -786,24 +787,33 @@
       // Wix peut encore bouger la page juste après le chargement : on recale deux fois
       setTimeout(go, 300); setTimeout(go, 1500);
     }
-    // Mode envoi (agence) : cases « Ajouter à l'envoi » + barre avec WhatsApp / copier le lien de la sélection
+    // Mode envoi (agence) : les cases « m'intéresse » alimentent une barre avec WhatsApp / copier le lien de la sélection
     if (AG) {
       var bar = document.createElement('div'); bar.className = 'axp-ag'; bar.hidden = true; if (RTL) bar.setAttribute('dir', 'rtl');
       bar.style.fontFamily = getComputedStyle(root).fontFamily; document.body.appendChild(bar);
       var pname = (((root.querySelector('h1') || {}).textContent) || document.title.split(' | ')[0]).split(' — ')[0];
+      // Une seule série de cases : « Cet appartement m'intéresse » (fiche) et « Quels appartements vous intéressent ? » (formulaire)
+      var picked = function () {
+        var ids = [];
+        root.querySelectorAll('input[data-int]').forEach(function (x) { var id = x.getAttribute('data-int'); if (x.checked && ids.indexOf(id) < 0) ids.push(id); });
+        return ids;
+      };
+      var titleOf = function (id) { var c = root.querySelector('.typo[data-id="' + id + '"] h3'); return c ? c.textContent : id; };
       var upd = function () {
-        var on = [].filter.call(root.querySelectorAll('input[data-ag]'), function (x) { return x.checked; });
+        var on = picked();
         bar.hidden = !on.length; if (!on.length) return;
-        var url = location.origin + location.pathname + '?type=' + on.map(function (x) { return typeKey(x.getAttribute('data-ag')); }).join(',');
-        var msg = T.agMsg(pname, on.length) + '\n' + on.map(function (x) { return '• ' + x.getAttribute('data-t'); }).join('\n') + '\n' + url;
+        var url = location.origin + location.pathname + '?type=' + on.map(typeKey).join(',');
+        var msg = T.agMsg(pname, on.length) + '\n' + on.map(function (id) { return '• ' + titleOf(id); }).join('\n') + '\n' + url;
         bar.innerHTML = '<span class="l">' + T.agN(on.length) + '</span><b class="n">' + on.length + ' ✓</b><a class="w" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(msg) + '">WhatsApp</a>' +
           '<button type="button" class="c">' + T.copy + '</button><button type="button" class="x" aria-label="' + T.agClr + '" title="' + T.agClr + '">×</button>';
         bar.querySelector('.c').onclick = function () {
           var b = this; if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { b.textContent = T.copied; setTimeout(upd, 2000); }, function () {});
         };
-        bar.querySelector('.x').onclick = function () { root.querySelectorAll('input[data-ag]').forEach(function (x) { x.checked = false; }); upd(); };
+        bar.querySelector('.x').onclick = function () { picked().forEach(function (id) { setInt(id, false); }); upd(); };
       };
-      root.addEventListener('change', function (e) { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-ag')) upd(); });
+      root.addEventListener('change', function (e) { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-int')) upd(); });
+      // « Obtenir plus d'infos » coche aussi le type
+      root.addEventListener('click', function () { setTimeout(upd, 0); });
     }
     // Demandes : défilement vers le formulaire et message pré-rempli
     root.addEventListener('click', function (e) {
