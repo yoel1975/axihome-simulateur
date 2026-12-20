@@ -529,7 +529,7 @@
       h += '<section id="axp-typos"><h2>' + T.apts + '</h2>' + uline();
       var minP = Math.min.apply(null, typos.map(function (t) { return t.priceFrom || Infinity; }));
       var chip = function (f, on, n, s, pr, t) {
-        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"' + (t ? ' data-r="' + esc(t.rooms || '') + '" data-a="' + esc(t.interiorAreaMin || '') + '"' : '') + '><span class="n">' + n + '</span>' +
+        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"' + (t ? ' data-r="' + esc(t.rooms || '') + '" data-a="' + esc(t.interiorAreaMin || '') + '" data-p="' + esc(t.priceFrom || '') + '"' : '') + '><span class="n">' + n + '</span>' +
           (s ? '<span class="s">' + s + '</span>' : '') + (pr ? '<span class="p">' + T.dès + short(pr) + '</span>' : '') + '</button>';
       };
       h += '<div class="chips">' + chip('all', true, T.allApts, T.nTypes(typos.length), isFinite(minP) ? minP : 0) + typos.map(function (t) {
@@ -733,10 +733,10 @@
       var x = e.target; if (x && x.hasAttribute && x.hasAttribute('data-int')) setInt(x.getAttribute('data-int'), x.checked);
     });
     // Lien direct ?type=… : un ou plusieurs appartements types (?type=k1,k2), affichés seuls, puis défilement jusqu'à eux
-    // Paramètres : ?type=<clé>[,<clé>] (identifiant du type) et ?apt=4p108[,5p121] (pièces + surface, depuis le tableau interne).
+    // Paramètres : ?type=<clé>[,<clé>] (identifiant du type) et ?apt=4p108[k6600][,5p121] (pièces + surface + prix en milliers facultatif, depuis le tableau interne).
     var qp = function (n) { var m = location.search.match(new RegExp('[?&]' + n + '=([^&#]+)')); return m ? decodeURIComponent(m[1]).split(',').slice(0, 20) : []; };
     var want = qp('type').map(function (k) { return k.trim().toLowerCase(); }).filter(Boolean);
-    var apts = qp('apt').map(function (k) { var m = k.trim().toLowerCase().replace(/,/g, '.').match(/^(\d+(?:\.\d)?)p(\d+(?:\.\d+)?)/); return m && { r: +m[1], a: +m[2] }; }).filter(Boolean);
+    var apts = qp('apt').map(function (k) { var m = k.trim().toLowerCase().replace(/,/g, '.').match(/^(\d+(?:\.\d)?)p(\d+(?:\.\d+)?)(?:k(\d+))?/); return m && { r: +m[1], a: +m[2], k: m[3] ? +m[3] * 1000 : 0 }; }).filter(Boolean);
     var tchips = [].filter.call(chips, function (c) { return c.getAttribute('data-f') !== 'all'; });
     var hits = tchips.filter(function (c) {
       var f = c.getAttribute('data-f'), fl = f.toLowerCase(), k = typeKey(f).toLowerCase();
@@ -749,6 +749,12 @@
       if (!near.length && same.length) {
         var best = same.reduce(function (m, c) { return Math.abs(+c.getAttribute('data-a') - q.a) < Math.abs(+m.getAttribute('data-a') - q.a) ? c : m; });
         if (Math.abs(+best.getAttribute('data-a') - q.a) <= q.a * 0.1) near = [best];
+      }
+      // Plusieurs types de même taille : le prix (k = milliers de ₪) départage
+      if (near.length > 1 && q.k) {
+        var gap = function (c) { return Math.abs((+c.getAttribute('data-p') || 0) - q.k); };
+        var g0 = Math.min.apply(null, near.map(gap));
+        near = near.filter(function (c) { return gap(c) === g0; });
       }
       near.forEach(function (c) { if (hits.indexOf(c) < 0) hits.push(c); });
     });
