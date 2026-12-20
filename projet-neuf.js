@@ -40,7 +40,7 @@
       lots: 'Obtenir plus d\'infos et les lots disponibles', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent ?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
-      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return 'Nous avons sélectionné pour vous ' + (n > 1 ? n + ' appartements types' : '1 appartement type') + ' dans le projet suivant : ' + p; }, agCopy: 'Copier le message', agCopied: 'Message copié', agClr: 'Vider',
+      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return 'Nous avons sélectionné pour vous ' + (n > 1 ? n + ' appartements types' : '1 appartement type') + ' dans le projet suivant :'; }, agCopy: 'Copier le message', agCopied: 'Message copié', agClr: 'Vider',
       short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²',
       moreF: 'Autres étages disponibles', moreL: 'Plusieurs lots disponibles',
       fl: function (f) { return f === 0 ? 'RDC' : f < 0 ? 'Niveau ' + f : f === 1 ? '1er' : f + 'e'; },
@@ -63,7 +63,7 @@
       lots: 'Get more info and available units', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
-      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return 'We have selected ' + (n > 1 ? n + ' apartment types' : '1 apartment type') + ' for you in the following project: ' + p; }, agCopy: 'Copy message', agCopied: 'Message copied', agClr: 'Clear',
+      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return 'We have selected ' + (n > 1 ? n + ' apartment types' : '1 apartment type') + ' for you in the following project:'; }, agCopy: 'Copy message', agCopied: 'Message copied', agClr: 'Clear',
       short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²',
       moreF: 'Other floors available', moreL: 'More units available',
       fl: function (f) { if (f === 0) return 'Ground'; if (f < 0) return 'Level ' + f; var m = f % 100; return f + (m > 10 && m < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][f % 10] || 'th'); },
@@ -86,7 +86,7 @@
       lots: 'לפרטים נוספים ודירות פנויות', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
-      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return 'בחרנו עבורכם ' + (n > 1 ? n + ' דירות' : 'דירה אחת') + ' בפרויקט הבא: ' + p; }, agCopy: 'העתקת ההודעה', agCopied: 'ההודעה הועתקה', agClr: 'ניקוי',
+      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return 'בחרנו עבורכם ' + (n > 1 ? n + ' דירות' : 'דירה אחת') + ' בפרויקט הבא:'; }, agCopy: 'העתקת ההודעה', agCopied: 'ההודעה הועתקה', agClr: 'ניקוי',
       short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר',
       moreF: 'קומות נוספות זמינות', moreL: 'דירות נוספות זמינות',
       fl: function (f) { return f === 0 ? 'קרקע' : String(f); },
@@ -803,7 +803,7 @@
         var on = picked();
         bar.hidden = !on.length; if (!on.length) return;
         var url = location.origin + location.pathname + '?type=' + on.map(typeKey).join(',');
-        var msg = T.agMsg(pname, on.length) + '\n' + on.map(function (id) { return '• ' + titleOf(id); }).join('\n') + '\n' + url;
+        var msg = T.agMsg(pname, on.length) + '\n\n' + on.map(function (id) { return '• ' + titleOf(id); }).join('\n') + '\n\n' + url;
         bar.innerHTML = '<span class="l">' + T.agN(on.length) + '</span><b class="n">' + on.length + ' ✓</b><a class="w" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(msg) + '">WhatsApp</a>' +
           '<button type="button" class="c">' + T.agCopy + '</button><button type="button" class="x" aria-label="' + T.agClr + '" title="' + T.agClr + '">×</button>';
         bar.querySelector('.c').onclick = function () {
