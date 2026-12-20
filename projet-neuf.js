@@ -345,7 +345,10 @@
   };
   function shi(k) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + SHI[k] + '</svg>'; }
   // Lien direct vers un appartement type : ?type=<8 premiers caractères de l'identifiant> (stable, indépendant de la langue)
-  function typeKey(id) { return String(id || '').replace(/-/g, '').slice(0, 8); }
+  // Identifiant aléatoire (UUID) : ses 8 premiers caractères suffisent. Identifiant lisible (« promenade-by18-a ») : on le garde entier,
+  // car les types d'un même projet commencent tous pareil.
+  var UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-/i;
+  function typeKey(id) { id = String(id || ''); return UUID.test(id) ? id.replace(/-/g, '').slice(0, 8) : id; }
   function typeUrl(id) { return location.origin + location.pathname + '?type=' + typeKey(id); }
   function typeShare(title, id) {
     var url = typeUrl(id), txt = encodeURIComponent(title + ' | AXIHOME\n' + url);
@@ -525,12 +528,12 @@
     if (typos.length) {
       h += '<section id="axp-typos"><h2>' + T.apts + '</h2>' + uline();
       var minP = Math.min.apply(null, typos.map(function (t) { return t.priceFrom || Infinity; }));
-      var chip = function (f, on, n, s, pr) {
-        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"><span class="n">' + n + '</span>' +
+      var chip = function (f, on, n, s, pr, t) {
+        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"' + (t ? ' data-r="' + esc(t.rooms || '') + '" data-a="' + esc(t.interiorAreaMin || '') + '"' : '') + '><span class="n">' + n + '</span>' +
           (s ? '<span class="s">' + s + '</span>' : '') + (pr ? '<span class="p">' + T.dès + short(pr) + '</span>' : '') + '</button>';
       };
       h += '<div class="chips">' + chip('all', true, T.allApts, T.nTypes(typos.length), isFinite(minP) ? minP : 0) + typos.map(function (t) {
-        return chip(t._id, false, esc(t.title), t.interiorAreaMin ? esc(t.interiorAreaMin) + T.m2 + T.liv : '', t.priceFrom);
+        return chip(t._id, false, esc(t.title), t.interiorAreaMin ? esc(t.interiorAreaMin) + T.m2 + T.liv : '', t.priceFrom, t);
       }).join('') + '</div>';
       typos.forEach(function (t, n) {
         var slides = [];
@@ -730,11 +733,24 @@
       var x = e.target; if (x && x.hasAttribute && x.hasAttribute('data-int')) setInt(x.getAttribute('data-int'), x.checked);
     });
     // Lien direct ?type=… : un ou plusieurs appartements types (?type=k1,k2), affichés seuls, puis défilement jusqu'à eux
-    var want = ((location.search.match(/[?&]type=([0-9a-z,%-]+)/i) || [])[1] || '').replace(/%2C/gi, ',').split(',')
-      .map(function (k) { return k.replace(/-/g, '').toLowerCase().slice(0, 8); }).filter(function (k) { return k.length >= 6; }).slice(0, 20);
-    var hits = [].filter.call(chips, function (c) {
-      var f = c.getAttribute('data-f'), k = typeKey(f).toLowerCase();
-      return f !== 'all' && want.some(function (w) { return k.indexOf(w) === 0; });
+    // Paramètres : ?type=<clé>[,<clé>] (identifiant du type) et ?apt=4p108[,5p121] (pièces + surface, depuis le tableau interne).
+    var qp = function (n) { var m = location.search.match(new RegExp('[?&]' + n + '=([^&#]+)')); return m ? decodeURIComponent(m[1]).split(',').slice(0, 20) : []; };
+    var want = qp('type').map(function (k) { return k.trim().toLowerCase(); }).filter(Boolean);
+    var apts = qp('apt').map(function (k) { var m = k.trim().toLowerCase().replace(/,/g, '.').match(/^(\d+(?:\.\d)?)p(\d+(?:\.\d+)?)/); return m && { r: +m[1], a: +m[2] }; }).filter(Boolean);
+    var tchips = [].filter.call(chips, function (c) { return c.getAttribute('data-f') !== 'all'; });
+    var hits = tchips.filter(function (c) {
+      var f = c.getAttribute('data-f'), fl = f.toLowerCase(), k = typeKey(f).toLowerCase();
+      return want.some(function (w) { return w === fl || w === k; });
+    });
+    // ?apt : même nombre de pièces et surface à 1,5 m² près ; sinon le type du même nombre de pièces à la surface la plus proche (10 % max)
+    apts.forEach(function (q) {
+      var same = tchips.filter(function (c) { return +c.getAttribute('data-r') === q.r; });
+      var near = same.filter(function (c) { return Math.abs(+c.getAttribute('data-a') - q.a) <= 1.5; });
+      if (!near.length && same.length) {
+        var best = same.reduce(function (m, c) { return Math.abs(+c.getAttribute('data-a') - q.a) < Math.abs(+m.getAttribute('data-a') - q.a) ? c : m; });
+        if (Math.abs(+best.getAttribute('data-a') - q.a) <= q.a * 0.1) near = [best];
+      }
+      near.forEach(function (c) { if (hits.indexOf(c) < 0) hits.push(c); });
     });
     // Types sélectionnés : pastilles colorées « Pour vous » placées en premier, leurs fiches affichées en tête,
     // les autres restent affichées ensuite.
