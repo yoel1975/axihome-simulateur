@@ -9,11 +9,17 @@
   var API = 'https://www.wixapis.com';
   var SIM = 'https://simulateur.axihome.co.il/';
   // Mode « envoi » pour l'agence : ?envoi=1 l'active dans ce navigateur (gardé), ?envoi=0 le retire. Invisible pour les clients.
-  var AG = false;
+  var AG = false, ev;
   try {
-    var ev = (location.search.match(/[?&]envoi=([01])/) || [])[1];
+    ev = (location.search.match(/[?&]envoi=([01])/) || [])[1];
     if (ev === '1') localStorage.setItem('axiAgent', '1'); else if (ev === '0') localStorage.removeItem('axiAgent');
     AG = localStorage.getItem('axiAgent') === '1';
+  } catch (e) {}
+  if (ev === '1') AG = true;
+  // On retire ?envoi= de l'adresse affichée : une adresse recopiée depuis le navigateur ne doit jamais l'envoyer à un client
+  if (ev) try {
+    var cleanQ = location.search.replace(/([?&])envoi=[01](&|$)/, function (m, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
+    history.replaceState(history.state, '', location.pathname + cleanQ + location.hash);
   } catch (e) {}
 
   // Textes fixes de la page dans les 3 langues (les textes du projet viennent du CMS, voir tr()).
