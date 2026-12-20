@@ -1,0 +1,212 @@
+{
+ "project": {
+  "en": {
+   "title": "New development Bat Yam, 50 m from the promenade: 3-bed to penthouse",
+   "metaDescription": "New development in Bat Yam, 50 m from the seafront promenade: 9-floor boutique building under construction, apartments for sale to penthouses, 15/85 payment.",
+   "subtitle": "In Bat Yam, 50 m from the seafront promenade and 200 m from the light rail: a new 9-floor boutique building under construction, from 3-bedroom apartments to penthouses, delivery in about 2 years",
+   "cityLine": "BAT YAM · SEAFRONT",
+   "badge": "New development · Under construction · 15/85 payment",
+   "address": "Seafront, Bat Yam",
+   "priceFromDisplay": "⁦3 470 000 ₪⁩",
+   "priceNote": "Price incl. VAT",
+   "deliveryDisplay": "About 2 years (developer's estimate)",
+   "progressDisplay": "Under construction",
+   "floorsDisplay": "9-floor boutique building",
+   "unitsDisplay": "2 to 3 apartments per floor, penthouses on the 9th",
+   "typologiesDisplay": "3 and 4 bedrooms and penthouses",
+   "pricingDisplay": "15% / 85% on delivery, no indexation",
+   "pay1Title": "15/85 payment, no indexation",
+   "pay1Text": "15% on signing and 85% on handover of the keys, with no indexation to the construction index: the signed price does not move until delivery.",
+   "pay2Title": "Guarantees",
+   "pay2Text": "All prices include VAT; every payment is covered by a bank guarantee (Sale Law).",
+   "description": "This new development in Bat Yam is a 9-floor boutique building under construction, 50 m from the seafront promenade and 200 m from the light rail. The apartments on offer range from 3 bedrooms to penthouses, several with a sea view. A rare feature in Bat Yam: the rear façade also faces a street rather than the back of other buildings, so even the rear apartments open onto a street. Delivery is expected in about 2 years, with only 15% on signing and 85% on delivery, with no indexation.",
+   "locationText": "On the Bat Yam seafront, 50 m from the promenade (tayelet) and the beach, and about 200 m from a light rail station (Red Line) to reach Jaffa and Tel Aviv without a car. Shops, cafés and city-centre services are within walking distance.",
+   "neighborhoodText": "The Bat Yam seafront is being transformed: a new promenade, new buildings, cafés and restaurants facing the beach. Life follows the rhythm of the sea, a few minutes from Tel Aviv.",
+   "amenities": "• New 9-floor boutique building\n• Front and rear façades on streets\n• Robotic underground parking, pre-wired for electric-car charging\n• Carefully designed entrance lobby (large tiles, wood cladding)\n• Elevator with Shabbat mode\n• VRF central air conditioning, smart-home pre-installation (lighting, shutters, air conditioning, water heater)",
+   "opinion": "Counting balconies and terraces at half, the apartments come to about 33,000 to 36,200 ₪/m² and the penthouses to about 38,700 to 40,700 ₪/m², at the upper end of new developments in Bat Yam, which the promenade 50 m away explains. The 3-bedroom penthouse with terrace and jacuzzi is even priced below the 4-bedroom apartment on floors 5 to 8 (5,150,000 versus 5,250,000 ₪ minimum). The 15/85 payment with no indexation, with delivery in about 2 years, keeps the outlay before handover very low; we advise checking the view from each floor with us.",
+   "g1Title": "Bank guarantee",
+   "g1Text": "Each of your payments is covered by a bank guarantee (Sale Law).",
+   "g2Title": "Delivery",
+   "g2Text": "About 2 years (developer's estimate).",
+   "g3Title": "Late-delivery compensation",
+   "g3Text": "Beyond 60 days of delay on the contract delivery date, the developer pays you each month 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Post-delivery warranties",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of warranty.",
+   "guaranteesShort": "On every payment\nAbout 2 years\nSet by law\n1 to 7 years, then 3 years",
+   "titreLong": "Bat Yam seafront — new 9-floor boutique building under construction 50 m from the promenade and 200 m from the light rail, from 3-bedroom apartments to penthouses, delivery in about 2 years, 15/85 payment with no indexation",
+   "galleryTitles": [
+    "The 9-floor boutique building from the street, developer's render (the promise)",
+    "The building in its neighbourhood, with the sea and the promenade behind, developer's render",
+    "The balconies facing the sunset over the sea, developer's render"
+   ]
+  },
+  "he": {
+   "title": "פרויקט חדש בבת ים, 50 מ' מהטיילת: מ-4 חדרים ועד פנטהאוז",
+   "metaDescription": "פרויקט חדש בבת ים, 50 מ' מטיילת החוף: בניין בוטיק בן 9 קומות בבנייה, דירות 4 ו-5 חדרים ופנטהאוזים עם נוף לים, תשלום 15/85 ללא הצמדה.",
+   "subtitle": "בבת ים, 50 מ' מטיילת החוף ו-200 מ' מהרכבת הקלה: בניין בוטיק חדש בן 9 קומות בבנייה, מ-4 חדרים ועד פנטהאוז, מסירה בעוד כשנתיים",
+   "cityLine": "בת ים · קו הים",
+   "badge": "פרויקט חדש · בבנייה · תשלום 15/85",
+   "address": "קו הים, בת ים",
+   "priceFromDisplay": "⁦3 470 000 ₪⁩",
+   "priceNote": "המחיר כולל מע\"מ",
+   "deliveryDisplay": "כשנתיים (הערכת היזם)",
+   "progressDisplay": "בבנייה",
+   "floorsDisplay": "בניין בוטיק בן 9 קומות",
+   "unitsDisplay": "2 עד 3 דירות בקומה, פנטהאוזים בקומה 9",
+   "typologiesDisplay": "4 ו-5 חדרים ופנטהאוזים",
+   "pricingDisplay": "15% / 85% במסירה, ללא הצמדה",
+   "pay1Title": "תשלום 15/85 ללא הצמדה",
+   "pay1Text": "15% בחתימה ו-85% במסירת המפתח, ללא הצמדה למדד תשומות הבנייה: המחיר שנחתם לא משתנה עד המסירה.",
+   "pay2Title": "ערבויות",
+   "pay2Text": "כל המחירים כוללים מע\"מ; כל תשלום מגובה בערבות בנקאית (חוק המכר).",
+   "description": "הפרויקט החדש בבת ים הוא בניין בוטיק בן 9 קומות בבנייה, 50 מ' מטיילת החוף ו-200 מ' מהרכבת הקלה. הדירות המוצעות הן מ-4 חדרים ועד פנטהאוז, חלקן עם נוף לים. ייחוד נדיר בבת ים: גם החזית האחורית פונה לרחוב ולא לגב של בניינים אחרים, כך שגם הדירות האחוריות פונות לרחוב. המסירה צפויה בעוד כשנתיים, עם 15% בלבד בחתימה ו-85% במסירה, ללא הצמדה.",
+   "locationText": "בקו הים של בת ים, 50 מ' מהטיילת ומהחוף, וכ-200 מ' מתחנת הרכבת הקלה (הקו האדום) ליפו ולתל אביב בלי רכב. חנויות, בתי קפה ושירותי מרכז העיר במרחק הליכה.",
+   "neighborhoodText": "קו הים של בת ים עובר התחדשות: טיילת חדשה, בניינים חדשים, בתי קפה ומסעדות מול החוף. חיים בקצב של הים, דקות מתל אביב.",
+   "amenities": "• בניין בוטיק חדש בן 9 קומות\n• חזית קדמית ואחורית לרחוב\n• חניון תת-קרקעי רובוטי, עם הכנה לטעינת רכב חשמלי\n• לובי כניסה מעוצב (אריחים גדולים, חיפוי עץ)\n• מעלית עם מצב שבת\n• מיזוג מרכזי VRF, הכנה לבית חכם (תאורה, תריסים, מיזוג, דוד)",
+   "opinion": "כשהמרפסות והגגות נספרים בחצי, הדירות יוצאות כ-33,000 עד 36,200 ₪ למ\"ר והפנטהאוזים כ-38,700 עד 40,700 ₪ למ\"ר, בחלק העליון של טווח הפרויקטים החדשים בבת ים, מה שמוסבר בטיילת במרחק 50 מ'. הפנטהאוז בן 4 החדרים עם המרפסת והג'קוזי אף מוצע בפחות מדירת 5 החדרים בקומות 5 עד 8 (5,150,000 לעומת 5,250,000 ₪ לפחות). תשלום 15/85 ללא הצמדה, עם מסירה בעוד כשנתיים, מצמצם מאוד את ההוצאה לפני קבלת המפתח; מומלץ לבדוק איתנו את הנוף מכל קומה.",
+   "g1Title": "ערבות בנקאית",
+   "g1Text": "כל אחד מהתשלומים שלכם מגובה בערבות בנקאית (חוק המכר).",
+   "g2Title": "מסירה",
+   "g2Text": "כשנתיים (הערכת היזם).",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "מעבר ל-60 ימי איחור במועד המסירה שבחוזה, היזם משלם לכם מדי חודש פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "guaranteesShort": "על כל תשלום\nכשנתיים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
+   "titreLong": "קו הים של בת ים — בניין בוטיק חדש בן 9 קומות בבנייה, 50 מ' מהטיילת ו-200 מ' מהרכבת הקלה, מ-4 חדרים ועד פנטהאוז, מסירה בעוד כשנתיים, תשלום 15/85 ללא הצמדה",
+   "galleryTitles": [
+    "בניין הבוטיק בן 9 הקומות מהרחוב, הדמיית היזם (ההבטחה)",
+    "הבניין בשכונה, עם הים והטיילת ברקע, הדמיית היזם",
+    "המרפסות מול השקיעה בים, הדמיית היזם"
+   ]
+  }
+ },
+ "typologies": {
+  "promenade-by18-a": {
+   "en": {
+    "title": "3-bedroom of 94 m² with a 22 m² balcony",
+    "floorsDisplay": "1st to 4th floor · price by floor",
+    "parking": "East, west and south facing · Covered balcony of about 9.45 × 2.25 m along the living room and master bedroom · Living room with dining area and open kitchen · Master suite with shower room · 2 other bedrooms including the mamad (safe room) · Bathroom with bathtub · Laundry niche",
+    "exteriorLabel": "Balcony",
+    "priceType": "From",
+    "galleryTitles": [
+     "Interior, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 4 חדרים, 94 מ\"ר עם מרפסת 22 מ\"ר",
+    "floorsDisplay": "קומות 1 עד 4 · המחיר לפי הקומה",
+    "parking": "כיווני אוויר מזרח, מערב ודרום · מרפסת שמש מקורה של כ-9.45 × 2.25 מ' לאורך הסלון וחדר ההורים · סלון עם פינת אוכל ומטבח פתוח · סוויטת הורים עם חדר רחצה · 2 חדרים נוספים כולל ממ\"ד · חדר רחצה עם אמבטיה · מסתור כביסה",
+    "exteriorLabel": "מרפסת",
+    "priceType": "החל מ-",
+    "galleryTitles": [
+     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "promenade-by18-c": {
+   "en": {
+    "title": "Sea-view 3-bedroom of 107 m² with a 38 m² balcony",
+    "floorsDisplay": "1st to 4th floor · price by floor",
+    "parking": "Sea view · East, west and north facing · Large L-shaped covered balcony of about 38 m² on the north and west façades · Living room about 5.40 m wide, kitchen with island and dining area · Master suite with shower room · 2 other bedrooms including the mamad (safe room) · Bathroom with bathtub · Laundry niche",
+    "exteriorLabel": "Balcony",
+    "priceType": "From",
+    "galleryTitles": [
+     "Interior, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 4 חדרים עם נוף לים, 107 מ\"ר עם מרפסת 38 מ\"ר",
+    "floorsDisplay": "קומות 1 עד 4 · המחיר לפי הקומה",
+    "parking": "נוף לים · כיווני אוויר מזרח, מערב וצפון · מרפסת שמש מקורה גדולה בצורת L של כ-38 מ\"ר בחזית הצפונית והמערבית · סלון ברוחב כ-5.40 מ', מטבח עם אי ופינת אוכל · סוויטת הורים עם חדר רחצה · 2 חדרים נוספים כולל ממ\"ד · חדר רחצה עם אמבטיה · מסתור כביסה",
+    "exteriorLabel": "מרפסת",
+    "priceType": "החל מ-",
+    "galleryTitles": [
+     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "promenade-by18-d": {
+   "en": {
+    "title": "4-bedroom of 128 m² with a 22 m² balcony",
+    "floorsDisplay": "5th to 8th floor · price by floor",
+    "parking": "East, west and south facing · Covered balcony of about 22 m² along the living room · Living room with dining area, kitchen separated by a counter · Master suite with shower room · 3 other bedrooms including the mamad (safe room) · Bathroom with bathtub · Laundry niche",
+    "exteriorLabel": "Balcony",
+    "priceType": "From"
+   },
+   "he": {
+    "title": "דירת 5 חדרים, 128 מ\"ר עם מרפסת 22 מ\"ר",
+    "floorsDisplay": "קומות 5 עד 8 · המחיר לפי הקומה",
+    "parking": "כיווני אוויר מזרח, מערב ודרום · מרפסת שמש מקורה של כ-22 מ\"ר לאורך הסלון · סלון עם פינת אוכל, מטבח מופרד בדלפק · סוויטת הורים עם חדר רחצה · 3 חדרים נוספים כולל ממ\"ד · חדר רחצה עם אמבטיה · מסתור כביסה",
+    "exteriorLabel": "מרפסת",
+    "priceType": "החל מ-"
+   }
+  },
+  "promenade-by18-e": {
+   "en": {
+    "title": "Sea-view 4-bedroom of 126 m² with a 38 m² balcony",
+    "floorsDisplay": "5th to 8th floor · price by floor",
+    "parking": "Sea view · East, west and north facing · Large L-shaped covered balcony of about 38 m² (14 m long on the north side) · Living room about 5.40 m wide, kitchen with island and dining area · Master suite with shower room · 3 other bedrooms including the mamad (safe room) · Bathroom with bathtub and guest toilet · Laundry niche",
+    "exteriorLabel": "Balcony",
+    "priceType": "From",
+    "galleryTitles": [
+     "Interior, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 5 חדרים עם נוף לים, 126 מ\"ר עם מרפסת 38 מ\"ר",
+    "floorsDisplay": "קומות 5 עד 8 · המחיר לפי הקומה",
+    "parking": "נוף לים · כיווני אוויר מזרח, מערב וצפון · מרפסת שמש מקורה גדולה בצורת L של כ-38 מ\"ר (14 מ' אורך בצד הצפוני) · סלון ברוחב כ-5.40 מ', מטבח עם אי ופינת אוכל · סוויטת הורים עם חדר רחצה · 3 חדרים נוספים כולל ממ\"ד · חדר רחצה עם אמבטיה ושירותי אורחים · מסתור כביסה",
+    "exteriorLabel": "מרפסת",
+    "priceType": "החל מ-",
+    "galleryTitles": [
+     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "promenade-by18-f": {
+   "en": {
+    "title": "Sea-view 3-bedroom penthouse of 104 m² with a 45 m² terrace and jacuzzi",
+    "floorsDisplay": "9th floor · top floor",
+    "parking": "Sea view · East, west and south facing · Open-air terrace of about 45 m² on the west and south façades, with a jacuzzi (as shown on the developer's plan) · Small private balcony in front of the master bedroom · Living room about 7.60 m wide, open kitchen with dining area · Master suite with shower room · 2 other bedrooms including the mamad (safe room) · Bathroom with bathtub",
+    "exteriorLabel": "Terrace",
+    "priceType": "From",
+    "galleryTitles": [
+     "Terrace with jacuzzi facing the sea, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים עם נוף לים, 104 מ\"ר עם מרפסת גג 45 מ\"ר וג'קוזי",
+    "floorsDisplay": "קומה 9 · הקומה העליונה",
+    "parking": "נוף לים · כיווני אוויר מזרח, מערב ודרום · מרפסת שמש לא מקורה של כ-45 מ\"ר בחזית המערבית והדרומית, עם ג'קוזי (לפי תוכנית היזם) · מרפסת קטנה פרטית מול חדר ההורים · סלון ברוחב כ-7.60 מ', מטבח פתוח עם פינת אוכל · סוויטת הורים עם חדר רחצה · 2 חדרים נוספים כולל ממ\"ד · חדר רחצה עם אמבטיה",
+    "exteriorLabel": "מרפסת גג",
+    "priceType": "החל מ-",
+    "galleryTitles": [
+     "מרפסת עם ג'קוזי מול הים, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "promenade-by18-g": {
+   "en": {
+    "title": "Sea-view 4-bedroom penthouse of 125 m² with a 68 m² terrace and jacuzzi",
+    "floorsDisplay": "9th floor · top floor",
+    "parking": "Sea view · East, west and north facing · L-shaped open-air terrace of about 68 m² (nearly 14 m long on the north side) with a jacuzzi (as shown on the developer's plan) · Living room about 8.70 m deep, kitchen with island and dining area · Master suite with shower room · 3 other bedrooms including the mamad (safe room) · Bathroom with bathtub, guest toilet · Laundry niche",
+    "exteriorLabel": "Terrace",
+    "priceType": "From",
+    "galleryTitles": [
+     "Interior, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 5 חדרים עם נוף לים, 125 מ\"ר עם מרפסת גג 68 מ\"ר וג'קוזי",
+    "floorsDisplay": "קומה 9 · הקומה העליונה",
+    "parking": "נוף לים · כיווני אוויר מזרח, מערב וצפון · מרפסת שמש לא מקורה בצורת L של כ-68 מ\"ר (כמעט 14 מ' אורך בצד הצפוני) עם ג'קוזי (לפי תוכנית היזם) · סלון בעומק כ-8.70 מ', מטבח עם אי ופינת אוכל · סוויטת הורים עם חדר רחצה · 3 חדרים נוספים כולל ממ\"ד · חדר רחצה עם אמבטיה, שירותי אורחים · מסתור כביסה",
+    "exteriorLabel": "מרפסת גג",
+    "priceType": "החל מ-",
+    "galleryTitles": [
+     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  }
+ }
+}
