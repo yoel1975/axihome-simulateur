@@ -40,7 +40,7 @@
       lots: 'Obtenir plus d\'infos et les lots disponibles', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent ?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
-      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return p + ' : ' + (n > 1 ? 'les ' + n + ' appartements que j\'ai sélectionnés' : 'l\'appartement que j\'ai sélectionné') + ' pour vous'; }, agClr: 'Vider',
+      close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return 'Nous avons sélectionné pour vous ' + (n > 1 ? n + ' appartements types' : '1 appartement type') + ' dans le projet suivant : ' + p; }, agCopy: 'Copier le message', agCopied: 'Message copié', agClr: 'Vider',
       short: function (n) { return (n / 1e6).toFixed(2).replace('.', ',') + ' M₪'; }, m2: ' m²',
       moreF: 'Autres étages disponibles', moreL: 'Plusieurs lots disponibles',
       fl: function (f) { return f === 0 ? 'RDC' : f < 0 ? 'Niveau ' + f : f === 1 ? '1er' : f + 'e'; },
@@ -63,7 +63,7 @@
       lots: 'Get more info and available units', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
-      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return p + ': ' + (n > 1 ? 'the ' + n + ' apartments' : 'the apartment') + ' I selected for you'; }, agClr: 'Clear',
+      close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return 'We have selected ' + (n > 1 ? n + ' apartment types' : '1 apartment type') + ' for you in the following project: ' + p; }, agCopy: 'Copy message', agCopied: 'Message copied', agClr: 'Clear',
       short: function (n) { return (n / 1e6).toFixed(2) + ' M₪'; }, m2: ' m²',
       moreF: 'Other floors available', moreL: 'More units available',
       fl: function (f) { if (f === 0) return 'Ground'; if (f < 0) return 'Level ' + f; var m = f % 100; return f + (m > 10 && m < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][f % 10] || 'th'); },
@@ -86,7 +86,7 @@
       lots: 'לפרטים נוספים ודירות פנויות', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
-      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return p + ': ' + (n > 1 ? n + ' הדירות' : 'הדירה') + ' שבחרתי עבורכם'; }, agClr: 'ניקוי',
+      close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return 'בחרנו עבורכם ' + (n > 1 ? n + ' דירות' : 'דירה אחת') + ' בפרויקט הבא: ' + p; }, agCopy: 'העתקת ההודעה', agCopied: 'ההודעה הועתקה', agClr: 'ניקוי',
       short: function (n) { return (n / 1e6).toFixed(2) + ' מיליון ₪'; }, m2: ' מ\"ר',
       moreF: 'קומות נוספות זמינות', moreL: 'דירות נוספות זמינות',
       fl: function (f) { return f === 0 ? 'קרקע' : String(f); },
@@ -589,7 +589,6 @@
         h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">' + esc(T.sim(noun)) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-int-id="' + esc(t._id) + '" data-msg="' + esc(T.lotsMsg(name, t.title, t.typeLetter || '')) + '">' + T.lots + '</a></div>';
         h += typeShare(name + ' · ' + t.title, t._id);
-        if (AG) h += '<label class="ag"><input type="checkbox" data-ag="' + esc(t._id) + '" data-t="' + esc(t.title) + '"><span>' + T.agAdd + '</span></label>';
         h += '</div></div>';
       });
       h += '<div class="more"' + (typos.length > 3 ? '' : ' hidden') + '><button type="button">' + T.more(typos.length - 3) + '</button></div>';
@@ -713,10 +712,12 @@
       var st = load(), x = mine[id];
       if (on && x) st[id] = { p: pFr, u: pUrl, l: x.getAttribute('data-fr'), d: pLoc + ' – ' + x.getAttribute('data-loc'), t: Date.now() };
       else delete st[id];
-      save(st); refresh();
+      // Mode envoi (agence) : les cases servent à préparer l'envoi, rien n'est gardé dans le navigateur
+      if (!AG) save(st);
+      refresh();
     };
     // État au chargement : cases déjà cochées lors d'une visite précédente
-    (function () { var st = load(); for (var k in mine) if (st[k]) root.querySelectorAll('input[data-int]').forEach(function (x) { if (x.getAttribute('data-int') === k) x.checked = true; }); save(st); refresh(); })();
+    if (!AG) (function () { var st = load(); for (var k in mine) if (st[k]) root.querySelectorAll('input[data-int]').forEach(function (x) { if (x.getAttribute('data-int') === k) x.checked = true; }); save(st); refresh(); })();
     root.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('[data-rm]');
       if (!b) return;
@@ -786,24 +787,33 @@
       // Wix peut encore bouger la page juste après le chargement : on recale deux fois
       setTimeout(go, 300); setTimeout(go, 1500);
     }
-    // Mode envoi (agence) : cases « Ajouter à l'envoi » + barre avec WhatsApp / copier le lien de la sélection
+    // Mode envoi (agence) : les cases « m'intéresse » alimentent une barre avec WhatsApp / copier le lien de la sélection
     if (AG) {
       var bar = document.createElement('div'); bar.className = 'axp-ag'; bar.hidden = true; if (RTL) bar.setAttribute('dir', 'rtl');
       bar.style.fontFamily = getComputedStyle(root).fontFamily; document.body.appendChild(bar);
       var pname = (((root.querySelector('h1') || {}).textContent) || document.title.split(' | ')[0]).split(' — ')[0];
-      var upd = function () {
-        var on = [].filter.call(root.querySelectorAll('input[data-ag]'), function (x) { return x.checked; });
-        bar.hidden = !on.length; if (!on.length) return;
-        var url = location.origin + location.pathname + '?type=' + on.map(function (x) { return typeKey(x.getAttribute('data-ag')); }).join(',');
-        var msg = T.agMsg(pname, on.length) + '\n' + on.map(function (x) { return '• ' + x.getAttribute('data-t'); }).join('\n') + '\n' + url;
-        bar.innerHTML = '<span class="l">' + T.agN(on.length) + '</span><b class="n">' + on.length + ' ✓</b><a class="w" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(msg) + '">WhatsApp</a>' +
-          '<button type="button" class="c">' + T.copy + '</button><button type="button" class="x" aria-label="' + T.agClr + '" title="' + T.agClr + '">×</button>';
-        bar.querySelector('.c').onclick = function () {
-          var b = this; if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { b.textContent = T.copied; setTimeout(upd, 2000); }, function () {});
-        };
-        bar.querySelector('.x').onclick = function () { root.querySelectorAll('input[data-ag]').forEach(function (x) { x.checked = false; }); upd(); };
+      // Une seule série de cases : « Cet appartement m'intéresse » (fiche) et « Quels appartements vous intéressent ? » (formulaire)
+      var picked = function () {
+        var ids = [];
+        root.querySelectorAll('input[data-int]').forEach(function (x) { var id = x.getAttribute('data-int'); if (x.checked && ids.indexOf(id) < 0) ids.push(id); });
+        return ids;
       };
-      root.addEventListener('change', function (e) { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-ag')) upd(); });
+      var titleOf = function (id) { var c = root.querySelector('.typo[data-id="' + id + '"] h3'); return c ? c.textContent : id; };
+      var upd = function () {
+        var on = picked();
+        bar.hidden = !on.length; if (!on.length) return;
+        var url = location.origin + location.pathname + '?type=' + on.map(typeKey).join(',');
+        var msg = T.agMsg(pname, on.length) + '\n' + on.map(function (id) { return '• ' + titleOf(id); }).join('\n') + '\n' + url;
+        bar.innerHTML = '<span class="l">' + T.agN(on.length) + '</span><b class="n">' + on.length + ' ✓</b><a class="w" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(msg) + '">WhatsApp</a>' +
+          '<button type="button" class="c">' + T.agCopy + '</button><button type="button" class="x" aria-label="' + T.agClr + '" title="' + T.agClr + '">×</button>';
+        bar.querySelector('.c').onclick = function () {
+          var b = this; if (navigator.clipboard) navigator.clipboard.writeText(msg).then(function () { b.textContent = T.agCopied; setTimeout(upd, 2000); }, function () {});
+        };
+        bar.querySelector('.x').onclick = function () { picked().forEach(function (id) { setInt(id, false); }); upd(); };
+      };
+      root.addEventListener('change', function (e) { if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-int')) upd(); });
+      // « Obtenir plus d'infos » coche aussi le type
+      root.addEventListener('click', function () { setTimeout(upd, 0); });
     }
     // Demandes : défilement vers le formulaire et message pré-rempli
     root.addEventListener('click', function (e) {
