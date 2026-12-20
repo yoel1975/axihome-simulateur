@@ -847,6 +847,21 @@
     var main = document.querySelector('main');
     return main && main.querySelector('section');
   }
+  // La page Wix contient aussi une section native (titre H1 + description reliés au CMS) pour que Google
+  // lise le texte sans JavaScript. Une fois le bloc #axp affiché, on la masque pour éviter le doublon.
+  // Règle CSS par id : elle tient même si Wix réhydrate la page. Si #axp échoue, la section reste visible.
+  function hideNative(titles) {
+    var main = document.querySelector('main'); if (!main) return;
+    var norm = function (s) { return String(s || '').replace(/\s+/g, ' ').trim(); };
+    titles = titles.map(norm).filter(Boolean);
+    var css2 = '';
+    Array.prototype.forEach.call(main.querySelectorAll('section'), function (s) {
+      if (!s.id || s.querySelector('#axp') || s.querySelector('form')) return;
+      var t = norm(s.textContent);
+      if (titles.some(function (x) { return t.indexOf(x) !== -1; })) css2 += '#' + s.id + '{display:none!important}';
+    });
+    if (css2) { var h = document.createElement('style'); h.textContent = css2; document.head.appendChild(h); }
+  }
   function start() {
     if (started) return; var first = anchor(); if (!first) return;
     started = true;
@@ -903,6 +918,7 @@
         root.setAttribute('data-ploc', noPfx(p.title) || SLUG);
         var out = render(p, typos, waA && waA.href);
         root.innerHTML = out.html; root.style.minHeight = ''; root.removeAttribute('aria-busy');
+        hideNative([p.title, p0.title]);
         // Le formulaire natif de la page se place juste après « Recevez le dossier complet »
         wire(root, out.gal);
         if (innerWidth <= 750) {
