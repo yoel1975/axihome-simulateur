@@ -108,9 +108,9 @@
   if (/^simulateur\./.test(location.hostname) || document.getElementById('priceIn')) return;
   function lang() { var m = location.pathname.match(/^\/(en|he)(\/|$)/); return m ? m[1] : 'fr'; }
   // Prix de vente, et loyer de la fiche revente. comp-mwuloewo : prix de la fiche ; comp-mx207aan : liste Wix d'origine.
-  var PRICES = '#axr .price,#axr li>span:last-child,#axl .from b,#axl td.p,#axp .from b,#axp .price b,#axp .chip .p,[id^="comp-mwuloewo"] p,[id^="comp-mx207aan"] p,.axf-rent dd bdi';
+  var PRICES = '#axr .price,#axr li>span:last-child,#axl .from b,#axl td.p,#axp .from b,#axp .price b,#axp .chip .p,#axp .pick .p,[id^="comp-mwuloewo"] p,[id^="comp-mx207aan"] p,.axf-rent dd bdi';
   var SITE_CSS = '[data-axd]::after{content:attr(data-axd);font-weight:400;font-size:max(.6em,13px);color:#4F4F4F;white-space:nowrap;margin-inline-start:.6em;letter-spacing:0}' +
-    '#axp .chip .p[data-axd]::after,.axf-rent dd bdi[data-axd]::after{display:block;margin-inline-start:0;line-height:1.4}' +
+    '#axp .chip .p[data-axd]::after,#axp .pick .p[data-axd]::after,.axf-rent dd bdi[data-axd]::after{display:block;margin-inline-start:0;line-height:1.4}' +
     '#axr li>span[data-axd]:last-child{text-align:end}' +
     '.axd-site{margin-top:14px}[id^="comp-mwuloewo"] .axd-site,#axr .axd-site{margin-bottom:6px}#axr .axd-site{margin-bottom:16px}' +
     '@media (max-width:750px){#axr li>span[data-axd]::after,#axl td.p[data-axd]::after{display:block;margin-inline-start:0}}';
