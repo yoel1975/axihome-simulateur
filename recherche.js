@@ -1,3 +1,10 @@
+// Prix aussi en euro ou en dollar, pages FR et EN (devise.js, partagé avec le simulateur)
+(function () {
+  if (window.AXD || /^\/he(\/|$)/.test(location.pathname)) return;
+  var s = document.createElement('script'); s.src = 'https://simulateur.axihome.co.il/devise.js'; s.async = true;
+  document.head.appendChild(s);
+})();
+
 // Fiches revente : après un changement, Wix peut servir pendant des heures une ancienne copie de la page,
 // sans le code « Fiches revente - nouvelle mise en page ». Ce fichier est chargé partout : il l'installe alors lui-même.
 // Retour à l'ancienne page : retirer ce bloc ET désactiver le code Wix.
