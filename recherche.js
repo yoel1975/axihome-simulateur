@@ -29,14 +29,50 @@
 // Test sans publication : window.AXR_TEST = { mode: 'page' | 'bar', lang: 'fr' | 'en' | 'he' } avant de charger le script.
 // Toutes les pages : les liens vers le simulateur (menu, boutons) s'ouvrent dans la langue de la page (?lang=fr|en|he).
 // Sans ?lang=fr, le simulateur prendrait la langue du navigateur (ex. hébreu) depuis une page française.
-// Accueil (FR/EN/HE), téléphone uniquement : la photo du haut (élément Wix #comp-mpavwxrz) prend toute la largeur
-// de l'écran, sans marges ni coins arrondis. Ordinateur et tablette inchangés.
+// Accueil (FR/EN/HE) : photo du haut (Wix #comp-mpavwxrz) sur toute la largeur de l'écran, voile bordeaux à droite,
+// texte de l'ancienne carte (#comp-mozjcjtc : titre H1, texte, 3 points) et bouton (#comp-mpctth2v) posés sur le voile.
+// Téléphone : photo entière en haut, qui se fond dans le bordeaux ; texte et bouton dessous.
+// Uniquement du style : les textes et le texte alternatif restent ceux de Wix. Retour arrière : retirer ce bloc.
 (function () {
-  if (document.getElementById('ax-hero-mobile')) return;
+  if (document.getElementById('ax-hero')) return;
+  var SEC = '#comp-mozj86di', BOX = SEC + ' .comp-mozj86di-container', IMG = '#comp-mpavwxrz', CARD = '#comp-mozjcjtc',
+    IN = '#comp-mozjcjtf', H = '#comp-mozjcjy2', P = '#comp-mpaw5fx4', LI = '#comp-mpawhrjp', BTN = '#comp-mpctth2v';
+  function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
   var st = document.createElement('style');
-  st.id = 'ax-hero-mobile';
-  st.textContent = '@media (max-width:767px){#comp-mpavwxrz{width:100%!important;margin-left:0!important;margin-right:0!important;--border-radius:0px!important}' +
-    '#comp-mpavwxrz [class*="_image3_"]{border-radius:0!important}}';
+  st.id = 'ax-hero';
+  st.textContent = [
+    r(SEC, '--w:clamp(330px,35vw,560px);--pad:max(5vw,calc((100vw - 1600px)/2));background:#4A1219;'),
+    r(BOX, 'position:static;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:30px;box-sizing:border-box;width:100%;max-width:none;margin:0;min-height:clamp(560px,calc(100vh - 236px),56.25vw);padding:44px var(--pad) 44px 24px;'),
+    r(BOX + '>*', 'order:1;align-self:flex-end;'),
+    r(BTN + ',' + BOX + '>:has(' + BTN + ')', 'order:2;align-self:flex-end;'),
+    r(IMG, 'position:absolute;inset:0;width:100%;max-width:none;height:100%;min-height:0;margin:0;z-index:0;--border-radius:0px;'),
+    r(IMG + ' [class*="_image3_"],' + IMG + ' [class*="_imageLayer_"],' + IMG + ' wow-image', 'width:100%;height:100%;border-radius:0;'),
+    r(IMG + ' img', 'width:100%;height:100%;object-fit:cover;object-position:50% 55%;'),
+    IMG + '::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(74,18,25,.93) 0,rgba(74,18,25,.88) calc(var(--pad) + var(--w)*.75),rgba(74,18,25,.82) calc(var(--pad) + var(--w)),rgba(74,18,25,.66) calc(var(--pad) + var(--w) + 5vw),rgba(74,18,25,.42) calc(var(--pad) + var(--w) + 11vw),rgba(74,18,25,.2) calc(var(--pad) + var(--w) + 17vw),rgba(74,18,25,.06) calc(var(--pad) + var(--w) + 23vw),rgba(74,18,25,0) calc(var(--pad) + var(--w) + 29vw))}',
+    r(CARD, 'position:relative;z-index:1;width:var(--w);max-width:100%;height:auto;min-height:0;margin:0;'),
+    r(IN, 'display:flex;flex-direction:column;gap:22px;width:100%;height:auto;min-height:0;padding:0;'),
+    r(SEC + '>[class*="_backgroundLayer_"],' + IN + '>[class*="_backgroundLayer_"]', 'display:none;'),
+    r([H, P, LI].join(','), 'position:relative;width:100%;height:auto;min-height:0;margin:0;'),
+    r(H + ' h1', 'color:#fff;font-size:clamp(30px,2.75vw,48px);line-height:1.14;'),
+    r(P + ' p', 'color:#fff;font-size:clamp(17px,1.3vw,21px);line-height:1.5;'),
+    r(LI + ' p', 'color:#fff;font-size:clamp(16px,1.15vw,19px);line-height:1.75;'),
+    r(BTN, 'position:relative;z-index:1;inset:auto;width:var(--w);max-width:100%;height:52px;min-height:0;margin:0;background:#F5EBE9;border-color:#F5EBE9;color:#7A1A10;'),
+    r(BTN + ' [class*="_label_"]', 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:0 18px 0 54px;color:#7A1A10;font-size:17px;line-height:1.2;white-space:nowrap;'),
+    r(BTN + ' svg,' + BTN + ' svg *', 'fill:#7A1A10;opacity:1;'),
+    r(BTN + ' [class*="_icon_"],' + BTN + ' svg', 'width:40px;height:40px;opacity:1;'),
+    r(BTN + ' [class*="_icon_"]', 'position:absolute;left:6px;top:50%;margin:0;transform:translateY(-50%);'),
+    r('html[lang="he"] ' + BTN + ' svg', 'transform:scaleX(-1);'),
+    '@media (max-width:767px){' + [
+      r(BOX, 'display:flex;align-items:stretch;justify-content:flex-start;gap:26px;min-height:0;padding:calc(66vw + 14px) 24px 34px;'),
+      r(IMG, 'inset:0 0 auto 0;height:66vw;'),
+      IMG + '::after{background:linear-gradient(to top,#4A1219 0,rgba(74,18,25,.55) 14%,rgba(74,18,25,0) 38%)}',
+      r(CARD + ',' + BTN, 'width:100%;'),
+      r(IN, 'gap:16px;'),
+      r(H + ' h1', 'font-size:28px;line-height:1.18;'),
+      r(P + ' p', 'font-size:16px;'),
+      r(LI + ' p', 'font-size:16px;')
+    ].join('') + '}'
+  ].join('');
   document.head.appendChild(st);
 })();
 (function () {
