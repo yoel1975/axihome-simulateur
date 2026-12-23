@@ -21,7 +21,8 @@
     grid: 'comp-mwuloeof', photo: 'comp-mwuw03sn', gallery: 'comp-mwuwg1xb',
     city: 'comp-mwuloeoo', title: 'comp-mwuu1v3w', hood: 'comp-mwuloevw', address: 'comp-mwuycbg8',
     benefits: 'comp-mwuycbo8', benefitsTitle: 'comp-mx1p52xl', desc: 'comp-mwulof5x', descGrid: 'comp-mwusjza6',
-    know: 'comp-mwuy7sql', rent: 'comp-mwuxtu1e', yield: 'comp-mwuxtv4e', rentCard: 'comp-mwusjzmp', simLink: 'comp-mx29vlyf'
+    know: 'comp-mwuy7sql', rent: 'comp-mwuxtu1e', yield: 'comp-mwuxtv4e', rentCard: 'comp-mwusjzmp', simLink: 'comp-mx29vlyf',
+    ext: 'comp-mwuycbkv'
   };
 
   var T = {
@@ -281,6 +282,8 @@
     // Repères pour le CSS : chaque partie d'origine n'est masquée que si son remplacement est bien là
     ['car', 'place', 'ben', 'after', 'rent'].forEach(function (k) { ROOT.classList.toggle('axf-has-' + k, !!(S.blocks[k] && S.blocks[k].isConnected)); });
     ROOT.classList.toggle('axf-norent', !S.blocks.rent);
+    // Surface extérieure non renseignée : la rubrique disparaît, Équipements prend sa place
+    ROOT.classList.toggle('axf-noext', !!$(ID.ext) && !!txt(ID.title) && !txt(ID.ext));
   }
   function set(name, block) { var o = S.blocks[name]; if (o) o.remove(); S.blocks[name] = block; if (block && RTL) block.setAttribute('dir', 'rtl'); }
   function build() {
@@ -317,9 +320,36 @@
       place();
     }).catch(function () { /* sans le CMS, la page reste complète, sans l'étiquette Libre / Loué */ });
   }
+  // ---------- Retouches de style ----------
+  // Ici plutôt que dans le code Wix : visibles tout de suite, même sur une ancienne copie de la page gardée par Wix.
+  // « .axf.axf » : priorité sur le style du code Wix.
+  function addCss() {
+    if ($('axf-css2')) return;
+    var c = document.createElement('style'); c.id = 'axf-css2';
+    c.textContent = [
+      '@media (min-width:1024px){',
+      '.axf.axf :is(#comp-mx1p21uy,#comp-mx1p21yh,#comp-mx1p224y,#comp-mx1p22a7,#comp-mx1p22m7,#comp-mx1p22ss,#comp-mx1p22ur,#comp-mx1p22ga){width:26px!important;height:22px!important}',
+      '.axf.axf :is(#comp-mwulof2m,#comp-mwulof35,#comp-mwuycbhh,#comp-mwuycbjt,#comp-mwuycblw,#comp-mwv4dln8,#comp-mwuyaqih,#comp-mwuyaqki,#comp-mwulof2w,#comp-mwulof3e,#comp-mwuycbil,#comp-mwuycbkv,#comp-mwuycbn7,#comp-mwv4dlr9,#comp-mwuyaqjb,#comp-mwuyaqlw){margin-inline-start:37px!important}',
+      'html[lang=he].axf.axf :is(#comp-mwulof2m,#comp-mwulof35,#comp-mwuycbhh,#comp-mwuycbjt,#comp-mwuycblw,#comp-mwv4dln8,#comp-mwuyaqih,#comp-mwuyaqki,#comp-mwulof2w,#comp-mwulof3e,#comp-mwuycbil,#comp-mwuycbkv,#comp-mwuycbn7,#comp-mwv4dlr9,#comp-mwuyaqjb,#comp-mwuyaqlw){margin-left:0!important;margin-right:37px!important}',
+      '.axf.axf :is(#comp-mwulof2m,#comp-mwulof35,#comp-mwuycbhh,#comp-mwuycbjt,#comp-mwuycblw,#comp-mwv4dln8,#comp-mwuyaqih,#comp-mwuyaqki) *{font-size:14px!important}',
+      '.axf.axf :is(#comp-mwulof2w,#comp-mwulof3e,#comp-mwuycbil,#comp-mwuycbkv,#comp-mwuycbn7,#comp-mwv4dlr9,#comp-mwuyaqjb,#comp-mwuyaqlw) *{font-size:18px!important}',
+      'html:not([lang=he]).axf.axf :is(#comp-mwulofv5,#comp-mwulof5x,#comp-mwusjzgb,#comp-mwulog16,#comp-mwusk0jx,#comp-mwulog1e,#comp-mwulog1l,#comp-mwulog2h,#comp-mwuy3k96,#comp-mwuy3kbw,#comp-mwuy3kd1,#comp-mwv4vzu9){margin-left:41px!important}',
+      'html:not([lang=he]).axf.axf #comp-mwuy3kej{margin-left:calc(49px + 21.96vw)!important}',
+      'html[lang=he].axf.axf #comp-mwuy3kej{margin-right:calc(49px + 21.96vw)!important}',
+      '.axf.axf .axf-ben{margin-bottom:22px}.axf.axf .axf-ben h3{font-size:22px;margin-bottom:12px}',
+      '.axf.axf .axf-ben li{font-size:20px;padding-inline-start:30px}.axf.axf .axf-ben li::before{width:14px;height:7px}',
+      '.axf.axf #comp-mwulof5x *{font-size:15px!important;line-height:1.6!important}',
+      '.axf.axf.axf-has-after:not(.axf-open) #comp-mwulof5x{max-height:86px}',
+      '.axf-noext.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-area:3/4/4/5!important}',
+      '.axf-noext.axf.axf #comp-mwv4dlr9{grid-area:4/4/7/5!important}}',
+      '@media (max-width:750px){.axf-noext.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-row:6/7!important}.axf-noext.axf.axf #comp-mwv4dlr9{grid-row:7/11!important}}',
+      '.axf-noext.axf.axf :is(#comp-mx1p22a7,#comp-mwuycbjt,#comp-mwuycbkv){display:none!important}'
+    ].join('\n');
+    document.head.appendChild(c);
+  }
   function start() {
     if (!$(ID.grid)) { ROOT.classList.remove('axf'); return; }
-    ROOT.classList.add('axf'); build(); enrich();
+    addCss(); ROOT.classList.add('axf'); build(); enrich();
     var t0 = Date.now(), iv = setInterval(function () { if (window.__axfRun !== PATH || location.pathname !== PATH || Date.now() - t0 > 30000) { clearInterval(iv); return; } refresh(); place(); fitDesc(); }, 300);
     // Wix redessine la page une fois chargée et retire nos blocs : on les remet aussitôt, avant l'affichage
     var ob = new MutationObserver(function () {
