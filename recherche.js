@@ -855,8 +855,8 @@
     r([LOGO, LOGO_M, NAV, WA, LANG].map(function (k) { return SLIM + k; }).join(','), 'margin:0;align-self:center;flex:0 0 auto;'),
     r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:124px;height:88px;margin:-8px -14px;'), // le fichier du logo a des marges vides : on les laisse déborder
     '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 0;width:auto;min-width:0;') + tight(SLIM) + '}',
-    // Ordinateur portable : liens resserrés aussi en haut de page (sinon le choix de langue cache le dernier lien).
-    '@media (min-width:1001px) and (max-width:1300px){' + tight(S) + '}',
+    // Jusqu'à 1500 px : liens resserrés aussi en haut de page (sinon le choix de langue cache le dernier lien).
+    '@media (min-width:1001px) and (max-width:1500px){' + tight(S) + '}',
     // Entre 1001 et 1360 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
     '@media (min-width:1001px) and (max-width:1360px){' + r(SLIM + WA, 'display:none;') + '}',
     '@media (max-width:1000px){' + r(SLIM + NAV, 'order:9;') + '}', // comme en haut de page : logo, langue, puis ☰
