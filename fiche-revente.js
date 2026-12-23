@@ -343,7 +343,29 @@
       '.axf-noext.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-area:3/4/4/5!important}',
       '.axf-noext.axf.axf #comp-mwv4dlr9{grid-area:4/4/7/5!important}}',
       '@media (max-width:750px){.axf-noext.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-row:6/7!important}.axf-noext.axf.axf #comp-mwv4dlr9{grid-row:7/11!important}}',
-      '.axf-noext.axf.axf :is(#comp-mx1p22a7,#comp-mwuycbjt,#comp-mwuycbkv){display:none!important}'
+      '.axf-noext.axf.axf :is(#comp-mx1p22a7,#comp-mwuycbjt,#comp-mwuycbkv){display:none!important}',
+      // Ordinateur : estimation locative et préparation de l'achat côte à côte, même hauteur
+      '@media (min-width:1024px){',
+      '.axf.axf.axf-has-rent :is(#comp-mwusjzmp,#comp-mwulog1s){grid-row:15/16!important;width:calc(48.48% - 12px)!important;align-self:stretch!important;height:auto!important;margin-right:0!important}',
+      '.axf.axf.axf-has-rent #comp-mwusjzmp{margin-left:2.529%!important}.axf.axf.axf-has-rent #comp-mwulog1s{margin-left:calc(51.009% + 12px)!important}',
+      'html[lang=he].axf.axf.axf-has-rent #comp-mwusjzmp{margin-left:calc(51.009% + 12px)!important}html[lang=he].axf.axf.axf-has-rent #comp-mwulog1s{margin-left:2.529%!important}',
+      '.axf.axf .axf-rent{display:flex;flex-direction:column;border-radius:28px}',
+      '.axf.axf .axf-rh{padding:16px 32px}.axf.axf .axf-rh h2{font-size:24px}.axf.axf .axf-sw i{font-size:14px}',
+      '.axf.axf .axf-rent dl{flex:1;display:flex;flex-direction:column;padding:4px 32px 0}',
+      '.axf.axf .axf-rent dl>div{flex:1;align-items:center;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);padding:13px 0}',
+      '.axf.axf .axf-rent dt{font-size:18px}.axf.axf .axf-rent dd{font-size:25px;text-align:end}',
+      '.axf.axf .axf-st{margin:14px 32px 0;font-size:15px}.axf.axf .axf-rf{padding:12px 32px 18px}',
+      '.axf.axf.axf-has-rent #comp-mwulog1y{height:100%!important;grid-template-rows:auto auto auto 1fr auto!important;align-content:stretch!important}',
+      '.axf.axf.axf-has-rent #comp-mwulog2d,.axf.axf.axf-has-rent #comp-mwulog2d *{border-radius:28px!important}',
+      '.axf.axf.axf-has-rent #comp-mwulog2h{margin-top:18px!important}.axf.axf.axf-has-rent #comp-mwulog2h *{font-size:24px!important}',
+      '.axf.axf.axf-has-rent #comp-mwuy3k96{margin-bottom:16px!important}',
+      'html.axf.axf.axf-has-rent :is(#comp-mwulog2h,#comp-mwuy3k96,#comp-mwuy3kbw,#comp-mwuy3kd1){margin-inline:32px!important}',
+      '.axf.axf.axf-has-rent #comp-mwuy3kbw *{font-size:15px!important;line-height:1.5!important}.axf.axf.axf-has-rent #comp-mwuy3kd1 *{font-size:14.5px!important;line-height:1.5!important}',
+      '.axf.axf.axf-has-rent :is(#comp-mwv4vzu9,#comp-mwuy3kej){width:calc(50% - 38px)!important;min-width:0!important;min-height:0!important;height:44px!important;padding:0 8px!important;margin-bottom:22px!important}',
+      '.axf.axf.axf-has-rent :is(#comp-mwv4vzu9,#comp-mwuy3kej) *{font-size:15px!important;white-space:nowrap}',
+      'html:not([lang=he]).axf.axf.axf-has-rent #comp-mwv4vzu9{margin-left:32px!important}html:not([lang=he]).axf.axf.axf-has-rent #comp-mwuy3kej{margin-left:calc(50% + 6px)!important}',
+      'html[lang=he].axf.axf.axf-has-rent #comp-mwv4vzu9{margin-right:32px!important}html[lang=he].axf.axf.axf-has-rent #comp-mwuy3kej{margin-right:calc(50% + 6px)!important}',
+      '}'
     ].join('\n');
     document.head.appendChild(c);
   }
