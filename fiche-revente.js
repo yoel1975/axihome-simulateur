@@ -338,10 +338,15 @@
       'html[lang=he].axf.axf #comp-mwuy3kej{margin-right:calc(49px + 21.96vw)!important}',
       '.axf.axf .axf-ben{margin-bottom:22px}.axf.axf .axf-ben h3{font-size:22px;margin-bottom:12px}',
       '.axf.axf .axf-ben li{font-size:20px;padding-inline-start:30px}.axf.axf .axf-ben li::before{width:14px;height:7px}',
-      '.axf.axf #comp-mwulof5x *{font-size:15px!important;line-height:1.6!important}',
-      '.axf.axf.axf-has-after:not(.axf-open) #comp-mwulof5x{max-height:86px}',
-      '.axf-noext.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-area:3/4/4/5!important}',
-      '.axf-noext.axf.axf #comp-mwv4dlr9{grid-area:4/4/7/5!important}}',
+      '.axf.axf #comp-mwulof5x *{font-size:17px!important;line-height:1.6!important}',
+      '.axf.axf.axf-has-after:not(.axf-open) #comp-mwulof5x{max-height:96px}',
+// L'essentiel : 4 rubriques en haut, puis typologie, état et équipements (double largeur) ; « Extérieur » retiré (déjà dans le métrage)
+      '.axf.axf #comp-mx1nnpev{grid-template-columns:1.15fr 1fr 1fr 1fr!important}',
+      '.axf.axf :is(#comp-mx1p22a7,#comp-mwuycbjt,#comp-mwuycbkv){display:none!important}',
+      '.axf.axf :is(#comp-mx1p22m7,#comp-mwuycblw){grid-area:3/4/4/5!important}.axf.axf #comp-mwuycbn7{grid-area:4/4/5/5!important}',
+      '.axf.axf :is(#comp-mx1p22ur,#comp-mwuyaqih){grid-area:5/1/6/2!important}.axf.axf #comp-mwuyaqjb{grid-area:6/1/7/2!important}',
+      '.axf.axf :is(#comp-mx1p22ga,#comp-mwuyaqki){grid-area:5/2/6/3!important}.axf.axf #comp-mwuyaqlw{grid-area:6/2/7/3!important}',
+      '.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-area:5/3/6/5!important}.axf.axf #comp-mwv4dlr9{grid-area:6/3/7/5!important}}',
 // Téléphone : 7 rubriques, « Extérieur » retiré (déjà dans le métrage), « Équipements » seul en bas sur toute la largeur
       '@media (max-width:750px){',
       '.axf.axf :is(#comp-mx1p22a7,#comp-mwuycbjt,#comp-mwuycbkv){display:none!important}',
@@ -351,6 +356,7 @@
       '.axf.axf :is(#comp-mwuyaqjb,#comp-mwuyaqlw){grid-row:10/11!important;margin-bottom:9px!important}',
       '.axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){grid-row:12/13!important}',
       '.axf.axf #comp-mwv4dlr9{grid-row:13/14!important;width:85.036%!important;margin-left:7.013%!important;margin-bottom:18px!important}',
+      '.axf.axf .axf-ben li{font-size:18px}.axf.axf #comp-mwulof5x *{font-size:17px!important;line-height:1.6!important}.axf.axf.axf-has-after:not(.axf-open) #comp-mwulof5x{max-height:120px}',
       'html:not([lang=he]).axf.axf :is(#comp-mx1p22ss,#comp-mwv4dln8){margin-left:7.013%!important}}',
       '.axf-noext.axf.axf :is(#comp-mx1p22a7,#comp-mwuycbjt,#comp-mwuycbkv){display:none!important}',
       // Ordinateur : estimation locative et préparation de l'achat côte à côte, même hauteur
