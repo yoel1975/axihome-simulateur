@@ -87,6 +87,23 @@
     PHOTO + '{border-radius:12px!important;overflow:hidden!important}}';
   document.head.appendChild(st);
 })();
+// Accueil (FR/EN/HE), section rouge « Où que vous viviez… » (Wix #comp-mozj86e6) : rouge un peu plus foncé que les boutons.
+// Ordinateur : la section a exactement la hauteur de la photo, titre et texte centrés à côté. Téléphone et tablette :
+// photo au-dessus du texte, espaces de Wix gardés. Retour arrière : retirer ce bloc.
+(function () {
+  if (document.getElementById('ax-distance')) return;
+  var SEC = '#comp-mozj86e6', BOX = SEC + ' .comp-mozj86e84-container', FOND = '#comp-mozj86ea',
+    IMG = '#comp-mpcv1otg', H = '#comp-mozjirxa', P = '#comp-mozjisbe';
+  var st = document.createElement('style');
+  st.id = 'ax-distance';
+  st.textContent = FOND + '{background-color:#861A0C!important}' +
+    '@media (min-width:1024px){' +
+    BOX + '{grid-template-rows:1fr auto auto 1fr!important;min-height:0!important}' +
+    IMG + '{grid-row:1/-1!important;margin-top:0!important;margin-bottom:0!important}' +
+    H + '{grid-row:2!important;margin-top:0!important;margin-bottom:clamp(24px,2.6vw,48px)!important}' +
+    P + '{grid-row:3!important;margin-top:0!important;margin-bottom:0!important}}';
+  document.head.appendChild(st);
+})();
 (function () {
   var m = location.pathname.match(/^\/(en|he)(\/|$)/);
   var L = m ? m[1] : 'fr';
