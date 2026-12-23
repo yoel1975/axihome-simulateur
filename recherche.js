@@ -825,3 +825,69 @@
     })
     .catch(function () {});
 })();
+// Toutes les pages (FR/EN/HE) : menu du haut sur fond blanc, qui reste fixe et devient plus fin dès qu'on descend.
+// En haut de page : filet rose sous le menu. En descendant : ombre légère. Uniquement du style : liens et textes restent ceux de Wix.
+// La place du menu est réservée dans la page (header::before), le contenu ne bouge donc pas quand le menu s'affine.
+// Retour arrière : retirer ce bloc.
+(function () {
+  if (document.getElementById('ax-menu')) return;
+  var root = document.documentElement, SEC = 'header.S829f_>section,header[class*="-container"]>section', S = 'html.axm header>section', SLIM = 'html.axm-slim header>section';
+  function sec() { return document.querySelector(SEC); }
+  function id(k) { return ' [id$="_r_comp-' + k + '"]'; }
+  var ROW = id('mdr142kt'), BG = id('mhs1biva'), INNER = ' [class*="mdr142kt-container"]',
+    LOGO = id('mozs9svo'), LOGO_M = id('mozw7ewy'), NAV = id('mozjn86d'), WA = id('mpcuj9r1'), LANG = id('mx240l10');
+  function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
+  var st = document.createElement('style');
+  st.id = 'ax-menu';
+  st.textContent = [
+    r('html.axm', 'scroll-padding-top:84px;'),
+    r('html.axm header', 'z-index:9000;'),
+    'html.axm header::before{content:"";display:block;height:var(--axm-h)}',
+    r(S, 'position:fixed;top:0;left:0;right:0;width:100%;z-index:9000;background:#fff;border-bottom:2px solid #EBD5D0;box-sizing:border-box;'),
+    r(S + BG, 'background:#fff;'),
+    r(SLIM, 'border-bottom-color:transparent;box-shadow:0 2px 14px rgba(0,5,11,.14);'),
+    r(SLIM + ROW, 'height:72px;min-height:0;'),
+    r(SLIM + INNER, 'display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px;min-height:0;padding:0 clamp(16px,3vw,64px);box-sizing:border-box;'),
+    r([LOGO, LOGO_M, NAV, WA, LANG].map(function (k) { return SLIM + k; }).join(','), 'margin:0;align-self:center;flex:0 0 auto;'),
+    r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:96px;height:68px;'),
+    '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 auto;width:auto;min-width:0;') + '}',
+    // Entre 1001 et 1280 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
+    '@media (min-width:1001px) and (max-width:1280px){' + r(SLIM + WA, 'display:none;') + '}',
+    '@media (max-width:767px){' + [
+      r('html.axm', 'scroll-padding-top:72px;'),
+      r(SLIM + ROW + ',' + SLIM + INNER, 'height:60px;'),
+      r(SLIM + LOGO_M, 'width:79px;height:56px;')
+    ].join('') + '}',
+    '@media print{' + r(S, 'position:static;') + 'html.axm header::before{display:none}}'
+  ].join('');
+  document.head.appendChild(st);
+
+  var cur = null, w = 0;
+  function measure() {
+    var s = sec(); if (!s) return;
+    var slim = root.classList.contains('axm-slim');
+    root.classList.remove('axm-slim');
+    root.style.setProperty('--axm-h', s.offsetHeight + 'px');
+    if (slim) root.classList.add('axm-slim');
+  }
+  function onScroll() {
+    var y = window.pageYOffset, slim = root.classList.contains('axm-slim');
+    if (!slim && y > 40) root.classList.add('axm-slim');
+    else if (slim && y < 10) root.classList.remove('axm-slim');
+  }
+  // Wix remplace l'en-tête quand on change de page sans rechargement : on se rattache au nouveau.
+  function attach() {
+    var s = sec();
+    if (s === cur && (!s || innerWidth === w)) return;
+    cur = s; w = innerWidth;
+    root.classList.toggle('axm', !!s);
+    if (!s) { root.classList.remove('axm-slim'); return; }
+    measure(); onScroll();
+  }
+  attach();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', attach);
+  window.addEventListener('load', measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  setInterval(attach, 1000);
+})();
