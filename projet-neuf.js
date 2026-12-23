@@ -28,9 +28,9 @@
       synth: 'Image de synthèse, non contractuelle', allPh: function (n) { return 'Voir les ' + n + ' photos'; },
       from: 'Appartements à partir de', helpMsg: function (n) { return 'Je souhaite être accompagné(e) pour le projet ' + n + '.'; }, help: 'Être accompagné',
       simTop: 'Simuler mon financement',
-      key: 'L\'essentiel du projet', fDel: 'Livraison', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
+      key: 'L\'essentiel du projet', fDel: 'Livraison', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements',
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
-      proj: 'Le projet', ben: 'Les atouts du projet', rd: 'Lire la suite', rdL: 'Réduire', know: 'Bon à savoir :', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
+      proj: 'Le projet', ben: 'Les atouts du projet', rd: 'Lire la suite', rdL: 'Réduire', know: 'Bon à savoir :', presta: 'Prestations', guar: 'Garanties et sécurité',
       pay2: 'Conditions de paiement', pay: 'Conditions de paiement', payNote: 'Le calendrier de paiement est négociable avec le promoteur et peut être adapté à vos capacités financières.', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
       plan: 'Plan', p3d: 'Images 3D', pho: 'Photos', real: 'Photo de l\'appartement, état actuel', model: 'Photo de l\'appartement témoin', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
@@ -56,9 +56,9 @@
       synth: 'Artist\'s impression, not contractual', allPh: function (n) { return 'See all ' + n + ' photos'; },
       from: 'Apartments from', helpMsg: function (n) { return 'I would like AXIHOME to assist me with the ' + n + ' project.'; }, help: 'Get personal guidance',
       simTop: 'Simulate my financing',
-      key: 'Project at a glance', fDel: 'Delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
+      key: 'Project at a glance', fDel: 'Delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes',
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
-      proj: 'The project', ben: 'Project highlights', rd: 'Read more', rdL: 'Show less', know: 'Good to know:', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
+      proj: 'The project', ben: 'Project highlights', rd: 'Read more', rdL: 'Show less', know: 'Good to know:', presta: 'Specifications', guar: 'Guarantees and security',
       pay2: 'Payment terms', pay: 'Payment terms', payNote: 'The payment schedule is negotiable with the developer and can be adapted to your financial capacity.', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
       plan: 'Plan', p3d: '3D images', pho: 'Photos', real: 'Photo of the apartment, current state', model: 'Photo of the model apartment', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
@@ -86,9 +86,9 @@
       synth: 'הדמיה, אינה מחייבת', allPh: function (n) { return 'לכל ' + n + ' התמונות'; },
       from: 'דירות החל מ-', helpMsg: function (n) { return 'אשמח לליווי של AXIHOME בפרויקט ' + n + '.'; }, help: 'לליווי אישי',
       simTop: 'לסימולציית מימון',
-      key: 'הפרויקט במבט אחד', fDel: 'מסירה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
+      key: 'הפרויקט במבט אחד', fDel: 'מסירה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור',
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
-      proj: 'הפרויקט', ben: 'היתרונות של הפרויקט', rd: 'להמשך קריאה', rdL: 'הצגת פחות', know: 'כדאי לדעת:', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
+      proj: 'הפרויקט', ben: 'היתרונות של הפרויקט', rd: 'להמשך קריאה', rdL: 'הצגת פחות', know: 'כדאי לדעת:', presta: 'מפרט טכני', guar: 'ערבויות וביטחון',
       pay2: 'תנאי תשלום', pay: 'תנאי תשלום', payNote: 'פריסת התשלומים פתוחה למשא ומתן מול היזם, וניתן להתאים אותה ליכולות הכלכליות שלכם.', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
       plan: 'תוכנית', p3d: 'הדמיות', pho: 'תמונות', real: 'צילום הדירה, מצב נוכחי', model: 'צילום הדירה לדוגמה', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
@@ -181,9 +181,9 @@
     '#axp .f strong{color:var(--ink);font-weight:500;font-size:17px}',
     '#axp .steps{display:flex;margin-top:30px}',
     '#axp .step{flex:1;text-align:center;font-size:13px;position:relative;padding-top:26px}',
-    '#axp .step:before{content:"";position:absolute;top:7px;left:0;right:0;height:3px;background:var(--line)}',
+    '#axp .step:before{content:"";position:absolute;top:10.5px;left:0;right:0;height:3px;background:var(--line)}',
     '#axp .step.done:before{background:var(--teal)}',
-    '#axp .step:after{content:"";position:absolute;top:0;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--line)}',
+    '#axp .step:after{content:"";position:absolute;top:0;left:50%;margin-left:-12px;box-sizing:border-box;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--line)}',
     '#axp .step.done:after{background:var(--teal);border-color:var(--teal)}',
     '#axp .step.now:after{border-color:var(--teal);box-shadow:0 0 0 5px #D3EAF2}',
     '#axp .step b{display:block;color:var(--ink);font-weight:600;font-size:14px}',
@@ -208,7 +208,7 @@
     '#axp .g p{font-size:14px}#axp .g .sh{display:none}',
     '#axp .g .ic{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center}',
     '#axp .g .ic svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.7}',
-    '#axp .pay{display:grid;grid-template-columns:1fr 1fr;gap:16px}#axp .paynote{margin:16px 0 0;font-size:15px;opacity:.8}#axp .pay .g h3{margin-top:0}',
+    '#axp .pay{display:grid;grid-template-columns:1fr 1fr;gap:16px}#axp .paynote{margin:16px 0 0;font-size:15px;opacity:.8}#axp .pay .g h3{margin-top:0}#axp .pay .g:only-child{grid-column:1/-1}',
     '#axp .sched{display:flex;height:46px;border-radius:14px;overflow:hidden;margin:18px 0 10px}',
     '#axp .sched div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}',
     '#axp .chips{display:flex;gap:12px;margin-bottom:28px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}#axp .chips::-webkit-scrollbar{display:none}',
@@ -311,12 +311,16 @@
     ' #axp section{margin-top:40px}#axp section>h2,#axp .two h2{font-size:25px}',
     ' #axp .box{padding:22px 18px;border-radius:18px}',
     ' #axp .facts{grid-template-columns:1fr 1fr;column-gap:14px;row-gap:18px}',
-    ' #axp .f{grid-template-columns:22px 1fr;gap:4px 8px;align-items:start}',
+    ' #axp .f{grid-template-columns:22px 1fr;gap:4px 8px;align-items:start;align-content:start}',
     ' #axp .f svg{width:20px;height:20px;grid-row:1/3}#axp .f span{font-size:10.5px}#axp .f strong{font-size:14.5px}',
-    ' #axp .steps{flex-direction:column;margin-top:20px}',
-    ' #axp .step{text-align:left;padding:0 0 18px 34px}',
-    ' #axp .step:before{top:0;bottom:0;left:8px;right:auto;width:3px;height:auto}',
-    ' #axp .step:after{left:0;margin-left:0}',
+    // Chronologie sur téléphone : points aux tiers de la ligne, étapes 1 et 3 au-dessus, 2 et 4 en dessous (pas de chevauchement)
+    ' #axp .steps{display:grid;grid-template-columns:repeat(6,1fr);margin-top:26px}',
+    ' #axp .step{line-height:1.35}#axp .step:nth-child(odd){grid-row:1;align-self:end;padding:0 0 20px}#axp .step:nth-child(even){grid-row:2;align-self:start;padding:20px 0 0}',
+    ' #axp .step:nth-child(1){grid-column:1/4;text-align:start}#axp .step:nth-child(2){grid-column:1/5}#axp .step:nth-child(3){grid-column:3/7}#axp .step:nth-child(4){grid-column:4/7;text-align:end;padding-inline-start:12px}',
+    ' #axp .step:before{left:auto;right:auto;inset-inline-start:50%;width:50%}#axp .step:nth-child(1):before{inset-inline-start:0;width:66.67%}#axp .step:nth-child(4):before{display:none}',
+    ' #axp .step:nth-child(odd):before{top:auto;bottom:-1.5px}#axp .step:nth-child(even):before{top:-1.5px}',
+    ' #axp .step:after{left:auto;margin:0;inset-inline-start:calc(50% - 12px)}#axp .step:nth-child(1):after{inset-inline-start:0}#axp .step:nth-child(4):after{inset-inline-start:auto;inset-inline-end:0}',
+    ' #axp .step:nth-child(odd):after{top:auto;bottom:-12px}#axp .step:nth-child(even):after{top:-12px}',
     ' #axp .two{grid-template-columns:1fr;gap:20px}#axp .two p{font-size:15.5px}#axp .ben li{font-size:17px}#axp .ben h3{font-size:20px}',
     ' #axp .acc{border:1px solid var(--line);border-radius:18px;padding:16px 18px}',
     ' #axp .acc summary{display:flex;justify-content:space-between;align-items:center}',
@@ -327,7 +331,7 @@
     ' #axp .presta{grid-template-columns:1fr}',
     ' #axp .guar{grid-template-columns:1fr 1fr;gap:8px}',
     ' #axp .g{padding:12px;border-radius:14px}',
-    ' #axp .guar .g{display:grid;grid-template-columns:28px 1fr;column-gap:10px;align-items:center}',
+    ' #axp .guar .g{display:grid;grid-template-columns:28px 1fr;column-gap:10px;align-items:center;align-content:center}',
     ' #axp .guar .ic{width:28px;height:28px;border-radius:8px;grid-row:1/3}#axp .guar .ic svg{width:16px;height:16px}',
     ' #axp .guar h3{grid-column:2;margin:0;font-size:13.5px;line-height:1.2}',
     ' #axp .guar p{display:none}#axp .guar .sh{display:block;grid-column:2;font-size:12px;line-height:1.3}',
@@ -345,8 +349,6 @@
     ' .axp-mbar a{flex:1;display:flex;align-items:center;justify-content:center;height:44px;border-radius:30px;font:500 14px oktah-round,Arial,sans-serif;text-decoration:none}',
     ' .axp-mbar .wa{border:1.5px solid #1F8F4E;color:#1F8F4E;background:#fff}.axp-mbar .full{background:#9F200F;color:#fff}',
     ' body.axp-on{padding-bottom:64px}',
-    ' #axp[dir=rtl] .step{text-align:right;padding:0 34px 18px 0}',
-    ' #axp[dir=rtl] .step:before{left:auto;right:8px}#axp[dir=rtl] .step:after{left:auto;right:0}',
     ' #axp[dir=rtl] .car{border-left:0}',
     ' #axp[dir=rtl] .tabs{right:12px;left:auto}#axp[dir=rtl] .count{left:12px;right:auto}',
     ' #axp[dir=rtl] .chips{margin-right:0;margin-left:-16px}',
@@ -418,7 +420,7 @@
   // Traduit « Fin 2029 (prévision) », « Mi-2028 », « Janvier 2029 (prévision, environ 3 ans) », « Décembre 2027 (phase 2) »…
   // Retire les mentions « prévision / prévue / estimated / expected / משוער / צפוי » collées aux dates de livraison (demande Yoel 09/12/2026).
   function noPrev(s) {
-    return String(s == null ? '' : s).replace(/\s*\((?=[^()]*(?:pr[ée]vision|estimat|expected|צפי|משוער))[^()]*\)/gi, '')
+    return String(s == null ? '' : s).replace(/\s*\((?=[^()]*(?:pr[ée]vision|estimat|forecast|expected|צפי|משוער|הערכ))[^()]*\)/gi, '')
       .replace(/\b([Ll])ivraison pr[ée]vue\b/g, '$1ivraison')
       .replace(/\b(Expected|Estimated) (delivery|handover)\b/g, function (m, a, b) { return b.charAt(0).toUpperCase() + b.slice(1); })
       .replace(/\b(?:expected|estimated) (delivery|handover)\b/g, '$1')
@@ -560,7 +562,7 @@
     h += '</div></div>';
 
     h += '<section><div class="box"><h2 style="font-size:30px">' + T.key + '</h2>' + uline() + '<div class="facts">';
-    [['cal', T.fDel, delivTr(p.deliveryDisplay, LANG)], ['bld', T.fH, p.floorsDisplay], ['typ', T.fTy, p.typologiesDisplay], ['home', T.fU, p.unitsDisplay], ['wave', T.fP, p.pricingDisplay]]
+    [['cal', T.fDel, delivTr(p.deliveryDisplay, LANG)], ['bld', T.fH, p.floorsDisplay], ['typ', T.fTy, p.typologiesDisplay], ['home', T.fU, p.unitsDisplay]]
       .forEach(function (f) { if (f[2]) h += '<div class="f">' + svg(f[0]) + '<span>' + f[1] + '</span><strong>' + esc(f[2]) + '</strong></div>'; });
     h += '</div><div class="steps">' + steps.map(function (s, i) {
       return '<div class="step' + (s[2] ? ' ' + s[2] : '') + '"><b>' + s[0] + '</b>' + esc(s[1]) + '</div>';
@@ -587,16 +589,18 @@
       }).join('') + '</div></section>';
     }
 
-    var gs = [1, 2, 3, 4].map(function (k, i) { return { t: p['g' + k + 'Title'], d: p['g' + k + 'Text'], s: shorts[i] || '', ic: gIcons[i] }; }).filter(function (g) { return g.t; });
+    var gs = [1, 2, 3, 4].map(function (k, i) { return { t: p['g' + k + 'Title'], d: noPrev(p['g' + k + 'Text']), s: noPrev(shorts[i]), ic: gIcons[i] }; }).filter(function (g) { return g.t; });
     if (gs.length) {
       h += '<section><h2>' + T.guar + '</h2>' + uline() + '<div class="guar">' + gs.map(function (g) {
         return '<div class="g"><div class="ic">' + svg(g.ic) + '</div><h3>' + esc(g.t) + '</h3>' + (g.s ? '<small class="sh">' + esc(g.s) + '</small>' : '') + '<p>' + esc(g.d) + '</p></div>';
       }).join('') + '</div></section>';
     }
 
-    if (p.pay1Title || p.pay2Title) {
-      h += '<section><h2>' + (p.pay1Title && p.pay2Title ? T.pay2 : T.pay) + '</h2>' + uline() + '<div class="pay">';
-      [[p.pay1Title, p.pay1Text], [p.pay2Title, p.pay2Text]].forEach(function (x) { if (x[0]) h += '<div class="g"><h3>' + esc(x[0]) + '</h3>' + sched(x[1]) + '<p>' + esc(x[1]) + '</p></div>'; });
+    // Une carte « Garanties » ici répéterait la section des garanties, juste au-dessus : on ne garde que les conditions de paiement
+    var pays = [[p.pay1Title, p.pay1Text], [p.pay2Title, p.pay2Text]].filter(function (x) { return x[0] && !(gs.length && /^\s*(garanties?\b|(bank )?guarantees?\b|ערבו)/i.test(x[0])); });
+    if (pays.length) {
+      h += '<section><h2>' + (pays.length > 1 ? T.pay2 : T.pay) + '</h2>' + uline() + '<div class="pay">';
+      pays.forEach(function (x) { h += '<div class="g"><h3>' + esc(x[0]) + '</h3>' + sched(x[1]) + '<p>' + esc(x[1]) + '</p></div>'; });
       h += '</div><p class="paynote">' + T.payNote + '</p></section>';
     }
 
