@@ -648,11 +648,12 @@
       '#axs .m a,#axs .m button{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:#00050B;text-decoration:none;background:none;border:0;cursor:pointer;font:inherit;text-align:start}',
       '#axs .m a:hover,#axs .m button:hover{background:#F0F4F8}',
       '#axs .ok{color:#1F7A45}',
-      '@media (max-width:750px){#axs{left:12px;bottom:78px}#axs>button{height:40px;padding:0 14px}}'
+      // Téléphone : petite icône ronde sans texte (le nom reste lu par les lecteurs d'écran), centrée au-dessus du bouton d'accessibilité
+      '@media (max-width:750px){#axs{left:24px;bottom:82px}#axs>button{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%}#axs>button svg{width:20px;height:20px}#axs>button span{display:none}}'
     ].join('\n');
     document.head.appendChild(st);
     var d = document.createElement('div'); d.id = 'axs'; if (L === 'he') d.setAttribute('dir', 'rtl');
-    d.innerHTML = '<button type="button" aria-expanded="false">' + ic('sh') + T[0] + '</button><div class="m">' +
+    d.innerHTML = '<button type="button" aria-expanded="false" aria-label="' + T[0] + '">' + ic('sh') + '<span>' + T[0] + '</span></button><div class="m">' +
       '<a href="https://wa.me/?text=' + txt + '" target="_blank" rel="noopener">' + ic('wa') + 'WhatsApp</a>' +
       '<a href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener">' + ic('fb') + 'Facebook</a>' +
       '<a href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener">' + ic('li') + 'LinkedIn</a>' +
