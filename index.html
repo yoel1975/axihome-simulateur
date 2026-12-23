@@ -434,6 +434,7 @@ fr: {
   aria_fin:(d,l,c)=>'Apport '+d+', crédit '+l+', plafond de financement '+c,
   aria_repay:(c,i)=>'Capital '+c+', intérêts '+i, aria_cost:(p,t,f)=>'Prix '+p+', taxe '+t+', frais '+f,
   rent_note_generic:'Valeur indicative (environ 3,3 % du prix par an), à ajuster selon le bien.',
+  rent_note_let:a=>'Loyer du bail en cours pour ce bien : '+a+' par mois.',
   rent_note_prop:a=>'Estimation AXIHOME pour ce bien en longue durée : '+a+' par mois.',
   lt_net_note:(t,b)=>'Après charges et impôt forfaitaire de '+t+' ; avant impôt : '+b,
   aria_rent:(n,c,t)=>'Revenu net '+n+', charges '+c+', impôt '+t,
@@ -520,6 +521,7 @@ en: {
   aria_fin:(d,l,c)=>'Down payment '+d+', loan '+l+', financing cap '+c,
   aria_repay:(c,i)=>'Principal '+c+', interest '+i, aria_cost:(p,t,f)=>'Price '+p+', tax '+t+', fees '+f,
   rent_note_generic:'Indicative value (about 3.3% of the price per year), to adjust for the property.',
+  rent_note_let:a=>'Rent under the current lease for this property: '+a+' per month.',
   rent_note_prop:a=>'AXIHOME long-term estimate for this property: '+a+' per month.',
   lt_net_note:(t,b)=>'After costs and the '+t+' flat-rate tax; before tax: '+b,
   aria_rent:(n,c,t)=>'Net income '+n+', costs '+c+', tax '+t,
@@ -606,6 +608,7 @@ he: {
   aria_fin:(d,l,c)=>'הון עצמי '+d+', משכנתא '+l+', תקרת מימון '+c,
   aria_repay:(c,i)=>'קרן '+c+', ריבית '+i, aria_cost:(p,t,f)=>'מחיר '+p+', מס '+t+', שכר טרחה '+f,
   rent_note_generic:'ערך להמחשה (כ-3.3% מהמחיר בשנה), יש להתאים לנכס.',
+  rent_note_let:a=>'שכר הדירה לפי החוזה הקיים בנכס זה: '+a+' לחודש.',
   rent_note_prop:a=>'הערכת AXIHOME לנכס זה בהשכרה לטווח ארוך: '+a+' לחודש.',
   lt_net_note:(t,b)=>'לאחר הוצאות ומס בשיעור קבוע של '+t+'; לפני מס: '+b,
   aria_rent:(n,c,t)=>'הכנסה נטו '+n+', הוצאות '+c+', מס '+t,
@@ -886,7 +889,7 @@ function update(){
   const netBefore = annual-costs, netAfter = netBefore-taxR;
   const yp = v => pc(dec(v*100, 2));
   $('rentOut').textContent = fmt(rent)+t('per_month');
-  $('rentNote').textContent = (GENERIC || P.typoRentEstimated) ? t('rent_note_generic') : t('rent_note_prop', fmt(P.rentMin));
+  $('rentNote').textContent = (GENERIC || P.typoRentEstimated) ? t('rent_note_generic') : t(ITEM && ITEM.rented === true ? 'rent_note_let' : 'rent_note_prop', fmt(P.rentMin));
   $('ltGross').textContent = yp(annual/price);
   $('ltNet').textContent = yp(netAfter/invest);
   $('ltNetNote').textContent = t('lt_net_note', pc(P.rentTax), yp(netBefore/invest));
