@@ -27,7 +27,7 @@
     fr: {
       synth: 'Image de synthèse, non contractuelle', allPh: function (n) { return 'Voir les ' + n + ' photos'; },
       from: 'Appartements à partir de', helpMsg: function (n) { return 'Je souhaite être accompagné(e) pour le projet ' + n + '.'; }, help: 'Être accompagné',
-      plansMsg: function (n) { return 'Merci de m\'envoyer les plans et les prix du projet ' + n + '.'; }, plans: 'Recevoir les plans et les prix',
+      simTop: 'Simuler mon financement',
       key: 'L\'essentiel du projet', fDel: 'Livraison', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
       proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
@@ -50,7 +50,7 @@
     en: {
       synth: 'Artist\'s impression, not contractual', allPh: function (n) { return 'See all ' + n + ' photos'; },
       from: 'Apartments from', helpMsg: function (n) { return 'I would like AXIHOME to assist me with the ' + n + ' project.'; }, help: 'Get personal guidance',
-      plansMsg: function (n) { return 'Please send me the floor plans and prices for the ' + n + ' project.'; }, plans: 'Get the floor plans and prices',
+      simTop: 'Simulate my financing',
       key: 'Project at a glance', fDel: 'Delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
       proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
@@ -73,7 +73,7 @@
     he: {
       synth: 'הדמיה, אינה מחייבת', allPh: function (n) { return 'לכל ' + n + ' התמונות'; },
       from: 'דירות החל מ-', helpMsg: function (n) { return 'אשמח לליווי של AXIHOME בפרויקט ' + n + '.'; }, help: 'לליווי אישי',
-      plansMsg: function (n) { return 'אשמח לקבל את התוכניות והמחירים של פרויקט ' + n + '.'; }, plans: 'לקבלת תוכניות ומחירים',
+      simTop: 'לסימולציית מימון',
       key: 'הפרויקט במבט אחד', fDel: 'מסירה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
       proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
@@ -135,7 +135,7 @@
     '#axp .head{display:grid;grid-template-columns:1fr 400px;gap:40px;margin-top:34px;align-items:start}',
     '#axp .city{font-size:13.8px;letter-spacing:.12em;text-transform:uppercase}',
     '#axp .head h1{font-size:36px;line-height:1.15;margin:6px 0 8px}',
-    '#axp .sub{font-size:18px}#axp .addr{font-size:15px;margin-top:10px}',
+    '#axp .sub{font-size:18px}',
     '#axp .from{margin-top:16px;font-size:15px}#axp .from b{display:block;font-size:32px;color:var(--ink);font-weight:700}',
     '#axp .pnote{font-size:14px;margin-top:4px}',
     '#axp .cta{border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px}',
@@ -484,13 +484,14 @@
     if (p.cityLine) h += '<div class="city">' + esc(p.cityLine) + '</div>';
     h += '<h1>' + esc(p.title) + '</h1>';
     if (p.subtitle) h += '<div class="sub">' + esc(noPrev(p.subtitle)) + '</div>';
-    if (p.address) h += '<div class="addr">' + esc(p.address) + '</div>';
     if (p.priceFromDisplay) h += '<div class="from">' + T.from + '<b dir="ltr">' + esc(p.priceFromDisplay) + '</b></div>';
     if (p.priceNote) h += '<div class="pnote">' + esc(p.priceNote) + '</div>';
     h += '</div><div class="cta">';
     h += '<a class="btn" href="#axp-contact" data-msg="' + esc(T.helpMsg(name)) + '">' + T.help + '</a>';
     h += '<a class="btn wa" href="' + esc(waHref) + '" target="_blank" rel="noopener">WhatsApp</a>';
-    h += '<a class="btn full" href="#axp-contact" data-msg="' + esc(T.plansMsg(name)) + '">' + T.plans + '</a>';
+    // Simulateur ouvert sur l'appartement type le moins cher (celui du « à partir de ») ; sans prix connu, simulateur général
+    var low = typos.reduce(function (m, t) { return t.priceFrom && (!m || t.priceFrom < m.priceFrom) ? t : m; }, null);
+    h += '<a class="btn full" href="' + SIM + '?' + (low ? 'typo=' + encodeURIComponent(low._id) + '&' : '') + 'lang=' + LANG + '">' + T.simTop + '</a>';
     h += shareRow(String(p.title || name));
     h += '</div></div>';
 
