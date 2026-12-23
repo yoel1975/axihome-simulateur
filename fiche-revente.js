@@ -365,6 +365,11 @@
       '.axf.axf.axf-has-rent :is(#comp-mwv4vzu9,#comp-mwuy3kej) *{font-size:15px!important;white-space:nowrap}',
       'html:not([lang=he]).axf.axf.axf-has-rent #comp-mwv4vzu9{margin-left:32px!important}html:not([lang=he]).axf.axf.axf-has-rent #comp-mwuy3kej{margin-left:calc(50% + 6px)!important}',
       'html[lang=he].axf.axf.axf-has-rent #comp-mwv4vzu9{margin-right:32px!important}html[lang=he].axf.axf.axf-has-rent #comp-mwuy3kej{margin-right:calc(50% + 6px)!important}',
+      '}',
+      // Téléphone : haut de la fiche plus aéré (secteur, titre, sous-titre, prix, choix de la devise)
+      '@media (max-width:750px){',
+      '.axf.axf .axf-place{margin-bottom:12px}.axf.axf #comp-mwuu1v3w{margin-bottom:22px!important}.axf.axf #comp-mwuloeyg{margin-bottom:24px!important}',
+      '.axf.axf #comp-mwuloewo .axd-site{margin-top:20px!important}',
       '}'
     ].join('\n');
     document.head.appendChild(c);
