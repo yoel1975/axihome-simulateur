@@ -640,7 +640,8 @@
     var txt = encodeURIComponent(title + ' | AXIHOME\n' + url);
     var st = document.createElement('style');
     st.textContent = [
-      '#axs{position:fixed;left:20px;bottom:20px;z-index:9998;font:500 14px oktah-round,Onest,Arial,sans-serif}',
+      // Ordinateur : à droite du bouton d'accessibilité (20 px + 52 px de large), sans le cacher
+      '#axs{position:fixed;left:84px;bottom:24px;z-index:9998;font:500 14px oktah-round,Onest,Arial,sans-serif}',
       '#axs>button{display:flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:30px;border:1px solid #DADFE5;background:#fff;color:#00050B;cursor:pointer;font:inherit;box-shadow:0 4px 14px rgba(0,5,11,.12)}',
       '#axs svg{width:18px;height:18px;fill:currentColor}',
       '#axs .m{position:absolute;bottom:52px;left:0;display:none;flex-direction:column;gap:4px;background:#fff;border:1px solid #DADFE5;border-radius:16px;padding:8px;box-shadow:0 8px 24px rgba(0,5,11,.15);min-width:190px}',
