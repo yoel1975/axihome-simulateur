@@ -38,7 +38,9 @@
     "Common areas, developer's rendering",
     "Lobby and staircase, developer's rendering"
    ],
-   "metaDescription": "New 2-bedroom apartment in central Tel Aviv, near Habima and Dizengoff Square (TAMA 38). Finishing stage, delivery July 2027, 20% on signing, 80% on delivery."
+   "metaDescription": "New 2-bedroom apartment in central Tel Aviv, near Habima and Dizengoff Square (TAMA 38). Finishing stage, delivery July 2027, 20% on signing, 80% on delivery.",
+   "highlights": "Theatre, concerts and cafés a few minutes' walk away\nUpscale lobby, landscaped courtyard and gardens\nPayment covered by a bank guarantee",
+   "goodToKnow": "The apartment has no balcony or parking, and a single bathroom."
   },
   "he": {
    "title": "דירה חדשה ליד הבימה, תל אביב: 3 חדרים, מסירה 2027",
@@ -78,7 +80,9 @@
     "שטחים משותפים, הדמיית היזם",
     "לובי וחדר מדרגות, הדמיית היזם"
    ],
-   "metaDescription": "דירת 3 חדרים חדשה במרכז תל אביב, ליד הבימה וכיכר דיזנגוף (תמ״א 38). שלב גמרים, מסירה ביולי 2027, 20% בחתימה ו-80% במסירה."
+   "metaDescription": "דירת 3 חדרים חדשה במרכז תל אביב, ליד הבימה וכיכר דיזנגוף (תמ״א 38). שלב גמרים, מסירה ביולי 2027, 20% בחתימה ו-80% במסירה.",
+   "highlights": "תיאטרון, קונצרטים ובתי קפה כמה דקות ברגל\nלובי יוקרתי, חצר מגוננת וגינות\nהתשלום מובטח בערבות בנקאית",
+   "goodToKnow": "לדירה אין מרפסת ואין חניה, ויש בה חדר רחצה אחד."
   }
  },
  "typologies": {

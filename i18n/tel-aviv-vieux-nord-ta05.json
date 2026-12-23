@@ -38,7 +38,9 @@
     "Floor plan, 1-bedroom apartment on the 1st floor",
     "Floor plan, 1-bedroom apartment on the 2nd floor"
    ],
-   "metaDescription": "A new building with contemporary architecture on a quiet, tree-lined street among the most prized in Tel Aviv's Old North. Floor plans and prices on request."
+   "metaDescription": "A new building with contemporary architecture on a quiet, tree-lined street among the most prized in Tel Aviv's Old North. Floor plans and prices on request.",
+   "highlights": "No more than two or three apartments per floor\nApartments with two or three aspects\nPromenade, marina and Gordon Pool a few minutes' walk away",
+   "goodToKnow": "Half of the garden duplex is on the lower level, lit by a light well."
   },
   "he": {
    "g1Title": "ערבות בנקאית",
@@ -78,7 +80,9 @@
     "תוכנית דירת 2 חדרים בקומה 1",
     "תוכנית דירת 2 חדרים בקומה 2"
    ],
-   "metaDescription": "בניין חדש באדריכלות עכשווית ברחוב שקט ומוריק מהמבוקשים בצפון הישן של תל אביב, כמה דקות הליכה ממלון הילטון, מהחוף ומהטיילת. תוכניות ומחירים לפי בקשה."
+   "metaDescription": "בניין חדש באדריכלות עכשווית ברחוב שקט ומוריק מהמבוקשים בצפון הישן של תל אביב, כמה דקות הליכה ממלון הילטון, מהחוף ומהטיילת. תוכניות ומחירים לפי בקשה.",
+   "highlights": "לא יותר משתיים או שלוש דירות בקומה\nדירות עם שניים או שלושה כיווני אוויר\nהטיילת, המרינה ובריכת גורדון כמה דקות ברגל",
+   "goodToKnow": "מחצית מדופלקס הגן נמצאת במפלס התחתון ומוארת דרך חצר אנגלית."
   }
  },
  "typologies": {
