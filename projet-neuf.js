@@ -37,7 +37,7 @@
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
       noun: function (r) { return r ? String(r).replace('.', ',') + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
       lotsMsg: function (n, t, l) { return 'Merci de m\'envoyer plus d\'informations et les lots disponibles : ' + n + ', ' + t + (l ? ' (type ' + l + ')' : '') + '.'; },
-      lots: 'Plus d\'infos', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent\u00a0?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
+      lots: 'Plus d\'infos', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent\u00a0?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return n > 1 ? 'Voir les ' + n + ' autres appartements' : 'Voir l\'autre appartement'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
       close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return 'Nous avons sélectionné pour vous ' + (n > 1 ? n + ' appartements types' : '1 appartement type') + ' dans le projet suivant :'; }, agCopy: 'Copier le message', agCopied: 'Message copié', agClr: 'Vider',
@@ -65,7 +65,7 @@
       area: 'Built area', ext: 'Outdoor space', fromP: 'From', priceL: 'Price',
       noun: function (r) { return !r ? 'apartment' : r - 1 >= 1 ? (r - 1) + '-bedroom apartment' : 'studio'; }, sim: function (n) { return 'Simulate financing for this ' + n; },
       lotsMsg: function (n, t, l) { return 'Please send me more information and the available units: ' + n + ', ' + t + (l ? ' (type ' + l + ')' : '') + '.'; },
-      lots: 'More info', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
+      lots: 'More info', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return n > 1 ? 'See ' + n + ' more apartments' : 'See 1 more apartment'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
       close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return 'We have selected ' + (n > 1 ? n + ' apartment types' : '1 apartment type') + ' for you in the following project:'; }, agCopy: 'Copy message', agCopied: 'Message copied', agClr: 'Clear',
@@ -95,7 +95,7 @@
       area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
       noun: function (r) { return r ? 'דירת ' + r + ' חדרים' : 'דירה'; }, sim: function (n) { return 'סימולציית מימון ל' + n; },
       lotsMsg: function (n, t, l) { return 'אשמח לקבל פרטים נוספים ואת הדירות הפנויות: ' + n + ', ' + t + (l ? ' (סוג ' + l + ')' : '') + '.'; },
-      lots: 'לפרטים נוספים', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
+      lots: 'לפרטים נוספים', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return n > 1 ? 'לעוד ' + n + ' דירות' : 'לדירה נוספת'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
       close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return 'בחרנו עבורכם ' + (n > 1 ? n + ' דירות' : 'דירה אחת') + ' בפרויקט הבא:'; }, agCopy: 'העתקת ההודעה', agCopied: 'ההודעה הועתקה', agClr: 'ניקוי',
@@ -735,6 +735,16 @@
         if (more) more.hidden = f !== 'all' || !!root._all || !root.querySelector('.typo[data-more]');
       });
     });
+    // Le bouton compte les fiches vraiment masquées : le script des plans 3D (code personnalisé Wix) affiche
+    // d'office les penthouses en retirant leur « data-more », parfois après coup.
+    var countMore = function () {
+      var n = root.querySelectorAll('.typo[data-more]').length;
+      if (n) more.querySelector('button').textContent = T.more(n); else more.hidden = true;
+    };
+    if (more) {
+      countMore();
+      new MutationObserver(countMore).observe(root, { attributes: true, subtree: true, attributeFilter: ['data-more'] });
+    }
     if (more) more.querySelector('button').addEventListener('click', function () {
       root._all = true; more.hidden = true;
       root.querySelectorAll('.typo[data-more]').forEach(function (c) { c.hidden = false; });
