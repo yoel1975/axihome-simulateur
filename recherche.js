@@ -75,6 +75,18 @@
   ].join('');
   document.head.appendChild(st);
 })();
+// Accueil (FR/EN/HE), section « Nos biens » (Wix #comp-mx3ddor5) : cartes aux angles arrondis, la photo suit l'arrondi.
+// Téléphone : la photo a une marge dans la carte, elle reçoit donc son propre arrondi. Retour arrière : retirer ce bloc.
+(function () {
+  if (document.getElementById('ax-cartes')) return;
+  var CARD = '[id^="comp-mx3ddoyc__"]', PHOTO = '[id^="comp-mx3ddoz5__"]';
+  var st = document.createElement('style');
+  st.id = 'ax-cartes';
+  st.textContent = CARD + '{border-radius:24px!important;overflow:hidden!important}' +
+    '@media (max-width:1000px){' + CARD + '{border-radius:20px!important}' +
+    PHOTO + '{border-radius:12px!important;overflow:hidden!important}}';
+  document.head.appendChild(st);
+})();
 (function () {
   var m = location.pathname.match(/^\/(en|he)(\/|$)/);
   var L = m ? m[1] : 'fr';
@@ -451,16 +463,20 @@
     '#axr .share{display:flex;gap:18px;justify-content:center;margin-top:30px;font-size:15px;flex-wrap:wrap}',
     '#axr .share a,#axr .share button{color:var(--bord);text-decoration:underline;background:none;border:0;font:inherit;cursor:pointer}',
     '#axr .msg{padding:30px 0;font-size:17px}',
-    '#axrb{width:100%;max-width:1240px;margin:0 auto;padding:0 40px}',
-    '#axrb .axr-f{background:#fff;box-shadow:0 10px 34px rgba(0,5,11,.10)}',
-    '#axrb .axr-row{grid-template-columns:repeat(4,1fr) auto;align-items:end}',
-    '#axrb .go{height:48px;border:0;border-radius:30px;background:var(--bord);color:#fff;font:inherit;font-size:16px;font-weight:500;padding:0 34px;cursor:pointer}',
+    // Barre de l'accueil : mêmes bords que les cartes « Nos biens » (marges de la liste Wix #comp-mx3ddor5, en % d'une page de 1920 px au plus)
+    '#axrb{width:100%;max-width:1920px;margin:0 auto}',
+    '#axrb .axr-f{background:#fff;box-shadow:0 10px 34px rgba(0,5,11,.10);margin:0 7.864% 0 6.259%;padding:clamp(20px,1.7vw,32px) clamp(20px,1.8vw,34px);border-radius:24px}',
+    '#axrb .axr-row{grid-template-columns:repeat(4,1fr) auto;align-items:end;gap:clamp(12px,1.1vw,20px)}',
+    '#axrb label{font-size:clamp(13px,.95vw,16px);margin-bottom:8px}',
+    '#axrb select{height:clamp(50px,3.7vw,64px);font-size:clamp(16px,1.2vw,20px);padding:0 clamp(10px,.9vw,16px)}',
+    '#axrb .go{height:clamp(50px,3.7vw,64px);border:0;border-radius:32px;background:var(--bord);color:#fff;font:inherit;font-size:clamp(16px,1.2vw,20px);font-weight:500;padding:0 clamp(28px,2.6vw,48px);cursor:pointer}',
     '[dir=rtl] #axr .tag,#axr[dir=rtl] .tag{left:auto;right:14px}',
     '#axr[dir=rtl] .price small{margin-right:0;margin-left:6px}',
     '#axr[dir=rtl] .btn{align-self:flex-end}',
     '#axr[dir=rtl],#axrb[dir=rtl]{font-family:Assistant,Arial,sans-serif}',
     '#axr[dir=rtl] h1,#axr[dir=rtl] h2{font-family:Assistant,Arial,sans-serif;font-weight:800}',
     '@media (max-width:900px){.axr-row,.axr-more{grid-template-columns:1fr 1fr}#axrb .axr-row{grid-template-columns:1fr 1fr}#axrb .go{grid-column:1/-1}}',
+    '@media (max-width:1000px){#axrb .axr-f{margin:0 5.3%;padding:18px 16px;border-radius:20px}}',
     '@media (max-width:750px){',
     '#axr{padding:26px 16px 40px}#axr h1{font-size:32px}#axr .intro{font-size:16px;margin-bottom:18px}',
     '.axr-f{padding:16px 14px;border-radius:16px}.axr-row,.axr-more{gap:10px}',
@@ -468,7 +484,7 @@
     '#axr .card{grid-template-columns:1fr;border-radius:18px}#axr .ph{min-height:210px}',
     '#axr .tx{padding:16px 16px 20px}#axr h2{font-size:21px}#axr .price{font-size:22px}',
     '#axr .btn{align-self:stretch;text-align:center}#axr .bar{margin:18px 0 14px}',
-    '#axrb{padding:0 16px}',
+    '#axrb label{font-size:12.5px;margin-bottom:5px}#axrb .axr-f{padding:18px 14px}#axrb .axr-row{gap:12px 8px;grid-template-columns:.88fr 1.12fr}#axrb select{height:50px;font-size:16px;padding:0;padding-inline-start:8px}#axrb .go{height:52px;font-size:17px}',
     '}'
   ].join('\n');
 
