@@ -77,6 +77,18 @@
   ].join('');
   document.head.appendChild(st);
 })();
+// Accueil (FR/EN/HE), section « Nos biens » (Wix #comp-mx3ddor5) : cartes aux angles arrondis, la photo suit l'arrondi.
+// Téléphone : la photo a une marge dans la carte, elle reçoit donc son propre arrondi. Retour arrière : retirer ce bloc.
+(function () {
+  if (document.getElementById('ax-cartes')) return;
+  var CARD = '[id^="comp-mx3ddoyc__"]', PHOTO = '[id^="comp-mx3ddoz5__"]';
+  var st = document.createElement('style');
+  st.id = 'ax-cartes';
+  st.textContent = CARD + '{border-radius:24px!important;overflow:hidden!important}' +
+    '@media (max-width:1000px){' + CARD + '{border-radius:20px!important}' +
+    PHOTO + '{border-radius:12px!important;overflow:hidden!important}}';
+  document.head.appendChild(st);
+})();
 (function () {
   var m = location.pathname.match(/^\/(en|he)(\/|$)/);
   var L = m ? m[1] : 'fr';
@@ -453,16 +465,20 @@
     '#axr .share{display:flex;gap:18px;justify-content:center;margin-top:30px;font-size:15px;flex-wrap:wrap}',
     '#axr .share a,#axr .share button{color:var(--bord);text-decoration:underline;background:none;border:0;font:inherit;cursor:pointer}',
     '#axr .msg{padding:30px 0;font-size:17px}',
-    '#axrb{width:100%;max-width:1240px;margin:0 auto;padding:0 40px}',
-    '#axrb .axr-f{background:#fff;box-shadow:0 10px 34px rgba(0,5,11,.10)}',
-    '#axrb .axr-row{grid-template-columns:repeat(4,1fr) auto;align-items:end}',
-    '#axrb .go{height:48px;border:0;border-radius:30px;background:var(--bord);color:#fff;font:inherit;font-size:16px;font-weight:500;padding:0 34px;cursor:pointer}',
+    // Barre de l'accueil : mêmes bords que les cartes « Nos biens » (marges de la liste Wix #comp-mx3ddor5, en % d'une page de 1920 px au plus)
+    '#axrb{width:100%;max-width:1920px;margin:0 auto}',
+    '#axrb .axr-f{background:#fff;box-shadow:0 10px 34px rgba(0,5,11,.10);margin:0 7.864% 0 6.259%;padding:clamp(20px,1.7vw,32px) clamp(20px,1.8vw,34px);border-radius:24px}',
+    '#axrb .axr-row{grid-template-columns:repeat(4,1fr) auto;align-items:end;gap:clamp(12px,1.1vw,20px)}',
+    '#axrb label{font-size:clamp(13px,.95vw,16px);margin-bottom:8px}',
+    '#axrb select{height:clamp(50px,3.7vw,64px);font-size:clamp(16px,1.2vw,20px);padding:0 clamp(10px,.9vw,16px)}',
+    '#axrb .go{height:clamp(50px,3.7vw,64px);border:0;border-radius:32px;background:var(--bord);color:#fff;font:inherit;font-size:clamp(16px,1.2vw,20px);font-weight:500;padding:0 clamp(28px,2.6vw,48px);cursor:pointer}',
     '[dir=rtl] #axr .tag,#axr[dir=rtl] .tag{left:auto;right:14px}',
     '#axr[dir=rtl] .price small{margin-right:0;margin-left:6px}',
     '#axr[dir=rtl] .btn{align-self:flex-end}',
     '#axr[dir=rtl],#axrb[dir=rtl]{font-family:Assistant,Arial,sans-serif}',
     '#axr[dir=rtl] h1,#axr[dir=rtl] h2{font-family:Assistant,Arial,sans-serif;font-weight:800}',
     '@media (max-width:900px){.axr-row,.axr-more{grid-template-columns:1fr 1fr}#axrb .axr-row{grid-template-columns:1fr 1fr}#axrb .go{grid-column:1/-1}}',
+    '@media (max-width:1000px){#axrb .axr-f{margin:0 5.3%;padding:18px 16px;border-radius:20px}}',
     '@media (max-width:750px){',
     '#axr{padding:26px 16px 40px}#axr h1{font-size:32px}#axr .intro{font-size:16px;margin-bottom:18px}',
     '.axr-f{padding:16px 14px;border-radius:16px}.axr-row,.axr-more{gap:10px}',
@@ -470,7 +486,7 @@
     '#axr .card{grid-template-columns:1fr;border-radius:18px}#axr .ph{min-height:210px}',
     '#axr .tx{padding:16px 16px 20px}#axr h2{font-size:21px}#axr .price{font-size:22px}',
     '#axr .btn{align-self:stretch;text-align:center}#axr .bar{margin:18px 0 14px}',
-    '#axrb{padding:0 16px}',
+    '#axrb label{font-size:12.5px;margin-bottom:5px}#axrb .axr-f{padding:18px 14px}#axrb .axr-row{gap:12px 8px;grid-template-columns:.88fr 1.12fr}#axrb select{height:50px;font-size:16px;padding:0;padding-inline-start:8px}#axrb .go{height:52px;font-size:17px}',
     '}'
   ].join('\n');
 
@@ -826,4 +842,77 @@
       if (mp && typeof mp === 'object') start(mp);
     })
     .catch(function () {});
+})();
+// Toutes les pages (FR/EN/HE) : menu du haut sur fond blanc, qui reste fixe et devient plus fin dès qu'on descend.
+// En haut de page : filet rose sous le menu. En descendant : ombre légère. Uniquement du style : liens et textes restent ceux de Wix.
+// La place du menu est réservée dans la page (header::before), le contenu ne bouge donc pas quand le menu s'affine.
+// Retour arrière : retirer ce bloc.
+(function () {
+  if (document.getElementById('ax-menu')) return;
+  var root = document.documentElement, SEC = 'header.S829f_>section,header[class*="-container"]>section', S = 'html.axm header>section', SLIM = 'html.axm-slim header>section';
+  function sec() { return document.querySelector(SEC); }
+  function id(k) { return ' [id$="_r_comp-' + k + '"]'; }
+  var ROW = id('mdr142kt'), BG = id('mhs1biva'), INNER = ' [class*="mdr142kt-container"]',
+    LOGO = id('mozs9svo') + ':not(wow-image)', LOGO_M = id('mozw7ewy') + ':not(wow-image)', NAV = id('mozjn86d'), WA = id('mpcuj9r1'), LANG = id('mx240l10');
+  function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
+  function tight(p) {
+    return r(p + NAV + ' nav', 'padding-left:0;padding-right:0;') + r(p + NAV + ' nav>ul', 'width:100%;box-sizing:border-box;column-gap:0;justify-content:space-between;') +
+      r(p + NAV + ' nav>ul>li', 'gap:0;');
+  }
+  var st = document.createElement('style');
+  st.id = 'ax-menu';
+  st.textContent = [
+    r('html.axm', 'scroll-padding-top:84px;'),
+    r('html.axm header', 'z-index:9000;'),
+    'html.axm header::before{content:"";display:block;height:var(--axm-h)}',
+    r(S, 'position:fixed;top:0;left:0;right:0;width:100%;z-index:9000;background:#fff;border-bottom:2px solid #EBD5D0;box-sizing:border-box;'),
+    r(S + BG, 'background:#fff;'),
+    r(SLIM, 'border-bottom-color:transparent;box-shadow:0 2px 14px rgba(0,5,11,.14);'),
+    r(SLIM + ROW, 'height:72px;min-height:0;'),
+    r(SLIM + INNER, 'display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px;min-height:0;padding:0 clamp(16px,3vw,64px);box-sizing:border-box;'),
+    r([LOGO, LOGO_M, NAV, WA, LANG].map(function (k) { return SLIM + k; }).join(','), 'margin:0;align-self:center;flex:0 0 auto;'),
+    r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:124px;height:88px;margin:-8px -14px;'), // le fichier du logo a des marges vides : on les laisse déborder
+    '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 0;width:auto;min-width:0;') + tight(SLIM) + '}',
+    // Jusqu'à 1500 px : liens resserrés aussi en haut de page (sinon le choix de langue cache le dernier lien).
+    '@media (min-width:1001px) and (max-width:1500px){' + tight(S) + '}',
+    // Entre 1001 et 1360 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
+    '@media (min-width:1001px) and (max-width:1360px){' + r(SLIM + WA, 'display:none;') + '}',
+    '@media (max-width:1000px){' + r(SLIM + NAV, 'order:9;') + '}', // comme en haut de page : logo, langue, puis ☰
+    '@media (max-width:767px){' + [
+      r('html.axm', 'scroll-padding-top:72px;'),
+      r(SLIM + ROW + ',' + SLIM + INNER, 'height:60px;'),
+      r(SLIM + LOGO_M, 'width:104px;height:74px;margin:-7px -12px;')
+    ].join('') + '}',
+    '@media print{' + r(S, 'position:static;') + 'html.axm header::before{display:none}}'
+  ].join('');
+  document.head.appendChild(st);
+
+  var cur = null, w = 0;
+  function measure() {
+    var s = sec(); if (!s) return;
+    var slim = root.classList.contains('axm-slim');
+    root.classList.remove('axm-slim');
+    root.style.setProperty('--axm-h', s.offsetHeight + 'px');
+    if (slim) root.classList.add('axm-slim');
+  }
+  function onScroll() {
+    var y = window.pageYOffset, slim = root.classList.contains('axm-slim');
+    if (!slim && y > 40) root.classList.add('axm-slim');
+    else if (slim && y < 10) root.classList.remove('axm-slim');
+  }
+  // Wix remplace l'en-tête quand on change de page sans rechargement : on se rattache au nouveau.
+  function attach() {
+    var s = sec();
+    if (s === cur && (!s || innerWidth === w)) return;
+    cur = s; w = innerWidth;
+    root.classList.toggle('axm', !!s);
+    if (!s) { root.classList.remove('axm-slim'); return; }
+    measure(); onScroll();
+  }
+  attach();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', attach);
+  window.addEventListener('load', measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  setInterval(attach, 1000);
 })();
