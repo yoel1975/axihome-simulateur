@@ -596,8 +596,11 @@
       }).join('') + '</div></section>';
     }
 
-    // Une carte « Garanties » ici répéterait la section des garanties, juste au-dessus : on ne garde que les conditions de paiement
-    var pays = [[p.pay1Title, p.pay1Text], [p.pay2Title, p.pay2Text]].filter(function (x) { return x[0] && !(gs.length && /^\s*(garanties?\b|(bank )?guarantees?\b|ערבו)/i.test(x[0])); });
+    // Règle (Yoel, 23/12/2026) : une deuxième carte seulement s'il y a une deuxième formule de paiement, reconnue à son
+    // échéancier en pourcentage (« 20 % à la signature… »). Garanties, TVA, indexation et parking sont dits ailleurs dans la page.
+    var pays = [[p.pay1Title, p.pay1Text]];
+    if (/(^|\D)[1-9]\d?\s*%/.test(p.pay2Text || '')) pays.push([p.pay2Title, p.pay2Text]);
+    pays = pays.filter(function (x) { return x[0]; });
     if (pays.length) {
       h += '<section><h2>' + (pays.length > 1 ? T.pay2 : T.pay) + '</h2>' + uline() + '<div class="pay">';
       pays.forEach(function (x) { h += '<div class="g"><h3>' + esc(x[0]) + '</h3>' + sched(x[1]) + '<p>' + esc(x[1]) + '</p></div>'; });
