@@ -1,3 +1,20 @@
+// Fiches revente : après un changement, Wix peut servir pendant des heures une ancienne copie de la page,
+// sans le code « Fiches revente - nouvelle mise en page ». Ce fichier est chargé partout : il l'installe alors lui-même.
+// Retour à l'ancienne page : retirer ce bloc ET désactiver le code Wix.
+(function () {
+  if (!/^\/(?:(?:en|he)\/)?properties\/[^\/]+/.test(location.pathname) || document.getElementById('axf-css')) return;
+  var base = 'https://simulateur.axihome.co.il/';
+  fetch(base + 'fiche-revente-snippet.html').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+    var m = t.match(/<style id="axf-css">([\s\S]*?)<\/style>/);
+    if (!m || document.getElementById('axf-css')) return;
+    var c = document.createElement('style'), s = document.createElement('script');
+    c.id = 'axf-css'; c.textContent = m[1]; document.head.appendChild(c);
+    s.src = base + 'fiche-revente.js'; s.async = true;
+    s.onerror = function () { c.remove(); };
+    document.head.appendChild(s);
+  }).catch(function () { /* la page Wix d'origine reste affichée */ });
+})();
+
 // AXIHOME : recherche de biens (page /rechercher, /en/rechercher, /he/rechercher) et barre de recherche de l'accueil.
 // Chargé par le code personnalisé Wix. Lit Properties (revente, multilingue), Projets et AxihomeProjectTypologies
 // (non multilingues : textes EN/HE dans cardTitleEn/He, cityLineEn/He). Les critères sont dans l'adresse :
