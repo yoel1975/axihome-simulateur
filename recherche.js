@@ -835,7 +835,7 @@
   function sec() { return document.querySelector(SEC); }
   function id(k) { return ' [id$="_r_comp-' + k + '"]'; }
   var ROW = id('mdr142kt'), BG = id('mhs1biva'), INNER = ' [class*="mdr142kt-container"]',
-    LOGO = id('mozs9svo'), LOGO_M = id('mozw7ewy'), NAV = id('mozjn86d'), WA = id('mpcuj9r1'), LANG = id('mx240l10');
+    LOGO = id('mozs9svo') + ':not(wow-image)', LOGO_M = id('mozw7ewy') + ':not(wow-image)', NAV = id('mozjn86d'), WA = id('mpcuj9r1'), LANG = id('mx240l10');
   function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
   var st = document.createElement('style');
   st.id = 'ax-menu';
@@ -853,6 +853,7 @@
     '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 auto;width:auto;min-width:0;') + '}',
     // Entre 1001 et 1280 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
     '@media (min-width:1001px) and (max-width:1280px){' + r(SLIM + WA, 'display:none;') + '}',
+    '@media (max-width:1000px){' + r(SLIM + NAV, 'order:9;') + '}', // comme en haut de page : logo, langue, puis ☰
     '@media (max-width:767px){' + [
       r('html.axm', 'scroll-padding-top:72px;'),
       r(SLIM + ROW + ',' + SLIM + INNER, 'height:60px;'),
