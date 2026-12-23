@@ -40,7 +40,9 @@
         "Kitchen, computer-generated image",
         "Bedroom, computer-generated image"
       ],
-      "metaDescription": "New development in Tel Aviv's Old North, near Ben Gurion Blvd: from 3-bedroom garden flats to a penthouse with pool. Parking and storage, delivery Aug 2028."
+      "metaDescription": "New development in Tel Aviv's Old North, near Ben Gurion Blvd: from 3-bedroom garden flats to a penthouse with pool. Parking and storage, delivery Aug 2028.",
+      "highlights": "Only three apartments per floor\nConstruction already under way, payments covered by a bank guarantee\nDizengoff Street and the Gordon Pool within walking distance",
+      "goodToKnow": "A garden-level apartment gets less light and more passing traffic than an upper floor; an open view on the 4th floor is not guaranteed."
     },
     "he": {
       "title": "דירות חדשות ליד שד׳ בן גוריון, תל אביב: דירות גן 4 חדרים",
@@ -82,7 +84,9 @@
         "מטבח, הדמיה",
         "חדר שינה, הדמיה"
       ],
-      "metaDescription": "דירות חדשות בצפון הישן של תל אביב, ליד שדרות בן גוריון: מדירות גן 4 חדרים ועד פנטהאוז עם בריכה. חניה ומחסן, מסירה באוגוסט 2028."
+      "metaDescription": "דירות חדשות בצפון הישן של תל אביב, ליד שדרות בן גוריון: מדירות גן 4 חדרים ועד פנטהאוז עם בריכה. חניה ומחסן, מסירה באוגוסט 2028.",
+      "highlights": "רק שלוש דירות בקומה\nהבנייה כבר בעיצומה והתשלומים מובטחים בערבות בנקאית\nרחוב דיזנגוף ובריכת גורדון במרחק הליכה",
+      "goodToKnow": "דירת גן מקבלת פחות אור ויש לידה יותר תנועה מאשר בקומה גבוהה; בקומה 4 נוף פתוח אינו מובטח."
     }
   },
   "typologies": {
