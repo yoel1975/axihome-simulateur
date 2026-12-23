@@ -837,6 +837,10 @@
   var ROW = id('mdr142kt'), BG = id('mhs1biva'), INNER = ' [class*="mdr142kt-container"]',
     LOGO = id('mozs9svo') + ':not(wow-image)', LOGO_M = id('mozw7ewy') + ':not(wow-image)', NAV = id('mozjn86d'), WA = id('mpcuj9r1'), LANG = id('mx240l10');
   function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
+  function tight(p) {
+    return r(p + NAV + ' nav', 'padding-left:0;padding-right:0;') + r(p + NAV + ' nav>ul', 'width:100%;box-sizing:border-box;column-gap:0;justify-content:space-between;') +
+      r(p + NAV + ' nav>ul>li', 'gap:0;');
+  }
   var st = document.createElement('style');
   st.id = 'ax-menu';
   st.textContent = [
@@ -850,9 +854,11 @@
     r(SLIM + INNER, 'display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px;min-height:0;padding:0 clamp(16px,3vw,64px);box-sizing:border-box;'),
     r([LOGO, LOGO_M, NAV, WA, LANG].map(function (k) { return SLIM + k; }).join(','), 'margin:0;align-self:center;flex:0 0 auto;'),
     r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:124px;height:88px;margin:-8px -14px;'), // le fichier du logo a des marges vides : on les laisse déborder
-    '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 auto;width:auto;min-width:0;') + '}',
-    // Entre 1001 et 1280 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
-    '@media (min-width:1001px) and (max-width:1280px){' + r(SLIM + WA, 'display:none;') + '}',
+    '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 0;width:auto;min-width:0;') + tight(SLIM) + '}',
+    // Ordinateur portable : liens resserrés aussi en haut de page (sinon le choix de langue cache le dernier lien).
+    '@media (min-width:1001px) and (max-width:1300px){' + tight(S) + '}',
+    // Entre 1001 et 1360 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
+    '@media (min-width:1001px) and (max-width:1360px){' + r(SLIM + WA, 'display:none;') + '}',
     '@media (max-width:1000px){' + r(SLIM + NAV, 'order:9;') + '}', // comme en haut de page : logo, langue, puis ☰
     '@media (max-width:767px){' + [
       r('html.axm', 'scroll-padding-top:72px;'),
