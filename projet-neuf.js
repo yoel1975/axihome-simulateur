@@ -30,7 +30,7 @@
       plansMsg: function (n) { return 'Merci de m\'envoyer les plans et les prix du projet ' + n + '.'; }, plans: 'Recevoir les plans et les prix',
       key: 'L\'essentiel du projet', fDel: 'Livraison', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
-      proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
+      proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', know: 'Bon à savoir :', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
       pay2: 'Conditions de paiement', pay: 'Conditions de paiement', payNote: 'Le calendrier de paiement est négociable avec le promoteur et peut être adapté à vos capacités financières.', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
       plan: 'Plan', p3d: 'Images 3D', pho: 'Photos', real: 'Photo de l\'appartement, état actuel', model: 'Photo de l\'appartement témoin', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
@@ -58,7 +58,7 @@
       plansMsg: function (n) { return 'Please send me the floor plans and prices for the ' + n + ' project.'; }, plans: 'Get the floor plans and prices',
       key: 'Project at a glance', fDel: 'Delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
-      proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
+      proj: 'The project', opinion: 'AXIHOME\'s view', know: 'Good to know:', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
       pay2: 'Payment terms', pay: 'Payment terms', payNote: 'The payment schedule is negotiable with the developer and can be adapted to your financial capacity.', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
       plan: 'Plan', p3d: '3D images', pho: 'Photos', real: 'Photo of the apartment, current state', model: 'Photo of the model apartment', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
@@ -88,7 +88,7 @@
       plansMsg: function (n) { return 'אשמח לקבל את התוכניות והמחירים של פרויקט ' + n + '.'; }, plans: 'לקבלת תוכניות ומחירים',
       key: 'הפרויקט במבט אחד', fDel: 'מסירה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
-      proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
+      proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', know: 'כדאי לדעת:', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
       pay2: 'תנאי תשלום', pay: 'תנאי תשלום', payNote: 'פריסת התשלומים פתוחה למשא ומתן מול היזם, וניתן להתאים אותה ליכולות הכלכליות שלכם.', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
       plan: 'תוכנית', p3d: 'הדמיות', pho: 'תמונות', real: 'צילום הדירה, מצב נוכחי', model: 'צילום הדירה לדוגמה', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
@@ -190,6 +190,7 @@
     '#axp .two{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}',
     '#axp .two p{font-size:17px;margin-bottom:14px}',
     '#axp .two p b{color:var(--ink)}',
+    '#axp .two .know{font-size:13.5px;margin:10px 0 0}',
     '#axp .acc summary{list-style:none;cursor:pointer}#axp .acc summary::-webkit-details-marker{display:none}',
     '#axp .acc .chev{display:none}',
     '#axp .presta{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}',
@@ -562,6 +563,7 @@
     if (p.description) h += '<p>' + esc(p.description) + '</p>';
     if (p.locationText) h += '<p>' + esc(p.locationText) + '</p>';
     if (p.opinion) h += '<p><b>' + T.opinion + '</b>' + (LANG === 'fr' ? ' : ' : ': ') + esc(p.opinion) + '</p>';
+    if (p.goodToKnow) h += '<p class="know"><b>' + T.know + '</b> ' + esc(p.goodToKnow) + '</p>';
     h += '</div>';
     if (amen.length) h += '<details class="acc"' + (innerWidth > 750 ? ' open' : '') + '><summary><h2>' + T.presta + '</h2><span class="chev">+</span></summary>' + uline() + '<ul class="presta">' + amen.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul></details>';
     h += '</div></section>';
