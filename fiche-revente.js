@@ -321,6 +321,12 @@
     if (!$(ID.grid)) { ROOT.classList.remove('axf'); return; }
     ROOT.classList.add('axf'); build(); enrich();
     var t0 = Date.now(), iv = setInterval(function () { if (window.__axfRun !== PATH || location.pathname !== PATH || Date.now() - t0 > 30000) { clearInterval(iv); return; } refresh(); place(); fitDesc(); }, 300);
+    // Wix redessine la page une fois chargée et retire nos blocs : on les remet aussitôt, avant l'affichage
+    var ob = new MutationObserver(function () {
+      if (window.__axfRun !== PATH || location.pathname !== PATH) { ob.disconnect(); return; }
+      if ($(ID.grid) && Object.keys(S.blocks).some(function (k) { return S.blocks[k] && !S.blocks[k].isConnected; })) { refresh(); place(); }
+    });
+    ob.observe(document.body, { childList: true, subtree: true });
     var w = window.innerWidth; window.addEventListener('resize', function () {
       if (window.__axfRun !== PATH) return;
       if ((w < 1024) !== (window.innerWidth < 1024) && S.photos.length) { set('car', buildCarousel()); place(); }
