@@ -47,7 +47,8 @@
     "The entrance lobby, street side, developer's computer-generated image, not contractual",
     "The residents' gym, developer's computer-generated image, not contractual",
     "Balconies of the upper floors, developer's computer-generated image, not contractual"
-   ]
+   ],
+   "goodToKnow": "The floor plans of types 1A, 2A and 7A show one extra room, available as a paid option."
   },
   "he": {
    "title": "דירות מקבלן ליד שוק לוינסקי, תל אביב: מגדל 16 קומות",
@@ -96,7 +97,8 @@
     "לובי הכניסה, מצד הרחוב, הדמיית היזם, להמחשה בלבד",
     "חדר הכושר של הדיירים, הדמיית היזם, להמחשה בלבד",
     "מרפסות הקומות העליונות, הדמיית היזם, להמחשה בלבד"
-   ]
+   ],
+   "goodToKnow": "בתוכניות של דגמים 1A, 2A ו-7A מופיע חדר נוסף, בתוספת תשלום."
   }
  },
  "typologies": {

@@ -30,14 +30,14 @@
       plansMsg: function (n) { return 'Merci de m\'envoyer les plans et les prix du projet ' + n + '.'; }, plans: 'Recevoir les plans et les prix',
       key: 'L\'essentiel du projet', fDel: 'Livraison', fH: 'Hauteur', fTy: 'Typologies', fU: 'Logements', fP: 'Prix',
       steps: [['Permis', 'obtenu'], ['Construction', 'en cours'], ['Finitions', ''], ['Livraison', '']], inProg: 'en cours', stDone: ['obtenu', 'terminée', 'terminées'],
-      proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
+      proj: 'Le projet', opinion: 'L\'avis d\'AXIHOME', know: 'Bon à savoir :', presta: 'Prestations', guar: 'Garanties et sécurité de votre achat',
       pay2: 'Conditions de paiement', pay: 'Conditions de paiement', payNote: 'Le calendrier de paiement est négociable avec le promoteur et peut être adapté à vos capacités financières.', rest: 'Solde financé', apts: 'Les appartements', all: 'Tous', allApts: 'Tous les appartements', nTypes: function (n) { return n + ' types'; }, dès: 'dès ', liv: '',
       plan: 'Plan', p3d: 'Images 3D', pho: 'Photos', real: 'Photo de l\'appartement, état actuel', model: 'Photo de l\'appartement témoin', planOf: 'Plan ', prev: 'Image précédente', next: 'Image suivante',
       type: 'Appartement type ', orient: ' · orientation ', rooms: 'Pièces', floor: 'Étage', floors: 'Étages', to: ' à ',
       area: 'Surface construite', ext: 'Extérieur', fromP: 'À partir de', priceL: 'Prix',
       noun: function (r) { return r ? String(r).replace('.', ',') + ' pièces' : 'appartement'; }, sim: function (n) { return 'Simuler le financement de ce ' + n; },
-      lotsMsg: function (n, t, l) { return 'Merci de m\'envoyer plus d\'informations et les lots disponibles : ' + n + ', ' + t + ' (type ' + l + ').'; },
-      lots: 'Obtenir plus d\'infos et les lots disponibles', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent ?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
+      lotsMsg: function (n, t, l) { return 'Merci de m\'envoyer plus d\'informations et les lots disponibles : ' + n + ', ' + t + (l ? ' (type ' + l + ')' : '') + '.'; },
+      lots: 'Plus d\'infos', intC: 'Cet appartement m\'intéresse', intQ: 'Quels appartements vous intéressent\u00a0?', intOpt: 'facultatif, vous pouvez en cocher plusieurs', intOth: 'Déjà sélectionnés sur d\'autres projets :', intRm: 'Retirer', vid: 'En vidéo', more: function (n) { return 'Voir les ' + n + ' autres appartements'; },
       area2: 'Le quartier', mapT: 'Carte : emplacement du projet',
       legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d\'AXIHOME.',
       close: 'Fermer', prevS: 'Précédente', nextS: 'Suivante', call: 'Être rappelé', share: 'Partager', copy: 'Copier le lien', copied: 'Lien copié', shareT: 'Envoyer cet appartement', pk: 'Sélectionné pour vous', pkS: 'Pour vous', agAdd: 'Ajouter à l\'envoi', agN: function (n) { return n + (n > 1 ? ' appartements sélectionnés' : ' appartement sélectionné'); }, agMsg: function (p, n) { return 'Nous avons sélectionné pour vous ' + (n > 1 ? n + ' appartements types' : '1 appartement type') + ' dans le projet suivant :'; }, agCopy: 'Copier le message', agCopied: 'Message copié', agClr: 'Vider',
@@ -45,7 +45,12 @@
       moreF: 'Autres étages disponibles', moreL: 'Plusieurs lots disponibles',
       fl: function (f) { return f === 0 ? 'RDC' : f < 0 ? 'Niveau ' + f : f === 1 ? '1er' : f + 'e'; },
       atFl: function (f) { return f === 0 ? 'rez-de-chaussée' : f < 0 ? 'niveau ' + f : (f === 1 ? '1er' : f + 'e') + ' étage'; },
-      and: ' et '
+      and: ' et ',
+      // Cartes des appartements types : « Penthouse 4 pièces », « RDJ 3 pièces », puis « 64 m² + balcon 9 m² »
+      head: function (r, k) { return (k.pent ? (k.mini ? 'Mini-penthouse ' : 'Penthouse ') + (k.dup ? 'duplex ' : '') : k.gard ? 'RDJ ' + (k.dup ? 'duplex ' : '') : k.dup ? 'Duplex ' : '') + r.replace('.', ',') + '\u00a0pièces'; },
+      size: function (a, l, e) { return a + '\u00a0m²' + (e ? ' + ' + l.toLowerCase().replace(' + ', ' et ') + ' ' + e + '\u00a0m²' : ''); },
+      pool: ' avec piscine', facing: 'Orientation', dir: null, nDir: function (n) { return n + ' orientations'; }, sea: 'Vue mer', seaS: 'Vue mer latérale',
+      flo: function (s) { return s.replace(/^À partir du /, 'dès le ').replace(/^(Au|Du|Étage) (?=\d|selon)/, '').replace(/(\d+er?) étages?/g, '$1').replace(' avec jardin privatif', ''); }
     },
     en: {
       synth: 'Artist\'s impression, not contractual', allPh: function (n) { return 'See all ' + n + ' photos'; },
@@ -53,14 +58,14 @@
       plansMsg: function (n) { return 'Please send me the floor plans and prices for the ' + n + ' project.'; }, plans: 'Get the floor plans and prices',
       key: 'Project at a glance', fDel: 'Delivery', fH: 'Height', fTy: 'Apartment types', fU: 'Homes', fP: 'Price',
       steps: [['Permit', 'granted'], ['Construction', 'in progress'], ['Finishing', ''], ['Delivery', '']], inProg: 'in progress', stDone: ['granted', 'completed', 'completed'],
-      proj: 'The project', opinion: 'AXIHOME\'s view', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
+      proj: 'The project', opinion: 'AXIHOME\'s view', know: 'Good to know:', presta: 'Specifications', guar: 'Guarantees and security for your purchase',
       pay2: 'Payment terms', pay: 'Payment terms', payNote: 'The payment schedule is negotiable with the developer and can be adapted to your financial capacity.', rest: 'Financed balance', apts: 'The apartments', all: 'All', allApts: 'All apartments', nTypes: function (n) { return n + ' types'; }, dès: 'from ', liv: '',
       plan: 'Plan', p3d: '3D images', pho: 'Photos', real: 'Photo of the apartment, current state', model: 'Photo of the model apartment', planOf: 'Floor plan, ', prev: 'Previous image', next: 'Next image',
       type: 'Apartment type ', orient: ' · facing ', rooms: 'Rooms (Israeli count)', floor: 'Floor', floors: 'Floors', to: ' to ',
       area: 'Built area', ext: 'Outdoor space', fromP: 'From', priceL: 'Price',
       noun: function (r) { return !r ? 'apartment' : r - 1 >= 1 ? (r - 1) + '-bedroom apartment' : 'studio'; }, sim: function (n) { return 'Simulate financing for this ' + n; },
-      lotsMsg: function (n, t, l) { return 'Please send me more information and the available units: ' + n + ', ' + t + ' (type ' + l + ').'; },
-      lots: 'Get more info and available units', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
+      lotsMsg: function (n, t, l) { return 'Please send me more information and the available units: ' + n + ', ' + t + (l ? ' (type ' + l + ')' : '') + '.'; },
+      lots: 'More info', intC: 'I\'m interested in this apartment', intQ: 'Which apartments are you interested in?', intOpt: 'optional, you can tick several', intOth: 'Already selected on other projects:', intRm: 'Remove', vid: 'Video', more: function (n) { return 'See ' + n + ' more apartments'; },
       area2: 'The neighbourhood', mapT: 'Map: project location',
       legal: 'Artist\'s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
       close: 'Close', prevS: 'Previous', nextS: 'Next', call: 'Call me back', share: 'Share', copy: 'Copy link', copied: 'Link copied', shareT: 'Send this apartment', pk: 'Selected for you', pkS: 'For you', agAdd: 'Add to the selection', agN: function (n) { return n + (n > 1 ? ' apartments selected' : ' apartment selected'); }, agMsg: function (p, n) { return 'We have selected ' + (n > 1 ? n + ' apartment types' : '1 apartment type') + ' for you in the following project:'; }, agCopy: 'Copy message', agCopied: 'Message copied', agClr: 'Clear',
@@ -68,7 +73,14 @@
       moreF: 'Other floors available', moreL: 'More units available',
       fl: function (f) { if (f === 0) return 'Ground'; if (f < 0) return 'Level ' + f; var m = f % 100; return f + (m > 10 && m < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][f % 10] || 'th'); },
       atFl: function (f) { return f === 0 ? 'ground floor' : f < 0 ? 'level ' + f : this.fl(f) + ' floor'; },
-      and: ' and '
+      and: ' and ',
+      head: function (r, k) {
+        var n = r === '3/4' ? '2/3-bedroom ' : r % 1 ? r + '-room ' : r - 1 >= 1 ? (r - 1) + '-bedroom ' : 'Studio ';
+        return n + (k.pent ? (k.dup ? 'duplex ' : '') + (k.mini ? 'mini-penthouse' : 'penthouse') : k.gard ? (k.dup ? 'garden duplex' : 'garden apartment') : k.dup ? 'duplex' : 'apartment');
+      },
+      size: function (a, l, e) { return a + '\u00a0m²' + (e ? ' + ' + e + '\u00a0m² ' + l.toLowerCase().replace(' + ', ' and ') : ''); },
+      pool: ' with pool', facing: 'Facing', dir: { nord: 'north', sud: 'south', est: 'east', ouest: 'west' }, nDir: function (n) { return n + ' aspects'; }, sea: 'Sea view', seaS: 'Side sea view',
+      flo: function (s) { return s.replace(/^From the /, 'from ').replace(/^Floor (?=on|sub|dep|acc)/i, '').replace(/^On the (?=\d)/i, '').replace(/(\d+(?:st|nd|rd|th)) floors?/g, '$1').replace(' with private garden', ''); }
     },
     he: {
       synth: 'הדמיה, אינה מחייבת', allPh: function (n) { return 'לכל ' + n + ' התמונות'; },
@@ -76,14 +88,14 @@
       plansMsg: function (n) { return 'אשמח לקבל את התוכניות והמחירים של פרויקט ' + n + '.'; }, plans: 'לקבלת תוכניות ומחירים',
       key: 'הפרויקט במבט אחד', fDel: 'מסירה', fH: 'גובה', fTy: 'סוגי דירות', fU: 'יחידות דיור', fP: 'מחיר',
       steps: [['היתר', 'התקבל'], ['בנייה', 'בביצוע'], ['גמרים', ''], ['מסירה', '']], inProg: 'בתהליך', stDone: ['התקבל', 'הסתיימה', 'הסתיימו'],
-      proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
+      proj: 'הפרויקט', opinion: 'חוות הדעת של AXIHOME', know: 'כדאי לדעת:', presta: 'מפרט טכני', guar: 'ערבויות וביטחון ברכישה',
       pay2: 'תנאי תשלום', pay: 'תנאי תשלום', payNote: 'פריסת התשלומים פתוחה למשא ומתן מול היזם, וניתן להתאים אותה ליכולות הכלכליות שלכם.', rest: 'יתרה במימון', apts: 'הדירות', all: 'הכול', allApts: 'כל הדירות', nTypes: function (n) { return n + ' סוגי דירות'; }, dès: 'החל מ־', liv: '',
       plan: 'תוכנית', p3d: 'הדמיות', pho: 'תמונות', real: 'צילום הדירה, מצב נוכחי', model: 'צילום הדירה לדוגמה', planOf: 'תוכנית ', prev: 'התמונה הקודמת', next: 'התמונה הבאה',
       type: 'דירה מסוג ', orient: ' · כיוונים: ', rooms: 'חדרים', floor: 'קומה', floors: 'קומות', to: ' עד ',
       area: 'שטח בנוי', ext: 'שטח חוץ', fromP: 'מחיר התחלתי', priceL: 'מחיר',
       noun: function (r) { return r ? 'דירת ' + r + ' חדרים' : 'דירה'; }, sim: function (n) { return 'סימולציית מימון ל' + n; },
-      lotsMsg: function (n, t, l) { return 'אשמח לקבל פרטים נוספים ואת הדירות הפנויות: ' + n + ', ' + t + ' (סוג ' + l + ').'; },
-      lots: 'לפרטים נוספים ודירות פנויות', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
+      lotsMsg: function (n, t, l) { return 'אשמח לקבל פרטים נוספים ואת הדירות הפנויות: ' + n + ', ' + t + (l ? ' (סוג ' + l + ')' : '') + '.'; },
+      lots: 'לפרטים נוספים', intC: 'הדירה הזו מעניינת אותי', intQ: 'אילו דירות מעניינות אתכם?', intOpt: 'לא חובה, אפשר לסמן כמה', intOth: 'דירות שסימנתם בפרויקטים אחרים:', intRm: 'הסרה', vid: 'וידאו', more: function (n) { return 'לעוד ' + n + ' דירות'; },
       area2: 'השכונה', mapT: 'מפה: מיקום הפרויקט',
       legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
       close: 'סגירה', prevS: 'הקודמת', nextS: 'הבאה', call: 'חזרו אליי', share: 'שיתוף', copy: 'העתקת קישור', copied: 'הקישור הועתק', shareT: 'שליחת הדירה הזו', pk: 'נבחרה עבורכם', pkS: 'בשבילכם', agAdd: 'הוספה לשליחה', agN: function (n) { return n > 1 ? n + ' דירות נבחרו' : 'דירה אחת נבחרה'; }, agMsg: function (p, n) { return 'בחרנו עבורכם ' + (n > 1 ? n + ' דירות' : 'דירה אחת') + ' בפרויקט הבא:'; }, agCopy: 'העתקת ההודעה', agCopied: 'ההודעה הועתקה', agClr: 'ניקוי',
@@ -91,7 +103,11 @@
       moreF: 'קומות נוספות זמינות', moreL: 'דירות נוספות זמינות',
       fl: function (f) { return f === 0 ? 'קרקע' : String(f); },
       atFl: function (f) { return f === 0 ? 'קומת קרקע' : 'קומה ' + f; },
-      and: ' ו-'
+      and: ' ו-',
+      head: function (r, k) { return (k.pent ? (k.mini ? 'מיני פנטהאוז ' : 'פנטהאוז ') + (k.dup ? 'דופלקס ' : '') : k.gard ? (k.dup ? 'דופלקס גן ' : 'דירת גן ') : k.dup ? 'דופלקס ' : '') + r + '\u00a0חדרים'; },
+      size: function (a, l, e) { return a + '\u00a0מ"ר' + (e ? ' + ' + l + ' ' + e + '\u00a0מ"ר' : ''); },
+      pool: ' עם בריכה', facing: 'כיוונים', dir: { nord: 'צפון', sud: 'דרום', est: 'מזרח', ouest: 'מערב' }, nDir: function (n) { return n === 2 ? 'שני כיווני אוויר' : n + ' כיווני אוויר'; }, sea: 'נוף לים', seaS: 'נוף צדדי לים',
+      flo: function (s) { return s.replace(/^(החל )?מקומה (?=\d)/, 'החל מ-').replace(/^(קומה|קומות|בקומה) (?=\d|לפי)/, '').replace(' עם גינה פרטית', ''); }
     }
   };
   var T = TT[LANG];
@@ -174,6 +190,7 @@
     '#axp .two{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}',
     '#axp .two p{font-size:17px;margin-bottom:14px}',
     '#axp .two p b{color:var(--ink)}',
+    '#axp .two .know{font-size:13.5px;margin:10px 0 0}',
     '#axp .acc summary{list-style:none;cursor:pointer}#axp .acc summary::-webkit-details-marker{display:none}',
     '#axp .acc .chev{display:none}',
     '#axp .presta{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}',
@@ -189,9 +206,9 @@
     '#axp .sched{display:flex;height:46px;border-radius:14px;overflow:hidden;margin:18px 0 10px}',
     '#axp .sched div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}',
     '#axp .chips{display:flex;gap:12px;margin-bottom:28px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}#axp .chips::-webkit-scrollbar{display:none}',
-    '#axp .chip{flex:1 0 150px;min-width:150px;max-width:240px;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px 13px;background:var(--card);cursor:pointer;font-family:inherit;text-align:start;position:relative;overflow:hidden;transition:border-color .15s,background .15s,box-shadow .15s}',
-    '#axp .chip .n{display:block;font-weight:700;font-size:16px;color:var(--ink);line-height:1.2;min-height:2.4em}',
-    '#axp .chip .s{display:block;white-space:nowrap;font-size:13px;color:var(--txt);margin-top:6px}',
+    '#axp .chip{flex:1 0 150px;min-width:150px;max-width:240px;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px 13px;background:var(--card);cursor:pointer;font-family:inherit;text-align:start;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;transition:border-color .15s,background .15s,box-shadow .15s}',
+    '#axp .chip .n{display:block;font-weight:700;font-size:18px;color:var(--ink);line-height:1.2}',
+    '#axp .chip .s{display:block;font-size:14px;line-height:1.35;color:var(--txt);margin-top:5px}#axp .chip .s.x{font-size:13px;margin-top:2px}',
     '#axp .chip .p{display:block;white-space:nowrap;font-size:15px;font-weight:700;color:var(--bord);margin-top:3px}',
     '#axp .chip:hover{border-color:var(--bord);background:#fff}',
     '#axp .chip.on{border-color:var(--bord);background:#fff;box-shadow:0 6px 16px rgba(159,32,15,.13)}',
@@ -221,13 +238,11 @@
     '#axp .dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}#axp .dots i.on{background:var(--ink)}',
     '#axp .det{padding:32px 34px;display:flex;flex-direction:column}',
     '#axp .ty{font-size:13px;letter-spacing:.1em;text-transform:uppercase}',
-    '#axp .det h3{font-size:28px;margin:4px 0 18px}',
-    '#axp .dl{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}',
+    '#axp .det h3{font-size:28px;margin:4px 0 4px}#axp .sz{font-size:18px;line-height:1.4;color:var(--ink);margin-bottom:18px}',
+    '#axp .dl{display:flex;flex-wrap:wrap;gap:6px 22px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}#axp .dl div{display:flex;align-items:baseline;gap:8px}',
     '#axp .dl span{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase}',
-    '#axp .dl strong{color:var(--ink);font-size:17px;font-weight:500}',
+    '#axp .dl strong{color:var(--ink);font-size:16px;font-weight:500}',
     '#axp .price{margin:20px 0}#axp .price span{font-size:14px}#axp .price b{display:block;font-size:30px;color:var(--ink);font-weight:700;line-height:1.2}',
-    '#axp .avail{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#1F7A45;margin-bottom:18px}',
-    '#axp .avail:before{content:"";width:8px;height:8px;border-radius:50%;background:#2FA866}',
     '#axp .btns{display:flex;flex-direction:column;gap:10px;margin-top:auto}',
     '#axp .nl{align-self:flex-start;margin:8px 0 2px;padding:4px 12px;border-radius:999px;background:#E3F4EA;color:#1F7A45;font-size:13px;font-weight:700}',
     '#axp .more{text-align:center}',
@@ -249,8 +264,8 @@
     '#axp .pick legend span{font-size:14px;font-weight:400;color:var(--txt)}',
     '#axp .pick .opts{clear:both;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}',
     '#axp .pick .o{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;cursor:pointer}',
-    '#axp .pick .o b{display:block;color:var(--ink);font-size:15px;font-weight:600;line-height:1.3}',
-    '#axp .pick .o small{display:block;font-size:13px}',
+    '#axp .pick .o b{display:block;color:var(--ink);font-size:17px;font-weight:700;line-height:1.25}',
+    '#axp .pick .o small{display:block;font-size:13.5px;line-height:1.35;margin-top:2px}#axp .pick .o .p{display:block;font-style:normal;font-size:15px;font-weight:700;color:var(--bord);margin-top:2px}',
     '#axp[dir=rtl] .pick legend{float:right}',
     '#axp .pick .oth{margin-top:16px}#axp .pick .oth p{font-size:14px;margin-bottom:8px;color:var(--ink)}',
     '#axp .pick .oth ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}',
@@ -258,7 +273,7 @@
     '#axp[dir=rtl] .pick .oth li{padding:5px 14px 5px 6px}',
     '#axp .pick .oth button{border:0;background:#fff;border-radius:50%;width:26px;height:26px;font-size:16px;line-height:1;cursor:pointer;color:var(--ink);font-family:inherit}',
     '#axp .pick .oth button:focus-visible{outline:2px solid var(--teal)}',
-    '@media (max-width:750px){#axp .pick{padding:18px 16px;margin:0 -4px 24px}#axp .pick legend{font-size:18px}#axp .pick .opts{grid-template-columns:1fr 1fr;gap:8px}#axp .pick .o{padding:9px 10px;gap:8px;align-items:flex-start}#axp .pick .o b{font-size:14px}#axp .pick .o small{font-size:12px}#axp .pick input{margin-top:1px}}',
+    '@media (max-width:750px){#axp .pick{padding:18px 16px;margin:0 -4px 24px}#axp .pick legend{font-size:18px}#axp .pick .opts{grid-template-columns:1fr 1fr;gap:8px}#axp .pick .o{padding:9px 10px;gap:8px;align-items:flex-start}#axp .pick .o b{font-size:16px}#axp .pick .o small{font-size:13px}#axp .pick input{margin-top:1px}}',
     '#axp-lb{position:fixed;inset:0;background:rgba(0,5,11,.92);z-index:100000;display:flex;align-items:center;justify-content:center}',
     '#axp-lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:8px}',
     '#axp-lb button{position:absolute;background:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer;color:#00050B}',
@@ -311,7 +326,7 @@
     ' #axp .guar h3{grid-column:2;margin:0;font-size:13.5px;line-height:1.2}',
     ' #axp .guar p{display:none}#axp .guar .sh{display:block;grid-column:2;font-size:12px;line-height:1.3}',
     ' #axp .pay{grid-template-columns:1fr}#axp .pay .g{padding:18px}',
-    ' #axp .chips{margin-right:-16px;gap:10px}#axp .chip{flex:0 0 150px;padding:12px 14px}',
+    ' #axp .chips{margin-right:-16px;gap:10px}#axp .chip{flex:0 0 168px;padding:12px 14px}#axp[dir=rtl] .chip .p{font-size:13.5px}',
     ' #axp .typo{grid-template-columns:1fr;border-radius:18px}',
     ' #axp .car{border-right:0;border-bottom:1px solid var(--line);padding:0}',
     ' #axp .stage{height:250px;border-radius:0;border:0}',
@@ -435,6 +450,48 @@
       .then(function (j) { return (j.dataItems || []).map(function (i) { return i.data; }); });
   }
 
+  // Résumé d'un appartement type, le même sur toutes les cartes : titre court, surfaces, étage, orientation, vue mer.
+  // La nature (penthouse, duplex, rez-de-jardin, piscine, vue mer) se lit dans les textes français du CMS, quelle que soit la langue.
+  function num(n) { var x = String(Math.round(n * 10) / 10); return LANG === 'fr' ? x.replace('.', ',') : x; }
+  function orientOf(t) {
+    if (t.orientation) return t.orientation;
+    // Pas de champ « orientation » : phrase explicite du descriptif (« Orientation sud-est », « 3 expositions : nord, est et ouest »)
+    var sg = String(t.parkingFr || '').split(/\s*·\s*/).filter(function (x) { return /^((\d|deux|double|triple|quatre) )?(orientation|exposition)s?\b|^en façade, double exposition|^côté (nord|sud|est|ouest)$/i.test(x); })[0];
+    if (!sg) return '';
+    var d = []; (sg.toLowerCase().match(/(nord|sud)-(est|ouest)|nord|sud|ouest|est/g) || []).forEach(function (x) { if (d.indexOf(x) < 0) d.push(x); });
+    if (!d.length) { var n = /quatre|^4/i.test(sg) ? 4 : /triple|^3/i.test(sg) ? 3 : /double|deux|^2/i.test(sg) ? 2 : 0; return n ? T.nDir(n) : ''; }
+    var o = d.map(function (x) { return T.dir ? x.split('-').map(function (y) { return T.dir[y]; }).join('-') : x; }).join(', ');
+    return o.charAt(0).toUpperCase() + o.slice(1);
+  }
+  function summary(t) {
+    var tf = String(t.titleFr || t.title || ''), pk = String(t.parkingFr || ''), xf = String(t.extFr || ''), ff = String(t.floorsFr || '');
+    var k = { pent: /penthouse/i.test(tf), mini: /mini-penthouse/i.test(tf), dup: /duplex/i.test(tf), gard: /jardin/i.test(xf) };
+    var r = (tf.match(/(\d\/\d) pièces/) || [])[1] || String(t.rooms || '');
+    var pool = !/piscine/i.test(xf) && (pk + ' · ' + tf).split(' · ').some(function (x) { return /piscine/i.test(x) && !/préparation|prévu/i.test(x); });
+    var lbl = String(t.exteriorLabel || T.ext).replace(/\s*\([^)]*\)/g, '').trim();
+    var o = orientOf(t), of = String(t.orientFr || ''), all = tf + ' · ' + pk;
+    var sea = /\bmer\b/i.test(of) ? '' : /vue mer latérale/i.test(all) ? T.seaS : /vue mer(?! selon)|face mer|vue panoramique sur la mer/i.test(all) ? T.sea : '';
+    // Étage : « À partir du 1er étage · autres étages disponibles » -> « dès le 1er » + pastille ; le prix selon l'étage est déjà dit par « à partir de »
+    var fs = String(t.floorsDisplay || '').split(/\s*·\s*/), sf = ff.split(/\s*·\s*/)[1] || '', top = /dernier étage/i.test(sf);
+    return {
+      h: r ? T.head(r, k) : t.title,
+      s: t.interiorAreaMin ? T.size(num(t.interiorAreaMin), lbl, t.exteriorAreaMin ? num(t.exteriorAreaMin) : '') + (pool && t.exteriorAreaMin ? T.pool : '') : '',
+      f: fs[0], fl: T.flo(fs[0]) + (top && fs[1] ? ' (' + fs[1] + ')' : ''),
+      nl: !sf || top || /^prix|consulter/i.test(sf) ? '' : /autres étages/i.test(sf) ? T.moreF : fs[1] ? fs[1].charAt(0).toUpperCase() + fs[1].slice(1) : '',
+      o: o, sea: sea, x: ''
+    };
+  }
+  // Deux types au même résumé dans un projet : une ligne de plus sur leurs cartes, l'étage s'il les distingue, sinon l'orientation
+  function summaries(typos) {
+    var L = typos.map(summary);
+    L.forEach(function (a) {
+      var same = L.filter(function (b) { return b.h === a.h && b.s === a.s; }); if (same.length < 2) return;
+      var uniq = function (p) { return a[p] && same.filter(function (b) { return b[p] === a[p]; }).length === 1; };
+      a.x = uniq('f') ? a.f : uniq('o') ? a.o : '';
+    });
+    return L;
+  }
+
   // Échéancier : « 15 %, 25 % tous les 4 mois, 10 % » -> 15 / 25 / 25 / 25 / 10
   function sched(text) {
     var n = (String(text).match(/(\d+)\s?%/g) || []).map(function (x) { return parseInt(x, 10); });
@@ -469,6 +526,7 @@
     var shorts = String(p.guaranteesShort || '').split(/\n/);
     var gIcons = ['shield', 'wave', 'doc', 'user'];
     var name = String(p.title || '').split(' — ')[0];
+    var SM = summaries(typos);
 
     var h = '';
     h += '<div class="hwrap"><div class="hero">';
@@ -505,6 +563,7 @@
     if (p.description) h += '<p>' + esc(p.description) + '</p>';
     if (p.locationText) h += '<p>' + esc(p.locationText) + '</p>';
     if (p.opinion) h += '<p><b>' + T.opinion + '</b>' + (LANG === 'fr' ? ' : ' : ': ') + esc(p.opinion) + '</p>';
+    if (p.goodToKnow) h += '<p class="know"><b>' + T.know + '</b> ' + esc(p.goodToKnow) + '</p>';
     h += '</div>';
     if (amen.length) h += '<details class="acc"' + (innerWidth > 750 ? ' open' : '') + '><summary><h2>' + T.presta + '</h2><span class="chev">+</span></summary>' + uline() + '<ul class="presta">' + amen.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul></details>';
     h += '</div></section>';
@@ -534,12 +593,12 @@
     if (typos.length) {
       h += '<section id="axp-typos"><h2>' + T.apts + '</h2>' + uline();
       var minP = Math.min.apply(null, typos.map(function (t) { return t.priceFrom || Infinity; }));
-      var chip = function (f, on, n, s, pr, t) {
-        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"' + (t ? ' data-r="' + esc(t.rooms || '') + '" data-a="' + esc(t.interiorAreaMin || '') + '" data-p="' + esc(t.priceFrom || '') + '"' : '') + '><span class="n">' + n + '</span>' +
-          (s ? '<span class="s">' + s + '</span>' : '') + (pr ? '<span class="p">' + T.dès + short(pr) + '</span>' : '') + '</button>';
+      var chip = function (f, on, n, s, pr, t, x) {
+        return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-f="' + esc(f) + '"' + (t ? ' data-r="' + esc(t.rooms || '') + '" data-a="' + esc(t.interiorAreaMin || '') + '"' : '') + (pr ? ' data-p="' + esc(pr) + '"' : '') + '><span class="n">' + n + '</span>' +
+          (s ? '<span class="s">' + s + '</span>' : '') + (x ? '<span class="s x">' + esc(x) + '</span>' : '') + (pr ? '<span class="p">' + T.dès + short(pr) + '</span>' : '') + '</button>';
       };
-      h += '<div class="chips">' + chip('all', true, T.allApts, T.nTypes(typos.length), isFinite(minP) ? minP : 0) + typos.map(function (t) {
-        return chip(t._id, false, esc(t.title), t.interiorAreaMin ? esc(t.interiorAreaMin) + T.m2 + T.liv : '', t.priceFrom, t);
+      h += '<div class="chips">' + chip('all', true, T.allApts, T.nTypes(typos.length), isFinite(minP) ? minP : 0) + typos.map(function (t, i) {
+        return chip(t._id, false, esc(SM[i].h), esc(SM[i].s), t.priceFrom, t, SM[i].x);
       }).join('') + '</div>';
       typos.forEach(function (t, n) {
         var slides = [];
@@ -556,12 +615,13 @@
         var realP = slides.some(function (s) { return s.photo || s.video; });
         var us = unitsOf(t), many = us.length > 1, manyF = many && +us[0].floor !== +us[us.length - 1].floor;
         // Plusieurs étages dans la liste : on les affiche ; sinon on garde le texte du CMS (« 14e et 15e (duplex) », « 9e (dernier étage) »)
-        var floors = manyF ? floorsTxt(us) : (t.floorsDisplay || (t.floorMin === t.floorMax ? String(t.floorMin) : t.floorMin + T.to + t.floorMax));
+        var sm = SM[n];
+        var floors = manyF ? floorsTxt(us) : (sm.fl || (t.floorMin === t.floorMax ? String(t.floorMin) : t.floorMin + T.to + t.floorMax));
         var multi = manyF || t.floorMin !== t.floorMax;
-        var more = multi ? T.moreF : (many || +t.unitsAvailable > 1 ? T.moreL : '');
+        var more = multi ? T.moreF : sm.nl ? sm.nl : (many || +t.unitsAvailable > 1 ? T.moreL : '');
         var hasPlan = !!t.plan, has3d = slides.length > nPlans;
         var noun = T.noun(t.rooms);
-        h += '<div class="typo" data-id="' + esc(t._id) + '"' + (n > 2 ? ' hidden data-more="1"' : '') + '><div class="car">';
+        h += '<div class="typo" data-id="' + esc(t._id) + '" data-t="' + esc(t.title) + '"' + (n > 2 ? ' hidden data-more="1"' : '') + '><div class="car">';
         if (hasPlan && has3d) h += '<div class="tabs"><button type="button" class="on" data-go="0">' + T.plan + '</button><button type="button" data-go="' + nPlans + '">' + (realP ? T.pho : T.p3d) + '</button></div>';
         h += '<div class="stage">' + slides.map(function (s) {
           if (s.video) return '<div class="slide vid"><video controls playsinline muted preload="none"' + (s.poster ? ' poster="' + esc(s.poster) + '"' : '') + ' src="' + esc(s.video) + '" aria-label="' + esc(s.alt) + '"></video></div>';
@@ -573,18 +633,16 @@
           h += '<div class="dots">' + slides.map(function (_, i) { return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>';
         }
         h += '</div><div class="det">';
-        h += '<div class="ty">' + T.type + esc(t.typeLetter || '') + (t.orientation ? T.orient + esc(lc1(t.orientation)) : '') + '</div>';
+        h += '<div class="ty">' + (t.typeLetter ? T.type + esc(t.typeLetter) : RTL ? 'סוג דירה' : T.type) + '</div>';
         if (more) h += '<div class="nl">' + more + '</div>';
-        h += '<h3>' + esc(t.title) + '</h3><div class="dl">';
-        if (t.rooms) h += '<div><span>' + T.rooms + '</span><strong>' + esc(t.rooms) + '</strong></div>';
+        h += '<h3>' + esc(sm.h) + '</h3>' + (sm.s ? '<div class="sz">' + esc(sm.s) + '</div>' : '') + '<div class="dl">';
         h += '<div><span>' + (multi ? T.floors : T.floor) + '</span><strong>' + esc(floors) + '</strong></div>';
-        if (t.interiorAreaMin) h += '<div><span>' + T.area + '</span><strong>' + esc(t.interiorAreaMin) + T.m2 + '</strong></div>';
-        if (t.exteriorAreaMin) h += '<div><span>' + esc(t.exteriorLabel || T.ext) + '</span><strong>' + esc(t.exteriorAreaMin) + T.m2 + '</strong></div>';
+        if (sm.o) h += '<div><span>' + T.facing + '</span><strong>' + esc(sm.o) + '</strong></div>';
+        if (sm.sea) h += '<div><strong>' + sm.sea + '</strong></div>';
         h += '</div>';
         var pMin = many ? us.reduce(function (m, u) { return u.price && (!m || u.price < m.price) ? u : m; }, null) : null;
         var pFrom = pMin ? pMin.price : t.priceFrom;
-        if (pFrom) h += '<div class="price"><span>' + (many || /partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (pMin && manyF ? ' (' + T.atFl(+pMin.floor) + ')' : '') + (p.pricingDisplay ? ' · ' + esc(p.pricingDisplay) : '') + '</span><b>' + price(pFrom) + '</b></div>';
-        if (t.parking) h += '<div class="avail">' + esc(t.parking) + '</div>';
+        if (pFrom) h += '<div class="price"><span>' + (many || /partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (pMin && manyF ? ' (' + T.atFl(+pMin.floor) + ')' : '') + '</span><b>' + price(pFrom) + '</b></div>';
         h += '<label class="int"><input type="checkbox" data-int="' + esc(t._id) + '"><span>' + T.intC + '</span></label>';
         h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">' + esc(T.sim(noun)) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-int-id="' + esc(t._id) + '" data-msg="' + esc(T.lotsMsg(name, t.title, t.typeLetter || '')) + '">' + T.lots + '</a></div>';
@@ -607,9 +665,10 @@
     // Choix des appartements types : juste au-dessus du formulaire natif, facultatif.
     // La sélection part dans le champ caché « Page » du formulaire (code personnalisé du site, window.axiInterest).
     if (typos.length) {
-      h += '<fieldset class="pick" id="axp-pick"><legend>' + T.intQ + ' <span>(' + T.intOpt + ')</span></legend><div class="opts">' + typos.map(function (t) {
-        return '<label class="o"><input type="checkbox" data-int="' + esc(t._id) + '" data-fr="' + esc((t.typeLetter ? 'Type ' + t.typeLetter + ' – ' : '') + (t.titleFr || t.title)) + '" data-loc="' + esc(t.title) + '"><span><b>' + esc(t.title) + '</b>' +
-          (t.interiorAreaMin || t.priceFrom ? '<small>' + [t.interiorAreaMin ? esc(t.interiorAreaMin) + T.m2 : '', t.priceFrom ? T.dès + short(t.priceFrom) : ''].filter(Boolean).join(' · ') + '</small>' : '') + '</span></label>';
+      h += '<fieldset class="pick" id="axp-pick"><legend>' + T.intQ + ' <span>(' + T.intOpt + ')</span></legend><div class="opts">' + typos.map(function (t, i) {
+        var m = SM[i];
+        return '<label class="o"><input type="checkbox" data-int="' + esc(t._id) + '" data-fr="' + esc((t.typeLetter ? 'Type ' + t.typeLetter + ' – ' : '') + (t.titleFr || t.title)) + '" data-loc="' + esc(t.title) + '"><span' + (t.priceFrom ? ' data-p="' + esc(t.priceFrom) + '"' : '') + '><b>' + esc(m.h) + '</b>' + (m.s ? '<small>' + esc(m.s) + '</small>' : '') + (m.x ? '<small>' + esc(m.x) + '</small>' : '') +
+          (t.priceFrom ? '<em class="p">' + T.dès + short(t.priceFrom) + '</em>' : '') + '</span></label>';
       }).join('') + '</div><div class="oth" hidden><p>' + T.intOth + '</p><ul></ul></div></fieldset>';
     }
     return { html: h, gal: gal };
@@ -798,7 +857,7 @@
         root.querySelectorAll('input[data-int]').forEach(function (x) { var id = x.getAttribute('data-int'); if (x.checked && ids.indexOf(id) < 0) ids.push(id); });
         return ids;
       };
-      var titleOf = function (id) { var c = root.querySelector('.typo[data-id="' + id + '"] h3'); return c ? c.textContent : id; };
+      var titleOf = function (id) { var c = root.querySelector('.typo[data-id="' + id + '"]'); return c ? c.getAttribute('data-t') : id; };
       var upd = function () {
         var on = picked();
         bar.hidden = !on.length; if (!on.length) return;
@@ -901,7 +960,7 @@
         var p = tr(res[0][0], IP);
         if (!p) { dead = true; root.remove(); return; }
         var typos = res[1].filter(function (t) { return !/masqu|hidden|attente/i.test(t.status || ''); })
-          .map(function (t) { var x = tr(t, (IT[t._id] || {})[LANG]); x.priceTypeFr = t.priceType; x.titleFr = t.title; return x; });
+          .map(function (t) { var x = tr(t, (IT[t._id] || {})[LANG]); x.priceTypeFr = t.priceType; x.titleFr = t.title; x.extFr = t.exteriorLabel; x.parkingFr = t.parking; x.floorsFr = t.floorsDisplay; x.orientFr = t.orientation; return x; });
         // Projet masqué (statut « Masqué… ») : page accessible par lien privé seulement, on demande à Google de ne pas l'indexer
         if (/masqu|hidden|attente/i.test((res[0][0] || {}).status || '')) {
           var rb = document.querySelector('meta[name="robots"]');
