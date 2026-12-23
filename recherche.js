@@ -895,7 +895,10 @@
     '@media (min-width:1001px){' + r(S + NAV, 'flex:1 1 0;width:auto;min-width:0;max-width:1180px;') +
       r(S + NAV + ' nav', 'padding-left:0;padding-right:0;') + r(S + NAV + ' nav>ul', 'width:100%;box-sizing:border-box;column-gap:0;justify-content:space-between;') +
       r(S + NAV + ' nav>ul>li', 'gap:0;') + '}',
-    '@media (max-width:1000px){' + r(S + NAV, 'order:9;') + '}', // logo, langue, puis ☰
+    // Téléphone et tablette : logo à gauche ; langue à droite, à côté du ☰, loin du logo et plus compacte.
+    '@media (max-width:1000px){' + r(S + NAV, 'order:9;') + r(S + LANG, 'margin:0 0 0 auto;width:auto;') +
+      r(S + LANG + ' .language-picker-menu-bar', 'padding:0 9px;min-height:30px;') +
+      r(S + LANG + ' .language-picker-menu-bar [class*="_itemRow_"],' + S + LANG + ' .language-picker-menu-bar [class*="_itemContentSlot_"]', 'gap:6px;') + '}',
     '@media (max-width:767px){' + [
       r('html.axm', 'scroll-padding-top:72px;'),
       r(S + ROW + ',' + S + INNER, 'height:84px;'),
