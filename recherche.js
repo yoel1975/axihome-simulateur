@@ -42,7 +42,7 @@
   st.id = 'ax-hero';
   st.textContent = [
     r(SEC, '--w:clamp(330px,35vw,560px);--pad:max(5vw,calc((100vw - 1600px)/2));background:#07759B;'),
-    r(BOX, 'position:static;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:30px;box-sizing:border-box;width:100%;max-width:none;margin:0;min-height:clamp(560px,calc(100vh - 236px),56.25vw);padding:44px var(--pad) 44px 24px;'),
+    r(BOX, 'position:static;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:30px;box-sizing:border-box;width:100%;max-width:none;margin:0;min-height:clamp(560px,calc(100vh - 196px),56.25vw);padding:44px var(--pad) 44px 24px;'),
     r(BOX + '>*', 'order:1;align-self:flex-end;'),
     r(BTN + ',' + BOX + '>:has(' + BTN + ')', 'order:2;align-self:flex-end;'),
     r(IMG, 'position:absolute;inset:0;width:100%;max-width:none;height:100%;min-height:0;margin:0;z-index:0;--border-radius:0px;'),
@@ -855,31 +855,34 @@
   var ROW = id('mdr142kt'), BG = id('mhs1biva'), INNER = ' [class*="mdr142kt-container"]',
     LOGO = id('mozs9svo') + ':not(wow-image)', LOGO_M = id('mozw7ewy') + ':not(wow-image)', NAV = id('mozjn86d'), WA = id('mpcuj9r1'), LANG = id('mx240l10');
   function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
-  function tight(p) {
-    return r(p + NAV + ' nav', 'padding-left:0;padding-right:0;') + r(p + NAV + ' nav>ul', 'width:100%;box-sizing:border-box;column-gap:0;justify-content:space-between;') +
-      r(p + NAV + ' nav>ul>li', 'gap:0;');
-  }
   var st = document.createElement('style');
   st.id = 'ax-menu';
+  // En haut de page (S) puis version fine en descendant (SLIM) : même ligne logo, liens, langue ; seules les tailles changent.
+  // Le style du haut de page est aussi dans le code Wix « Menu du haut fond blanc » (en-tête), pour éviter un saut au chargement : changer les deux.
+  // Le bouton WhatsApp du menu est masqué (demande de Yoel, 24/12) : la bulle flottante le remplace.
   st.textContent = [
     r('html.axm', 'scroll-padding-top:84px;'),
     r('html.axm header', 'z-index:9000;'),
     'html.axm header::before{content:"";display:block;height:var(--axm-h)}',
     r(S, 'position:fixed;top:0;left:0;right:0;width:100%;z-index:9000;background:#fff;border-bottom:2px solid #EBD5D0;box-sizing:border-box;'),
     r(S + BG, 'background:#fff;'),
+    r(S + ROW, 'height:116px;min-height:0;'),
+    r(S + INNER, 'display:flex;align-items:center;justify-content:space-between;gap:20px;height:116px;min-height:0;padding:0 clamp(16px,3vw,64px);box-sizing:border-box;'),
+    r([LOGO, LOGO_M, NAV, LANG].map(function (k) { return S + k; }).join(','), 'margin:0;align-self:center;flex:0 0 auto;'),
+    r(S + WA, 'display:none;'),
+    r(S + LOGO + ',' + S + LOGO_M, 'width:200px;height:142px;margin:-14px -23px;'), // le fichier du logo a des marges vides : on les laisse déborder
     r(SLIM, 'border-bottom-color:transparent;box-shadow:0 2px 14px rgba(0,5,11,.14);'),
-    r(SLIM + ROW, 'height:72px;min-height:0;'),
-    r(SLIM + INNER, 'display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px;min-height:0;padding:0 clamp(16px,3vw,64px);box-sizing:border-box;'),
-    r([LOGO, LOGO_M, NAV, WA, LANG].map(function (k) { return SLIM + k; }).join(','), 'margin:0;align-self:center;flex:0 0 auto;'),
-    r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:124px;height:88px;margin:-8px -14px;'), // le fichier du logo a des marges vides : on les laisse déborder
-    '@media (min-width:1001px){' + r(SLIM + NAV, 'flex:1 1 0;width:auto;min-width:0;') + tight(SLIM) + '}',
-    // Jusqu'à 1500 px : liens resserrés aussi en haut de page (sinon le choix de langue cache le dernier lien).
-    '@media (min-width:1001px) and (max-width:1500px){' + tight(S) + '}',
-    // Entre 1001 et 1360 px, la bulle WhatsApp flottante suffit : le bouton du menu laisse la place aux liens.
-    '@media (min-width:1001px) and (max-width:1360px){' + r(SLIM + WA, 'display:none;') + '}',
-    '@media (max-width:1000px){' + r(SLIM + NAV, 'order:9;') + '}', // comme en haut de page : logo, langue, puis ☰
+    r(SLIM + ROW + ',' + SLIM + INNER, 'height:72px;'),
+    r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:124px;height:88px;margin:-8px -14px;'),
+    // Liens répartis sur la largeur libre, sans passer sous le choix de langue.
+    '@media (min-width:1001px){' + r(S + NAV, 'flex:1 1 0;width:auto;min-width:0;max-width:1180px;') +
+      r(S + NAV + ' nav', 'padding-left:0;padding-right:0;') + r(S + NAV + ' nav>ul', 'width:100%;box-sizing:border-box;column-gap:0;justify-content:space-between;') +
+      r(S + NAV + ' nav>ul>li', 'gap:0;') + '}',
+    '@media (max-width:1000px){' + r(S + NAV, 'order:9;') + '}', // logo, langue, puis ☰
     '@media (max-width:767px){' + [
       r('html.axm', 'scroll-padding-top:72px;'),
+      r(S + ROW + ',' + S + INNER, 'height:84px;'),
+      r(S + LOGO_M, 'width:136px;height:97px;margin:-9px -16px;'),
       r(SLIM + ROW + ',' + SLIM + INNER, 'height:60px;'),
       r(SLIM + LOGO_M, 'width:104px;height:74px;margin:-7px -12px;')
     ].join('') + '}',
