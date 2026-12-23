@@ -82,6 +82,8 @@
     var out = [], seen = {};
     function add(im) {
       var src = im.currentSrc || im.getAttribute('src') || '';
+      // Wix vide l'adresse d'une image masquée : la vraie reste dans data-image-info
+      if (!/\/media\//.test(src)) { var w = im.closest('wow-image'); src = (w && (w.getAttribute('data-image-info') || '').match(/"url":"([^"]+)"/) || [])[1] || ''; }
       var m = src.match(/\/media\/([^\/?#]+)/); if (!m || seen[m[1]]) return;
       var d = src.match(/\/w_(\d+),h_(\d+)/);
       seen[m[1]] = 1; out.push({ id: m[1], r: d ? d[1] / d[2] : 1.5 });
