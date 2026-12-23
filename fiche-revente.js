@@ -286,9 +286,20 @@
   function build() {
     S.photos = readPhotos();
     if (S.photos.length) set('car', buildCarousel());
-    set('place', el('axf-place', esc(placeLine()), 'p'));
-    set('ben', buildBenefits()); set('after', buildAfterDesc()); set('rent', buildRent());
-    place(); fitDesc();
+    buildTexts(); place(); fitDesc();
+  }
+  function source() { return [ID.title, ID.city, ID.hood, ID.address, ID.benefits, ID.know, ID.rent, ID.yield].map(txt).join('|'); }
+  function buildTexts() {
+    S.source = source();
+    var line = placeLine();
+    set('place', line ? el('axf-place', esc(line), 'p') : null);
+    set('ben', buildBenefits()); if (!S.open) set('after', buildAfterDesc()); set('rent', buildRent());
+  }
+  // Wix peut vider puis remplir ses textes pendant le chargement : on relit dès qu'ils changent
+  function refresh() {
+    if (!txt(ID.title) || source() === S.source) return;
+    buildTexts();
+    Array.prototype.forEach.call(document.querySelectorAll('.axf-t [data-ph] img'), function (im) { im.alt = alt(+im.parentNode.getAttribute('data-ph')); });
   }
   function enrich() {
     var h = { 'Content-Type': 'application/json' };
@@ -309,7 +320,7 @@
   function start() {
     if (!$(ID.grid)) { ROOT.classList.remove('axf'); return; }
     ROOT.classList.add('axf'); build(); enrich();
-    var t0 = Date.now(), iv = setInterval(function () { if (window.__axfRun !== PATH || location.pathname !== PATH || Date.now() - t0 > 30000) { clearInterval(iv); return; } place(); fitDesc(); }, 300);
+    var t0 = Date.now(), iv = setInterval(function () { if (window.__axfRun !== PATH || location.pathname !== PATH || Date.now() - t0 > 30000) { clearInterval(iv); return; } refresh(); place(); fitDesc(); }, 300);
     var w = window.innerWidth; window.addEventListener('resize', function () {
       if (window.__axfRun !== PATH) return;
       if ((w < 1024) !== (window.innerWidth < 1024) && S.photos.length) { set('car', buildCarousel()); place(); }
