@@ -126,7 +126,7 @@
         mediaUrl(p.id, 'fill', w * dpr, H * dpr) + '" alt="' + esc(alt(i)) + '"' + (i ? ' loading="lazy"' : ' fetchpriority="high"') + ' decoding="async"></button></li>';
     });
     if (S.video) slides.splice(1, 0, '<li class="axf-s axf-v" style="--r:' + (S.video.r || 0.5625) + '"><button type="button" data-vid aria-label="' + T.vid + '">' +
-      (S.video.poster ? '<img src="' + mediaUrl(S.video.poster, 'fit', 1280, 1280) + '" alt="" loading="lazy">' : '') + '<span class="axf-play" aria-hidden="true">▶</span></button></li>');
+      (S.video.poster ? '<img src="' + mediaUrl(S.video.poster, 'fit', 1280, 1280) + '" alt="">' : '') + '<span class="axf-play" aria-hidden="true">▶</span></button></li>');
     var n = slides.length;
     var c = el('axf-car', '<ul class="axf-t" tabindex="0">' + slides.join('') + '</ul>' +
       (n > 1 ? '<button type="button" class="axf-a axf-p" aria-label="' + T.prev + '" disabled></button><button type="button" class="axf-a axf-n" aria-label="' + T.next + '"></button>' : '') +
