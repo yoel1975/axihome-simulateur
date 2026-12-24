@@ -6,7 +6,7 @@
 //   rented (oui/non)            bien loué : « Revenus locatifs actuels » au lieu de « Estimation locative »
 //   leaseEnd (AAAA-MM)          ligne « Fin du bail »
 //   shortTermMention (oui/non)  phrase « Location courte durée : consultez-nous »
-// Une vidéo ajoutée dans la galerie du bien passe automatiquement en 2e position du carrousel.
+//   videos ([{src, poster}])    vidéo du bien, en 2e position du carrousel (à défaut : une vidéo ajoutée dans la galerie)
 (function () {
   var M = location.pathname.match(/^\/(?:(en|he)\/)?properties\/([^\/?#]+)/);
   // Wix change parfois de page sans recharger : une seule exécution par fiche, l'ancienne s'arrête
@@ -108,6 +108,13 @@
     return { photos: out, video: video };
   }
 
+  // Champ videos : la première vidéo ; poster = adresse wixstatic complète, dont on garde l'identifiant
+  function cmsVideo(v) {
+    if (typeof v === 'string') { try { v = JSON.parse(v); } catch (e) { v = null; } }
+    var x = (Array.isArray(v) ? v : []).filter(function (y) { return y && y.src; })[0]; if (!x) return null;
+    return { src: x.src, poster: (String(x.poster || '').match(/\/media\/([^\/?#]+)/) || [])[1] || '' };
+  }
+
   // ---------- Carrousel ----------
   function alt(i) { return T.photo + ' ' + (i + 1) + ' – ' + txt(ID.title); }
   function buildCarousel() {
@@ -118,8 +125,8 @@
       return '<li class="axf-s" style="--r:' + r.toFixed(3) + '"><button type="button" data-ph="' + i + '" aria-label="' + esc(T.open + ' ' + (i + 1)) + '"><img src="' +
         mediaUrl(p.id, 'fill', w * dpr, H * dpr) + '" alt="' + esc(alt(i)) + '"' + (i ? ' loading="lazy"' : ' fetchpriority="high"') + ' decoding="async"></button></li>';
     });
-    if (S.video) slides.splice(1, 0, '<li class="axf-s axf-v" style="--r:1.78"><button type="button" data-vid aria-label="' + T.vid + '">' +
-      (S.video.poster ? '<img src="' + mediaUrl(S.video.poster, 'fill', H * 1.78 * dpr, H * dpr) + '" alt="" loading="lazy">' : '') + '<span class="axf-play" aria-hidden="true">▶</span></button></li>');
+    if (S.video) slides.splice(1, 0, '<li class="axf-s axf-v" style="--r:' + (S.video.r || 0.5625) + '"><button type="button" data-vid aria-label="' + T.vid + '">' +
+      (S.video.poster ? '<img src="' + mediaUrl(S.video.poster, 'fit', 1280, 1280) + '" alt="">' : '') + '<span class="axf-play" aria-hidden="true">▶</span></button></li>');
     var n = slides.length;
     var c = el('axf-car', '<ul class="axf-t" tabindex="0">' + slides.join('') + '</ul>' +
       (n > 1 ? '<button type="button" class="axf-a axf-p" aria-label="' + T.prev + '" disabled></button><button type="button" class="axf-a axf-n" aria-label="' + T.next + '"></button>' : '') +
@@ -127,6 +134,9 @@
       '<div class="axf-bar"><span class="axf-c" dir="ltr">1 / ' + n + '</span>' + (P.length > 1 ? '<button type="button" class="axf-all">' + T.all + '</button>' : '') + '</div>');
     c.setAttribute('role', 'region'); c.setAttribute('aria-roledescription', 'carousel'); c.setAttribute('aria-label', T.gal);
     if (RTL) c.setAttribute('dir', 'rtl');
+    // Vidéo verticale ou horizontale : la case prend les proportions de l'image d'aperçu
+    var vi = c.querySelector('.axf-v img');
+    if (vi) vi.addEventListener('load', function () { S.video.r = Math.max(0.5, Math.min(vi.naturalWidth / vi.naturalHeight, 1.9)); vi.closest('li').style.setProperty('--r', S.video.r.toFixed(3)); });
     var t = c.querySelector('.axf-t'), pr = c.querySelector('.axf-p'), nx = c.querySelector('.axf-n'), ct = c.querySelector('.axf-c');
     function off(i) { var a = t.getBoundingClientRect(), b = t.children[i].getBoundingClientRect(); return RTL ? b.right - a.right : b.left - a.left; }
     function atEnd() { return Math.abs(t.scrollLeft) + t.clientWidth >= t.scrollWidth - 4; }
@@ -316,8 +326,11 @@
       // Galerie du CMS : ajoute la vidéo et les photos que Wix n'a pas encore chargées dans la page
       var g = fromCms(it.gallery), seen = {}, all = S.photos.slice(); all.forEach(function (p) { seen[p.id] = 1; });
       g.photos.forEach(function (p) { if (!seen[p.id]) all.push(p); });
-      if ((g.video || all.length !== S.photos.length) && S.idx === 0) { S.photos = all; S.video = g.video; set('car', buildCarousel()); }
+      var video = cmsVideo(it.videos) || g.video, k = S.idx;
+      if (video || (all.length !== S.photos.length && k === 0)) { S.photos = all; S.video = video; set('car', buildCarousel()); }
       place();
+      // Le visiteur a déjà fait défiler les photos : on le laisse sur la même
+      if (video && k) { var t = S.blocks.car.querySelector('.axf-t'), a = t.getBoundingClientRect(), b = t.children[k + 1].getBoundingClientRect(); t.scrollLeft += RTL ? b.right - a.right : b.left - a.left; }
     }).catch(function () { /* sans le CMS, la page reste complète, sans l'étiquette Libre / Loué */ });
   }
   // ---------- Retouches de style ----------
