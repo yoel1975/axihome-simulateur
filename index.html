@@ -1092,6 +1092,15 @@ applyLang();
 update();
 loadFromCMS().then(() => { ['rent','night','sig'].forEach(id => delete $(id).dataset.init); if (!String($('down').dataset.snap).startsWith('user:')) delete $('down').dataset.snap; applyLang(); update(); });
 </script>
+<script>
+// Téléphone : un champ déjà rempli garde la main, et le clavier revenait dès qu'on bougeait un curseur.
+// On libère le champ dès qu'on touche autre chose, et quand le clavier se ferme.
+{const champ=e=>e&&e.matches&&e.matches('input:not([type=range],[type=checkbox],[type=radio]),textarea');
+ const liberer=e=>{const a=document.activeElement;if(champ(a)&&a!==e.target&&!(e.target.closest&&e.target.closest('#axa')))a.blur()};
+ for(const t of['touchstart','pointerdown'])document.addEventListener(t,liberer,{capture:true,passive:true});
+ const v=window.visualViewport;let h=v?v.height:0;
+ if(v)v.addEventListener('resize',()=>{const a=document.activeElement;if(v.height-h>120&&champ(a)&&!a.closest('#axa'))a.blur();h=v.height})}
+</script>
 <!-- Assistant IA : bulle flottante, réponses via le serveur relais Cloudflare (voir worker/README.md) -->
 <script>window.AXI_ASSISTANT = { endpoint: "https://axihome-assistant.yoel-a70.workers.dev/chat" };</script>
 <script type="module" src="assistant/assistant.mjs?v=2026121405"></script>
