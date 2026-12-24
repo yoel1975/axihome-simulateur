@@ -22,6 +22,22 @@
   }).catch(function () { /* la page Wix d'origine reste affichée */ });
 })();
 
+// Page À propos (FR/EN/HE) : pas encore de photos, donc sans les grands vides du modèle Wix entre les paragraphes.
+// Uniquement les marges : textes, cartes et boutons restent ceux de Wix. Retour arrière (ex. ajout de photos) : retirer ce bloc.
+(function () {
+  if (document.getElementById('ax-a-propos')) return;
+  var C = '#PAGE_SECTIONStdm84>section>div>.max-width-container', T = C + '>interact-element>.wixui-rich-text';
+  var st = document.createElement('style');
+  st.id = 'ax-a-propos';
+  st.textContent = [
+    T + '{margin-top:0!important;margin-bottom:24px!important}',
+    T + ':has(h1){margin-top:48px!important}',
+    T + ':has(h2){margin-top:16px!important;margin-bottom:12px!important}',
+    '#comp-mx3quf166 .max-width-container>:not(interact-element){margin-bottom:24px!important}'
+  ].join('');
+  document.head.appendChild(st);
+})();
+
 // Articles du blog : photo au-dessus du titre. Le modèle Wix n'affiche l'« Image à la une » que sur la liste du blog :
 // ici, on la place dans l'emplacement prévu par Wix (post-hero-image, vide), pour les articles listés dans PHOTOS.
 // Retour arrière : retirer l'article de PHOTOS, ou ce bloc.
