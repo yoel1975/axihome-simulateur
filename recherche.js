@@ -44,11 +44,18 @@
 (function () {
   if (window.AXP_PHOTO) return;
   window.AXP_PHOTO = true;
+  var CHANTIER = 'e39aef_227dc896879d4c5c94769913061fdb58~mv2.jpg', PLAN = 'e39aef_3adacdb79016498ca2d2f1a782e36b69~mv2.jpg';
   var PHOTOS = {
     'offre-20-80-promoteur-israel': {
       id: 'e39aef_405bf0fb6dee43669dbcdf194ef839fd~mv2.png',
       alt: "Maquette d'immeuble, pièces de monnaie et calculatrice : calcul du financement d'un appartement neuf"
-    }
+    },
+    'acheter-sur-plan-israel-a-distance': { id: CHANTIER, alt: "Chantier d'un immeuble neuf : poteaux en béton et étais rouges" },
+    'buying-off-plan-israel-from-abroad': { id: CHANTIER, alt: "Construction site of a new building: concrete columns and red braces" },
+    'dira-al-hanyar-shinuyei-dayarim-mesira': { id: CHANTIER, alt: "אתר בנייה של בניין חדש: עמודי בטון ותמיכות אדומות" },
+    'valorisation-future-achat-immobilier-israel': { id: PLAN, alt: "Esquisse de plan d'architecte et crayons" },
+    'future-value-real-estate-israel': { id: PLAN, alt: "Architect's plan sketch and pencils" },
+    'hashbacha-atidit-ba-knia': { id: PLAN, alt: "סקיצה של תוכנית אדריכלית ועפרונות" }
   };
   function url(id, w) {
     return 'https://static.wixstatic.com/media/' + id + '/v1/fill/w_' + w + ',h_' + Math.round(w * 9 / 16) + ',al_c,q_85,enc_auto/photo.jpg';
