@@ -99,43 +99,52 @@
 // Test sans publication : window.AXR_TEST = { mode: 'page' | 'bar', lang: 'fr' | 'en' | 'he' } avant de charger le script.
 // Toutes les pages : les liens vers le simulateur (menu, boutons) s'ouvrent dans la langue de la page (?lang=fr|en|he).
 // Sans ?lang=fr, le simulateur prendrait la langue du navigateur (ex. hébreu) depuis une page française.
-// Accueil (FR/EN/HE) : photo du haut (Wix #comp-mpavwxrz) sur toute la largeur de l'écran, voile bleu (#07759B, bleu du site) à droite,
-// texte de l'ancienne carte (#comp-mozjcjtc : titre H1, texte, 3 points) et bouton (#comp-mpctth2v) posés sur le voile.
-// Téléphone : photo entière en haut, qui se fond dans le bleu ; texte et bouton dessous.
+// Accueil (FR/EN/HE) : photo du haut (Wix #comp-mpavwxrz) sur toute la largeur de l'écran, voile blanc du côté où commence la lecture
+// (à gauche en FR/EN, à droite en HE, où la photo est retournée comme dans un miroir) : la mer reste visible de l'autre côté.
+// Texte de l'ancienne carte (#comp-mozjcjtc : titre H1, texte, 3 points) et bouton (#comp-mpctth2v) posés sur le voile.
+// Téléphone : photo en haut, qui se fond dans le blanc ; texte et bouton dessous.
 // Même style dans le code Wix « Accueil - photo du haut pleine largeur » (en-tête) : changer les deux. Uniquement du style : les textes et le texte alternatif restent ceux de Wix. Retour arrière : retirer ce bloc.
 (function () {
   if (document.getElementById('ax-hero')) return;
   var SEC = '#comp-mozj86di', BOX = SEC + ' .comp-mozj86di-container', IMG = '#comp-mpavwxrz', CARD = '#comp-mozjcjtc',
-    IN = '#comp-mozjcjtf', H = '#comp-mozjcjy2', P = '#comp-mpaw5fx4', LI = '#comp-mpawhrjp', BTN = '#comp-mpctth2v';
+    IN = '#comp-mozjcjtf', H = '#comp-mozjcjy2', P = '#comp-mpaw5fx4', LI = '#comp-mpawhrjp', BTN = '#comp-mpctth2v',
+    HE = 'html[lang^="he"] ';
   function r(sel, css) { return sel + '{' + css.replace(/;/g, '!important;') + '}'; }
+  function v(alpha, plus) { return 'rgba(var(--v),' + alpha + ') calc(var(--pad) + var(--w)' + plus + ')'; }
   var st = document.createElement('style');
   st.id = 'ax-hero';
   st.textContent = [
-    r(SEC, '--w:clamp(330px,35vw,560px);--pad:max(5vw,calc((100vw - 1600px)/2));background:#07759B;'),
-    r(BOX, 'position:static;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:30px;box-sizing:border-box;width:100%;max-width:none;margin:0;min-height:clamp(560px,calc(100vh - 196px),56.25vw);padding:44px var(--pad) 44px 24px;'),
-    r(BOX + '>*', 'order:1;align-self:flex-end;'),
-    r(BTN + ',' + BOX + '>:has(' + BTN + ')', 'order:2;align-self:flex-end;'),
+    SEC + '{--v:255,255,255;--titre:#0B3448;--texte:#24414F;--cote:right;--miroir:1}',
+    HE + SEC + '{--cote:left;--miroir:-1}',
+    r(SEC, '--w:clamp(330px,35vw,560px);--pad:max(5vw,calc((100vw - 1600px)/2));background:rgb(var(--v));'),
+    r(BOX, 'position:static;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:30px;direction:ltr;box-sizing:border-box;width:100%;max-width:none;margin:0;min-height:clamp(560px,calc(100vh - 196px),56.25vw);padding:44px 24px 44px var(--pad);'),
+    r(BOX + '>*', 'order:1;align-self:flex-start;'),
+    r(BTN + ',' + BOX + '>:has(' + BTN + ')', 'order:2;align-self:flex-start;'),
+    r(HE + BOX, 'padding:44px var(--pad) 44px 24px;'),
+    r(HE + BOX + '>*', 'align-self:flex-end;'),
+    r(HE + BTN + ',' + HE + BOX + '>:has(' + BTN + ')', 'align-self:flex-end;'),
     r(IMG, 'position:absolute;inset:0;width:100%;max-width:none;height:100%;min-height:0;margin:0;z-index:0;--border-radius:0px;'),
     r(IMG + ' [class*="_image3_"],' + IMG + ' [class*="_imageLayer_"],' + IMG + ' wow-image', 'width:100%;height:100%;border-radius:0;'),
-    r(IMG + ' img', 'width:100%;height:100%;object-fit:cover;object-position:50% 55%;'),
-    IMG + '::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(7,117,155,.96) 0,rgba(7,117,155,.94) calc(var(--pad) + var(--w)*.75),rgba(7,117,155,.94) calc(var(--pad) + var(--w)),rgba(7,117,155,.74) calc(var(--pad) + var(--w) + 5vw),rgba(7,117,155,.46) calc(var(--pad) + var(--w) + 11vw),rgba(7,117,155,.2) calc(var(--pad) + var(--w) + 17vw),rgba(7,117,155,.06) calc(var(--pad) + var(--w) + 23vw),rgba(7,117,155,0) calc(var(--pad) + var(--w) + 29vw))}',
+    r(IMG + ' img', 'width:100%;height:100%;object-fit:cover;object-position:50% 62%;transform:scaleX(var(--miroir));'),
+    IMG + '::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to var(--cote),' +
+      ['rgba(var(--v),.95) 0', v('.93', '*.8'), v('.88', ''), v('.66', ' + 5vw'), v('.38', ' + 11vw'), v('.16', ' + 17vw'), v('.05', ' + 23vw'), v('0', ' + 29vw')].join(',') + ')}',
     r(CARD, 'position:relative;z-index:1;width:var(--w);max-width:100%;height:auto;min-height:0;margin:0;'),
     r(IN, 'display:flex;flex-direction:column;gap:22px;width:100%;height:auto;min-height:0;padding:0;'),
     r(SEC + '>[class*="_backgroundLayer_"],' + IN + '>[class*="_backgroundLayer_"]', 'display:none;'),
     r([H, P, LI].join(','), 'position:relative;width:100%;height:auto;min-height:0;margin:0;'),
-    r(H + ' h1', 'color:#fff;font-size:clamp(30px,2.75vw,48px);line-height:1.14;'),
-    r(P + ' p', 'color:#fff;font-size:clamp(17px,1.3vw,21px);line-height:1.5;'),
-    r(LI + ' p', 'color:#fff;font-size:clamp(16px,1.15vw,19px);line-height:1.75;'),
+    r(H + ' h1', 'color:var(--titre);font-size:clamp(30px,2.75vw,48px);line-height:1.14;'),
+    r(P + ' p', 'color:var(--texte);font-size:clamp(17px,1.3vw,21px);line-height:1.5;'),
+    r(LI + ' p', 'color:var(--texte);font-size:clamp(16px,1.15vw,19px);line-height:1.75;'),
     r(BTN, 'position:relative;z-index:1;inset:auto;width:var(--w);max-width:100%;height:52px;min-height:0;margin:0;background:#9F200F;border-color:#9F200F;color:#fff;'),
     r(BTN + ' [class*="_label_"]', 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:0 18px 0 54px;color:#fff;font-size:17px;line-height:1.2;white-space:nowrap;'),
     r(BTN + ' svg,' + BTN + ' svg *', 'fill:#F5EBE9;opacity:1;'),
     r(BTN + ' [class*="_icon_"],' + BTN + ' svg', 'width:40px;height:40px;opacity:1;'),
     r(BTN + ' [class*="_icon_"]', 'position:absolute;left:6px;top:50%;margin:0;transform:translateY(-50%);'),
-    r('html[lang="he"] ' + BTN + ' svg', 'transform:scaleX(-1);'),
+    r(HE + BTN + ' svg', 'transform:scaleX(-1);'),
     '@media (max-width:767px){' + [
-      r(BOX, 'display:flex;align-items:stretch;justify-content:flex-start;gap:20px;min-height:0;padding:calc(66vw + 14px) 24px 34px;'),
-      r(IMG, 'inset:0 0 auto 0;height:66vw;'),
-      IMG + '::after{background:linear-gradient(to top,#07759B 0,rgba(7,117,155,.55) 14%,rgba(7,117,155,0) 38%)}',
+      r(BOX + ',' + HE + BOX, 'display:flex;align-items:stretch;justify-content:flex-start;gap:20px;min-height:0;padding:calc(78vw + 10px) 24px 34px;'),
+      r(IMG, 'inset:0 0 auto 0;height:78vw;'),
+      IMG + '::after{background:linear-gradient(to top,rgb(var(--v)) 0,rgba(var(--v),.6) 9%,rgba(var(--v),0) 26%)}',
       r(CARD + ',' + BTN, 'width:100%;'),
       r(IN, 'gap:12px;'),
       r(H + ' h1', 'font-size:21px;line-height:1.22;'),
@@ -146,6 +155,179 @@
     ].join('') + '}'
   ].join('');
   document.head.appendChild(st);
+})();
+// Accueil : la photo du haut avance lentement vers la mer, en relief (les objets proches bougent plus que l'horizon).
+// Un dessin WebGL se pose sur la photo ; la photo et son texte alternatif restent dans la page. Le relief vient de
+// accueil/hero-relief.webp et le décor caché derrière les meubles de
+// accueil/hero-fond.webp, tous deux calculés pour CETTE photo : si la photo change, il faut les refaire.
+// Bouton pause/lecture ; pas de mouvement si l'appareil demande moins d'animations ou économise les données, ni hors écran.
+// Si l'appareil est trop lent, la photo reste fixe. Retour arrière : retirer ce bloc.
+(function () {
+  var TEST = window.AXH_TEST || {};
+  var PHOTO = TEST.photo || 'a-renseigner-a-la-mise-en-ligne'; // nom du fichier Wix de la photo : sans lui, rien ne bouge
+  var RELIEF = TEST.relief || 'https://simulateur.axihome.co.il/accueil/hero-relief.webp';
+  var FOND = TEST.fond || 'https://simulateur.axihome.co.il/accueil/hero-fond.webp';
+  var CYCLE = 26, AVANCE = TEST.avance || 0.12, COTE = 0.008, ZOOM = 0.04, FUITE = TEST.fuite || [0.62, 0.5]; // secondes par aller-retour, amplitudes, point visé
+  var MOTS = { fr: ['Arrêter le mouvement', 'Lancer le mouvement'], en: ['Pause motion', 'Play motion'], he: ['עצירת התנועה', 'הפעלת התנועה'] };
+  if (document.getElementById('ax-hero-mvt')) return;
+
+  var VS = 'attribute vec2 a;varying vec2 u;void main(){u=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}';
+  var FS = 'precision highp float;varying vec2 u;uniform sampler2D photo,fond,relief;uniform vec2 fuite,taille,debut;uniform float avance,cote,zoom;' +
+    'vec2 pos(vec2 q,float s){return fuite+(q-fuite)*(1.-avance*s)-vec2(cote*s,0.);}' +
+    // relief.r = proximité de ce que montre la photo, relief.g = proximité de ce qui est caché derrière.
+    // 1) On avance du plus proche au plus lointain jusqu'à toucher la scène, puis on affine.
+    // 2) Si l'écart reste grand, le regard est passé derrière le bord d'un objet : on continue sur le décor caché.
+    'void main(){vec2 q=fuite+(debut+u*taille-fuite)/zoom;float loin=0.,pres=1.;' +
+    'for(int i=1;i<=28;i++){float s=1.-float(i)/28.;if(texture2D(relief,pos(q,s)).r>=s){loin=s;break;}pres=s;}' +
+    'for(int i=0;i<7;i++){float m=(loin+pres)*.5;if(texture2D(relief,pos(q,m)).r>=m)loin=m;else pres=m;}' +
+    'vec2 p=pos(q,loin);float cache=0.;' +
+    'if(texture2D(relief,p).r-loin>.03){float haut=loin,bas=0.;pres=loin;' +
+    'for(int i=1;i<=16;i++){float s=haut*(1.-float(i)/16.);if(texture2D(relief,pos(q,s)).g>=s){bas=s;break;}pres=s;}' +
+    'for(int i=0;i<6;i++){float m=(bas+pres)*.5;if(texture2D(relief,pos(q,m)).g>=m)bas=m;else pres=m;}' +
+    'p=pos(q,bas);cache=1.;}' +
+    'gl_FragColor=vec4(cache>.5?texture2D(fond,p).rgb:texture2D(photo,p).rgb,1.);}';
+
+  function charger(src) {
+    return new Promise(function (ok, ko) {
+      var i = new Image();
+      i.crossOrigin = 'anonymous';
+      i.onload = function () { ok(i); };
+      i.onerror = ko;
+      i.src = src;
+    });
+  }
+
+  function lancer(boite, img) {
+    if (document.getElementById('ax-hero-mvt')) return;
+    var style = document.createElement('style');
+    style.id = 'ax-hero-mvt';
+    style.textContent = '#ax-hero-toile{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s;pointer-events:none;transform:scaleX(var(--miroir,1))}' +
+      '#ax-hero-pause{position:absolute;z-index:2;bottom:18px;right:18px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(11,52,72,.72);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}' +
+      'html[lang^="he"] #ax-hero-pause{right:auto;left:18px}' +
+      '#ax-hero-pause:hover{background:#0B3448}#ax-hero-pause:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
+      '@media (max-width:767px){#ax-hero-pause{top:12px;bottom:auto;right:12px}html[lang^="he"] #ax-hero-pause{left:12px}}';
+    document.head.appendChild(style);
+
+    var toile = document.createElement('canvas');
+    toile.id = 'ax-hero-toile';
+    toile.setAttribute('aria-hidden', 'true');
+    var gl = toile.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' });
+    if (!gl) return;
+    function shader(type, code) { var s = gl.createShader(type); gl.shaderSource(s, code); gl.compileShader(s); return s; }
+    var prog = gl.createProgram();
+    gl.attachShader(prog, shader(gl.VERTEX_SHADER, VS));
+    gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, FS));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+    gl.useProgram(prog);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.bindAttribLocation(prog, 0, 'a');
+    gl.vertexAttribPointer(gl.getAttribLocation(prog, 'a'), 2, gl.FLOAT, false, 0, 0);
+    function U(n) { return gl.getUniformLocation(prog, n); }
+    var u = { fuite: U('fuite'), taille: U('taille'), debut: U('debut'), avance: U('avance'), cote: U('cote'), zoom: U('zoom') };
+    function texture(n, im, filtre) {
+      gl.activeTexture(gl.TEXTURE0 + n);
+      gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, im);
+      [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T].forEach(function (w) { gl.texParameteri(gl.TEXTURE_2D, w, gl.CLAMP_TO_EDGE); });
+      [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER].forEach(function (f) { gl.texParameteri(gl.TEXTURE_2D, f, filtre || gl.LINEAR); });
+    }
+
+    var source = TEST.source || function (l) {
+      var h = Math.round(l * 2 / 3);
+      return 'https://static.wixstatic.com/media/' + PHOTO + '/v1/fill/w_' + l + ',h_' + h + ',al_c,q_85,enc_auto/photo.jpg';
+    };
+    var large = boite.clientWidth * Math.min(window.devicePixelRatio || 1, 2) > 1300 ? 2100 : 1500;
+    Promise.all([charger(source(large)), charger(RELIEF), charger(FOND)]).then(function (im) {
+      if (!style.isConnected) return;
+      texture(0, im[0]);
+      texture(1, im[1], gl.NEAREST);
+      texture(2, im[2]);
+      gl.uniform1i(U('fond'), 2);
+      gl.uniform1i(U('photo'), 0);
+      gl.uniform1i(U('relief'), 1);
+      gl.uniform2f(u.fuite, FUITE[0], FUITE[1]);
+      var ratio = im[0].naturalWidth / im[0].naturalHeight, qualite = 1;
+      function cadrer() {
+        var l = boite.clientWidth, h = boite.clientHeight;
+        if (!l || !h) return;
+        var e = Math.min(window.devicePixelRatio || 1, 2, 1920 / l) * qualite;
+        toile.width = Math.round(l * e);
+        toile.height = Math.round(h * e);
+        gl.viewport(0, 0, toile.width, toile.height);
+        // même cadrage que la photo (object-fit: cover et son object-position)
+        var w = Math.min(1, l / h / ratio), t = Math.min(1, ratio / (l / h));
+        var p = getComputedStyle(img).objectPosition.split(' ').map(function (x) { return parseFloat(x) / 100; });
+        gl.uniform2f(u.taille, w, t);
+        gl.uniform2f(u.debut, (1 - w) * p[0], (1 - t) * p[1]);
+      }
+      function dessiner(t) {
+        var a = 2 * Math.PI * t / CYCLE, k = (1 - Math.cos(a)) / 2;
+        gl.uniform1f(u.avance, AVANCE * k);
+        gl.uniform1f(u.cote, COTE * k * Math.sin(a));
+        gl.uniform1f(u.zoom, 1 + ZOOM * k);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+      }
+
+      var temps = 0, avant = 0, image = 0, visible = true, lentes = 0;
+      var reduit = window.matchMedia('(prefers-reduced-motion: reduce)');
+      var marche = !reduit.matches && !(navigator.connection && navigator.connection.saveData);
+      function boucle(n) {
+        image = 0;
+        var dt = avant ? (n - avant) / 1000 : 0;
+        avant = n;
+        lentes = dt > 0.034 && dt < 0.5 ? lentes + 1 : Math.max(0, lentes - 1);
+        if (lentes > 45) {
+          lentes = 0;
+          if (qualite < 0.6) { arreter(); toile.remove(); bouton.remove(); return; }
+          qualite *= 0.7;
+          cadrer();
+        }
+        temps += Math.min(dt, 0.1);
+        dessiner(temps);
+        suivre();
+      }
+      function suivre() { if (marche && visible && !image) image = requestAnimationFrame(boucle); }
+      function arreter() { marche = false; if (image) cancelAnimationFrame(image); image = 0; avant = 0; }
+
+      var bouton = document.createElement('button');
+      bouton.id = 'ax-hero-pause';
+      bouton.type = 'button';
+      function etat() {
+        var mots = MOTS[(document.documentElement.lang || 'fr').slice(0, 2)] || MOTS.fr;
+        bouton.setAttribute('aria-label', mots[marche ? 0 : 1]);
+        bouton.title = mots[marche ? 0 : 1];
+        bouton.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="' + (marche ? 'M3 2h3.5v12H3zM9.5 2H13v12H9.5z' : 'M4 2l10 6-10 6z') + '"/></svg>';
+      }
+      bouton.addEventListener('click', function () { if (marche) arreter(); else { marche = true; avant = 0; suivre(); } etat(); });
+      reduit.addEventListener('change', function () { if (reduit.matches) { arreter(); etat(); } });
+      toile.addEventListener('webglcontextlost', function () { arreter(); toile.remove(); bouton.remove(); });
+
+      boite.appendChild(toile);
+      boite.appendChild(bouton);
+      cadrer();
+      dessiner(0);
+      toile.style.opacity = 1;
+      etat();
+      new ResizeObserver(function () { cadrer(); dessiner(temps); }).observe(boite);
+      new IntersectionObserver(function (e) {
+        visible = e[e.length - 1].isIntersecting;
+        avant = 0;
+        suivre();
+      }).observe(boite);
+      suivre();
+      if (TEST.pret) TEST.pret({ dessiner: function (t) { arreter(); dessiner(temps = t); }, etat: function () { cadrer(); dessiner(temps); etat(); } });
+    }).catch(function () { style.remove(); });
+  }
+
+  function chercher(reste) {
+    var boite = document.querySelector('#comp-mpavwxrz'), img = boite && boite.querySelector('img');
+    if (img && (img.currentSrc || img.src).indexOf(PHOTO) !== -1) { lancer(boite, img); return; }
+    if (reste) setTimeout(function () { chercher(reste - 1); }, 400);
+  }
+  if (/^\/(en|he)?\/?$/.test(location.pathname) || TEST.photo) chercher(20);
 })();
 // Accueil (FR/EN/HE), section « Nos biens » (Wix #comp-mx3ddor5) : cartes aux angles arrondis, la photo suit l'arrondi.
 // Téléphone : la photo a une marge dans la carte, elle reçoit donc son propre arrondi. Retour arrière : retirer ce bloc.
