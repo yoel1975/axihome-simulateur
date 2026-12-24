@@ -890,7 +890,9 @@
     r(S + LOGO + ',' + S + LOGO_M, 'width:200px;height:142px;margin:-14px -23px;'), // le fichier du logo a des marges vides : on les laisse déborder
     r(SLIM, 'border-bottom-color:transparent;box-shadow:0 2px 14px rgba(0,5,11,.14);'),
     r(SLIM + ROW + ',' + SLIM + INNER, 'height:72px;'),
-    r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:124px;height:88px;margin:-8px -14px;'),
+    // Version fine : la ligne « ISRAEL REAL ESTATE » ferait 3 ou 4 px de haut, donc illisible et floue. On la coupe (clip-path)
+    // et on agrandit le reste : toit + AXIHOME plus nets. Le fichier du logo n'est pas modifié.
+    r(SLIM + LOGO + ',' + SLIM + LOGO_M, 'width:150px;height:106px;margin:-13px -17px -23px;clip-path:inset(0 0 25% 0);'),
     // Liens répartis sur la largeur libre, sans passer sous le choix de langue.
     '@media (min-width:1001px){' + r(S + NAV, 'flex:1 1 0;width:auto;min-width:0;max-width:1180px;') +
       r(S + NAV + ' nav', 'padding-left:0;padding-right:0;') + r(S + NAV + ' nav>ul', 'width:100%;box-sizing:border-box;column-gap:0;justify-content:space-between;') +
@@ -904,7 +906,7 @@
       r(S + ROW + ',' + S + INNER, 'height:84px;'),
       r(S + LOGO_M, 'width:136px;height:97px;margin:-9px -16px;'),
       r(SLIM + ROW + ',' + SLIM + INNER, 'height:60px;'),
-      r(SLIM + LOGO_M, 'width:104px;height:74px;margin:-7px -12px;')
+      r(SLIM + LOGO_M, 'width:126px;height:89px;margin:-11px -15px -20px;')
     ].join('') + '}',
     '@media print{' + r(S, 'position:static;') + 'html.axm header::before{display:none}}'
   ].join('');
