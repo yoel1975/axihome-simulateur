@@ -22,6 +22,53 @@
   }).catch(function () { /* la page Wix d'origine reste affichée */ });
 })();
 
+// Articles du blog : photo au-dessus du titre. Le modèle Wix n'affiche l'« Image à la une » que sur la liste du blog :
+// ici, on la place dans l'emplacement prévu par Wix (post-hero-image, vide), pour les articles listés dans PHOTOS.
+// Retour arrière : retirer l'article de PHOTOS, ou ce bloc.
+(function () {
+  if (window.AXP_PHOTO) return;
+  window.AXP_PHOTO = true;
+  var PHOTOS = {
+    'offre-20-80-promoteur-israel': {
+      id: 'e39aef_405bf0fb6dee43669dbcdf194ef839fd~mv2.png',
+      alt: "Maquette d'immeuble, pièces de monnaie et calculatrice : calcul du financement d'un appartement neuf"
+    }
+  };
+  function url(id, w) {
+    return 'https://static.wixstatic.com/media/' + id + '/v1/fill/w_' + w + ',h_' + Math.round(w * 9 / 16) + ',al_c,q_85,enc_auto/photo.jpg';
+  }
+  function place() {
+    var m = location.pathname.match(/^\/(?:(?:en|he)\/)?post\/([^\/]+)/), slug = m ? m[1] : '';
+    var photo = PHOTOS.hasOwnProperty(slug) ? PHOTOS[slug] : null, old = document.getElementById('ax-post-photo');
+    if (old && (!photo || old.getAttribute('data-slug') !== slug)) { old.remove(); old = null; }
+    if (!photo || old) return;
+    var hote = document.querySelector('article[data-hook="post"] [data-hook="post-hero-image"]');
+    if (!hote || hote.querySelector('img, wow-image')) return; // Wix l'affiche déjà
+    var img = document.createElement('img');
+    img.id = 'ax-post-photo';
+    img.setAttribute('data-slug', slug);
+    img.alt = photo.alt;
+    img.style.cssText = 'display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover';
+    img.sizes = '(max-width: 767px) 100vw, 940px';
+    img.srcset = [480, 960, 1500].map(function (w) { return url(photo.id, w) + ' ' + w + 'w'; }).join(', ');
+    img.src = url(photo.id, 960);
+    hote.appendChild(img);
+    if (document.getElementById('ax-post-photo-css')) return;
+    var st = document.createElement('style'), H = '[data-hook="post-hero-image"]:has(#ax-post-photo)+div';
+    st.id = 'ax-post-photo-css'; // sans le grand vide de Wix entre la photo et le titre
+    st.textContent = H + '{padding-top:36px!important}' + H + ' header::before{display:none!important}';
+    document.head.appendChild(st);
+  }
+  place();
+  // Wix peut redessiner l'article après le chargement, ou changer d'article sans recharger la page
+  var prevu = false;
+  new MutationObserver(function () {
+    if (prevu) return;
+    prevu = true;
+    setTimeout(function () { prevu = false; place(); }, 150);
+  }).observe(document.body, { childList: true, subtree: true });
+})();
+
 // AXIHOME : recherche de biens (page /rechercher, /en/rechercher, /he/rechercher) et barre de recherche de l'accueil.
 // Chargé par le code personnalisé Wix. Lit Properties (revente, multilingue), Projets et AxihomeProjectTypologies
 // (non multilingues : textes EN/HE dans cardTitleEn/He, cityLineEn/He). Les critères sont dans l'adresse :
