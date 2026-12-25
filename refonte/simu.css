@@ -15,7 +15,7 @@ html[lang=he] h1,html[lang=he] h2{letter-spacing:0}.rule{display:none}
 h3,.wrap h3,html[lang=he] h3,.cover h3,.sthead strong,html[lang=he] .sthead strong{font-weight:400;color:var(--fg)}.viz h3{font-size:16px}.note,.typoNote,.legal,.legend{font-size:15px;line-height:1.5}.legal{font-size:14px}.prop{font-size:17px}.prop strong{font-weight:400}
 strong,.field .top output,.ctop strong,tr.total td,tr.sub td,.cgap{font-weight:400}
 /* Titres des sections en gras (Yoel, 25/12) */
-.wrap h2,html[lang=he] .wrap h2{font-weight:600;letter-spacing:.02em}html[lang=he] .wrap h2{font-weight:700;letter-spacing:0}
+.wrap :is(h1,h2),html[lang=he] .wrap :is(h1,h2){font-weight:600;letter-spacing:.02em}html[lang=he] .wrap :is(h1,h2){font-weight:700;letter-spacing:0}
 /* Situation */
 .status{gap:10px}.status span{border:1px solid var(--line);border-radius:10px;padding:10px 18px;font-size:16px;background:#fff}.status span:hover{border-color:var(--fg)}.status input:checked+span{background:var(--ciel);border-color:var(--ciel);color:var(--fg)}
 /* Rubriques */
