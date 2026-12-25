@@ -1,0 +1,22 @@
+/* Nouvelle présentation posée sur le site Wix : la page Wix reste dans le document, masquée */
+html.axn{scroll-behavior:smooth;scroll-padding-top:90px}
+html.axn #SITE_CONTAINER{display:none!important}
+html.axn body{margin:0;background:#fff}
+#axn{position:relative;z-index:0;text-align:start}
+#axn :is(h1,h2,h3,p,ul,ol,dl,dd,figure){color:inherit}
+#axn form.search{gap:20px}
+#axn [data-dv]::after{white-space:nowrap}
+#axn .vide .btn{margin-top:18px}
+#axn .plusf{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 30px;align-items:center;margin-top:-6px}
+#axn .plusf label{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--ink)}
+#axn .plusf select{width:auto}
+#axn .plusf input{width:20px;height:20px;min-height:0;accent-color:var(--red)}
+#axn .partage{display:flex;justify-content:center;gap:30px;margin-top:34px}
+#axn .attente{min-height:60vh;color:var(--soft);padding:40px 0}
+@media(prefers-reduced-motion:reduce){html.axn{scroll-behavior:auto}}
+/* Le code « hébreu » de Wix impose des titres très gras à toute la page : on garde ici les titres fins de la nouvelle présentation */
+#axn[lang=he] :is(h1,h2,ol h3,.posts h3),#axn[lang=he] :is(h1,h2) *{font-weight:300!important}
+#axn[lang=he] h3{font-weight:400!important}
+#axn[lang=he] *{letter-spacing:0}
+/* Le lien d'accessibilité est déjà dans notre bas de page */
+#axn footer .axa-foot{display:none}
