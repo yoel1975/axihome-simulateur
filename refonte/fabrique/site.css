@@ -20,3 +20,19 @@ html.axn body{margin:0;background:#fff}
 #axn[lang=he] *{letter-spacing:0}
 /* Le lien d'accessibilité est déjà dans notre bas de page */
 #axn footer .axa-foot{display:none}
+/* Pages projet et revente */
+#axn .defile img{max-width:min(82vw,1180px)}
+#axn .carte iframe{display:block;width:100%;aspect-ratio:3/2;border:0;border-radius:20px;background:#eef1f2}
+#axn .carte{margin:0}
+#axn .choix[hidden]{display:none}
+#axn .apt img.plein{object-fit:cover;border-radius:12px}
+#axn .apt .pour{align-self:flex-start;background:#dbe8ee;border-radius:8px;padding:3px 12px;font-size:15px;margin-top:14px}
+#axn .apt .pour+h3{margin-top:8px}
+#axn .formule{font-size:21px;font-weight:400;margin-top:34px}#axn .formule+.frise{margin-top:40px}
+#axn .fiche{align-items:start}#axn .fiche .plans{display:grid;gap:18px}#axn .fiche .plans figure{margin:0!important}#axn .fiche .plans img{width:100%;border-radius:12px}#axn .fiche .grand{font-size:26px;font-weight:300;margin-bottom:14px}#axn .fiche>div:last-child{position:sticky;top:20px}
+#axn #sel .link{padding:0 0 0 8px;min-height:0;font-size:15px}
+#axn .photos .defile .vid img{height:100%}
+@media(max-width:1020px){#axn .fiche>div:last-child{position:static;grid-row:1}}
+@media(max-width:720px){#axn .defile img{max-width:none}#axn .carte iframe{aspect-ratio:4/3}html.axn-barre #axi-wa,html.axn-barre #axa-btn{bottom:86px!important}html.axn-barre #axn-apercu{bottom:80px!important}}
+/* Barre et bouton de partage de l'ancienne page, remplacés par les nôtres */
+html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{padding-bottom:0!important}
