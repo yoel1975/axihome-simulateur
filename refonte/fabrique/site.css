@@ -79,3 +79,6 @@ html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{pad
 #axn[lang=he] a{text-underline-offset:.28em;text-decoration-skip-ink:none}#axn .choix button{font-size:17px}
 /* Wix retire le soulignement de tous les liens (a{text-decoration:none}) : on le remet, les règles plus précises gardent le leur */
 #axn a{text-decoration:underline}
+/* Échéancier daté à partir d'aujourd'hui */
+#axn .calc{color:var(--soft);font-size:18px;margin-top:14px}
+@media(max-width:820px){#axn .frise i{display:none}#axn .frise small{grid-area:1/3;font-size:15px;text-align:end}#axn .frise>div{padding-bottom:18px!important}#axn .frise>div:last-child{padding-bottom:0!important}}
