@@ -45,7 +45,7 @@ for l, p in PAGES.items():
     n = iter(POSTS[l])
     h = re.sub(r'href="#article"', lambda _: f'href="{pre}/post/{next(n)}"', h)
     assert next(n, None) is None, l
-    h = re.sub(r'src="((?:p2-photo|logo|yoel|a\d)\.\w+)"', lambda m: f'src="{BASE}img/{m[1]}"', h)
+    h = re.sub(r'src="((?:p2-photo|logo|yoel-accueil|yoel|a\d)\.\w+)"', lambda m: f'src="{BASE}img/{m[1]}"', h)
     # Formulaire de recherche : rempli par refonte.js avec les villes et budgets du site
     h = re.sub(r'(<select id="s\d">).*?</select>', r'\1</select>', h, flags=re.S)
     # Bas de page : liens réels
