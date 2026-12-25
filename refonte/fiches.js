@@ -11,7 +11,7 @@ window.AXN_FICHES = function (O) {
       from: 'Appartements à partir de', fromS: 'À partir de ', price: 'Prix', sim: 'Simuler mon financement', help: 'Être accompagné', share: 'Partager', copied: 'Lien copié', taux: 'Conversion indicative',
       keyP: 'L’essentiel du projet', key: 'L’essentiel', benP: 'Les atouts du projet', ben: 'Les atouts du bien', proj: 'Le projet', pres: 'Présentation', more: 'Lire la suite', less: 'Réduire', know: 'Bon à savoir : ', specs: 'Prestations et équipements',
       apts: 'Les appartements', aptsL: 'Appartements', all2: 'Tous', plan: 'Plan et détails', planOf: 'Agrandir le plan : ', int: 'M’intéresse', pick: 'Sélectionné pour vous', others: function (n) { return n > 1 ? 'Voir les ' + n + ' autres appartements' : 'Voir l’autre appartement'; }, simA: 'Simuler le financement', shareA: 'Envoyer cet appartement', d3: 'Visiter en 3D (360°)',
-      guar: 'Garanties et sécurité', guarD: 'Le détail des garanties', pay: 'Conditions de paiement', sign: 'Signature du contrat', nth: function (n) { return n + 'e versement'; }, keys: 'Remise des clés',
+      guar: 'Garanties et sécurité', guarD: 'Le détail des garanties', pay: 'Conditions de paiement', sign: 'Signature du contrat', nth: function (n) { return n + 'e versement'; }, keys: 'Remise des clés', avant: '30 jours avant les clés', auj: 'aujourd’hui', calc: function (d) { return 'Dates calculées pour une signature aujourd’hui, ' + d + '.'; }, vers: ['vers début ', 'vers mi-', 'vers fin '], regroupe: 'Un versement prévu après la livraison est réglé à la remise des clés.', sansIdx: 'Sans indexation : le prix signé est le prix payé.',
       d: function (m, env) { var a = m >= 18 && env ? Math.round(m / 6) / 2 : m % 12 ? 0 : m / 12; return '+ ' + (a ? String(a).replace('.', ',') + (a >= 2 ? ' ans' : ' an') : m + ' mois') + (env ? ' env.' : ''); },
       hood: 'Le quartier', loc: 'Localisation', map: 'Carte du quartier', approx: 'Emplacement approximatif', ask: 'Demander des informations', askP: 'Nous vous répondons en français, par téléphone ou par écrit.', sel: 'Appartements qui vous intéressent', oth: 'Déjà sélectionnés sur d’autres projets', rm: 'Retirer',
       f: ['Nom complet', 'E-mail', 'Téléphone', 'Message', 'Envoyer la demande'], legal: 'Images de synthèse non contractuelles. Surfaces construites. Prix et disponibilités indicatifs, à confirmer auprès d’AXIHOME.',
@@ -25,7 +25,7 @@ window.AXN_FICHES = function (O) {
       from: 'Apartments from', fromS: 'From ', price: 'Price', sim: 'Simulate my financing', help: 'Get personal guidance', share: 'Share', copied: 'Link copied', taux: 'Indicative conversion',
       keyP: 'Project at a glance', key: 'At a glance', benP: 'Project highlights', ben: 'Property highlights', proj: 'The project', pres: 'The apartment', more: 'Read more', less: 'Show less', know: 'Good to know: ', specs: 'Specifications',
       apts: 'The apartments', aptsL: 'Apartments', all2: 'All', plan: 'Floor plan and details', planOf: 'Enlarge the floor plan: ', int: 'I’m interested', pick: 'Selected for you', others: function (n) { return n > 1 ? 'See ' + n + ' more apartments' : 'See 1 more apartment'; }, simA: 'Simulate financing', shareA: 'Send this apartment', d3: 'Explore in 3D (360°)',
-      guar: 'Guarantees and security', guarD: 'The guarantees in detail', pay: 'Payment terms', sign: 'Signing the contract', nth: function (n) { return n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' payment'; }, keys: 'Key handover',
+      guar: 'Guarantees and security', guarD: 'The guarantees in detail', pay: 'Payment terms', sign: 'Signing the contract', nth: function (n) { return n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' payment'; }, keys: 'Key handover', avant: '30 days before handover', auj: 'today', calc: function (d) { return 'Dates calculated for a contract signed today, ' + d + '.'; }, vers: ['around early ', 'around mid-', 'around late '], regroupe: 'Any payment due after delivery is settled at key handover.', sansIdx: 'No indexation: the price you sign is the price you pay.',
       d: function (m, env) { var a = m >= 18 && env ? Math.round(m / 6) / 2 : m % 12 ? 0 : m / 12; return '+ ' + (env ? 'about ' : '') + (a ? a + (a > 1 ? ' years' : ' year') : m + (m > 1 ? ' months' : ' month')); },
       hood: 'The neighbourhood', loc: 'Location', map: 'Neighbourhood map', approx: 'Approximate location', ask: 'Request information', askP: 'We reply in English, by phone or in writing.', sel: 'Apartments you are interested in', oth: 'Already selected on other projects', rm: 'Remove',
       f: ['Full name', 'Email', 'Phone', 'Message', 'Send request'], legal: 'Artist’s impressions, not contractual. Built areas. Prices and availability are indicative and must be confirmed with AXIHOME.',
@@ -39,7 +39,7 @@ window.AXN_FICHES = function (O) {
       from: 'דירות החל מ-', fromS: 'החל מ-', price: 'מחיר', sim: 'לסימולציית מימון', help: 'לליווי אישי', share: 'שיתוף', copied: 'הקישור הועתק', taux: '',
       keyP: 'הפרויקט במבט אחד', key: 'הנכס במבט אחד', benP: 'היתרונות של הפרויקט', ben: 'היתרונות של הנכס', proj: 'הפרויקט', pres: 'על הדירה', more: 'להמשך קריאה', less: 'הצגת פחות', know: 'כדאי לדעת: ', specs: 'מפרט טכני',
       apts: 'הדירות', aptsL: 'דירות', all2: 'הכול', plan: 'תוכנית ופרטים', planOf: 'הגדלת התוכנית: ', int: 'מעניין אותי', pick: 'נבחרה עבורכם', others: function (n) { return n > 1 ? 'לעוד ' + n + ' דירות' : 'לדירה נוספת'; }, simA: 'לסימולציית מימון', shareA: 'שליחת הדירה הזו', d3: 'סיור בתלת־ממד (360°)',
-      guar: 'ערבויות וביטחון', guarD: 'הערבויות בפירוט', pay: 'תנאי תשלום', sign: 'חתימה על החוזה', nth: function (n) { return 'תשלום ' + n; }, keys: 'מסירת הדירה',
+      guar: 'ערבויות וביטחון', guarD: 'הערבויות בפירוט', pay: 'תנאי תשלום', sign: 'חתימה על החוזה', nth: function (n) { return 'תשלום ' + n; }, keys: 'מסירת הדירה', avant: '30 יום לפני המסירה', auj: 'היום', calc: function (d) { return 'התאריכים מחושבים לחתימה היום, ' + d + '.'; }, vers: ['בערך תחילת ', 'בערך אמצע ', 'בערך סוף '], regroupe: 'תשלום שמועדו אחרי המסירה משולם במעמד מסירת הדירה.', sansIdx: 'ללא הצמדה: המחיר שנחתם הוא המחיר שמשלמים.',
       d: function (m, env) { var a = m >= 18 && env ? Math.round(m / 6) / 2 : m % 12 ? 0 : m / 12, k = env ? 'כ-' : ''; return '+ ' + (a === 1 ? (env ? 'כשנה' : 'שנה') : a === 2 ? (env ? 'כשנתיים' : 'שנתיים') : a ? k + a + ' שנים' : m === 1 ? 'חודש' : m === 2 ? 'חודשיים' : k + m + (m > 10 ? ' חודש' : ' חודשים')); },
       hood: 'השכונה', loc: 'הסביבה', map: 'מפת השכונה', approx: 'מיקום משוער', ask: 'לקבלת פרטים', askP: 'נחזור אליכם בטלפון או בכתב.', sel: 'הדירות שמעניינות אתכם', oth: 'דירות שסימנתם בפרויקטים אחרים', rm: 'הסרה',
       f: ['שם מלא', 'דוא״ל', 'טלפון', 'הודעה', 'שליחה'], legal: 'ההדמיות אינן מחייבות. השטחים הם שטחים בנויים. המחירים והזמינות להמחשה בלבד ויש לאשרם מול AXIHOME.',
@@ -187,38 +187,63 @@ window.AXN_FICHES = function (O) {
       else if ((r = q.match(/tous les (\S+) mois/))) E.push({ p: x.p, k: 'n', m: num(r[1]), x: n ? num(n) : -1 });
       else if ((r = q.match(/dans les (\S+) mois/)) || (r = q.match(/(\S+) mois (?:plus tard|après)/))) E.push({ p: x.p, k: 'n', m: num(r[1]) });
       else if ((r = q.match(/(\S+) ans? (?:plus tard|après)/))) E.push({ p: x.p, k: 'n', m: 12 * num(r[1]) });
+      else if (/^ 30 jours avant la livraison/.test(q)) E.push({ p: x.p, k: 'fin', avant: 1 });
       else if (/à la (livraison|remise)/.test(q)) E.push({ p: x.p, k: 'fin' });
       else ok = false;
     });
     if (!ok) return null;
     var fixe = E.reduce(function (t, x) { return t + (x.x ? 0 : x.p); }, 0), R = [];
-    E.forEach(function (x) { var n = !x.x ? 1 : x.x > 0 ? x.x : (100 - fixe) / x.p; if (n !== Math.round(n) || n < 1) ok = false; for (i = 0; i < n && i < 12; i++) { R.push({ p: x.p, k: x.k, m: x.m }); somme += x.p; } });
+    E.forEach(function (x) { var n = !x.x ? 1 : x.x > 0 ? x.x : (100 - fixe) / x.p; if (n !== Math.round(n) || n < 1) ok = false; for (i = 0; i < n && i < 12; i++) { R.push({ p: x.p, k: x.k, m: x.m, avant: x.avant }); somme += x.p; } });
     if (!ok || somme !== 100 || R[0].k !== 'sign' || R[R.length - 1].k !== 'fin' || R.some(function (x) { return x.k === 'n' && !x.m; })) return null;
     return R;
   }
-  // Mois entre aujourd'hui et la livraison annoncée (texte français du CMS) ; 0 si la date n'est pas claire
-  function moisLivraison(s) {
-    s = String(s || '').toLowerCase(); if (/phase|tours|après/.test(s)) return 0;
-    var M = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], r = s.match(/^(\S+?)[ -](20\d\d)/), d = new Date();
-    if (r) { var k = r[1] === 'fin' ? 11 : r[1] === 'mi' ? 5 : r[1] === 'début' ? 1 : M.indexOf(r[1]); return k < 0 ? 0 : Math.max(0, (r[2] - d.getFullYear()) * 12 + k - d.getMonth()); }
-    r = s.match(/^(?:environ|dans) (\d+) (an|mois)/); return r ? r[1] * (r[2] === 'an' ? 12 : 1) : 0;
+  var AUJ = window.AXN_AUJ ? new Date(window.AXN_AUJ) : new Date(), LOC = { fr: 'fr-FR', en: 'en-GB', he: 'he-IL' }[LG]; // AXN_AUJ : essais à une autre date
+  function moisEn(n) { return new Date(AUJ.getFullYear(), AUJ.getMonth() + n, 1).toLocaleDateString(LOC, { month: 'long', year: 'numeric' }); }
+  // Livraison annoncée (texte français du CMS) : { m: mois à partir d'aujourd'hui, ou null si la date n'est pas claire, txt: texte à afficher }.
+  // Une durée (« environ 18 mois ») compte depuis la création de la fiche : elle devient une date, qui se rapproche avec le temps.
+  function livraison(p0, txt) {
+    var s = String(p0.deliveryDisplay || '').toLowerCase(), R = { m: null, txt: txt };
+    if (/\(dans /.test(s)) R.txt = String(txt).replace(/ *\([^)]*\)/, ''); // « Fin 2027 (dans un an environ) » : la durée devient fausse avec le temps
+    if (/phase|tours|après/.test(s)) return R;
+    var M = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], r = s.match(/^(\S+?)[ -](20\d\d)/), k, c;
+    if (r) { k = r[1] === 'fin' ? 11 : r[1] === 'mi' ? 5 : r[1] === 'début' ? 1 : M.indexOf(r[1]); if (k >= 0) R.m = (r[2] - AUJ.getFullYear()) * 12 + k - AUJ.getMonth(); return R; }
+    r = s.match(/^(?:environ|dans) (\d+) (an|mois)/); c = p0._createdDate; c = new Date((c && c.$date) || c || NaN);
+    if (!r || isNaN(c)) return R;
+    c = new Date(c.getFullYear(), c.getMonth() + r[1] * (r[2] === 'an' ? 12 : 1), 1);
+    R.m = (c.getFullYear() - AUJ.getFullYear()) * 12 + c.getMonth() - AUJ.getMonth(); R.txt = T.vers[Math.floor(c.getMonth() / 4)] + c.getFullYear();
+    return R;
   }
-  function frise(E, livr, total) {
-    var fait = 0, n = 1;
+  // Un versement qui tomberait le mois de la livraison ou après est réglé avec le solde, à la remise des clés
+  function regrouper(E, m) {
+    if (m === null || m <= 0) return E;
+    var t = 0, reste = 0, F = E[E.length - 1], R = E.filter(function (x) { if (x.k !== 'n') return x !== F; t += x.m; if (t < m) return true; reste += x.p; return false; });
+    return reste ? R.concat({ p: F.p + reste, k: 'fin', avant: F.avant }) : E;
+  }
+  function frise(E, liv) {
+    var fait = 0, n = 1, datee = liv.m === null || liv.m > 0;
     return '<div class="frise" role="list"' + (E.length < 3 ? ' style="max-width:820px"' : '') + '>' + E.map(function (x, i) {
-      var s = E[i + 1], d = '', t = x.k === 'sign' ? T.sign : x.k === 'fin' ? T.keys : T.nth(++n);
-      if (s) { if (s.m) { d = T.d(s.m); fait += s.m; } else if (total - fait > 0) d = T.d(total - fait, true); }
-      return '<div role="listitem"><b>' + x.p + (LG === 'fr' ? '\u00a0%' : '%') + '</b><span>' + t + '</span>' + (x.k === 'fin' && livr ? '<small>' + esc(livr) + '</small>' : '') + (d ? '<i>' + d + '</i>' : '') + '</div>';
+      var s = E[i + 1], d = '', fin = x.k === 'fin', t = x.k === 'sign' ? T.sign : fin ? (x.avant ? T.avant : T.keys) : T.nth(++n);
+      var quand = !datee ? '' : x.k === 'sign' ? T.auj : fin ? (x.avant && liv.m > 1 ? moisEn(liv.m - 1) : '') : moisEn(fait);
+      if (s) { if (s.m) { d = T.d(s.m); fait += s.m; } else if (liv.m - (s.avant ? 1 : 0) - fait > 0) d = T.d(liv.m - (s.avant ? 1 : 0) - fait, true); }
+      return '<div role="listitem"><b>' + x.p + (LG === 'fr' ? '\u00a0%' : '%') + '</b><span>' + t + '</span>' + (quand || (fin && liv.txt) ? '<small>' + esc(quand || liv.txt) + '</small>' : '') + (d ? '<i>' + d + '</i>' : '') + '</div>';
     }).join('') + '</div>';
   }
-  function paiement(p, p0, P) {
-    var L = [['pay1', p.pay1Title, p.pay1Text]], livr = P.delivTr(p.deliveryDisplay, LG), total = moisLivraison(p0.deliveryDisplay);
+  function paiement(p, p0, P, liv) {
+    var L = [['pay1', p.pay1Title, p.pay1Text]], vus = {}, date = false;
     if (/(^|\D)[1-9]\d?\s*%/.test(p.pay2Text || '')) L.push(['pay2', p.pay2Title, p.pay2Text]);
-    L = L.filter(function (x) { return x[2]; }); if (!L.length) return '';
-    return '<section class="wrap"><h2>' + T.pay + '</h2>' + L.map(function (x) {
-      var fr = p0[x[0] + 'Text'], E = echeances(fr);
+    L = L.filter(function (x) { return x[2]; }).map(function (x) {
+      var fr = p0[x[0] + 'Text'], E = echeances(fr), G = E && regrouper(E, liv.m), change = E && G.length !== E.length;
+      return { titre: change ? String(x[1]).replace(/\d+( ?\/ ?\d+)+/, G.map(function (e) { return e.p; }).join('/')) : x[1], txt: x[2], fr: fr, E: G, change: change };
+    }).filter(function (x) { // deux formules devenues identiques : une seule reste
+      var c = x.E ? JSON.stringify(x.E.map(function (e) { return [e.p, e.m]; })) : x.titre; if (vus[c]) return false; vus[c] = 1; if (x.E && (liv.m === null || liv.m > 0)) date = true; return true;
+    });
+    if (!L.length) return '';
+    return '<section class="wrap"><h2>' + T.pay + '</h2>' + (date ? '<p class="calc">' + T.calc(AUJ.toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' })) + '</p>' : '') + L.map(function (x) {
+      var E = x.E, fr = x.fr;
       // Le texte complet reste affiché quand il dit plus que l'échelle (sans indexation, prêt du promoteur, délai maximum…)
-      return (L.length > 1 || !E ? '<h3 class="formule">' + esc(x[1]) + '</h3>' : '') + (E ? frise(E, livr, total) : '') + (!E || /index|indice|prêt|dans les|modalités/i.test(fr) ? '<p' + (E ? ' class="savoir"' : ' style="margin-top:14px"') + '>' + esc(x[2]) + '</p>' : '');
+      return (L.length > 1 || !E ? '<h3 class="formule">' + esc(x.titre) + '</h3>' : '') + (E ? frise(E, liv) : '') +
+        (x.change ? '<p class="savoir">' + T.regroupe + (/sans indexation/.test(fr) ? ' ' + T.sansIdx : '') + '</p>' :
+          !E || /index|indice|prêt|dans les|modalités/i.test(fr) ? '<p' + (E ? ' class="savoir"' : ' style="margin-top:14px"') + '>' + esc(x.txt) + '</p>' : '');
     }).join('') + '<p class="savoir">' + P.T.payNote + '</p></section>';
   }
 
@@ -235,9 +260,10 @@ window.AXN_FICHES = function (O) {
     if (!G.length && p.image) G = [photo({ src: p.image })];
     json(p.videos).slice(0, 1).forEach(function (v) { G.splice(1, 0, { v: v, r: 0.5625, a: (p.videoTitles || [])[0] || v.title || '' }); });
     var bas = A.reduce(function (m, t) { return t.priceFrom && (!m || t.priceFrom < m.priceFrom) ? t : m; }, null), min = p.priceFrom || (bas && bas.priceFrom);
+    var liv = livraison(p0, P.delivTr(p.deliveryDisplay, LG));
     var h = tete({ lieu: lieu(p.cityLine), sous: P.noPrev(p.subtitle), avant: T.from, prix: min, prixTxt: p.priceFromDisplay, note: p.priceNote, sim: bas && 'typo=' + encodeURIComponent(bas._id), nom: P.name });
-    h += '<section class="wrap"><h2>' + T.keyP + '</h2>' + faits([[W.fDel, P.delivTr(p.deliveryDisplay, LG)], [T.aptsL, p.typologiesDisplay], [W.fH, p.floorsDisplay], [W.fU, p.unitsDisplay]]) +
-      '<ol class="etapes">' + P.steps.map(function (s) { return '<li' + (s[2] === 'done' ? ' class="ok"' : s[2] === 'now' ? ' class="la"' : '') + '>' + s[0] + (s[1] ? '<span>' + esc(s[1]) + '</span>' : '') + '</li>'; }).join('') + '</ol></section>';
+    h += '<section class="wrap"><h2>' + T.keyP + '</h2>' + faits([[W.fDel, liv.txt], [T.aptsL, p.typologiesDisplay], [W.fH, p.floorsDisplay], [W.fU, p.unitsDisplay]]) +
+      '<ol class="etapes">' + P.steps.map(function (s, i) { if (i === 3) s = [s[0], liv.txt, s[2]]; return '<li' + (s[2] === 'done' ? ' class="ok"' : s[2] === 'now' ? ' class="la"' : '') + '>' + s[0] + (s[1] ? '<span>' + esc(s[1]) + '</span>' : '') + '</li>'; }).join('') + '</ol></section>';
     h += atouts(T.benP, lignes(p.highlights).slice(0, 3), T.proj, [p.description, p.locationText].filter(Boolean), p.goodToKnow);
     var am = String(p.amenities || '').split(/\n+/).map(function (s) { return s.replace(/^[\s•\-–]+/, '').trim(); }).filter(Boolean);
     h += (am.length ? '<details class="pli"><summary>' + T.specs + '</summary><ul>' + am.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></details>' : '') + '</section>';
@@ -254,7 +280,7 @@ window.AXN_FICHES = function (O) {
     var court = String(p.guaranteesShort || '').split(/\n/), gs = [1, 2, 3, 4].map(function (k) { return [p['g' + k + 'Title'], P.noPrev(court[k - 1]), P.noPrev(p['g' + k + 'Text'])]; }).filter(function (g) { return g[0]; });
     if (gs.length) h += '<section class="bande wrap"><h2>' + T.guar + '</h2><div class="quatre court4 garanties">' + gs.map(function (g) { return '<div>' + pictoG(g[0]) + '<h3>' + esc(g[0]) + '</h3><p>' + esc(g[1] && g[1] !== g[0] ? g[1] : g[2]) + '</p></div>'; }).join('') + '</div><details class="pli"><summary>' + T.guarD + '</summary><div class="deuxcol">' +
       gs.filter(function (g) { return g[2]; }).map(function (g) { return '<p><b>' + esc(g[0]) + '.</b> ' + esc(g[2]) + '</p>'; }).join('') + '</div></details></section>';
-    h += paiement(p, p0, P) + quartier(T.hood, p.neighborhoodText, p.mapsUrl, 16) + demande() + '<p class="wrap savoir" style="padding-top:40px">' + T.legal + '</p>' + colle(T.fromS.replace(/[ -]$/, ''), min);
+    h += paiement(p, p0, P, liv) + quartier(T.hood, p.neighborhoodText, p.mapsUrl, 16) + demande() + '<p class="wrap savoir" style="padding-top:40px">' + T.legal + '</p>' + colle(T.fromS.replace(/[ -]$/, ''), min);
     page.innerHTML = h;
     photos($('.photos'), G);
 
