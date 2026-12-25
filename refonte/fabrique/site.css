@@ -72,3 +72,6 @@ html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{pad
 @media(max-width:1020px){#axn .garanties{grid-template-columns:1fr 1fr!important}}
 @media(max-width:720px){#axn .garanties{grid-template-columns:minmax(0,1fr)!important;gap:12px}#axn .garanties>div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:center;padding:18px}#axn .garanties svg{grid-row:1/3;margin:0;width:28px;height:28px;padding:11px}#axn .garanties h3{font-size:19px;align-self:end}#axn .garanties p{font-size:17px;margin-top:2px;align-self:start}#axn .bande .deuxcol{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:1021px) and (max-width:1199px){#axn header{font-size:16px;gap:20px}#axn nav{gap:20px}}
+/* Les lettres hébraïques paraissent plus petites que les latines à taille égale : +17 % partout sauf les grands titres (Yoel, 25/12) */
+#axn[lang=he]{font-size-adjust:.585}#axn[lang=he] :is(h1,h2){font-size-adjust:none}
+#axn[lang=he] :is(nav a,article p,article h3){font-weight:500!important}
