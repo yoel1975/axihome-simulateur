@@ -1,3 +1,19 @@
+// Nouvelle présentation du site (dossier refonte/), en construction : visible seulement dans un navigateur qui a ouvert
+// une page avec ?apercu=nouveau. ?apercu=non, ou le lien « Quitter » du bandeau, revient au site actuel.
+// Mise en ligne pour tous : NOUVEAU_SITE = true. Retour arrière : false.
+(function () {
+  var NOUVEAU_SITE = false, on = NOUVEAU_SITE;
+  try {
+    var m = location.search.match(/[?&]apercu=(nouveau|non)\b/);
+    if (m) { if (m[1] === 'nouveau') localStorage.setItem('axn_apercu', '1'); else localStorage.removeItem('axn_apercu'); }
+    on = on || localStorage.getItem('axn_apercu') === '1';
+  } catch (e) {}
+  if (!on || window.AXN) return;
+  window.AXN = { apercu: !NOUVEAU_SITE };
+  var s = document.createElement('script'); s.src = 'https://simulateur.axihome.co.il/refonte/refonte.js'; s.async = true;
+  document.head.appendChild(s);
+})();
+
 // Prix aussi en euro ou en dollar, pages FR et EN (devise.js, partagé avec le simulateur)
 (function () {
   if (window.AXD || /^\/he(\/|$)/.test(location.pathname)) return;
@@ -428,7 +444,7 @@
           var name = LANG === 'en' && p.cardTitleEn ? p.cardTitleEn : LANG === 'he' && p.cardTitleHe ? p.cardTitleHe : String(p.title || '').split(' — ')[0];
           if (LANG !== 'fr') name = name.split(/ — |: /)[0];
           var ty = typos.filter(function (t) { return t.projectSlug === slug || t.projectSlug === p._id; }).map(function (t) {
-            return { rooms: t.rooms, price: t.priceFrom, area: t.interiorAreaMin, ext: (t.exteriorAreaMin || 0) > 0 };
+            return { rooms: t.rooms, price: t.priceFrom, area: t.interiorAreaMin, ext: (t.exteriorAreaMin || 0) > 0, ph: /penthouse/i.test(t.title || '') };
           });
           items.push({
             kind: 'P', id: p._id, href: PRE + '/projets/' + encodeURIComponent(slug), pic: p.image || (p.gallery && p.gallery[0] && p.gallery[0].src),
@@ -713,6 +729,9 @@
     draw();
     load().then(draw).catch(function () {});
   }
+
+  // Données et filtres partagés avec la nouvelle présentation (refonte/refonte.js)
+  window.AXR = { T: T, LANG: LANG, LIST: LIST, MODE: MODE, KEYS: KEYS, ROOMS: ROOMS, BUDGETS: BUDGETS, PRE: PRE, load: load, results: results, readState: readState, stateQuery: stateQuery, criteriaText: criteriaText, img: img, fmtNum: fmtNum };
 
   // ---------- Insertion dans la page Wix ----------
   function anchor() {
