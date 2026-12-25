@@ -3,7 +3,7 @@
 // Aperçu privé : ?apercu=nouveau (retenu dans ce navigateur) ; ?apercu=non, ou « Quitter » dans le bandeau, revient au site public.
 // Chargé en haut de page par un code Wix, pour que l'ancienne page n'apparaisse pas, et sinon par recherche.js.
 (function () {
-  var LANGUES = '';
+  var LANGUES = 'fr en he';
   if (window.AXN_TETE) return;
   window.AXN_TETE = true;
   var langue = (location.pathname.match(/^\/(en|he)(\/|$)/) || [])[1] || 'fr', enLigne = LANGUES.split(' ').indexOf(langue) >= 0, voulu = false;
