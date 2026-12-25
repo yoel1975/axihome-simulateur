@@ -12,11 +12,11 @@
   var apercu = !!(window.AXN && window.AXN.apercu);
   var m = decodeURI(location.pathname).match(/^\/(?:(en|he)(?=\/|$))?\/?(.*?)\/?$/) || [];
   var LG = m[1] || 'fr', PAGE = m[2] || '';
-  var VUE = { '': 'accueil', 'projets-neufs': 'liste', '2-e-main': 'liste', 'rechercher': 'liste' }[PAGE];
+  var VUE = { '': 'accueil', 'projets-neufs': 'liste', '2-e-main': 'liste', 'rechercher': 'liste' }[PAGE] || (/^projets\/[^\/]+$/.test(PAGE) ? 'projet' : /^properties\/[^\/]+$/.test(PAGE) ? 'revente' : undefined);
   var T = {
-    fr: { de: 'À partir de ', a: ' à ', ph: ' et penthouses', phs: 'Penthouses', msgOk: 'Merci, votre demande est envoyée. Nous vous répondons rapidement.', msgKo: 'L’envoi n’a pas fonctionné. Écrivez-nous sur WhatsApp ou par e-mail.', envoi: 'Envoi…', manque: 'Merci de remplir tous les champs.', test: 'Aperçu : rien n’est envoyé.', devise: 'Conversion indicative' },
-    en: { de: 'From ', a: ' to ', ph: ' and penthouses', phs: 'Penthouses', msgOk: 'Thank you, your enquiry has been sent. We will get back to you shortly.', msgKo: 'Something went wrong. Please message us on WhatsApp or by email.', envoi: 'Sending…', manque: 'Please fill in all the fields.', test: 'Preview: nothing is sent.' },
-    he: { de: 'החל מ-', a: ' עד ', ph: ' ופנטהאוזים', phs: 'פנטהאוזים', msgOk: 'תודה, הפנייה נשלחה. נחזור אליכם בהקדם.', msgKo: 'השליחה לא הצליחה. אפשר לכתוב לנו בוואטסאפ או בדוא״ל.', envoi: 'שולח…', manque: 'נא למלא את כל השדות.', test: 'תצוגה מקדימה: דבר לא נשלח.' }
+    fr: { de: 'À partir de ', a: ' à ', ph: ' et penthouses', phs: 'Penthouses', msgOk: 'Merci, votre demande est envoyée. Nous vous répondons rapidement.', msgKo: 'L’envoi n’a pas fonctionné. Écrivez-nous sur WhatsApp ou par e-mail.', envoi: 'Envoi…', manque: 'Merci de remplir tous les champs.', test: 'Aperçu : rien n’est envoyé.', charge: 'Chargement…' },
+    en: { de: 'From ', a: ' to ', ph: ' and penthouses', phs: 'Penthouses', msgOk: 'Thank you, your enquiry has been sent. We will get back to you shortly.', msgKo: 'Something went wrong. Please message us on WhatsApp or by email.', envoi: 'Sending…', manque: 'Please fill in all the fields.', test: 'Preview: nothing is sent.', charge: 'Loading…' },
+    he: { de: 'החל מ-', a: ' עד ', ph: ' ופנטהאוזים', phs: 'פנטהאוזים', msgOk: 'תודה, הפנייה נשלחה. נחזור אליכם בהקדם.', msgKo: 'השליחה לא הצליחה. אפשר לכתוב לנו בוואטסאפ או בדוא״ל.', envoi: 'שולח…', manque: 'נא למלא את כל השדות.', test: 'תצוגה מקדימה: דבר לא נשלח.', charge: 'טוען…' }
   }[LG];
   // Biens mis en avant sur l'accueil, dans cet ordre. Un bien retiré du site est remplacé par le suivant de la liste complète.
   var VEDETTES = {
@@ -49,6 +49,7 @@
       if (v) e.setAttribute('data-dv', v); else e.removeAttribute('data-dv');
     });
     root.querySelector('.devise').style.display = X && X.ready ? '' : 'none';
+    root.querySelectorAll('.taux').forEach(function (e) { e.style.display = X && X.ready ? '' : 'none'; });
     boutons.forEach(function (b) { b.setAttribute('aria-pressed', String(!!X && b.getAttribute('data-dev') === X.cur)); });
   }
 
@@ -138,27 +139,36 @@
     window.AXH_TEST = { avance: 0.12, fuite: [0.4, 0.49], cadre: cadre, photo: 'p2-photo.webp', relief: f + 'relief.webp', fond: f + 'fond.webp', source: function () { return f + 'photo.webp'; } };
     document.head.appendChild(el('script', { src: BASE + 'hero.js' })).onload = function () { window.AXN_HERO(LG); };
   }
-  // Même formulaire Wix que l'ancienne page : mêmes contacts et mêmes automatisations
-  function contact(root) {
-    var f = root.querySelector('#ask'), msg = f.querySelector('#msg'), b = f.querySelector('.btn');
-    var champs = { form_field_f0fc: '#f1', form_field_83b9: '#f2', form_field_6e90: '#f3', form_field_df6c: '#f4', form_field_c809: '#f5' };
-    for (var k in champs) f.querySelector(champs[k]).required = true;
+  // Mêmes formulaires Wix que les anciennes pages : mêmes contacts et mêmes automatisations
+  function jeton() {
+    return fetch('https://www.wixapis.com/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CLIENT, grantType: 'anonymous' }) })
+      .then(function (r) { return r.json(); }).then(function (t) { return t.access_token; });
+  }
+  // champs : { nom du champ dans la page : champ du formulaire Wix } ; ajout() : valeurs cachées ; envoye() : après un envoi réussi
+  function formulaire(f, id, champs, ajout, envoye) {
+    var msg = f.querySelector('[role=status]'), b = f.querySelector('.btn');
     f.onsubmit = function (e) {
       e.preventDefault();
+      var v = {}, vide = null;
+      for (var k in champs) { var c = f.elements[k], x = c.value.trim(); if (!vide && (!x || !c.checkValidity())) vide = c; v[champs[k]] = c.type === 'tel' ? telephone(x) : x; }
+      if (vide) { msg.textContent = T.manque; vide.focus(); return; }
       if (apercu) { msg.textContent = T.test; return; }
-      var v = {};
-      for (var k in champs) { v[k] = f.querySelector(champs[k]).value.trim(); if (!v[k]) { msg.textContent = T.manque; return; } }
-      var tel = v.form_field_df6c.replace(/[^\d+]/g, '');
-      v.form_field_df6c = tel.charAt(0) === '+' ? tel : tel.indexOf('00') === 0 ? '+' + tel.slice(2) : tel.charAt(0) === '0' ? (LG === 'fr' && !/^05/.test(tel) ? '+33' : '+972') + tel.slice(1) : '+' + tel;
+      if (ajout) { var a = ajout(); for (var j in a) v[j] = a[j]; }
       b.disabled = true; msg.textContent = T.envoi;
-      var api = 'https://www.wixapis.com/', H = { 'Content-Type': 'application/json' };
-      fetch(api + 'oauth2/token', { method: 'POST', headers: H, body: JSON.stringify({ clientId: CLIENT, grantType: 'anonymous' }) })
-        .then(function (r) { return r.json(); })
-        .then(function (t) { H.Authorization = t.access_token; return fetch(api + 'form-submission-service/v4/submissions', { method: 'POST', headers: H, body: JSON.stringify({ submission: { formId: FORM, submissions: v } }) }); })
-        .then(function (r) { if (!r.ok) throw new Error('formulaire ' + r.status); msg.textContent = T.msgOk; f.reset(); })
+      jeton().then(function (t) { return fetch('https://www.wixapis.com/form-submission-service/v4/submissions', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: t }, body: JSON.stringify({ submission: { formId: id, submissions: v } }) }); })
+        .then(function (r) { if (!r.ok) throw new Error('formulaire ' + r.status); msg.textContent = T.msgOk; f.reset(); if (envoye) envoye(); })
         .catch(function (er) { if (window.console) console.warn('AXIHOME', er); msg.innerHTML = '<a target="_blank" rel="noopener" href="https://wa.me/' + WA + '">' + esc(T.msgKo) + '</a>'; })
         .then(function () { b.disabled = false; });
     };
+  }
+  function telephone(x) {
+    var t = x.replace(/[^\d+]/g, '');
+    return t.charAt(0) === '+' ? t : t.indexOf('00') === 0 ? '+' + t.slice(2) : t.charAt(0) === '0' ? (LG === 'fr' && !/^05/.test(t) ? '+33' : '+972') + t.slice(1) : '+' + t;
+  }
+  function contact(root) {
+    var f = root.querySelector('#ask'); f.noValidate = true;
+    [1, 2, 3, 4, 5].forEach(function (n) { var c = f.querySelector('#f' + n); c.name = 'f' + n; c.required = true; });
+    formulaire(f, FORM, { f1: 'form_field_f0fc', f2: 'form_field_83b9', f3: 'form_field_6e90', f4: 'form_field_df6c', f5: 'form_field_c809' });
   }
 
   // ---------- Listes de biens ----------
@@ -223,6 +233,7 @@
     });
   }
   function style(href) { return new Promise(function (ok, ko) { var l = el('link', { rel: 'stylesheet', href: href }); l.onload = ok; l.onerror = ko; document.head.appendChild(l); }); }
+  function script(src) { return new Promise(function (ok, ko) { var s = el('script', { src: src }); s.onload = ok; s.onerror = ko; document.head.appendChild(s); }); }
   function langues(root) {
     // La page équivalente dans l'autre langue : Wix la donne dans ses balises hreflang
     root.querySelectorAll('[data-langue]').forEach(function (b) {
@@ -233,8 +244,11 @@
     });
   }
   function monter(html) {
-    var root = el('div', { id: 'axn', lang: LG, dir: LG === 'he' ? 'rtl' : 'ltr' }, html), main = root.querySelector('main');
-    var fin = null;
+    var root = el('div', { id: 'axn', lang: LG, dir: LG === 'he' ? 'rtl' : 'ltr' }, html);
+    // « div » et non « main » : les codes Wix de la page d'origine cherchent la première balise main du document
+    var fini = false, m0 = root.querySelector('main'), main = el('div', { role: 'main', id: m0.id }), fin = null;
+    if (VUE === 'accueil') while (m0.firstChild) main.appendChild(m0.firstChild);
+    m0.parentNode.replaceChild(main, m0);
     if (VUE === 'liste') { main.removeAttribute('id'); main.setAttribute('data-vue', 'liste'); fin = liste(root, main); }
     document.body.insertBefore(root, document.body.firstChild);
     document.documentElement.classList.add('axn');
@@ -250,12 +264,17 @@
     }
     convertir(root);
     attendre(function () { return window.AXD; }, 15000).then(function () { window.AXD.on(function () { convertir(root); }); convertir(root); }).catch(function () {});
-    window.AXR.load().then(function (D) { if (fin) fin(D); else accueil(root, D); convertir(root); }).catch(function (e) {
+    if (VUE === 'projet' || VUE === 'revente') {
+      main.className = 'page'; main.style.paddingTop = 0; main.innerHTML = '<p class="wrap attente" style="padding:120px 0">' + T.charge + '</p>';
+      window.AXN_FICHES({ LG: LG, T: T, WA: WA, vue: VUE, slug: PAGE.split('/')[1], main: main, esc: esc, prix: prix, attendre: attendre, jeton: jeton, formulaire: formulaire, convertir: function () { convertir(root); } })
+        .catch(function (e) { fini = true; root.remove(); document.documentElement.classList.remove('axn'); if (window.console) console.warn('AXIHOME refonte', e); });
+    } else window.AXR.load().then(function (D) { if (fin) fin(D); else accueil(root, D); convertir(root); }).catch(function (e) {
       if (window.console) console.warn('AXIHOME refonte', e);
       if (fin) fin(null); else root.querySelectorAll('#neuf .view,#revente .view').forEach(function (v) { v.hidden = true; });
     });
     // Wix peut redessiner la page après le chargement : on remet notre bloc et la classe
-    setInterval(function () {
+    var garde = setInterval(function () {
+      if (fini) { clearInterval(garde); return; }
       if (!root.isConnected) document.body.insertBefore(root, document.body.firstChild);
       document.documentElement.classList.add('axn');
     }, 500);
@@ -267,7 +286,7 @@
     return Promise.all([
       fetch(BASE + LG + '.html').then(function (r) { if (!r.ok) throw new Error('textes ' + r.status); return r.text(); }),
       style(BASE + 'refonte.css'),
-      attendre(function () { return window.AXR; }, 20000)
+      VUE === 'projet' || VUE === 'revente' ? script(BASE + 'fiches.js') : attendre(function () { return window.AXR; }, 20000)
     ]).then(function (r) { monter(r[0]); });
   }).catch(function (e) { if (window.console) console.warn('AXIHOME refonte', e); });
 })();

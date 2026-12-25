@@ -518,18 +518,23 @@
     }).join('') + '</div>';
   }
 
+  // Avancement du projet : [étape, précision, « done » / « now » / vide]
+  function stepsOf(p) {
+    var cur = /livr/i.test(p.status || '') ? 3 : /finition/i.test(p.status || '') ? 2 : /constr/i.test(p.status || '') ? 1 : 0;
+    var permitOk = cur > 0 || /obtenu/i.test(p.status || '');
+    return T.steps.map(function (s, i) {
+      var st = i === 0 ? (permitOk ? 'done' : 'now') : i < cur ? 'done' : i === cur ? 'now' : '';
+      var lb = i === 3 ? lc1(delivTr(p.deliveryDisplay, LANG)) : st === 'done' ? T.stDone[i] : st === 'now' ? T.inProg : '';
+      return [s[0], lb, st];
+    });
+  }
+
   function render(p, typos, wa) {
     var gal = (p.gallery || []).filter(function (g) { return g && g.src; });
     if (!gal.length && p.image) gal = [{ src: p.image, title: p.title }];
     var heroN = Math.min(gal.length, 3);
     var waHref = wa || '#axp-contact';
-    var cur = /livr/i.test(p.status || '') ? 3 : /finition/i.test(p.status || '') ? 2 : /constr/i.test(p.status || '') ? 1 : 0;
-    var permitOk = cur > 0 || /obtenu/i.test(p.status || '');
-    var steps = T.steps.map(function (s, i) {
-      var st = i === 0 ? (permitOk ? 'done' : 'now') : i < cur ? 'done' : i === cur ? 'now' : '';
-      var lb = i === 3 ? lc1(delivTr(p.deliveryDisplay, LANG)) : st === 'done' ? T.stDone[i] : st === 'now' ? T.inProg : '';
-      return [s[0], lb, st];
-    });
+    var steps = stepsOf(p);
     var amen = String(p.amenities || '').split(/\n+/).map(function (s) { return s.replace(/^[\s•\-–]+/, '').trim(); }).filter(Boolean);
     var shorts = String(p.guaranteesShort || '').split(/\n/);
     var gIcons = ['shield', 'wave', 'doc', 'user'];
@@ -996,7 +1001,7 @@
       .then(function (res) {
         var I = res[2] || {}, IP = (I.project || {})[LANG], IT = I.typologies || {};
         var p = tr(res[0][0], IP);
-        if (!p) { dead = true; root.remove(); return; }
+        if (!p) { dead = true; root.remove(); window.AXP = { absent: true }; return; }
         var typos = res[1].filter(function (t) { return !/masqu|hidden|attente/i.test(t.status || ''); })
           .map(function (t) { var x = tr(t, (IT[t._id] || {})[LANG]); x.priceTypeFr = t.priceType; x.titleFr = t.title; x.extFr = t.exteriorLabel; x.parkingFr = t.parking; x.floorsFr = t.floorsDisplay; x.orientFr = t.orientation; return x; });
         // Projet masqué (statut « Masqué… ») : page accessible par lien privé seulement, on demande à Google de ne pas l'indexer
@@ -1028,6 +1033,8 @@
         hideNative([p.title, p0.title]);
         // Le formulaire natif de la page se place juste après « Recevez le dossier complet »
         wire(root, out.gal);
+        // Mêmes données pour la nouvelle présentation (refonte/fiches.js), qui pilote les cases « m'intéresse » de ce bloc
+        window.AXP = { slug: SLUG, p: p, p0: p0, typos: typos, resumes: summaries(typos), steps: stepsOf(p), name: noPfx(p.title), root: root, T: T, img: img, unitsOf: unitsOf, floorsTxt: floorsTxt, delivTr: delivTr, noPrev: noPrev, typeUrl: typeUrl, agence: AG };
         if (innerWidth <= 750) {
           var bar = document.createElement('div'); bar.className = 'axp-mbar'; if (RTL) bar.setAttribute('dir', 'rtl');
           bar.innerHTML = '<a class="wa" href="' + esc((waA && waA.href) || '#axp-contact') + '" target="_blank" rel="noopener">WhatsApp</a><a class="full" href="#axp-contact">' + T.call + '</a>';
@@ -1039,7 +1046,7 @@
           document.body.appendChild(bar); document.body.classList.add('axp-on');
         }
       })
-      .catch(function (e) { dead = true; root.remove(); if (window.console) console.warn('AXIHOME projet', e); });
+      .catch(function (e) { dead = true; root.remove(); window.AXP = { absent: true }; if (window.console) console.warn('AXIHOME projet', e); });
   }
   var obs = new MutationObserver(start);
   obs.observe(document.documentElement, { childList: true, subtree: true });
