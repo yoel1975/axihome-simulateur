@@ -6,6 +6,7 @@
   'use strict';
   if (window.__axnRun) return;
   window.__axnRun = true;
+  function montrer() { document.documentElement.classList.remove('axn-attente'); } // voir tete.js
   var BASE = 'https://simulateur.axihome.co.il/refonte/';
   var FONTS = 'https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Assistant:wght@300;400;600&display=swap';
   var FORM = '0be65e45-54c6-4e51-ae7b-80d265704d1d', CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1', WA = '972548060794';
@@ -256,9 +257,10 @@
     var fini = false, m0 = root.querySelector('main'), main = el('div', { role: 'main', id: m0.id }), fin = null;
     if (VUE === 'accueil') while (m0.firstChild) main.appendChild(m0.firstChild);
     m0.parentNode.replaceChild(main, m0);
-    if (VUE === 'liste') { main.removeAttribute('id'); main.setAttribute('data-vue', 'liste'); fin = liste(root, main); }
+    if (VUE === 'liste') { main.removeAttribute('id'); main.setAttribute('data-vue', 'liste'); }
     document.body.insertBefore(root, document.body.firstChild);
     document.documentElement.classList.add('axn');
+    montrer();
     langues(root);
     // Aperçu privé : le simulateur, sur une autre adresse, s'ouvre aussi dans la nouvelle présentation
     if (apercu) root.addEventListener('click', function (e) {
@@ -276,14 +278,19 @@
     }
     convertir(root);
     attendre(function () { return window.AXD; }, 15000).then(function () { window.AXD.on(function () { convertir(root); }); convertir(root); }).catch(function () {});
+    if (VUE !== 'accueil') { main.className = 'page'; main.style.paddingTop = 0; main.innerHTML = '<p class="wrap attente" style="padding:120px 0">' + T.charge + '</p>'; }
     if (SEULE) {
-      main.className = 'page'; main.style.paddingTop = 0; main.innerHTML = '<p class="wrap attente" style="padding:120px 0">' + T.charge + '</p>';
       window[FICHE ? 'AXN_FICHES' : 'AXN_PAGES']({ LG: LG, T: T, WA: WA, BASE: BASE, traductions: TRAD, vue: VUE, slug: PAGE.split('/')[1], main: main, esc: esc, prix: prix, attendre: attendre, jeton: jeton, formulaire: formulaire, convertir: function () { convertir(root); } })
-        .catch(function (e) { fini = true; root.remove(); document.documentElement.classList.remove('axn'); if (window.console) console.warn('AXIHOME refonte', e); });
-    } else window.AXR.load().then(function (D) { if (fin) fin(D); else accueil(root, D); convertir(root); }).catch(function (e) {
+        .catch(function (e) { abandon(); if (window.console) console.warn('AXIHOME refonte', e); });
+    } else attendre(function () { return window.AXR; }, 20000).then(function () {
+      if (VUE === 'liste') { main.style.paddingTop = ''; fin = liste(root, main); }
+      return window.AXR.load();
+    }).then(function (D) { if (fin) fin(D); else accueil(root, D); convertir(root); }).catch(function (e) {
       if (window.console) console.warn('AXIHOME refonte', e);
-      if (fin) fin(null); else root.querySelectorAll('#neuf .view,#revente .view').forEach(function (v) { v.hidden = true; });
+      if (fin) fin(null); else if (VUE === 'liste') abandon(); else root.querySelectorAll('#neuf .view,#revente .view').forEach(function (v) { v.hidden = true; });
     });
+    // Échec : la page Wix d'origine reprend la place
+    function abandon() { fini = true; root.remove(); document.documentElement.classList.remove('axn'); }
     // Wix peut redessiner la page après le chargement : on remet notre bloc et la classe
     var garde = setInterval(function () {
       if (fini) { clearInterval(garde); return; }
@@ -293,12 +300,12 @@
   }
   attendre(function () { return document.body; }, 20000).then(function () {
     bandeau();
-    if (!VUE) return;
+    if (!VUE) { montrer(); return; }
     document.head.appendChild(el('link', { rel: 'stylesheet', href: FONTS }));
     return Promise.all([
       fetch(BASE + LG + '.html').then(function (r) { if (!r.ok) throw new Error('textes ' + r.status); return r.text(); }),
       style(BASE + 'refonte.css'),
-      SEULE ? script(BASE + (FICHE ? 'fiches.js' : 'pages.js')) : attendre(function () { return window.AXR; }, 20000)
+      SEULE ? script(BASE + (FICHE ? 'fiches.js' : 'pages.js')) : 0
     ]).then(function (r) { monter(r[0]); });
-  }).catch(function (e) { if (window.console) console.warn('AXIHOME refonte', e); });
+  }).catch(function (e) { montrer(); if (window.console) console.warn('AXIHOME refonte', e); });
 })();
