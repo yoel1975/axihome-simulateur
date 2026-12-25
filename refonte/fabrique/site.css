@@ -36,3 +36,6 @@ html.axn body{margin:0;background:#fff}
 @media(max-width:720px){#axn .defile img{max-width:none}#axn .carte iframe{aspect-ratio:4/3}html.axn-barre #axi-wa,html.axn-barre #axa-btn{bottom:86px!important}html.axn-barre #axn-apercu{bottom:80px!important}}
 /* Barre et bouton de partage de l'ancienne page, remplacés par les nôtres */
 html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{padding-bottom:0!important}
+/* Le code Wix de la page Gestion de biens ajoute un bandeau dans le premier en-tête du document */
+#axn .axh-band{display:none!important}
+#axn footer a{text-decoration:none}
