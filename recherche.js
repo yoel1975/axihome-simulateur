@@ -1,16 +1,8 @@
-// Nouvelle présentation du site (dossier refonte/), en construction : visible seulement dans un navigateur qui a ouvert
-// une page avec ?apercu=nouveau. ?apercu=non, ou le lien « Quitter » du bandeau, revient au site actuel.
-// Mise en ligne pour tous : NOUVEAU_SITE = true. Retour arrière : false.
+// Nouvelle présentation du site (dossier refonte/) : l'interrupteur est dans refonte/tete.js. Ce fichier est normalement chargé
+// en haut de page par Wix ; ce bloc le charge si une ancienne copie de la page ne l'a pas.
 (function () {
-  var NOUVEAU_SITE = false, on = NOUVEAU_SITE;
-  try {
-    var m = location.search.match(/[?&]apercu=(nouveau|non)\b/);
-    if (m) { if (m[1] === 'nouveau') localStorage.setItem('axn_apercu', '1'); else localStorage.removeItem('axn_apercu'); }
-    on = on || localStorage.getItem('axn_apercu') === '1';
-  } catch (e) {}
-  if (!on || window.AXN) return;
-  window.AXN = { apercu: !NOUVEAU_SITE };
-  var s = document.createElement('script'); s.src = 'https://simulateur.axihome.co.il/refonte/refonte.js'; s.async = true;
+  if (window.AXN_TETE) return;
+  var s = document.createElement('script'); s.src = 'https://simulateur.axihome.co.il/refonte/tete.js'; s.async = true;
   document.head.appendChild(s);
 })();
 
