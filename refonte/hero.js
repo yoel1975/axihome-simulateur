@@ -11,7 +11,7 @@ window.AXN_HERO = function (LG) {
   var PHOTO = TEST.photo || 'a-renseigner-a-la-mise-en-ligne'; // nom du fichier Wix de la photo : sans lui, rien ne bouge
   var RELIEF = TEST.relief || 'https://simulateur.axihome.co.il/accueil/hero-relief.webp';
   var FOND = TEST.fond || 'https://simulateur.axihome.co.il/accueil/hero-fond.webp';
-  var CYCLE = 26, AVANCE = TEST.avance || 0.12, COTE = 0.008, ZOOM = 0.04, FUITE = TEST.fuite || [0.62, 0.5]; // secondes par aller-retour, amplitudes, point visé
+  var ALLER = 9, RETOUR = 13, AVANCE = TEST.avance || 0.12, COTE = 0.008, ZOOM = TEST.zoom || 0.04, FUITE = TEST.fuite || [0.62, 0.5]; // secondes du premier avancement, puis de chaque trajet suivant ; amplitudes ; point visé
   var MOTS = { fr: ['Arrêter le mouvement', 'Lancer le mouvement'], en: ['Pause motion', 'Play motion'], he: ['עצירת התנועה', 'הפעלת התנועה'] };
   if (document.getElementById('ax-hero-mvt')) return;
 
@@ -45,7 +45,7 @@ window.AXN_HERO = function (LG) {
     if (document.getElementById('ax-hero-mvt')) return;
     var style = document.createElement('style');
     style.id = 'ax-hero-mvt';
-    style.textContent = '#ax-hero-toile{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s;pointer-events:none;transform:scaleX(var(--miroir,1))}' +
+    style.textContent = '#ax-hero-toile{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .3s;pointer-events:none;transform:scaleX(var(--miroir,1))}' +
       '#ax-hero-pause{position:absolute;z-index:2;bottom:18px;right:18px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(11,52,72,.72);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}' +
       'html[lang^="he"] #ax-hero-pause{right:auto;left:18px}' +
       '#ax-hero-pause:hover{background:#0B3448}#ax-hero-pause:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
@@ -107,7 +107,8 @@ window.AXN_HERO = function (LG) {
         gl.uniform2f(u.debut, c.x, c.y);
       }
       function dessiner(t) {
-        var a = 2 * Math.PI * t / CYCLE, k = (1 - Math.cos(a)) / 2;
+        // Le premier avancement part tout de suite à pleine vitesse et ralentit à l'arrivée ; ensuite, va-et-vient régulier
+        var a = Math.PI * (t < ALLER ? t / ALLER : 1 + (t - ALLER) / RETOUR), k = t < ALLER ? Math.sin(a / 2) : (1 - Math.cos(a)) / 2;
         gl.uniform1f(u.avance, AVANCE * k);
         gl.uniform1f(u.cote, COTE * k * Math.sin(a));
         gl.uniform1f(u.zoom, 1 + ZOOM * k);

@@ -8,7 +8,7 @@
   window.__axnRun = true;
   function montrer() { document.documentElement.classList.remove('axn-attente'); } // voir tete.js
   var BASE = 'https://simulateur.axihome.co.il/refonte/';
-  var FONTS = 'https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Assistant:wght@300;400;600&display=swap';
+  var FONTS = 'https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Assistant:wght@300;400;600;700&display=swap';
   var FORM = '0be65e45-54c6-4e51-ae7b-80d265704d1d', CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1', WA = '972548060794';
   var apercu = !!(window.AXN && window.AXN.apercu);
   var m = decodeURI(location.pathname).match(/^\/(?:(en|he)(?=\/|$))?\/?(.*?)\/?$/) || [];
@@ -18,6 +18,11 @@
     'gestion-de-biens': 'gestion-de-biens', 'property-management': 'gestion-de-biens', 'ניהול-נכסים': 'gestion-de-biens',
     'etude-de-cas-bat-yam': 'cas-bat-yam', 'bat-yam-case-study': 'cas-bat-yam', 'מקרה-בוחן-בת-ים': 'cas-bat-yam'
   }[PAGE] || (/^projets\/[^\/]+$/.test(PAGE) ? 'projet' : /^properties\/[^\/]+$/.test(PAGE) ? 'revente' : /^post\/[^\/]+$/.test(PAGE) ? 'article' : undefined);
+  // Accueil : la photo du haut et son relief se chargent dès maintenant, pour que le mouvement démarre sans attendre
+  if (VUE === 'accueil') {
+    ['photo', 'relief', 'fond'].forEach(function (n) { var i = new Image(); i.crossOrigin = 'anonymous'; i.src = BASE + 'img/p2-' + n + '.webp'; });
+    var avance = document.createElement('link'); avance.rel = 'preload'; avance.as = 'script'; avance.href = BASE + 'hero.js'; document.head.appendChild(avance);
+  }
   var SEULE = VUE && VUE !== 'accueil' && VUE !== 'liste'; // page qui n'a pas besoin de la recherche de biens
   var FICHE = VUE === 'projet' || VUE === 'revente';
   var TRAD = {}; // adresses des traductions, quand la page les connaît mieux que Wix
@@ -144,7 +149,7 @@
     }
     if (window.ResizeObserver) new ResizeObserver(poser).observe(box);
     poser();
-    window.AXH_TEST = { avance: 0.12, fuite: [0.4, 0.49], cadre: cadre, photo: 'p2-photo.webp', relief: f + 'relief.webp', fond: f + 'fond.webp', source: function () { return f + 'photo.webp'; } };
+    window.AXH_TEST = { avance: 0.24, zoom: 0.16, fuite: [0.4, 0.49], cadre: cadre, photo: 'p2-photo.webp', relief: f + 'relief.webp', fond: f + 'fond.webp', source: function () { return f + 'photo.webp'; } };
     document.head.appendChild(el('script', { src: BASE + 'hero.js' })).onload = function () { window.AXN_HERO(LG); };
   }
   // Mêmes formulaires Wix que les anciennes pages : mêmes contacts et mêmes automatisations
