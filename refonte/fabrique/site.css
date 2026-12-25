@@ -15,7 +15,8 @@ html.axn body{margin:0;background:#fff}
 #axn .attente{min-height:60vh;color:var(--soft);padding:40px 0}
 @media(prefers-reduced-motion:reduce){html.axn{scroll-behavior:auto}}
 /* Le code « hébreu » de Wix impose des titres très gras à toute la page : on garde ici les titres fins de la nouvelle présentation */
-#axn[lang=he] :is(h1,h2,ol h3,.posts h3),#axn[lang=he] :is(h1,h2) *{font-weight:300!important}
+#axn[lang=he] :is(h1,ol h3,.posts h3),#axn[lang=he] h1 *{font-weight:300!important}
+#axn[lang=he] h2,#axn[lang=he] h2 *{font-weight:700!important}
 #axn[lang=he] h3{font-weight:400!important}
 #axn[lang=he] *{letter-spacing:0}
 /* Le lien d'accessibilité est déjà dans notre bas de page */
@@ -57,3 +58,16 @@ html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{pad
 @media(max-width:1020px){#axn header{font-size:18px}#axn .menu a{font-size:20px}}
 @media(max-width:720px){#axn #hero p{font-size:18px;line-height:1.4}#axn .hero{height:590px}#axn article h3{font-size:20px}#axn article p{font-size:17.5px}#axn .posts h3{font-size:21px}#axn :is(#yoel,#simu,#contact) p,#axn :is(#neuf,#revente,#articles) :is(.head p,.head a,.more a){font-size:19px}#axn [role=main]>section>ol:not([class]) :is(p,strong){font-size:18px}}
 #axn article [data-dv]::after{font-size:16px}
+/* Titres de section en gras sur toutes les pages (Yoel, 25/12) ; les autres titres restent fins */
+#axn h2{font-weight:600;letter-spacing:.02em}
+/* Garanties des pages projet : une carte blanche et un dessin par garantie */
+#axn .garanties{gap:20px;margin-top:36px}
+#axn .garanties>div{background:#fff;border-radius:20px;padding:28px 26px 30px}
+#axn .garanties svg{display:block;box-sizing:content-box;padding:13px;border-radius:50%;background:#eef4f7;color:var(--red);margin-bottom:22px}
+#axn .garanties h3{font-size:21px;font-weight:500;line-height:1.3}
+#axn[lang=he] .garanties h3{font-weight:600!important}
+#axn .garanties p{font-size:18px;line-height:1.45;color:var(--soft);margin-top:8px}
+#axn .bande .pli{border-color:#14181b26}#axn .bande .pli summary{font-weight:400}
+#axn .bande .deuxcol{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 56px;padding-bottom:28px}#axn .bande .deuxcol p{margin:0;font-size:17px}#axn .bande .deuxcol b{font-weight:600}
+@media(max-width:1020px){#axn .garanties{grid-template-columns:1fr 1fr!important}}
+@media(max-width:720px){#axn .garanties{grid-template-columns:minmax(0,1fr)!important;gap:12px}#axn .garanties>div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:center;padding:18px}#axn .garanties svg{grid-row:1/3;margin:0;width:28px;height:28px;padding:11px}#axn .garanties h3{font-size:19px;align-self:end}#axn .garanties p{font-size:17px;margin-top:2px;align-self:start}#axn .bande .deuxcol{grid-template-columns:minmax(0,1fr)}}

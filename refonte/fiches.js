@@ -242,8 +242,17 @@ window.AXN_FICHES = function (O) {
     var am = String(p.amenities || '').split(/\n+/).map(function (s) { return s.replace(/^[\s•\-–]+/, '').trim(); }).filter(Boolean);
     h += (am.length ? '<details class="pli"><summary>' + T.specs + '</summary><ul>' + am.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></details>' : '') + '</section>';
     if (A.length) h += '<section class="wrap" id="appartements"><h2>' + T.apts + '</h2><div class="choix"></div><div class="grille" id="apts"></div><div class="plus"></div></section>';
+    // Un dessin au trait par garantie, choisi d'après son titre (français, anglais, hébreu)
+    var pictoG = function (t) {
+      var d = /banc|bank|בנקאית/i.test(t) ? '<path d="M16 3.5l11 4v8c0 6.5-4.5 11-11 13-6.5-2-11-6.5-11-13v-8z"/><path d="M11 16l3.5 3.5L21 13"/>' :
+        /index|הצמדה/i.test(t) ? '<rect x="6" y="14" width="20" height="14" rx="3"/><path d="M10.5 14v-4a5.5 5.5 0 0 1 11 0v4M16 19.5v3"/>' :
+        /retard|late|delay|איחור/i.test(t) ? '<circle cx="16" cy="16" r="12"/><path d="M16 9v7l4.5 3"/>' :
+        /apr[eè]s|after|warranty|לאחר|אחריות|בדק/i.test(t) ? '<circle cx="11" cy="11" r="6.5"/><path d="M15.7 15.7L27 27M22 22l3-3M25 25l2.5-2.5"/>' :
+        '<path d="M5 28h22M8 28V9l9-5v24M17 12l7 3v13M12 12v.1M12 17v.1M12 22v.1M20.5 19v.1M20.5 23.5v.1"/>';
+      return '<svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
+    };
     var court = String(p.guaranteesShort || '').split(/\n/), gs = [1, 2, 3, 4].map(function (k) { return [p['g' + k + 'Title'], P.noPrev(court[k - 1]), P.noPrev(p['g' + k + 'Text'])]; }).filter(function (g) { return g[0]; });
-    if (gs.length) h += '<section class="bande wrap"><h2>' + T.guar + '</h2><div class="quatre court4">' + gs.map(function (g) { return '<div><h3>' + esc(g[0]) + '</h3><p>' + esc(g[1]) + '</p></div>'; }).join('') + '</div><details class="pli"><summary>' + T.guarD + '</summary><div class="deuxcol">' +
+    if (gs.length) h += '<section class="bande wrap"><h2>' + T.guar + '</h2><div class="quatre court4 garanties">' + gs.map(function (g) { return '<div>' + pictoG(g[0]) + '<h3>' + esc(g[0]) + '</h3><p>' + esc(g[1] && g[1] !== g[0] ? g[1] : g[2]) + '</p></div>'; }).join('') + '</div><details class="pli"><summary>' + T.guarD + '</summary><div class="deuxcol">' +
       gs.filter(function (g) { return g[2]; }).map(function (g) { return '<p><b>' + esc(g[0]) + '.</b> ' + esc(g[2]) + '</p>'; }).join('') + '</div></details></section>';
     h += paiement(p, p0, P) + quartier(T.hood, p.neighborhoodText, p.mapsUrl, 16) + demande() + '<p class="wrap savoir" style="padding-top:40px">' + T.legal + '</p>' + colle(T.fromS.replace(/[ -]$/, ''), min);
     page.innerHTML = h;
