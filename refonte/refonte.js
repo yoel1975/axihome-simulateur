@@ -12,7 +12,14 @@
   var apercu = !!(window.AXN && window.AXN.apercu);
   var m = decodeURI(location.pathname).match(/^\/(?:(en|he)(?=\/|$))?\/?(.*?)\/?$/) || [];
   var LG = m[1] || 'fr', PAGE = m[2] || '';
-  var VUE = { '': 'accueil', 'projets-neufs': 'liste', '2-e-main': 'liste', 'rechercher': 'liste' }[PAGE] || (/^projets\/[^\/]+$/.test(PAGE) ? 'projet' : /^properties\/[^\/]+$/.test(PAGE) ? 'revente' : undefined);
+  var VUE = {
+    '': 'accueil', 'projets-neufs': 'liste', '2-e-main': 'liste', 'rechercher': 'liste', 'blog': 'blog', 'a-propos': 'a-propos', 'accessibilite': 'texte',
+    'gestion-de-biens': 'gestion-de-biens', 'property-management': 'gestion-de-biens', 'ניהול-נכסים': 'gestion-de-biens',
+    'etude-de-cas-bat-yam': 'cas-bat-yam', 'bat-yam-case-study': 'cas-bat-yam', 'מקרה-בוחן-בת-ים': 'cas-bat-yam'
+  }[PAGE] || (/^projets\/[^\/]+$/.test(PAGE) ? 'projet' : /^properties\/[^\/]+$/.test(PAGE) ? 'revente' : /^post\/[^\/]+$/.test(PAGE) ? 'article' : undefined);
+  var SEULE = VUE && VUE !== 'accueil' && VUE !== 'liste'; // page qui n'a pas besoin de la recherche de biens
+  var FICHE = VUE === 'projet' || VUE === 'revente';
+  var TRAD = {}; // adresses des traductions, quand la page les connaît mieux que Wix
   var T = {
     fr: { de: 'À partir de ', a: ' à ', ph: ' et penthouses', phs: 'Penthouses', msgOk: 'Merci, votre demande est envoyée. Nous vous répondons rapidement.', msgKo: 'L’envoi n’a pas fonctionné. Écrivez-nous sur WhatsApp ou par e-mail.', envoi: 'Envoi…', manque: 'Merci de remplir tous les champs.', test: 'Aperçu : rien n’est envoyé.', charge: 'Chargement…' },
     en: { de: 'From ', a: ' to ', ph: ' and penthouses', phs: 'Penthouses', msgOk: 'Thank you, your enquiry has been sent. We will get back to you shortly.', msgKo: 'Something went wrong. Please message us on WhatsApp or by email.', envoi: 'Sending…', manque: 'Please fill in all the fields.', test: 'Preview: nothing is sent.', charge: 'Loading…' },
@@ -150,7 +157,7 @@
     f.onsubmit = function (e) {
       e.preventDefault();
       var v = {}, vide = null;
-      for (var k in champs) { var c = f.elements[k], x = c.value.trim(); if (!vide && (!x || !c.checkValidity())) vide = c; v[champs[k]] = c.type === 'tel' ? telephone(x) : x; }
+      for (var k in champs) { var c = f.elements[k], x = c.value.trim(); if (!vide && (!x ? c.required : !c.checkValidity())) vide = c; if (x) v[champs[k]] = c.type === 'tel' ? telephone(x) : c.inputMode === 'decimal' ? parseFloat(x.replace(',', '.')) : x; }
       if (vide) { msg.textContent = T.manque; vide.focus(); return; }
       if (apercu) { msg.textContent = T.test; return; }
       if (ajout) { var a = ajout(); for (var j in a) v[j] = a[j]; }
@@ -239,7 +246,7 @@
     root.querySelectorAll('[data-langue]').forEach(function (b) {
       b.onclick = function () {
         var l = b.getAttribute('data-langue'), a = document.querySelector('link[rel="alternate"][hreflang^="' + l + '"]');
-        location.href = a ? a.href.replace(/^https?:\/\/[^\/]+/, '') + location.search : (l === 'fr' ? '/' : '/' + l);
+        location.href = TRAD[l] ? TRAD[l] : VUE === 'article' ? (l === 'fr' ? '' : '/' + l) + '/blog' : a ? a.href.replace(/^https?:\/\/[^\/]+/, '') + location.search : (l === 'fr' ? '/' : '/' + l);
       };
     });
   }
@@ -253,6 +260,11 @@
     document.body.insertBefore(root, document.body.firstChild);
     document.documentElement.classList.add('axn');
     langues(root);
+    // Aperçu privé : le simulateur, sur une autre adresse, s'ouvre aussi dans la nouvelle présentation
+    if (apercu) root.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="https://simulateur.axihome.co.il"]');
+      if (a) { var u = new URL(a.href); u.searchParams.set('apercu', 'nouveau'); a.href = u.href; }
+    }, true);
     root.querySelectorAll('[data-dev]').forEach(function (b) { b.onclick = function () { if (window.AXD) window.AXD.set(b.getAttribute('data-dev')); }; });
     root.addEventListener('click', function (e) {
       root.querySelectorAll('header details[open]').forEach(function (d) { if (!d.contains(e.target) || e.target.closest('a')) d.open = false; });
@@ -264,9 +276,9 @@
     }
     convertir(root);
     attendre(function () { return window.AXD; }, 15000).then(function () { window.AXD.on(function () { convertir(root); }); convertir(root); }).catch(function () {});
-    if (VUE === 'projet' || VUE === 'revente') {
+    if (SEULE) {
       main.className = 'page'; main.style.paddingTop = 0; main.innerHTML = '<p class="wrap attente" style="padding:120px 0">' + T.charge + '</p>';
-      window.AXN_FICHES({ LG: LG, T: T, WA: WA, vue: VUE, slug: PAGE.split('/')[1], main: main, esc: esc, prix: prix, attendre: attendre, jeton: jeton, formulaire: formulaire, convertir: function () { convertir(root); } })
+      window[FICHE ? 'AXN_FICHES' : 'AXN_PAGES']({ LG: LG, T: T, WA: WA, BASE: BASE, traductions: TRAD, vue: VUE, slug: PAGE.split('/')[1], main: main, esc: esc, prix: prix, attendre: attendre, jeton: jeton, formulaire: formulaire, convertir: function () { convertir(root); } })
         .catch(function (e) { fini = true; root.remove(); document.documentElement.classList.remove('axn'); if (window.console) console.warn('AXIHOME refonte', e); });
     } else window.AXR.load().then(function (D) { if (fin) fin(D); else accueil(root, D); convertir(root); }).catch(function (e) {
       if (window.console) console.warn('AXIHOME refonte', e);
@@ -286,7 +298,7 @@
     return Promise.all([
       fetch(BASE + LG + '.html').then(function (r) { if (!r.ok) throw new Error('textes ' + r.status); return r.text(); }),
       style(BASE + 'refonte.css'),
-      VUE === 'projet' || VUE === 'revente' ? script(BASE + 'fiches.js') : attendre(function () { return window.AXR; }, 20000)
+      SEULE ? script(BASE + (FICHE ? 'fiches.js' : 'pages.js')) : attendre(function () { return window.AXR; }, 20000)
     ]).then(function (r) { monter(r[0]); });
   }).catch(function (e) { if (window.console) console.warn('AXIHOME refonte', e); });
 })();
