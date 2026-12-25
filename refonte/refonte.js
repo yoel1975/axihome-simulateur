@@ -8,6 +8,7 @@
   window.__axnRun = true;
   function montrer() { document.documentElement.classList.remove('axn-attente'); } // voir tete.js
   var BASE = 'https://simulateur.axihome.co.il/refonte/';
+  var FRAIS = (window.AXN && window.AXN.v) || ''; // voir ?frais=oui dans tete.js
   var FONTS = 'https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Assistant:wght@300;400;500;600;700&display=swap';
   var FORM = '0be65e45-54c6-4e51-ae7b-80d265704d1d', CLIENT = 'c7f69d37-b598-4517-a461-ec87ce2b5ce1', WA = '972548060794';
   var apercu = !!(window.AXN && window.AXN.apercu);
@@ -21,7 +22,7 @@
   // Accueil : la photo du haut et son relief se chargent dès maintenant, pour que le mouvement démarre sans attendre
   if (VUE === 'accueil') {
     ['photo', 'relief', 'fond'].forEach(function (n) { var i = new Image(); i.crossOrigin = 'anonymous'; i.src = BASE + 'img/p2-' + n + '.webp'; });
-    var avance = document.createElement('link'); avance.rel = 'preload'; avance.as = 'script'; avance.href = BASE + 'hero.js'; document.head.appendChild(avance);
+    var avance = document.createElement('link'); avance.rel = 'preload'; avance.as = 'script'; avance.href = BASE + 'hero.js' + FRAIS; document.head.appendChild(avance);
   }
   var SEULE = VUE && VUE !== 'accueil' && VUE !== 'liste'; // page qui n'a pas besoin de la recherche de biens
   var FICHE = VUE === 'projet' || VUE === 'revente';
@@ -150,7 +151,7 @@
     if (window.ResizeObserver) new ResizeObserver(poser).observe(box);
     poser();
     window.AXH_TEST = { avance: 0.24, zoom: 0.16, fuite: [0.4, 0.49], cadre: cadre, photo: 'p2-photo.webp', relief: f + 'relief.webp', fond: f + 'fond.webp', source: function () { return f + 'photo.webp'; } };
-    document.head.appendChild(el('script', { src: BASE + 'hero.js' })).onload = function () { window.AXN_HERO(LG); };
+    document.head.appendChild(el('script', { src: BASE + 'hero.js' + FRAIS })).onload = function () { window.AXN_HERO(LG); };
   }
   // Mêmes formulaires Wix que les anciennes pages : mêmes contacts et mêmes automatisations
   function jeton() {
@@ -308,9 +309,9 @@
     if (!VUE) { montrer(); return; }
     document.head.appendChild(el('link', { rel: 'stylesheet', href: FONTS }));
     return Promise.all([
-      fetch(BASE + LG + '.html').then(function (r) { if (!r.ok) throw new Error('textes ' + r.status); return r.text(); }),
-      style(BASE + 'refonte.css'),
-      SEULE ? script(BASE + (FICHE ? 'fiches.js' : 'pages.js')) : 0
+      fetch(BASE + LG + '.html' + FRAIS).then(function (r) { if (!r.ok) throw new Error('textes ' + r.status); return r.text(); }),
+      style(BASE + 'refonte.css' + FRAIS),
+      SEULE ? script(BASE + (FICHE ? 'fiches.js' : 'pages.js') + FRAIS) : 0
     ]).then(function (r) { monter(r[0]); });
   }).catch(function (e) { montrer(); if (window.console) console.warn('AXIHOME refonte', e); });
 })();

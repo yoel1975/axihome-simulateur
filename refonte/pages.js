@@ -113,5 +113,5 @@ window.AXN_PAGES = function (O) {
     main.className = 'page wrap'; main.style.paddingTop = '';
     main.innerHTML = '<div class="txt2">' + document.querySelector('.axa').innerHTML + '</div>';
   });
-  return fetch(O.BASE + 'pages/' + O.vue + '.' + LG + '.html').then(function (r) { if (!r.ok) throw new Error('page ' + r.status); return r.text(); }).then(fixe);
+  return fetch(O.BASE + 'pages/' + O.vue + '.' + LG + '.html' + ((window.AXN && window.AXN.v) || '')).then(function (r) { if (!r.ok) throw new Error('page ' + r.status); return r.text(); }).then(fixe);
 };
