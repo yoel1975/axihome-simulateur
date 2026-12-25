@@ -136,10 +136,11 @@
   }
   function hero(root) {
     var img = root.querySelector('#photo'), box = root.querySelector('#hero'), f = BASE + 'img/p2-';
-    var ZONE = { pc: [0, 1, 0.83], tel: [0.2, 0.72, 0.83] };
+    // Téléphone : cadrage large (canapé, mer et mur de droite) ; le plafond se prolonge au-dessus de la photo, derrière le texte
+    var ZONE = { pc: [0, 1, 0.83], tel: [0.08, 0.9, 1] };
     // Partie de la photo gardée à l'écran, en fractions (gauche, droite, bas)
     function cadre(l, h, k) {
-      var z = ZONE[l < 721 ? 'tel' : 'pc'], haut = l < 721 ? 1.08 : 0.88, w = z[1] - z[0], t = w * k * h / l;
+      var z = ZONE[l < 721 ? 'tel' : 'pc'], haut = l < 721 ? 9 : 0.88, w = z[1] - z[0], t = w * k * h / l;
       if (t > haut) { t = haut; w = t * l / h / k; }
       return { w: w, h: t, x: (z[0] + z[1] - w) / 2, y: z[2] - t };
     }
@@ -150,7 +151,8 @@
     }
     if (window.ResizeObserver) new ResizeObserver(poser).observe(box);
     poser();
-    window.AXH_TEST = { avance: 0.24, zoom: 0.16, fuite: [0.4, 0.49], cadre: cadre, photo: 'p2-photo.webp', relief: f + 'relief.webp', fond: f + 'fond.webp', source: function () { return f + 'photo.webp'; } };
+    var tel = box.clientWidth < 721; // téléphone : un seul zoom profond de 5 s, sans bouton ; au-delà de 5 s, un bouton d'arrêt serait obligatoire (accessibilité)
+    window.AXH_TEST = { avance: tel ? 0.3 : 0.24, zoom: tel ? 0.95 : 0.16, unique: tel ? 5 : 0, fuite: [0.4, 0.49], cadre: cadre, photo: 'p2-photo.webp', relief: f + 'relief.webp', fond: f + 'fond.webp', source: function () { return f + 'photo.webp'; } };
     document.head.appendChild(el('script', { src: BASE + 'hero.js' + FRAIS })).onload = function () { window.AXN_HERO(LG); };
   }
   // Mêmes formulaires Wix que les anciennes pages : mêmes contacts et mêmes automatisations

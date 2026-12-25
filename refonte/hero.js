@@ -4,13 +4,15 @@ window.AXN_HERO = function (LG) {
 // Un dessin WebGL se pose sur la photo ; la photo et son texte alternatif restent dans la page. Le relief vient de
 // accueil/hero-relief.webp et le décor caché derrière les meubles de
 // accueil/hero-fond.webp, tous deux calculés pour CETTE photo : si la photo change, il faut les refaire.
-// Bouton pause/lecture ; pas de mouvement si l'appareil demande moins d'animations ou économise les données, ni hors écran.
+// Ordinateur : va-et-vient, avec bouton pause/lecture. Téléphone (TEST.unique = durée en secondes) : un seul zoom, automatique et sans bouton,
+// rejoué quand la photo revient à l'écran ; il est court, donc joué aussi quand l'appareil réduit les animations. Sur ordinateur, pas de mouvement si l'appareil demande moins d'animations ou économise les données, ni hors écran.
 // Si l'appareil est trop lent, la photo reste fixe. Retour arrière : retirer ce bloc.
 (function () {
   var TEST = window.AXH_TEST || {};
   var PHOTO = TEST.photo || 'a-renseigner-a-la-mise-en-ligne'; // nom du fichier Wix de la photo : sans lui, rien ne bouge
   var RELIEF = TEST.relief || 'https://simulateur.axihome.co.il/accueil/hero-relief.webp';
   var FOND = TEST.fond || 'https://simulateur.axihome.co.il/accueil/hero-fond.webp';
+  var UNIQUE = TEST.unique || 0;
   var ALLER = 9, RETOUR = 13, AVANCE = TEST.avance || 0.12, COTE = 0.008, ZOOM = TEST.zoom || 0.04, FUITE = TEST.fuite || [0.62, 0.5]; // secondes du premier avancement, puis de chaque trajet suivant ; amplitudes ; point visé
   var MOTS = { fr: ['Arrêter le mouvement', 'Lancer le mouvement'], en: ['Pause motion', 'Play motion'], he: ['עצירת התנועה', 'הפעלת התנועה'] };
   if (document.getElementById('ax-hero-mvt')) return;
@@ -109,6 +111,7 @@ window.AXN_HERO = function (LG) {
       function dessiner(t) {
         // Le premier avancement part tout de suite à pleine vitesse et ralentit à l'arrivée ; ensuite, va-et-vient régulier
         var a = Math.PI * (t < ALLER ? t / ALLER : 1 + (t - ALLER) / RETOUR), k = t < ALLER ? Math.sin(a / 2) : (1 - Math.cos(a)) / 2;
+        if (UNIQUE) { a = Math.PI * Math.min(t / UNIQUE, 1); k = (1 - Math.cos(a)) / 2; }
         gl.uniform1f(u.avance, AVANCE * k);
         gl.uniform1f(u.cote, COTE * k * Math.sin(a));
         gl.uniform1f(u.zoom, 1 + ZOOM * k);
@@ -117,12 +120,12 @@ window.AXN_HERO = function (LG) {
 
       var temps = 0, avant = 0, image = 0, visible = true, lentes = 0;
       var reduit = window.matchMedia('(prefers-reduced-motion: reduce)');
-      var marche = !reduit.matches && !(navigator.connection && navigator.connection.saveData);
+      var marche = UNIQUE ? true : !reduit.matches && !(navigator.connection && navigator.connection.saveData);
       function boucle(n) {
         image = 0;
         var dt = avant ? (n - avant) / 1000 : 0;
         avant = n;
-        lentes = dt > 0.034 && dt < 0.5 ? lentes + 1 : Math.max(0, lentes - 1);
+        lentes = dt > (UNIQUE ? 0.045 : 0.034) && dt < 0.5 ? lentes + 1 : Math.max(0, lentes - 1);
         if (lentes > 45) {
           lentes = 0;
           if (qualite < 0.6) { arreter(); toile.remove(); bouton.remove(); return; }
@@ -133,7 +136,7 @@ window.AXN_HERO = function (LG) {
         dessiner(temps);
         suivre();
       }
-      function suivre() { if (marche && visible && !image) image = requestAnimationFrame(boucle); }
+      function suivre() { if (marche && visible && !image && !(UNIQUE && temps >= UNIQUE)) image = requestAnimationFrame(boucle); }
       function arreter() { marche = false; if (image) cancelAnimationFrame(image); image = 0; avant = 0; }
 
       var bouton = document.createElement('button');
@@ -146,11 +149,11 @@ window.AXN_HERO = function (LG) {
         bouton.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="' + (marche ? 'M3 2h3.5v12H3zM9.5 2H13v12H9.5z' : 'M4 2l10 6-10 6z') + '"/></svg>';
       }
       bouton.addEventListener('click', function () { if (marche) arreter(); else { marche = true; avant = 0; suivre(); } etat(); });
-      reduit.addEventListener('change', function () { if (reduit.matches) { arreter(); etat(); } });
+      reduit.addEventListener('change', function () { if (reduit.matches && !UNIQUE) { arreter(); etat(); } });
       toile.addEventListener('webglcontextlost', function () { arreter(); toile.remove(); bouton.remove(); });
 
       boite.appendChild(toile);
-      boite.appendChild(bouton);
+      if (!UNIQUE) boite.appendChild(bouton);
       cadrer();
       dessiner(0);
       toile.style.opacity = 1;
@@ -158,6 +161,7 @@ window.AXN_HERO = function (LG) {
       new ResizeObserver(function () { cadrer(); dessiner(temps); }).observe(boite);
       new IntersectionObserver(function (e) {
         visible = e[e.length - 1].isIntersecting;
+        if (UNIQUE && !visible && temps >= UNIQUE) dessiner(temps = 0);
         avant = 0;
         suivre();
       }).observe(boite);
