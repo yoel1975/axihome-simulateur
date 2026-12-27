@@ -247,6 +247,17 @@ window.AXN_FICHES = function (O) {
     }).join('') + '<p class="savoir">' + P.T.payNote + '</p></section>';
   }
 
+  // Garanties : la carte sous la souris s'allume ; au doigt, la dernière carte touchée reste allumée, même pendant le défilement
+  function allumer(e) {
+    var c = e.target.closest && e.target.closest('#axn .garanties>div'), doigt = e.pointerType !== 'mouse';
+    if (doigt && (e.type !== 'pointerdown' || !c)) return;
+    var avant = document.querySelector('#axn .garanties>.on');
+    if (avant === c) return;
+    if (avant) avant.classList.remove('on');
+    if (c) c.classList.add('on');
+  }
+  ['pointerover', 'pointerdown'].forEach(function (t) { document.addEventListener(t, allumer, { passive: true }); });
+
   // ---------- Page d'un projet neuf ----------
   // Extérieur resté en français quand la traduction manque dans i18n
   var EXT = { en: { balcon: 'balcony', jardin: 'garden', terrasses: 'terraces', terrasse: 'terrace' }, he: { balcon: 'מרפסת', jardin: 'גינה', terrasses: 'מרפסות', terrasse: 'מרפסת' } }[LG];
