@@ -8,7 +8,7 @@ window.AXN_FICHES = function (O) {
   var T = {
     fr: {
       photos: 'Photos', photo: 'Photo', prev: 'Photo précédente', next: 'Photo suivante', all: function (n) { return 'Voir les ' + n + ' photos'; }, vid: 'Visite vidéo', play: 'Lancer la visite vidéo', close: 'Fermer',
-      from: 'Appartements à partir de', fromS: 'À partir de ', price: 'Prix', sim: 'Simuler mon financement', help: 'Être accompagné', share: 'Partager', copied: 'Lien copié', taux: 'Conversion indicative',
+      from: 'Appartements à partir de', fromS: 'À partir de ', pre: 'Prix de prévente', preF: 'Prix de prévente, à partir de', cat: 'Prix catalogue : ', price: 'Prix', sim: 'Simuler mon financement', help: 'Être accompagné', share: 'Partager', copied: 'Lien copié', taux: 'Conversion indicative',
       keyP: 'L’essentiel du projet', key: 'L’essentiel', benP: 'Les atouts du projet', ben: 'Les atouts du bien', proj: 'Le projet', pres: 'Présentation', more: 'Lire la suite', less: 'Réduire', know: 'Bon à savoir : ', specs: 'Prestations et équipements',
       apts: 'Les appartements', aptsL: 'Appartements', all2: 'Tous', plan: 'Plan et détails', planOf: 'Agrandir le plan : ', int: 'M’intéresse', pick: 'Sélectionné pour vous', others: function (n) { return n > 1 ? 'Voir les ' + n + ' autres appartements' : 'Voir l’autre appartement'; }, simA: 'Simuler le financement', shareA: 'Envoyer cet appartement', d3: 'Visiter en 3D (360°)',
       guar: 'Garanties et sécurité', guarD: 'Le détail des garanties', pay: 'Conditions de paiement', sign: 'Signature du contrat', nth: function (n) { return n + 'e versement'; }, keys: 'Remise des clés', avant: '30 jours avant les clés', auj: 'aujourd’hui', calc: function (d) { return 'Dates calculées pour une signature aujourd’hui, ' + d + '.'; }, vers: ['vers début ', 'vers mi-', 'vers fin '], regroupe: 'Un versement prévu après la livraison est réglé à la remise des clés.', sansIdx: 'Sans indexation : le prix signé est le prix payé.',
@@ -22,7 +22,7 @@ window.AXN_FICHES = function (O) {
     },
     en: {
       photos: 'Photos', photo: 'Photo', prev: 'Previous photo', next: 'Next photo', all: function (n) { return 'See all ' + n + ' photos'; }, vid: 'Video tour', play: 'Play the video tour', close: 'Close',
-      from: 'Apartments from', fromS: 'From ', price: 'Price', sim: 'Simulate my financing', help: 'Get personal guidance', share: 'Share', copied: 'Link copied', taux: 'Indicative conversion',
+      from: 'Apartments from', fromS: 'From ', pre: 'Pre-sale price', preF: 'Pre-sale price, from', cat: 'List price: ', price: 'Price', sim: 'Simulate my financing', help: 'Get personal guidance', share: 'Share', copied: 'Link copied', taux: 'Indicative conversion',
       keyP: 'Project at a glance', key: 'At a glance', benP: 'Project highlights', ben: 'Property highlights', proj: 'The project', pres: 'The apartment', more: 'Read more', less: 'Show less', know: 'Good to know: ', specs: 'Specifications',
       apts: 'The apartments', aptsL: 'Apartments', all2: 'All', plan: 'Floor plan and details', planOf: 'Enlarge the floor plan: ', int: 'I’m interested', pick: 'Selected for you', others: function (n) { return n > 1 ? 'See ' + n + ' more apartments' : 'See 1 more apartment'; }, simA: 'Simulate financing', shareA: 'Send this apartment', d3: 'Explore in 3D (360°)',
       guar: 'Guarantees and security', guarD: 'The guarantees in detail', pay: 'Payment terms', sign: 'Signing the contract', nth: function (n) { return n + (n === 2 ? 'nd' : n === 3 ? 'rd' : 'th') + ' payment'; }, keys: 'Key handover', avant: '30 days before handover', auj: 'today', calc: function (d) { return 'Dates calculated for a contract signed today, ' + d + '.'; }, vers: ['around early ', 'around mid-', 'around late '], regroupe: 'Any payment due after delivery is settled at key handover.', sansIdx: 'No indexation: the price you sign is the price you pay.',
@@ -36,7 +36,7 @@ window.AXN_FICHES = function (O) {
     },
     he: {
       photos: 'תמונות', photo: 'תמונה', prev: 'התמונה הקודמת', next: 'התמונה הבאה', all: function (n) { return 'לכל ' + n + ' התמונות'; }, vid: 'סיור בווידאו', play: 'הפעלת הסיור בווידאו', close: 'סגירה',
-      from: 'דירות החל מ-', fromS: 'החל מ-', price: 'מחיר', sim: 'לסימולציית מימון', help: 'לליווי אישי', share: 'שיתוף', copied: 'הקישור הועתק', taux: '',
+      from: 'דירות החל מ-', fromS: 'החל מ-', pre: 'מחיר פריסייל', preF: 'מחיר פריסייל, החל מ-', cat: 'מחיר מחירון: ', price: 'מחיר', sim: 'לסימולציית מימון', help: 'לליווי אישי', share: 'שיתוף', copied: 'הקישור הועתק', taux: '',
       keyP: 'הפרויקט במבט אחד', key: 'הנכס במבט אחד', benP: 'היתרונות של הפרויקט', ben: 'היתרונות של הנכס', proj: 'הפרויקט', pres: 'על הדירה', more: 'להמשך קריאה', less: 'הצגת פחות', know: 'כדאי לדעת: ', specs: 'מפרט טכני',
       apts: 'הדירות', aptsL: 'דירות', all2: 'הכול', plan: 'תוכנית ופרטים', planOf: 'הגדלת התוכנית: ', int: 'מעניין אותי', pick: 'נבחרה עבורכם', others: function (n) { return n > 1 ? 'לעוד ' + n + ' דירות' : 'לדירה נוספת'; }, simA: 'לסימולציית מימון', shareA: 'שליחת הדירה הזו', d3: 'סיור בתלת־ממד (360°)',
       guar: 'ערבויות וביטחון', guarD: 'הערבויות בפירוט', pay: 'תנאי תשלום', sign: 'חתימה על החוזה', nth: function (n) { return 'תשלום ' + n; }, keys: 'מסירת הדירה', avant: '30 יום לפני המסירה', auj: 'היום', calc: function (d) { return 'התאריכים מחושבים לחתימה היום, ' + d + '.'; }, vers: ['בערך תחילת ', 'בערך אמצע ', 'בערך סוף '], regroupe: 'תשלום שמועדו אחרי המסירה משולם במעמד מסירת הדירה.', sansIdx: 'ללא הצמדה: המחיר שנחתם הוא המחיר שמשלמים.',
@@ -69,6 +69,8 @@ window.AXN_FICHES = function (O) {
     var st = g.settings || {}, w = +(String(g.src).match(/originWidth=(\d+)/) || [])[1] || st.width, h = +(String(g.src).match(/originHeight=(\d+)/) || [])[1] || st.height;
     return { src: g.src, r: w && h ? w / h : 1.5, a: g.title || '' };
   }
+  // Prévente : prix catalogue barré à côté du prix de prévente (champ « priceBefore » de l'appartement type, plus élevé que son prix)
+  function barre(avant, n) { return +avant > n ? '<s aria-label="' + esc(T.cat + prix(+avant)) + '">' + prix(+avant) + '</s> ' : ''; }
   function simu(q, cl, txt) { return '<a class="' + cl + '" href="' + SIM + '?' + (q ? q + '&' : '') + 'lang=' + LG + '">' + esc(txt) + '</a>'; }
   function wa(n) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(T.msg(n) + '\n' + location.origin + location.pathname); }
 
@@ -125,7 +127,7 @@ window.AXN_FICHES = function (O) {
   // ---------- Blocs communs aux deux pages ----------
   function tete(o) {
     return '<div class="photos"></div><div class="wrap tete"><div>' + (o.lieu ? '<p class="lieu">' + esc(o.lieu) + '</p>' : '') + '<h1>' + esc(titre) + '</h1>' + (o.sous ? '<p>' + esc(o.sous) + '</p>' : '') + '</div>' +
-      '<div class="prix"><small>' + o.avant + '</small>' + (o.prix ? '<b data-ils="' + o.prix + '">' + prix(o.prix) + '</b>' : '<b>' + esc(o.prixTxt || '') + '</b>') + (o.note ? '<small>' + esc(o.note) + '</small>' : '') + (T.taux ? '<small class="taux">' + T.taux + '</small>' : '') +
+      '<div class="prix"><small>' + o.avant + '</small>' + (o.prix ? barre(o.barre, o.prix) + '<b data-ils="' + o.prix + '">' + prix(o.prix) + '</b>' : '<b>' + esc(o.prixTxt || '') + '</b>') + (o.note ? '<small>' + esc(o.note) + '</small>' : '') + (T.taux ? '<small class="taux">' + T.taux + '</small>' : '') +
       '<div class="act">' + simu(o.sim, 'btn', T.sim) + '<button type="button" class="btn line" data-demande>' + T.help + '</button><div><a class="link" target="_blank" rel="noopener" href="' + esc(wa(o.nom || titre)) + '">WhatsApp</a><button type="button" class="link" data-part>' + T.share + '</button></div></div></div></div>';
   }
   function faits(L) { return '<dl class="faits">' + L.filter(function (x) { return x[1]; }).map(function (x) { return '<div' + (x[2] ? ' class="large"' : '') + '><dt>' + x[0] + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl>'; }
@@ -272,7 +274,7 @@ window.AXN_FICHES = function (O) {
     json(p.videos).slice(0, 1).forEach(function (v) { G.splice(1, 0, { v: v, r: 0.5625, a: (p.videoTitles || [])[0] || v.title || '' }); });
     var bas = A.reduce(function (m, t) { return t.priceFrom && (!m || t.priceFrom < m.priceFrom) ? t : m; }, null), min = p.priceFrom || (bas && bas.priceFrom);
     var liv = livraison(p0, P.delivTr(p.deliveryDisplay, LG));
-    var h = tete({ lieu: lieu(p.cityLine), sous: P.noPrev(p.subtitle), avant: T.from, prix: min, prixTxt: p.priceFromDisplay, note: p.priceNote, sim: bas && 'typo=' + encodeURIComponent(bas._id), nom: P.name });
+    var h = tete({ lieu: lieu(p.cityLine), sous: P.noPrev(p.subtitle), avant: T.from, prix: min, barre: bas && bas.priceFrom === min && bas.priceBefore, prixTxt: p.priceFromDisplay, note: p.priceNote, sim: bas && 'typo=' + encodeURIComponent(bas._id), nom: P.name });
     h += '<section class="wrap"><h2>' + T.keyP + '</h2>' + faits([[W.fDel, liv.txt], [T.aptsL, p.typologiesDisplay], [W.fH, p.floorsDisplay], [W.fU, p.unitsDisplay]]) +
       '<ol class="etapes">' + P.steps.map(function (s, i) { if (i === 3) s = [s[0], liv.txt, s[2]]; return '<li' + (s[2] === 'done' ? ' class="ok"' : s[2] === 'now' ? ' class="la"' : '') + '>' + s[0] + (s[1] ? '<span>' + esc(s[1]) + '</span>' : '') + '</li>'; }).join('') + '</ol></section>';
     h += atouts(T.benP, lignes(p.highlights).slice(0, 3), T.proj, [p.description, p.locationText].filter(Boolean), p.goodToKnow);
@@ -317,7 +319,7 @@ window.AXN_FICHES = function (O) {
       var us = P.unitsOf(A[i]), f = us.length > 1 && +us[0].floor !== +us[us.length - 1].floor ? P.floorsTxt(us) : R[i].fl, multi = us.length > 1 && +us[0].floor !== +us[us.length - 1].floor;
       return [multi ? W.floors + ' ' + f : auNiveau(f), orient(R[i].o), R[i].sea && R[i].sea.toLowerCase()];
     }
-    function px(i) { var us = P.unitsOf(A[i]), n = us.reduce(function (m, u) { return u.price && (!m || u.price < m) ? u.price : m; }, 0) || A[i].priceFrom, de = us.length > 1 || /partir/i.test(A[i].priceTypeFr || ''); return n ? '<p class="px" data-ils="' + n + '">' + (de ? T.fromS : '') + prix(n) + '</p>' : ''; }
+    function px(i) { var us = P.unitsOf(A[i]), n = us.reduce(function (m, u) { return u.price && (!m || u.price < m) ? u.price : m; }, 0) || A[i].priceFrom, de = us.length > 1 || /partir/i.test(A[i].priceTypeFr || ''); if (n && +A[i].priceBefore > n) return '<p class="px" data-ils="' + n + '"><small>' + (de ? T.preF : T.pre) + '</small>' + barre(A[i].priceBefore, n) + prix(n) + '</p>'; return n ? '<p class="px" data-ils="' + n + '">' + (de ? T.fromS : '') + prix(n) + '</p>' : ''; }
     function dessiner() {
       var tel = innerWidth < 721, L = ordre.filter(function (i) { return !genre || R[i].h === genre; }), max = tout || tel || genre ? 99 : 9; if (L.length === max + 1) max++;
       $('.choix').hidden = genres.length < 2;

@@ -249,6 +249,7 @@
     '#axp .dl span{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase}',
     '#axp .dl strong{color:var(--ink);font-size:16px;font-weight:500}',
     '#axp .price{margin:20px 0}#axp .price span{font-size:14px}#axp .price b{display:block;font-size:30px;color:var(--ink);font-weight:700;line-height:1.2}',
+    '#axp .price s,#axp .from s{font-size:.7em;font-weight:400;opacity:.65}',
     '#axp .btns{display:flex;flex-direction:column;gap:10px;margin-top:auto}',
     '#axp .nl{align-self:flex-start;margin:8px 0 2px;padding:4px 12px;border-radius:999px;background:#E3F4EA;color:#1F7A45;font-size:13px;font-weight:700}',
     '#axp .more{text-align:center}',
@@ -551,11 +552,14 @@
     }
     h += '</div><div class="hdots">' + gal.slice(0, heroN).map(function (_, i) { return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div></div>';
 
+    // Prévente : prix catalogue barré (champ « priceBefore ») à côté du prix de prévente
+    var lowB = typos.reduce(function (m, t) { return t.priceFrom && (!m || t.priceFrom < m.priceFrom) ? t : m; }, null);
+    if (lowB && !(+lowB.priceBefore > lowB.priceFrom)) lowB = null;
     h += '<div class="head"><div>';
     if (p.cityLine) h += '<div class="city">' + esc(p.cityLine) + '</div>';
     h += '<h1>' + esc(p.title) + '</h1>';
     if (p.subtitle) h += '<div class="sub">' + esc(noPrev(p.subtitle)) + '</div>';
-    if (p.priceFromDisplay) h += '<div class="from">' + T.from + '<b dir="ltr">' + esc(p.priceFromDisplay) + '</b></div>';
+    if (p.priceFromDisplay) h += '<div class="from">' + T.from + '<b dir="ltr">' + (lowB ? '<s>' + price(lowB.priceBefore) + '</s> ' : '') + esc(p.priceFromDisplay) + '</b></div>';
     if (p.priceNote) h += '<div class="pnote">' + esc(p.priceNote) + '</div>';
     h += '</div><div class="cta">';
     h += '<a class="btn" href="#axp-contact" data-msg="' + esc(T.helpMsg(name)) + '">' + T.help + '</a>';
@@ -664,7 +668,7 @@
         h += '</div>';
         var pMin = many ? us.reduce(function (m, u) { return u.price && (!m || u.price < m.price) ? u : m; }, null) : null;
         var pFrom = pMin ? pMin.price : t.priceFrom;
-        if (pFrom) h += '<div class="price"><span>' + (many || /partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (pMin && manyF ? ' (' + T.atFl(+pMin.floor) + ')' : '') + '</span><b>' + price(pFrom) + '</b></div>';
+        if (pFrom) h += '<div class="price"><span>' + (many || /partir/i.test(t.priceTypeFr || t.priceType || '') ? T.fromP : T.priceL) + (pMin && manyF ? ' (' + T.atFl(+pMin.floor) + ')' : '') + '</span><b>' + (+t.priceBefore > pFrom ? '<s>' + price(+t.priceBefore) + '</s> ' : '') + price(pFrom) + '</b></div>';
         h += '<label class="int"><input type="checkbox" data-int="' + esc(t._id) + '"><span>' + T.intC + '</span></label>';
         h += '<div class="btns"><a class="btn full" href="' + SIM + '?typo=' + encodeURIComponent(t._id) + '&lang=' + LANG + '">' + esc(T.sim(noun)) + '</a>';
         h += '<a class="btn" href="#axp-contact" data-int-id="' + esc(t._id) + '" data-msg="' + esc(T.lotsMsg(name, t.title, t.typeLetter || '')) + '">' + T.lots + '</a></div>';
