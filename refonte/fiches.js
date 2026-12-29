@@ -322,25 +322,27 @@ window.AXN_FICHES = function (O) {
     function px(i) { var us = P.unitsOf(A[i]), n = us.reduce(function (m, u) { return u.price && (!m || u.price < m) ? u.price : m; }, 0) || A[i].priceFrom, de = us.length > 1 || /partir/i.test(A[i].priceTypeFr || ''); if (n && +A[i].priceBefore > n) return '<p class="px" data-ils="' + n + '"><small>' + (de ? T.preF : T.pre) + '</small>' + barre(A[i].priceBefore, n) + prix(n) + '</p>'; return n ? '<p class="px" data-ils="' + n + '">' + (de ? T.fromS : '') + prix(n) + '</p>' : ''; }
     function dessiner() {
       var tel = innerWidth < 721, L = ordre.filter(function (i) { return !genre || R[i].h === genre; }), max = tout || tel || genre ? 99 : 9; if (L.length === max + 1) max++;
+      // Un appartement qui a une maquette 3D est toujours montré, jamais replié sous « Voir les autres »
+      var V = L.filter(function (i, k) { return k < max || a3d(A[i]._id); });
       $('.choix').hidden = genres.length < 2;
       $('.choix').innerHTML = [''].concat(genres).map(function (g) { return '<button type="button" data-g="' + esc(g) + '" aria-pressed="' + (g === genre) + '">' + esc(g || T.all2) + ' (' + (g ? R.filter(function (r) { return r.h === g; }).length : A.length) + ')</button>'; }).join('');
-      $('#apts').innerHTML = L.slice(0, max).map(function (i) {
+      $('#apts').innerHTML = V.map(function (i) {
         var t = A[i], g = (t.gallery || []).filter(function (x) { return x && x.src; })[0], n = R[i].h + ', ' + R[i].s;
         return '<div class="apt"><button type="button" data-plan="' + i + '" aria-label="' + esc(T.planOf + n) + '">' + (t.plan || !g ? '<img src="' + esc(image(t.plan, 800, 500, true)) + '" alt="" loading="lazy">' : '<img class="plein" src="' + esc(image(g.src, 800, 500)) + '" alt="" loading="lazy">') + '</button>' +
-          (pour.indexOf(t._id) >= 0 ? '<span class="pour">' + T.pick + '</span>' : '') + '<h3>' + esc(R[i].h) + '</h3><p>' + esc(R[i].s) + '</p><p>' + esc(ligne(i)) + '</p>' + px(i) + '<div class="bas"><button type="button" class="link" data-plan="' + i + '">' + T.plan + '</button>' + coche(i) + '</div></div>';
+          (pour.indexOf(t._id) >= 0 ? '<span class="pour">' + T.pick + '</span>' : '') + '<h3>' + esc(R[i].h) + '</h3><p>' + esc(R[i].s) + '</p><p>' + esc(ligne(i)) + '</p>' + px(i) + (a3d(t._id) ? '<p class="v3d">' + btn3d(t._id) + '</p>' : '') + '<div class="bas"><button type="button" class="link" data-plan="' + i + '">' + T.plan + '</button>' + coche(i) + '</div></div>';
       }).join('');
-      $('#appartements .plus').innerHTML = L.length > max ? '<button type="button" class="btn line">' + T.others(L.length - max) + '</button>' : '';
+      $('#appartements .plus').innerHTML = L.length > V.length ? '<button type="button" class="btn line">' + T.others(L.length - V.length) + '</button>' : '';
       O.convertir();
     }
     function detail(i) {
-      var t = A[i], G2 = [], bas3 = bouton3d(P.root.querySelector('.typo[data-id="' + t._id + '"]')), g = (t.gallery || []).filter(function (x) { return x && x.src; });
+      var t = A[i], G2 = [], g = (t.gallery || []).filter(function (x) { return x && x.src; });
       if (t.plan) G2.push('<img src="' + esc(image(t.plan, 1500, 1500, true)) + '" alt="' + esc(W.planOf + R[i].h) + '">');
       g.forEach(function (x) { if (x.kind === 'plan') G2.push('<img src="' + esc(image(x.src, 1500, 1500, true)) + '" alt="' + esc(x.alt || x.title || W.planOf + R[i].h) + '" loading="lazy">'); });
       json(t.videos).forEach(function (v) { G2.push('<video class="film" controls playsinline muted preload="none"' + (v.poster ? ' poster="' + esc(v.poster) + '"' : '') + ' src="' + esc(v.src) + '"></video>'); });
       g.forEach(function (x) { if (x.kind !== 'plan') G2.push('<figure><img src="' + esc(image(x.src, 1400, 1100, true)) + '" alt="' + esc(x.alt || x.title || '') + '" loading="lazy"><figcaption>' + (x.kind === 'temoin' ? W.model : x.kind === 'photo' ? W.real : W.synth) + '</figcaption></figure>'); });
       ouvrir('<div class="fiche"><div class="plans">' + G2.join('') + '</div><div><h2>' + esc(R[i].h) + '</h2><p>' + esc(R[i].s) + '<br>' + esc(etage(i).filter(Boolean).join(', ')) + '</p>' + (R[i].nl ? '<p class="savoir" style="margin-top:4px">' + esc(R[i].nl) + '</p>' : '') +
-        '<ul>' + String(t.parking || '').split(/\s*·\s*/).filter(Boolean).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' + px(i).replace('class="px"', 'class="px grand"') + simu('typo=' + encodeURIComponent(t._id), 'btn', T.simA) + (bas3 ? '<button type="button" class="btn line" data-3d>' + T.d3 + '</button>' : '') + coche(i) + '<button type="button" class="link" data-envoi>' + T.shareA + '</button></div></div>');
-      if (bas3) $('[data-3d]', dlg).onclick = function () { dlg.close(); bas3.click(); };
+        '<ul>' + String(t.parking || '').split(/\s*·\s*/).filter(Boolean).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' + px(i).replace('class="px"', 'class="px grand"') + (a3d(t._id) ? btn3d(t._id) : '') + simu('typo=' + encodeURIComponent(t._id), 'btn', T.simA) + coche(i) + '<button type="button" class="link" data-envoi>' + T.shareA + '</button></div></div>');
+      if (a3d(t._id)) $('[data-3d]', dlg).onclick = function () { dlg.close(); voir3d(t._id); };
       $('[data-envoi]', dlg).onclick = function () { partager(this, P.typeUrl(t._id)); };
     }
     function etat() {
@@ -351,8 +353,9 @@ window.AXN_FICHES = function (O) {
     }
     if (A.length) {
       dessiner(); etat();
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dessiner);
       $('.choix').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; genre = b.getAttribute('data-g'); dessiner(); $$('.choix button').forEach(function (x) { if (x.getAttribute('data-g') === genre) x.focus({ preventScroll: true }); }); $('#apts').scrollLeft = 0; };
-      $('#apts').onclick = function (e) { var b = e.target.closest('[data-plan]'); if (b) detail(+b.getAttribute('data-plan')); };
+      $('#apts').onclick = function (e) { var b = e.target.closest('[data-plan]'); if (b) detail(+b.getAttribute('data-plan')); else if ((b = e.target.closest('[data-3d]'))) voir3d(b.getAttribute('data-3d')); };
       $('#appartements .plus').onclick = function (e) { if (e.target.closest('button')) { tout = true; dessiner(); } };
       page.parentNode.addEventListener('change', function (e) { var i = e.target.getAttribute('data-i'); if (i !== null) cocher(A[+i]._id, e.target.checked); });
       $('#sel').onclick = function (e) { var b = e.target.closest('[data-ote]'), x = b && $$('.pick .oth [data-rm]', P.root)[+b.getAttribute('data-ote')]; if (x) { x.click(); etat(); } };
@@ -361,7 +364,16 @@ window.AXN_FICHES = function (O) {
     // Après l'envoi, la sélection est effacée, comme sur l'ancienne page
     brancher({ nom: P.name, envoye: function () { A.forEach(function (t) { cocher(t._id, false); }); try { localStorage.removeItem('axiInterest'); } catch (e) {} window.axiInterest = ''; $('#sel').innerHTML = ''; } });
   }
-  // Maquette 3D : bouton posé par les codes Wix « plans 3D » dans la page d'origine
+  // ---------- Maquettes 3D ----------
+  // Données et visionneuse : codes Wix « AXI3D … » (window.AXI3D, clé = _id de l'appartement type). Ces codes posent leur bouton
+  // dans la page d'origine, masquée ici : la carte, la fenêtre de détail et la fiche revente doivent donc garder le leur.
+  function a3d(id) { return !!(window.AXI3D && window.AXI3D[id]); }
+  function btn3d(id) { return '<button type="button" class="b3d" data-3d="' + esc(id) + '"><span aria-hidden="true">⟲</span>' + T.d3 + '</button>'; }
+  function voir3d(id) {
+    var c = function () { return bouton3d(window.AXP.root.querySelector('.typo[data-id="' + id + '"]')); }, b = c();
+    if (!b && window.AXI3DRUN) { window.AXI3DRUN(); b = c(); }
+    if (b) b.click();
+  }
   function bouton3d(r) { return r && Array.prototype.filter.call(r.querySelectorAll('button'), function (b) { return /360°/.test(b.textContent); })[0]; }
   // « BAT YAM · CENTRE, PROCHE MER » -> « Bat Yam, centre, proche mer » ; en anglais, chaque mot garde sa majuscule
   function lieu(s) {
@@ -406,7 +418,7 @@ window.AXN_FICHES = function (O) {
     // Maquette 3D d'un bien : même bouton que sur la page d'origine
     var essais = 0, t3 = setInterval(function () {
       var b = bouton3d(document.getElementById('axh3d')); if (b || ++essais > 40) clearInterval(t3); if (!b) return;
-      var x = document.createElement('button'); x.type = 'button'; x.className = 'link'; x.textContent = T.d3; x.onclick = function () { b.click(); }; $('.leg div').appendChild(x);
+      $('.tete .act').insertAdjacentHTML('afterbegin', btn3d('')); $('.tete .b3d').onclick = function () { b.click(); };
     }, 500);
     brancher({});
   }
