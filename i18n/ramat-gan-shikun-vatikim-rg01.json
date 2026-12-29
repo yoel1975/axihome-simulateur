@@ -1,0 +1,208 @@
+{
+ "project": {
+  "en": {
+   "pay2Title": "Guarantees",
+   "pay2Text": "All prices include VAT; payments are protected by the guarantees set out in the Sale Law.",
+   "g1Title": "Guarantees",
+   "g1Text": "Payments are protected by the guarantees set out in the Sale Law.",
+   "g2Title": "Delivery",
+   "g3Title": "Late-delivery compensation",
+   "g3Text": "Beyond 60 days of delay on the contract delivery date, the developer pays you each month 1.5 times the rent of a comparable apartment, then 1.25 times from the 9th month.",
+   "g4Title": "Post-delivery warranties",
+   "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of warranty.",
+   "title": "New development Ramat Gan, Yarkon Park: 2-bed to penthouse",
+   "metaDescription": "New development in Ramat Gan, Shikun Vatikim, facing Yarkon Park: apartments for sale, 2-bedroom to penthouse, underground parking.",
+   "highlights": "Facing Yarkon Park, at the gates of Tel Aviv\nUnderground parking, balcony or terrace and safe room (mamad)\nStaged payments: 20% on signing, then 20% every 8 months",
+   "titreLong": "Shikun Vatikim, Ramat Gan, facing Yarkon Park at the gates of Tel Aviv — new 7-floor building with underground parking, from 2-bedroom apartments to a penthouse with roof terrace, works under way, delivery in about 3 years",
+   "subtitle": "In one of Ramat Gan's most sought-after residential areas, facing Yarkon Park at the gates of Tel Aviv: a new 7-floor building, works under way",
+   "cityLine": "RAMAT GAN · SHIKUN VATIKIM, YARKON PARK",
+   "address": "Shikun Vatikim, Ramat Gan",
+   "badge": "New building · Under construction · Delivery in about 3 years",
+   "priceFromDisplay": "⁦4 140 000 ₪⁩",
+   "priceNote": "Price incl. VAT",
+   "deliveryDisplay": "About 3 years, end of 2029 (estimate)",
+   "progressDisplay": "Under construction",
+   "floorsDisplay": "7-floor building",
+   "unitsDisplay": "14 apartments",
+   "typologiesDisplay": "2 and 4-bedroom apartments and a 3-bedroom penthouse",
+   "pricingDisplay": "20% on signing · then 4 payments of 20%, one every 8 months",
+   "pay1Title": "Staged payments",
+   "pay1Text": "20% of the price on signing, then four payments of 20%, one every 8 months.",
+   "description": "This new development in Ramat Gan is in Shikun Vatikim, facing Yarkon Park, at the foot of Napoleon Hill and at the gates of Tel Aviv. The 7-floor building, entirely new after demolition of the old one, has 14 apartments and underground parking. The homes offered range from a 2-bedroom to a penthouse with roof terrace, all with a balcony or terrace and a safe room (mamad). Works are under way and delivery is expected in about 3 years, at the end of 2029.",
+   "locationText": "Yarkon Park is opposite, and Tel Aviv's Bavli neighbourhood is close by. The Diamond Exchange and its office towers, the Ayalon highway, the train station and the light rail line are all easy to reach.",
+   "neighborhoodText": "Shikun Vatikim is a quiet, leafy residential area: low-rise buildings, well-kept avenues, good schools, cafés and local shops. It appeals to families who want green surroundings while staying next to Tel Aviv.",
+   "amenities": "• New 7-floor building, 14 apartments\n• Underground parking, one space per apartment\n• Safe room (mamad) and balcony or terrace in every apartment offered\n• Designed entrance lobby, fast and quiet lift, garden with automatic irrigation, bicycle and pushchair room\n• VRF air conditioning, three-phase electricity, electric shutters, video intercom, solar water heating\n• Fitted kitchen with Caesarstone worktop, security front door, porcelain tiles, wall-hung toilets\n• Features according to the developer's specification",
+   "opinion": "The main asset is the location: a green, family-friendly area facing Yarkon Park, a few minutes from Tel Aviv and the Diamond Exchange business district. The 4-bedroom apartments have three aspects and generous living areas, a good fit for a family making aliyah, and payments spread over the works make financing easier to prepare. Worth weighing: delivery is in about 3 years, and the 2-bedroom apartments are on the lower floors.",
+   "g2Text": "In about 3 years, at the end of 2029 (estimate).",
+   "guaranteesShort": "Sale Law\nAbout 3 years\nSet by law\n1 to 7 years, then 3 years",
+   "galleryTitles": [
+    "The project's buildings, developer's render (the promise)",
+    "One of the project's buildings from the street, developer's render",
+    "Rear of one of the project's buildings, developer's render"
+   ]
+  },
+  "he": {
+   "pay2Title": "ערבויות",
+   "pay2Text": "כל המחירים כוללים מע\"מ; התשלומים מוגנים בבטוחות הקבועות בחוק המכר.",
+   "g1Title": "ערבויות",
+   "g1Text": "התשלומים מוגנים בבטוחות הקבועות בחוק המכר.",
+   "g2Title": "מסירה",
+   "g3Title": "פיצוי על איחור",
+   "g3Text": "מעבר ל-60 ימי איחור במועד המסירה שבחוזה, היזם משלם לכם מדי חודש פי 1.5 משכר הדירה של דירה דומה, ופי 1.25 החל מהחודש התשיעי.",
+   "g4Title": "אחריות לאחר המסירה",
+   "g4Text": "החוק מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
+   "title": "דירות חדשות ברמת גן מול פארק הירקון: 3 חדרים עד פנטהאוז",
+   "metaDescription": "דירות חדשות ברמת גן, בשיכון ותיקים מול פארק הירקון: מדירת 3 חדרים ועד פנטהאוז עם מרפסת גג, חניה תת-קרקעית, מסירה בעוד כ-3 שנים.",
+   "highlights": "מול פארק הירקון, על סף תל אביב\nחניה תת-קרקעית, מרפסת וממ\"ד\nתשלומים מדורגים: 20% בחתימה, ואז 20% כל 8 חודשים",
+   "titreLong": "שיכון ותיקים, רמת גן, מול פארק הירקון ועל סף תל אביב — בניין חדש בן 7 קומות עם חניה תת-קרקעית, מ-3 חדרים ועד פנטהאוז עם מרפסת גג, בבנייה, מסירה בעוד כ-3 שנים",
+   "subtitle": "באחת משכונות המגורים המבוקשות ברמת גן, מול פארק הירקון ועל סף תל אביב: בניין חדש בן 7 קומות, הבנייה בעיצומה",
+   "cityLine": "רמת גן · שיכון ותיקים, פארק הירקון",
+   "address": "שיכון ותיקים, רמת גן",
+   "badge": "בניין חדש · בבנייה · מסירה בעוד כ-3 שנים",
+   "priceFromDisplay": "⁦4 140 000 ₪⁩",
+   "priceNote": "המחיר כולל מע\"מ",
+   "deliveryDisplay": "כ-3 שנים, סוף 2029 (הערכה)",
+   "progressDisplay": "בבנייה",
+   "floorsDisplay": "בניין בן 7 קומות",
+   "unitsDisplay": "14 דירות",
+   "typologiesDisplay": "דירות 3 ו-5 חדרים ופנטהאוז 4 חדרים",
+   "pricingDisplay": "20% בחתימה · ואז 4 תשלומים של 20%, אחד בכל 8 חודשים",
+   "pay1Title": "תשלומים מדורגים",
+   "pay1Text": "20% מהמחיר בחתימה, ולאחר מכן ארבעה תשלומים של 20%, אחד בכל 8 חודשים.",
+   "description": "הפרויקט החדש ברמת גן נמצא בשיכון ותיקים, מול פארק הירקון, למרגלות גבעת נפוליאון ועל סף תל אביב. הבניין בן 7 הקומות, חדש לגמרי לאחר הריסת הישן, כולל 14 דירות וחניה תת-קרקעית. הדירות המוצעות הן מ-3 חדרים ועד פנטהאוז עם מרפסת גג, כולן עם מרפסת וממ\"ד. הבנייה בעיצומה והמסירה צפויה בעוד כ-3 שנים, בסוף 2029.",
+   "locationText": "פארק הירקון נמצא ממול, ושכונת בבלי בתל אביב קרובה מאוד. מתחם הבורסה ומגדלי המשרדים, נתיבי איילון, תחנת הרכבת וקו הרכבת הקלה נגישים בקלות.",
+   "neighborhoodText": "שיכון ותיקים היא שכונת מגורים שקטה וירוקה: בנייה נמוכה, שדרות מטופחות, בתי ספר טובים, בתי קפה וחנויות שכונתיות. היא מתאימה למשפחות שרוצות לגור בסביבה ירוקה ולהישאר צמודות לתל אביב.",
+   "amenities": "• בניין חדש בן 7 קומות, 14 דירות\n• חניה תת-קרקעית, מקום אחד לכל דירה\n• ממ\"ד ומרפסת בכל דירה מוצעת\n• לובי כניסה מעוצב, מעלית מהירה ושקטה, גינה עם השקיה ממוחשבת, חדר עגלות ואופניים\n• מיזוג VRF, חשמל תלת פזי, תריסים חשמליים, אינטרקום טלוויזיה, דוד שמש\n• מטבח מאובזר עם משטח אבן קיסר, דלת כניסה משוריינת, ריצוף גרניט פורצלן, אסלות תלויות\n• לפי המפרט הטכני של היזם",
+   "opinion": "היתרון המרכזי הוא המיקום: שכונה ירוקה ומשפחתית מול פארק הירקון, דקות מתל אביב וממתחם העסקים של הבורסה. לדירות 5 החדרים שלושה כיווני אוויר ומרחבי מגורים נדיבים, מה שמתאים גם למשפחות עולים, ופריסת התשלומים לאורך הבנייה מקלה על תכנון המימון. כדאי לשקול: המסירה בעוד כ-3 שנים, ודירות 3 החדרים נמצאות בקומות הנמוכות.",
+   "g2Text": "בעוד כ-3 שנים, בסוף 2029 (הערכה).",
+   "guaranteesShort": "חוק המכר\nכ-3 שנים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
+   "galleryTitles": [
+    "בנייני הפרויקט, הדמיית היזם (ההבטחה)",
+    "אחד מבנייני הפרויקט מהרחוב, הדמיית היזם",
+    "העורף של אחד מבנייני הפרויקט, הדמיית היזם"
+   ]
+  }
+ },
+ "typologies": {
+  "ramat-gan-shikun-vatikim-rg01-3p-82": {
+   "en": {
+    "title": "2-bedroom of 82 m² with a 6 m² balcony",
+    "floorsDisplay": "1st and 2nd floors",
+    "exteriorLabel": "Balcony",
+    "priceType": "From",
+    "parking": "North and east facing · Balcony of about 6 m² to the east, off the living room · Living room, dining area and open kitchen · Master suite with shower room and wardrobe · Safe-room bedroom (mamad) of about 4.55 × 2.80 m · Bathroom with bathtub · Laundry area · Underground parking",
+    "galleryTitles": [
+     "Living room of a typical apartment, developer's render, not contractual",
+     "Kitchen and dining area of a typical apartment, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 3 חדרים, 82 מ\"ר עם מרפסת 6 מ\"ר",
+    "floorsDisplay": "קומות 1 ו-2",
+    "exteriorLabel": "מרפסת",
+    "priceType": "החל מ-",
+    "parking": "כיוונים צפון ומזרח · מרפסת כ-6 מ\"ר למזרח, מהסלון · סלון, פינת אוכל ומטבח פתוח · סוויטת הורים עם חדר רחצה וארון · חדר שינה ממ\"ד, כ-4.55 × 2.80 מ' · חדר אמבטיה · מסתור כביסה · חניה תת-קרקעית",
+    "galleryTitles": [
+     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "ramat-gan-shikun-vatikim-rg01-5p-123": {
+   "en": {
+    "title": "4-bedroom of 123 m² with a 16 m² balcony",
+    "floorsDisplay": "1st and 2nd floors",
+    "exteriorLabel": "Balcony",
+    "priceType": "From",
+    "parking": "Three aspects: east, south and west · Balcony of about 2.40 × 6.40 m to the west, across the full width of the living room · Living room with dining area and open kitchen about 7 m long · Master suite with shower room · Three more bedrooms, including the safe room (mamad) · Bathroom with bathtub · Laundry area · Underground parking",
+    "galleryTitles": [
+     "Living room of a typical apartment, developer's render, not contractual",
+     "Kitchen and dining area of a typical apartment, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 5 חדרים, 123 מ\"ר עם מרפסת 16 מ\"ר",
+    "floorsDisplay": "קומות 1 ו-2",
+    "exteriorLabel": "מרפסת",
+    "priceType": "החל מ-",
+    "parking": "שלושה כיוונים: מזרח, דרום ומערב · מרפסת כ-2.40 × 6.40 מ' למערב, לכל רוחב הסלון · סלון עם פינת אוכל ומטבח פתוח באורך כ-7 מ' · סוויטת הורים עם חדר רחצה · שלושה חדרי שינה נוספים, כולל ממ\"ד · חדר אמבטיה · מסתור כביסה · חניה תת-קרקעית",
+    "galleryTitles": [
+     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "ramat-gan-shikun-vatikim-rg01-5p-130": {
+   "en": {
+    "title": "4-bedroom of 130 m² with a 16 m² balcony, 5th floor",
+    "floorsDisplay": "5th floor",
+    "exteriorLabel": "Balcony",
+    "priceType": "Price",
+    "parking": "Three aspects: east, south and west · Balcony about 6.40 m wide to the west, across the full width of the living room · Living room with dining area and open kitchen · Master suite with shower room · Three more bedrooms, including the safe room (mamad) · Bathroom with bathtub and guest toilet · Laundry area · Underground parking",
+    "galleryTitles": [
+     "Living room of a 5th-floor apartment, developer's render, not contractual",
+     "Kitchen and dining area of a 5th-floor apartment, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 5 חדרים, 130 מ\"ר עם מרפסת 16 מ\"ר, קומה 5",
+    "floorsDisplay": "קומה 5",
+    "exteriorLabel": "מרפסת",
+    "priceType": "מחיר",
+    "parking": "שלושה כיוונים: מזרח, דרום ומערב · מרפסת ברוחב כ-6.40 מ' למערב, לכל רוחב הסלון · סלון עם פינת אוכל ומטבח פתוח · סוויטת הורים עם חדר רחצה · שלושה חדרי שינה נוספים, כולל ממ\"ד · חדר אמבטיה ושירותי אורחים · מסתור כביסה · חניה תת-קרקעית",
+    "galleryTitles": [
+     "סלון בדירה בקומה 5, הדמיית היזם, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה בקומה 5, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "ramat-gan-shikun-vatikim-rg01-5p-154": {
+   "en": {
+    "title": "4-bedroom of 154 m² with two balconies, 5th floor",
+    "floorsDisplay": "5th floor",
+    "exteriorLabel": "Balconies",
+    "priceType": "Price",
+    "parking": "Three aspects: east, north and west · Balcony of about 12 m² to the west off the living room and balcony of about 6 m² to the east for the master suite · Living room, dining area and island kitchen about 10 m long · Three bedrooms with a private or adjoining shower room, including the master suite · Safe-room bedroom (mamad) · Four bathrooms in total · Laundry area · Underground parking",
+    "galleryTitles": [
+     "Living room of a 5th-floor apartment, developer's render, not contractual",
+     "Kitchen and dining area of a 5th-floor apartment, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "דירת 5 חדרים, 154 מ\"ר עם שתי מרפסות, קומה 5",
+    "floorsDisplay": "קומה 5",
+    "exteriorLabel": "מרפסות",
+    "priceType": "מחיר",
+    "parking": "שלושה כיוונים: מזרח, צפון ומערב · מרפסת כ-12 מ\"ר למערב מהסלון ומרפסת כ-6 מ\"ר למזרח לסוויטת ההורים · סלון, פינת אוכל ומטבח עם אי באורך כ-10 מ' · שלושה חדרי שינה עם חדר רחצה פרטי או צמוד, כולל סוויטת ההורים · חדר שינה ממ\"ד · ארבעה חדרי רחצה בסך הכול · מסתור כביסה · חניה תת-קרקעית",
+    "galleryTitles": [
+     "סלון בדירה בקומה 5, הדמיית היזם, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה בקומה 5, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  },
+  "ramat-gan-shikun-vatikim-rg01-penthouse": {
+   "en": {
+    "title": "3-bedroom penthouse of 211 m² with 198 m² of terraces, 6th and 7th floors",
+    "floorsDisplay": "6th and 7th floors",
+    "exteriorLabel": "Terraces",
+    "priceType": "Price",
+    "parking": "Four aspects, the only home on its floor · Two terraces on the living level, about 64 m² to the west and 48 m² to the east, each with an outdoor kitchen area · Roof terrace of about 86 m² via an internal staircase · Large dual-aspect living room with island kitchen · Master suite with dressing room and shower room · Second suite with shower room · Safe-room bedroom (mamad) · Bathroom and guest toilet · Underground parking",
+    "galleryTitles": [
+     "Penthouse living room, developer's render, not contractual",
+     "Penthouse island kitchen, developer's render, not contractual"
+    ]
+   },
+   "he": {
+    "title": "פנטהאוז 4 חדרים, 211 מ\"ר עם 198 מ\"ר מרפסות, קומות 6-7",
+    "floorsDisplay": "קומות 6 ו-7",
+    "exteriorLabel": "מרפסות",
+    "priceType": "מחיר",
+    "parking": "ארבעה כיוונים, דירה יחידה בקומה · שתי מרפסות במפלס הסלון, כ-64 מ\"ר למערב וכ-48 מ\"ר למזרח, בכל אחת מקום למטבח חוץ · מרפסת גג כ-86 מ\"ר בעלייה במדרגות פנימיות · סלון גדול ומפולש עם מטבח ואי · סוויטת הורים עם חדר ארונות וחדר רחצה · סוויטה שנייה עם חדר רחצה · חדר שינה ממ\"ד · חדר אמבטיה ושירותי אורחים · חניה תת-קרקעית",
+    "galleryTitles": [
+     "סלון הפנטהאוז, הדמיית היזם, להמחשה בלבד",
+     "מטבח עם אי בפנטהאוז, הדמיית היזם, להמחשה בלבד"
+    ]
+   }
+  }
+ }
+}
