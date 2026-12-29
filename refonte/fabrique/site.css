@@ -95,3 +95,8 @@ html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{pad
 #axn .prix s+b{color:var(--red)}
 #axn .px s,#axn article s{color:var(--soft);font-size:.85em;white-space:nowrap}
 #axn .px small{color:var(--soft);font-size:14px;display:block}
+/* Maquettes 3D : bouton sur la carte, dans la fenêtre de détail et sur la fiche revente */
+#axn .b3d{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 20px;border:0;border-radius:10px;background:#23727f;color:#fff;font:500 16px/1.2 var(--tx);cursor:pointer}
+#axn .b3d:hover{background:#1a5964}
+#axn .apt .v3d{margin-top:12px}
+#axn .fiche .b3d,#axn .act .b3d{width:100%;margin-bottom:6px}
