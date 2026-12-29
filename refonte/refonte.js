@@ -55,7 +55,7 @@
     var s = String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, LG === 'fr' ? '\u00a0' : ',');
     return LG === 'en' ? '₪' + s : LG === 'he' ? '\u2066' + s + ' ₪\u2069' : s + '\u00a0₪';
   }
-  function balisePrix(n, avant) { return '<p data-ils="' + Math.round(n) + '">' + esc(avant || '') + prix(n) + '</p>'; }
+  function balisePrix(n, avant, barre) { return '<p data-ils="' + Math.round(n) + '">' + esc(avant || '') + (barre > n ? '<s>' + prix(barre) + '</s> ' : '') + prix(n) + '</p>'; }
   function convertir(root) {
     var X = window.AXD, boutons = root.querySelectorAll('[data-dev]');
     root.querySelectorAll('[data-ils]').forEach(function (e) {
@@ -90,8 +90,10 @@
   function titre(i) { return String(i.title || '').split(/\s?: /)[0]; }
   function vignette(i, typos, p, tot) {
     var X = window.AXR, prixMin = p && p < Infinity ? p : i.price;
+    // Prévente : prix catalogue (champ « priceBefore ») barré devant le prix affiché
+    var promo = (typos && typos.length ? typos : i.typos || []).filter(function (t) { return t.price === prixMin && t.was > t.price; })[0];
     return '<article><a href="' + esc(i.href) + '">' + '<img src="' + esc(X.img(i.pic, 900, 600)) + '" alt="' + esc(i.title) + '" loading="' + (tot ? 'eager' : 'lazy') + '">' +
-      '<h3 title="' + esc(i.title) + '">' + esc(titre(i)) + '</h3><p>' + esc(sousTitre(i, typos).replace(/^(\d+)-bedroom/, function (m, n) { return n + ' bedroom' + (n > 1 ? 's' : ''); })) + '</p>' + (prixMin ? balisePrix(prixMin, i.kind === 'P' ? T.de : '') : '') + '</a></article>';
+      '<h3 title="' + esc(i.title) + '">' + esc(titre(i)) + '</h3><p>' + esc(sousTitre(i, typos).replace(/^(\d+)-bedroom/, function (m, n) { return n + ' bedroom' + (n > 1 ? 's' : ''); })) + '</p>' + (prixMin ? balisePrix(prixMin, i.kind === 'P' ? T.de : '', promo && promo.was) : '') + '</a></article>';
   }
 
   // ---------- Accueil ----------

@@ -436,7 +436,7 @@
           var name = LANG === 'en' && p.cardTitleEn ? p.cardTitleEn : LANG === 'he' && p.cardTitleHe ? p.cardTitleHe : String(p.title || '').split(' — ')[0];
           if (LANG !== 'fr') name = name.split(/ — |: /)[0];
           var ty = typos.filter(function (t) { return t.projectSlug === slug || t.projectSlug === p._id; }).map(function (t) {
-            return { rooms: t.rooms, price: t.priceFrom, area: t.interiorAreaMin, ext: (t.exteriorAreaMin || 0) > 0, ph: /penthouse/i.test(t.title || '') };
+            return { rooms: t.rooms, price: t.priceFrom, was: +t.priceBefore || 0, area: t.interiorAreaMin, ext: (t.exteriorAreaMin || 0) > 0, ph: /penthouse/i.test(t.title || '') };
           });
           items.push({
             kind: 'P', id: p._id, href: PRE + '/projets/' + encodeURIComponent(slug), pic: p.image || (p.gallery && p.gallery[0] && p.gallery[0].src),

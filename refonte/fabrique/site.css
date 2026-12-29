@@ -90,3 +90,8 @@ html.axn .axp-mbar,html.axn #axs{display:none!important}html.axn body.axp-on{pad
 #axn .garanties>.on{border-color:#e3aaa1;box-shadow:0 14px 34px rgba(159,32,15,.2);transform:translateY(-3px)}
 #axn .garanties>.on svg{background:linear-gradient(135deg,#c93a26,var(--red)) var(--red);color:#fff;transform:rotate(-6deg) scale(1.08);box-shadow:0 8px 18px rgba(159,32,15,.3)}
 @media(prefers-reduced-motion:reduce){#axn .garanties>div,#axn .garanties svg{transition-property:border-color,box-shadow,background-color,color}}
+/* Prévente : prix catalogue barré à côté du prix de prévente */
+#axn .prix s{color:var(--soft);font-size:22px;font-weight:300;white-space:nowrap}
+#axn .prix s+b{color:var(--red)}
+#axn .px s,#axn article s{color:var(--soft);font-size:.85em;white-space:nowrap}
+#axn .px small{color:var(--soft);font-size:14px;display:block}
