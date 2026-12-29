@@ -17,7 +17,7 @@
    "cityLine": "TEL AVIV · CINEMATHEQUE",
    "address": "Near the Cinematheque, Tel Aviv",
    "badge": "36 apartments · 1-bedroom to penthouse · 20/80 payment",
-   "priceFromDisplay": "⁦3 444 000 ₪⁩",
+   "priceFromDisplay": "⁦3 412 500 ₪⁩",
    "priceNote": "Price incl. VAT, no parking for 1 and 2-bedroom apartments",
    "progressDisplay": "Under construction",
    "deliveryDisplay": "Late 2029 (estimate)",
@@ -59,7 +59,7 @@
    "cityLine": "תל אביב · סינמטק",
    "address": "ליד הסינמטק, תל אביב",
    "badge": "36 דירות · מ-2 חדרים ועד פנטהאוז · תשלום 20/80",
-   "priceFromDisplay": "⁦3 444 000 ₪⁩",
+   "priceFromDisplay": "⁦3 412 500 ₪⁩",
    "priceNote": "המחיר כולל מע\"מ, ללא חניה לדירות 2 ו-3 חדרים",
    "progressDisplay": "בבנייה",
    "deliveryDisplay": "סוף 2029 (הערכה)",
@@ -129,7 +129,7 @@
   "tel-aviv-cinematheque-ta37-2p-48": {
    "en": {
     "title": "1-bedroom of 48 m² with window-lined living room",
-    "floorsDisplay": "2nd to 5th floors",
+    "floorsDisplay": "1st to 5th floors",
     "priceType": "From",
     "parking": "Living room with four windows along the whole façade · Dining area and open kitchen · Safe-room bedroom (mamad) with wardrobe · Shower room with toilet · Separate laundry closet · No balcony · No parking",
     "galleryTitles": [
@@ -138,7 +138,7 @@
    },
    "he": {
     "title": "דירת 2 חדרים, 48 מ\"ר עם סלון מוצף חלונות",
-    "floorsDisplay": "קומות 2 עד 5",
+    "floorsDisplay": "קומות 1 עד 5",
     "priceType": "החל מ-",
     "parking": "סלון עם ארבעה חלונות לאורך כל החזית · פינת אוכל ומטבח פתוח · חדר שינה ממ\"ד עם ארון · חדר רחצה עם שירותים · ארון כביסה נפרד · ללא מרפסת · ללא חניה",
     "galleryTitles": [
@@ -149,7 +149,7 @@
   "tel-aviv-cinematheque-ta37-2p-48-balcon": {
    "en": {
     "title": "1-bedroom of 48 m² with balcony",
-    "floorsDisplay": "1st to 4th floors",
+    "floorsDisplay": "1st to 5th floors",
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "parking": "Balcony along the full width of the living room · Dining area and open kitchen · Safe-room bedroom (mamad) with wardrobe · Shower room with toilet · No parking",
@@ -159,7 +159,7 @@
    },
    "he": {
     "title": "דירת 2 חדרים, 48 מ\"ר עם מרפסת",
-    "floorsDisplay": "קומות 1 עד 4",
+    "floorsDisplay": "קומות 1 עד 5",
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "parking": "מרפסת לכל רוחב הסלון · פינת אוכל ומטבח פתוח · חדר שינה ממ\"ד עם ארון · חדר רחצה עם שירותים · ללא חניה",
@@ -171,7 +171,7 @@
   "tel-aviv-cinematheque-ta37-3p-52": {
    "en": {
     "title": "2-bedroom of 52 m²",
-    "floorsDisplay": "3rd to 5th floors",
+    "floorsDisplay": "1st to 5th floors",
     "priceType": "From",
     "parking": "Living room, dining area and open kitchen · Master bedroom with wardrobe · Second bedroom is the safe room (mamad), with desk space · Shower room with toilet · No balcony · No parking",
     "galleryTitles": [
@@ -180,7 +180,7 @@
    },
    "he": {
     "title": "דירת 3 חדרים, 52 מ\"ר",
-    "floorsDisplay": "קומות 3 עד 5",
+    "floorsDisplay": "קומות 1 עד 5",
     "priceType": "החל מ-",
     "parking": "סלון, פינת אוכל ומטבח פתוח · חדר שינה הורים עם ארון · חדר שינה שני ממ\"ד עם פינת עבודה · חדר רחצה עם שירותים · ללא מרפסת · ללא חניה",
     "galleryTitles": [
@@ -191,7 +191,7 @@
   "tel-aviv-cinematheque-ta37-3p-56": {
    "en": {
     "title": "2-bedroom of 56 m² with balcony",
-    "floorsDisplay": "1st to 4th floors",
+    "floorsDisplay": "1st to 5th floors",
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "parking": "Balcony along the full width of the living room · Open kitchen with dining island · Master bedroom is the safe room (mamad), with wardrobe · Second bedroom with desk space · Shower room with toilet · No parking",
@@ -201,7 +201,7 @@
    },
    "he": {
     "title": "דירת 3 חדרים, 56 מ\"ר עם מרפסת",
-    "floorsDisplay": "קומות 1 עד 4",
+    "floorsDisplay": "קומות 1 עד 5",
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "parking": "מרפסת לכל רוחב הסלון · מטבח פתוח עם אי אוכל · חדר שינה הורים ממ\"ד עם ארון · חדר שינה שני עם פינת עבודה · חדר רחצה עם שירותים · ללא חניה",
