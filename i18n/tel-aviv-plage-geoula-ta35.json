@@ -90,7 +90,7 @@
     "floorsDisplay": "1st and 2nd floors",
     "exteriorLabel": "Balcony",
     "priceType": "From",
-    "parking": "Balcony along the full length of the living room, on the sea side according to the developer · Living room, dining area and open corner kitchen · Master bedroom with wardrobe · Second bedroom is the safe room (mamad), about 4 m long · Shower room and separate toilet · Parking: ask us",
+    "parking": "Balcony along the full length of the living room, on the sea side according to the developer · Living room, dining area and open corner kitchen · Master bedroom with wardrobe · Second bedroom is the safe room (mamad), about 4 m long · Shower room and separate toilet · Parking included",
     "galleryTitles": [
      "Living room and balcony of a 2-bedroom apartment, developer's render, not contractual"
     ]
@@ -100,7 +100,7 @@
     "floorsDisplay": "קומות 1 ו-2",
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
-    "parking": "מרפסת לכל אורך הסלון, לכיוון הים לפי היזם · סלון, פינת אוכל ומטבח פינתי פתוח · חדר שינה הורים עם ארון · חדר שינה שני ממ\"ד, באורך כ-4 מ' · חדר רחצה ושירותים נפרדים · חניה: צרו קשר",
+    "parking": "מרפסת לכל אורך הסלון, לכיוון הים לפי היזם · סלון, פינת אוכל ומטבח פינתי פתוח · חדר שינה הורים עם ארון · חדר שינה שני ממ\"ד, באורך כ-4 מ' · חדר רחצה ושירותים נפרדים · כולל חניה",
     "galleryTitles": [
      "סלון ומרפסת בדירת 3 חדרים, הדמיית היזם, להמחשה בלבד"
     ]
@@ -109,7 +109,7 @@
   "tel-aviv-plage-geoula-ta35-duplex-5p-114": {
    "en": {
     "title": "4-bedroom duplex of 114 m² with two balconies",
-    "floorsDisplay": "1st-2nd and 3rd-4th floors",
+    "floorsDisplay": "1st and 2nd floors",
     "exteriorLabel": "Balconies",
     "priceType": "From",
     "parking": "Two levels joined by an internal staircase, a balcony on each level · Upper level: living room, dining area and kitchen about 7 m long, master suite with shower room, guest toilet · Lower level: three bedrooms, including the safe room (mamad), and a shower room · Entrance possible on each level · Parking included",
@@ -120,7 +120,7 @@
    },
    "he": {
     "title": "דופלקס 5 חדרים, 114 מ\"ר עם שתי מרפסות",
-    "floorsDisplay": "קומות 1-2 ו-3-4",
+    "floorsDisplay": "קומות 1 ו-2",
     "exteriorLabel": "מרפסות",
     "priceType": "החל מ-",
     "parking": "שני מפלסים עם מדרגות פנימיות, מרפסת בכל מפלס · מפלס עליון: סלון, פינת אוכל ומטבח באורך כ-7 מ', סוויטת הורים עם חדר רחצה, שירותי אורחים · מפלס תחתון: שלושה חדרי שינה, כולל ממ\"ד, וחדר רחצה · כניסה אפשרית בכל מפלס · כולל חניה",
@@ -134,7 +134,7 @@
    "en": {
     "title": "3-bedroom duplex of 114 m² with garden and sunken courtyard",
     "floorsDisplay": "Garden level and lower level",
-    "exteriorLabel": "Garden and sunken courtyard",
+    "exteriorLabel": "Garden",
     "priceType": "Price",
     "parking": "Garden level of about 58 m²: living room, dining area and kitchen opening onto the private garden, suite with shower room, guest toilet · Lower level of about 56 m²: master suite with shower room, safe-room bedroom (mamad), shower room and laundry room · Sunken courtyard of about 10 m² bringing light to the lower level · Parking included",
     "galleryTitles": [
@@ -145,7 +145,7 @@
    "he": {
     "title": "דופלקס גן 4 חדרים, 114 מ\"ר עם גינה וחצר אנגלית",
     "floorsDisplay": "קומת גן ומפלס תחתון",
-    "exteriorLabel": "גינה וחצר אנגלית",
+    "exteriorLabel": "גינה",
     "priceType": "מחיר",
     "parking": "קומת גן כ-58 מ\"ר: סלון, פינת אוכל ומטבח הפתוחים לגינה הפרטית, סוויטה עם חדר רחצה, שירותי אורחים · מפלס תחתון כ-56 מ\"ר: סוויטת הורים עם חדר רחצה, חדר שינה ממ\"ד, חדר רחצה וחדר שירות · חצר אנגלית כ-10 מ\"ר המכניסה אור למפלס התחתון · כולל חניה",
     "galleryTitles": [
