@@ -85,10 +85,10 @@
     var MO = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
     var L = lang === 'he' ? {
       m: ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
-      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', dev: 'צפי היזם', apr: function (n) { return n + ' חודשים מקבלת ההיתר'; }, env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
+      fin: 'סוף', debut: 'תחילת', mi: 'אמצע', prev: 'צפי', dev: 'צפי', apr: function (n) { return n + ' חודשים מקבלת ההיתר'; }, env: function (n) { return 'כ-' + n + ' שנים'; }, phase: 'שלב'
     } : {
       m: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', dev: "developer's estimate", apr: function (n) { return n + ' months after the permit'; }, env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
+      fin: 'End of', debut: 'Early', mi: 'Mid-', prev: 'estimated', dev: 'estimate', apr: function (n) { return n + ' months after the permit'; }, env: function (n) { return 'about ' + n + ' years'; }, phase: 'phase'
     };
     s = s.replace(/^fin\s+/i, L.fin + ' ').replace(/^d[ée]but\s+/i, L.debut + ' ')
       .replace(/^mi-\s*/i, lang === 'he' ? L.mi + ' ' : L.mi);
