@@ -18,7 +18,7 @@
    "description": "This new-build project in Tel Aviv, in the heart of Florentin, is a 16-storey tower within a complex of about 200 apartments set around a central piazza, with shops and offices on the ground floor. It offers 2- to 4.5-bedroom apartments with balconies. Construction is under way and handover is scheduled for June 2028; payment is 20% on signing, four instalments of 15%, then 20% on handover, or 20/80.",
    "locationText": "Levinsky Market is about 500 m away, Rothschild Boulevard 900 m and the beach 1 km: the restaurants, galleries, cafés and offices of south Tel Aviv are all within walking distance.",
    "neighborhoodText": "Florentin, the lively and creative neighbourhood of south Tel Aviv: workshops, galleries, cafés and nightlife, between Neve Tzedek, Levinsky Market and Jaffa. A neighbourhood in full transformation, where new towers are reshaping the skyline.",
-   "amenities": "• 16-storey tower within a residential complex of about 200 apartments\n• Central piazza for residents' quiet enjoyment, landscaped courtyard and park\n• Upscale entrance lobby, gym, 24/7 security\n• Shops and offices on the ground floor of the complex\n• Safe room (mamad) in every apartment\n• Parking: please ask us\n• Visuals are the developer's computer-generated images, not contractual",
+   "amenities": "• 16-storey tower within a residential complex of about 200 apartments\n• Central piazza for residents' quiet enjoyment, landscaped courtyard and park\n• Upscale entrance lobby, gym, 24/7 security\n• Shops and offices on the ground floor of the complex\n• Safe room (mamad) in every apartment\n• Parking: please ask us\n• Visuals are computer-generated images, not contractual",
    "opinion": "One of the few new high-rise projects in Florentin, within walking distance of Levinsky Market, Rothschild and the beach, with the services of a complex (piazza, gym, security). Points to consider: balconies of 9 to 14 m², prices rising with the floor, and the standard schedule requires 80% of the price before handover (a 20/80 option exists).",
    "g1Title": "Sale Law guarantees",
    "g1Text": "Each of your payments is protected by a Sale Law guarantee.",
@@ -34,19 +34,19 @@
    "pay2Title": "Or 20/80 payment",
    "pay2Text": "20% on signing and 80% on handover of the keys.",
    "galleryTitles": [
-    "The 16-storey tower at dusk (the promise), developer's computer-generated image, not contractual",
-    "The tower and the residential complex from the street, shops on the ground floor, developer's computer-generated image, not contractual",
-    "Aerial night view: the tower in the Florentin neighbourhood, developer's computer-generated image, not contractual",
-    "The tower facing the Tel Aviv skyline at night, developer's computer-generated image, not contractual",
-    "The façade and its balconies, the sea on the horizon, developer's computer-generated image, not contractual",
-    "The central piazza of the complex, developer's computer-generated image, not contractual",
-    "The landscaped park at the foot of the tower, developer's computer-generated image, not contractual",
-    "The landscaped courtyard in the evening, developer's computer-generated image, not contractual",
-    "The landscaped courtyard from above, developer's computer-generated image, not contractual",
-    "The entrance lobby, developer's computer-generated image, not contractual",
-    "The entrance lobby, street side, developer's computer-generated image, not contractual",
-    "The residents' gym, developer's computer-generated image, not contractual",
-    "Balconies of the upper floors, developer's computer-generated image, not contractual"
+    "The 16-storey tower at dusk (the promise), computer-generated image, not contractual",
+    "The tower and the residential complex from the street, shops on the ground floor, computer-generated image, not contractual",
+    "Aerial night view: the tower in the Florentin neighbourhood, computer-generated image, not contractual",
+    "The tower facing the Tel Aviv skyline at night, computer-generated image, not contractual",
+    "The façade and its balconies, the sea on the horizon, computer-generated image, not contractual",
+    "The central piazza of the complex, computer-generated image, not contractual",
+    "The landscaped park at the foot of the tower, computer-generated image, not contractual",
+    "The landscaped courtyard in the evening, computer-generated image, not contractual",
+    "The landscaped courtyard from above, computer-generated image, not contractual",
+    "The entrance lobby, computer-generated image, not contractual",
+    "The entrance lobby, street side, computer-generated image, not contractual",
+    "The residents' gym, computer-generated image, not contractual",
+    "Balconies of the upper floors, computer-generated image, not contractual"
    ],
    "highlights": "Restaurants, galleries and Rothschild Boulevard within walking distance\nLandscaped courtyard and park within the complex\nRound-the-clock security",
    "goodToKnow": "The floor plans of types 1A, 2A and 7A show one extra room, available as a paid option."
@@ -69,7 +69,7 @@
    "description": "פרויקט דירות מקבלן בתל אביב, בלב שכונת פלורנטין: מגדל בן 16 קומות בתוך מתחם של כ-200 דירות סביב פיאצה מרכזית, עם מסחר ומשרדים בקומת הקרקע. בפרויקט דירות 3 עד 5.5 חדרים עם מרפסת. הבנייה בעיצומה והמסירה צפויה ביוני 2028; התשלום: 20% בחתימה, 4 תשלומים של 15% ו-20% במסירה, או 20/80.",
    "locationText": "שוק לוינסקי במרחק כ-500 מ', שדרות רוטשילד 900 מ' והים 1 ק\"מ: המסעדות, הגלריות, בתי הקפה והמשרדים של דרום תל אביב במרחק הליכה.",
    "neighborhoodText": "פלורנטין, השכונה התוססת והיצירתית של דרום תל אביב: סדנאות, גלריות, בתי קפה וחיי לילה, בין נווה צדק, שוק לוינסקי ויפו. שכונה בתנופה, שבה מגדלים חדשים משנים את קו הרקיע.",
-   "amenities": "• מגדל בן 16 קומות בתוך מתחם מגורים של כ-200 דירות\n• פיאצה מרכזית שקטה לדיירים, חצר ופארק מגוננים\n• לובי כניסה מפואר, חדר כושר, אבטחה 24/7\n• מסחר ומשרדים בקומת הקרקע של המתחם\n• ממ\"ד בכל דירה\n• חניה: לפרטים פנו אלינו\n• ההדמיות הן של היזם, להמחשה בלבד",
+   "amenities": "• מגדל בן 16 קומות בתוך מתחם מגורים של כ-200 דירות\n• פיאצה מרכזית שקטה לדיירים, חצר ופארק מגוננים\n• לובי כניסה מפואר, חדר כושר, אבטחה 24/7\n• מסחר ומשרדים בקומת הקרקע של המתחם\n• ממ\"ד בכל דירה\n• חניה: לפרטים פנו אלינו\n• ההדמיות להמחשה בלבד",
    "opinion": "אחד הפרויקטים החדשים הבודדים לגובה בפלורנטין, במרחק הליכה משוק לוינסקי, מרוטשילד ומהים, עם שירותי מתחם (פיאצה, חדר כושר, אבטחה). נקודות לשקול: מרפסות של 9 עד 14 מ\"ר, מחירים שעולים עם הקומה, ולוח התשלומים הרגיל דורש 80% מהמחיר לפני המסירה (קיימת אפשרות 20/80).",
    "g1Title": "ערבויות חוק המכר",
    "g1Text": "כל תשלום שלכם מוגן בבטוחה לפי חוק המכר.",
@@ -85,19 +85,19 @@
    "pay2Title": "או תשלום 20/80",
    "pay2Text": "20% בחתימה ו-80% במסירת המפתח.",
    "galleryTitles": [
-    "המגדל בן 16 הקומות בשעת בין ערביים (ההבטחה), הדמיית היזם, להמחשה בלבד",
-    "המגדל והמתחם מהרחוב, מסחר בקומת הקרקע, הדמיית היזם, להמחשה בלבד",
-    "מבט אווירי לילי: המגדל בשכונת פלורנטין, הדמיית היזם, להמחשה בלבד",
-    "המגדל מול קו הרקיע של תל אביב בלילה, הדמיית היזם, להמחשה בלבד",
-    "החזית והמרפסות, הים באופק, הדמיית היזם, להמחשה בלבד",
-    "הפיאצה המרכזית של המתחם, הדמיית היזם, להמחשה בלבד",
-    "הפארק המגונן למרגלות המגדל, הדמיית היזם, להמחשה בלבד",
-    "החצר המגוננת בערב, הדמיית היזם, להמחשה בלבד",
-    "החצר המגוננת ממבט על, הדמיית היזם, להמחשה בלבד",
-    "לובי הכניסה, הדמיית היזם, להמחשה בלבד",
-    "לובי הכניסה, מצד הרחוב, הדמיית היזם, להמחשה בלבד",
-    "חדר הכושר של הדיירים, הדמיית היזם, להמחשה בלבד",
-    "מרפסות הקומות העליונות, הדמיית היזם, להמחשה בלבד"
+    "המגדל בן 16 הקומות בשעת בין ערביים (ההבטחה), הדמיה, להמחשה בלבד",
+    "המגדל והמתחם מהרחוב, מסחר בקומת הקרקע, הדמיה, להמחשה בלבד",
+    "מבט אווירי לילי: המגדל בשכונת פלורנטין, הדמיה, להמחשה בלבד",
+    "המגדל מול קו הרקיע של תל אביב בלילה, הדמיה, להמחשה בלבד",
+    "החזית והמרפסות, הים באופק, הדמיה, להמחשה בלבד",
+    "הפיאצה המרכזית של המתחם, הדמיה, להמחשה בלבד",
+    "הפארק המגונן למרגלות המגדל, הדמיה, להמחשה בלבד",
+    "החצר המגוננת בערב, הדמיה, להמחשה בלבד",
+    "החצר המגוננת ממבט על, הדמיה, להמחשה בלבד",
+    "לובי הכניסה, הדמיה, להמחשה בלבד",
+    "לובי הכניסה, מצד הרחוב, הדמיה, להמחשה בלבד",
+    "חדר הכושר של הדיירים, הדמיה, להמחשה בלבד",
+    "מרפסות הקומות העליונות, הדמיה, להמחשה בלבד"
    ],
    "highlights": "מסעדות, גלריות ושדרות רוטשילד במרחק הליכה\nחצר מגוננת ופארק בלב המתחם\nאבטחה מסביב לשעון",
    "goodToKnow": "בתוכניות של דגמים 1A, 2A ו-7A מופיע חדר נוסף, בתוספת תשלום."
@@ -112,8 +112,8 @@
     "orientation": "North",
     "parking": "2 balconies of 9 and 5 m² · Living room with open kitchen · Master suite with shower room · Safe-room bedroom (mamad) · Bathroom · Price from, on the 1st floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -123,8 +123,8 @@
     "orientation": "צפון",
     "parking": "2 מרפסות של 9 ו-5 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדר שינה-ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 1 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -136,8 +136,8 @@
     "orientation": "South and east",
     "parking": "9 m² balcony · Living room with open kitchen · Master suite with shower room · Safe-room bedroom (mamad) · Bathroom · Price from, on the 6th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -147,8 +147,8 @@
     "orientation": "דרום ומזרח",
     "parking": "מרפסת של 9 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדר שינה-ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 6 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -160,8 +160,8 @@
     "orientation": "South",
     "parking": "2 balconies of 9 and 5 m² · Living room with open kitchen · Master suite with shower room · Safe-room bedroom (mamad) · Bathroom · Price from, on the 6th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -171,8 +171,8 @@
     "orientation": "דרום",
     "parking": "2 מרפסות של 9 ו-5 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדר שינה-ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 6 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -184,8 +184,8 @@
     "orientation": "West and south",
     "parking": "14 m² balcony · Large living room with open kitchen · Master suite with shower room · Safe-room bedroom (mamad) · Bathroom · The plan shows the 3.5-room version, offered as an option at extra cost · Price from, on the 1st floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -195,8 +195,8 @@
     "orientation": "מערב ודרום",
     "parking": "מרפסת של 14 מ\"ר · סלון גדול עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדר שינה-ממ\"ד · חדר רחצה · התוכנית מציגה את גרסת 3.5 החדרים, אפשרות בתוספת תשלום · המחיר החל מ-, בקומה 1 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -208,8 +208,8 @@
     "orientation": "South and east",
     "parking": "2 balconies of 9 and 5 m² · Living room with open kitchen · Master suite with shower room · 2 bedrooms incl. the safe room (mamad) · Bathroom · Price from, on the 1st floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -219,8 +219,8 @@
     "orientation": "דרום ומזרח",
     "parking": "2 מרפסות של 9 ו-5 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · 2 חדרי שינה כולל ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 1 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -232,8 +232,8 @@
     "orientation": "North and east",
     "parking": "13 m² balcony · Living room with open kitchen · Master suite with shower room · 2 bedrooms incl. the safe room (mamad) · Bathroom · Price from, on the 1st floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -243,8 +243,8 @@
     "orientation": "צפון ומזרח",
     "parking": "מרפסת של 13 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · 2 חדרי שינה כולל ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 1 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -256,8 +256,8 @@
     "orientation": "North and west",
     "parking": "14 m² balcony · Living room with open kitchen · Master suite with shower room · Safe-room bedroom (mamad) · Bathroom · The plan shows the 5-room version, offered as an option at extra cost · Price from, on the 1st floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -267,8 +267,8 @@
     "orientation": "צפון ומערב",
     "parking": "מרפסת של 14 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדר שינה-ממ\"ד · חדר רחצה · התוכנית מציגה את גרסת 5 החדרים, אפשרות בתוספת תשלום · המחיר החל מ-, בקומה 1 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -280,8 +280,8 @@
     "orientation": "North and west",
     "parking": "14 m² balcony · Large living room with open kitchen · Master suite with shower room · 2 bedrooms incl. the safe room (mamad) · Bathroom · Price from, on the 4th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -291,8 +291,8 @@
     "orientation": "צפון ומערב",
     "parking": "מרפסת של 14 מ\"ר · סלון גדול עם מטבח פתוח · יחידת הורים עם חדר רחצה · 2 חדרי שינה כולל ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 4 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -304,8 +304,8 @@
     "orientation": "West and south",
     "parking": "14 m² balcony · Living room with open kitchen · Master suite with shower room · 2 bedrooms incl. the safe room (mamad) · Bathroom · The plan shows the 4.5-room version, offered as an option at extra cost · Price from, on the 6th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -315,8 +315,8 @@
     "orientation": "מערב ודרום",
     "parking": "מרפסת של 14 מ\"ר · סלון עם מטבח פתוח · יחידת הורים עם חדר רחצה · 2 חדרי שינה כולל ממ\"ד · חדר רחצה · התוכנית מציגה את גרסת 4.5 החדרים, אפשרות בתוספת תשלום · המחיר החל מ-, בקומה 6 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -328,8 +328,8 @@
     "orientation": "West and south",
     "parking": "14 m² balcony · Large living room with open kitchen · Master suite with shower room · 2 bedrooms incl. the safe room (mamad) · Bathroom · Price from, on the 10th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -339,8 +339,8 @@
     "orientation": "מערב ודרום",
     "parking": "מרפסת של 14 מ\"ר · סלון גדול עם מטבח פתוח · יחידת הורים עם חדר רחצה · 2 חדרי שינה כולל ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 10 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -352,8 +352,8 @@
     "orientation": "West and south",
     "parking": "14 m² balcony · Large living room with open kitchen · Master suite with shower room · Bedrooms incl. the safe room (mamad) · Bathroom · Price from, on the 14th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -363,8 +363,8 @@
     "orientation": "מערב ודרום",
     "parking": "מרפסת של 14 מ\"ר · סלון גדול עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדרי שינה כולל ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 14 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -376,8 +376,8 @@
     "orientation": "North and east",
     "parking": "13 m² balcony · Large living room with open kitchen · Master suite with shower room · Bedrooms incl. the safe room (mamad) · Bathroom · Price from, on the 12th floor (price rises with the floor)",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's computer-generated image, not contractual",
-     "Balcony of a typical apartment, developer's computer-generated image, not contractual"
+     "Living room of a typical apartment, computer-generated image, not contractual",
+     "Balcony of a typical apartment, computer-generated image, not contractual"
     ]
    },
    "he": {
@@ -387,8 +387,8 @@
     "orientation": "צפון ומזרח",
     "parking": "מרפסת של 13 מ\"ר · סלון גדול עם מטבח פתוח · יחידת הורים עם חדר רחצה · חדרי שינה כולל ממ\"ד · חדר רחצה · המחיר החל מ-, בקומה 12 (המחיר עולה עם הקומה)",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מרפסת של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מרפסת של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   }

@@ -34,15 +34,15 @@
    "pay2Title": "Or 20/30/50 payment",
    "pay2Text": "20% on signing, 30% three months later and 50% on delivery.",
    "galleryTitles": [
-    "The towers facing the park and the sea, developer's rendering (the promise)",
+    "The towers facing the park and the sea, rendering (the promise)",
     "A first-phase tower, photo from December 2026",
-    "The 4 towers along the green alley leading to the sea, developer's rendering",
-    "The towers and the park alley, developer's rendering",
-    "The towers seen from the park, developer's rendering",
-    "The top floors facing the sea, developer's rendering",
-    "The towers at sunset, developer's rendering",
-    "The entrance lobby, developer's rendering",
-    "The entrance lobby on the garden side, developer's rendering"
+    "The 4 towers along the green alley leading to the sea, rendering",
+    "The towers and the park alley, rendering",
+    "The towers seen from the park, rendering",
+    "The top floors facing the sea, rendering",
+    "The towers at sunset, rendering",
+    "The entrance lobby, rendering",
+    "The entrance lobby on the garden side, rendering"
    ],
    "highlights": "A model apartment to visit: judge the finishes before you buy\nGym, club and lounge for residents\nA large park and pond at the foot of the towers"
   },
@@ -80,15 +80,15 @@
    "pay2Title": "או תשלום 20/30/50",
    "pay2Text": "20% בחתימה, 30% שלושה חודשים אחר כך ו-50% במסירה.",
    "galleryTitles": [
-    "המגדלים מול הפארק והים, הדמיית היזם (ההבטחה)",
+    "המגדלים מול הפארק והים, הדמיה (ההבטחה)",
     "מגדל מהשלב הראשון, צילום מדצמבר 2026",
-    "4 המגדלים לאורך השדרה הירוקה המובילה לים, הדמיית היזם",
-    "המגדלים ושדרת הפארק, הדמיית היזם",
-    "המגדלים מהפארק, הדמיית היזם",
-    "הקומות העליונות מול הים, הדמיית היזם",
-    "המגדלים בשקיעה, הדמיית היזם",
-    "לובי הכניסה, הדמיית היזם",
-    "לובי הכניסה מצד הגינה, הדמיית היזם"
+    "4 המגדלים לאורך השדרה הירוקה המובילה לים, הדמיה",
+    "המגדלים ושדרת הפארק, הדמיה",
+    "המגדלים מהפארק, הדמיה",
+    "הקומות העליונות מול הים, הדמיה",
+    "המגדלים בשקיעה, הדמיה",
+    "לובי הכניסה, הדמיה",
+    "לובי הכניסה מצד הגינה, הדמיה"
    ],
    "highlights": "דירה לדוגמה לביקור: רואים את הגמרים לפני שקונים\nחדר כושר, מועדון ולאונג' לדיירים\nפארק גדול ובריכת נוי למרגלות המגדלים"
   }
@@ -101,7 +101,7 @@
     "exteriorLabel": "Balcony",
     "parking": "12 m² covered balcony off the living room · Living and dining area, L-shaped kitchen · Master suite with shower room and wardrobes · 2 more bedrooms incl. the mamad (safe room) · Bathroom with tub · Laundry room · Parking and storage included",
     "galleryTitles": [
-     "Living room of a 3-bedroom, developer's rendering, not contractual"
+     "Living room of a 3-bedroom, rendering, not contractual"
     ]
    },
    "he": {
@@ -110,7 +110,7 @@
     "exteriorLabel": "מרפסת",
     "parking": "מרפסת שמש מקורה 12 מ\"ר מול הסלון · סלון ופינת אוכל, מטבח בצורת L · יחידת הורים עם חדר רחצה וארונות · 2 חדרי שינה נוספים כולל ממ\"ד · חדר אמבטיה · מרפסת שירות · חניה ומחסן כלולים",
     "galleryTitles": [
-     "סלון בדירת 4 חדרים, הדמיית היזם, לא מחייבת"
+     "סלון בדירת 4 חדרים, הדמיה, לא מחייבת"
     ]
    }
   },
@@ -133,7 +133,7 @@
      "4-bedroom model apartment, bathroom, photo from December 2026",
      "4-bedroom model apartment, shower room, photo from December 2026",
      "4-bedroom model apartment, hallway, photo from December 2026",
-     "Living room of a 4-bedroom, developer's rendering, not contractual"
+     "Living room of a 4-bedroom, rendering, not contractual"
     ]
    },
    "he": {
@@ -154,7 +154,7 @@
      "דירה לדוגמה 5 חדרים, חדר אמבטיה, צילום מדצמבר 2026",
      "דירה לדוגמה 5 חדרים, חדר רחצה, צילום מדצמבר 2026",
      "דירה לדוגמה 5 חדרים, מסדרון, צילום מדצמבר 2026",
-     "סלון בדירת 5 חדרים, הדמיית היזם, לא מחייבת"
+     "סלון בדירת 5 חדרים, הדמיה, לא מחייבת"
     ]
    }
   }

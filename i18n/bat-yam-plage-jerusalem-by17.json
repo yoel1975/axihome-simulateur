@@ -35,8 +35,8 @@
       "guaranteesShort": "On every payment\nAbout 40 months\nSet by law\n1 to 7 years, then 3 years",
       "titreLong": "Bat Yam, second line from the sea, under 200 m away: 2 new high-end buildings of 10 and 11 levels, from 2-bedroom flats to penthouses, one parking space per apartment",
       "galleryTitles": [
-        "The 2 buildings, developer's render (the promise)",
-        "The 2 buildings at sunset, developer's render"
+        "The 2 buildings, render (the promise)",
+        "The 2 buildings at sunset, render"
       ],
       "highlights": "Entirely new construction, not a TAMA 38 renovation\nLight rail within walking distance, fast roads to Tel Aviv\nMost of the price paid on delivery"
     },
@@ -75,8 +75,8 @@
       "guaranteesShort": "על כל תשלום\nכ-40 חודשים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
       "titreLong": "בת ים, קו שני לים, פחות מ-200 מ׳ מהים: 2 בניינים חדשים ברמה גבוהה בני 10 ו-11 מפלסים, מ-3 חדרים ועד פנטהאוז, חניה לכל דירה",
       "galleryTitles": [
-        "2 הבניינים, הדמיית היזם (ההבטחה)",
-        "2 הבניינים בשקיעה, הדמיית היזם"
+        "2 הבניינים, הדמיה (ההבטחה)",
+        "2 הבניינים בשקיעה, הדמיה"
       ],
       "highlights": "בנייה חדשה לגמרי, לא חיזוק תמ\"א 38\nהרכבת הקלה במרחק הליכה ויציאה מהירה לתל אביב\nרוב התשלום במסירה"
     }
@@ -88,7 +88,7 @@
         "floorsDisplay": "From the 2nd floor · other floors available",
         "parking": "Building A (10 levels) · Facing north-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -97,7 +97,7 @@
         "floorsDisplay": "החל מקומה 2 · קומות נוספות זמינות",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -108,7 +108,7 @@
         "floorsDisplay": "On the 1st floor",
         "parking": "Building A (10 levels) · Facing south-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -117,7 +117,7 @@
         "floorsDisplay": "בקומה 1",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -128,7 +128,7 @@
         "floorsDisplay": "From the 1st floor · other floors available",
         "parking": "Building A (10 levels) · Facing south-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen, developer's render, not contractual"
+          "Kitchen, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -137,7 +137,7 @@
         "floorsDisplay": "החל מקומה 1 · קומות נוספות זמינות",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: דרום-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח, הדמיית היזם, להמחשה בלבד"
+          "מטבח, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -148,8 +148,8 @@
         "floorsDisplay": "Ground floor with private garden",
         "parking": "Building A (10 levels) · Facing north-west · West façade, sea side · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Private garden, developer's render, not contractual",
-          "Living room opening onto the garden, developer's render, not contractual"
+          "Private garden, render, not contractual",
+          "Living room opening onto the garden, render, not contractual"
         ],
         "exteriorLabel": "Garden"
       },
@@ -158,8 +158,8 @@
         "floorsDisplay": "קומת קרקע עם גינה פרטית",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
-          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+          "גינה פרטית, הדמיה, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "גינה"
       }
@@ -170,8 +170,8 @@
         "floorsDisplay": "Ground floor with private garden",
         "parking": "Building A (10 levels) · Facing south-west · West façade, sea side · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Private garden, developer's render, not contractual",
-          "Living room opening onto the garden, developer's render, not contractual"
+          "Private garden, render, not contractual",
+          "Living room opening onto the garden, render, not contractual"
         ],
         "exteriorLabel": "Garden"
       },
@@ -180,8 +180,8 @@
         "floorsDisplay": "קומת קרקע עם גינה פרטית",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
-          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+          "גינה פרטית, הדמיה, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "גינה"
       }
@@ -192,7 +192,7 @@
         "floorsDisplay": "From the 5th floor · other floors available",
         "parking": "Building B (11 levels) · Facing north-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen, developer's render, not contractual"
+          "Kitchen, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -201,7 +201,7 @@
         "floorsDisplay": "החל מקומה 5 · קומות נוספות זמינות",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח, הדמיית היזם, להמחשה בלבד"
+          "מטבח, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -212,7 +212,7 @@
         "floorsDisplay": "From the 5th floor · other floors available",
         "parking": "Building B (11 levels) · Facing south-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen, developer's render, not contractual"
+          "Kitchen, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -221,7 +221,7 @@
         "floorsDisplay": "החל מקומה 5 · קומות נוספות זמינות",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח, הדמיית היזם, להמחשה בלבד"
+          "מטבח, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -232,7 +232,7 @@
         "floorsDisplay": "From the 1st floor · other floors available",
         "parking": "Building A (10 levels) · Facing north-east · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen, developer's render, not contractual"
+          "Kitchen, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -241,7 +241,7 @@
         "floorsDisplay": "החל מקומה 1 · קומות נוספות זמינות",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון-מזרח · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח, הדמיית היזם, להמחשה בלבד"
+          "מטבח, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -252,7 +252,7 @@
         "floorsDisplay": "On the 4th floor",
         "parking": "Building B (11 levels) · Facing north-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Terrace"
       },
@@ -261,7 +261,7 @@
         "floorsDisplay": "בקומה 4",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -272,7 +272,7 @@
         "floorsDisplay": "On the 4th floor",
         "parking": "Building B (11 levels) · Facing south-east · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Terrace"
       },
@@ -281,7 +281,7 @@
         "floorsDisplay": "בקומה 4",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מזרח · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -292,7 +292,7 @@
         "floorsDisplay": "From the 4th floor · other floors available",
         "parking": "Building B (11 levels) · Facing north-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -301,7 +301,7 @@
         "floorsDisplay": "החל מקומה 4 · קומות נוספות זמינות",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -312,7 +312,7 @@
         "floorsDisplay": "On the 5th floor · other floors available",
         "parking": "Building B (11 levels) · Facing south-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 2 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -321,7 +321,7 @@
         "floorsDisplay": "בקומה 5 · קומות נוספות זמינות",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 2 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -332,7 +332,7 @@
         "floorsDisplay": "On the 1st floor",
         "parking": "Building B (11 levels) · Facing south-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -341,7 +341,7 @@
         "floorsDisplay": "בקומה 1",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -352,7 +352,7 @@
         "floorsDisplay": "On the 1st floor",
         "parking": "Building B (11 levels) · Facing north-west · West façade, sea side (sea view depending on the floor) · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Kitchen and dining area, developer's render, not contractual"
+          "Kitchen and dining area, render, not contractual"
         ],
         "exteriorLabel": "Balcony"
       },
@@ -361,7 +361,7 @@
         "floorsDisplay": "בקומה 1",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים (נוף לים בהתאם לקומה) · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מטבח ופינת אוכל, הדמיית היזם, להמחשה בלבד"
+          "מטבח ופינת אוכל, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -372,8 +372,8 @@
         "floorsDisplay": "Ground floor with private garden",
         "parking": "Building B (11 levels) · Facing north-west · West façade, sea side · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Private garden, developer's render, not contractual",
-          "Living room opening onto the garden, developer's render, not contractual"
+          "Private garden, render, not contractual",
+          "Living room opening onto the garden, render, not contractual"
         ],
         "exteriorLabel": "Garden"
       },
@@ -382,8 +382,8 @@
         "floorsDisplay": "קומת קרקע עם גינה פרטית",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: צפון-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
-          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+          "גינה פרטית, הדמיה, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "גינה"
       }
@@ -394,8 +394,8 @@
         "floorsDisplay": "Ground floor with private garden",
         "parking": "Building B (11 levels) · Facing south-west · West façade, sea side · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Private garden, developer's render, not contractual",
-          "Living room opening onto the garden, developer's render, not contractual"
+          "Private garden, render, not contractual",
+          "Living room opening onto the garden, render, not contractual"
         ],
         "exteriorLabel": "Garden"
       },
@@ -404,8 +404,8 @@
         "floorsDisplay": "קומת קרקע עם גינה פרטית",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום-מערב · חזית מערבית, לכיוון הים · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "גינה פרטית, הדמיית היזם, להמחשה בלבד",
-          "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+          "גינה פרטית, הדמיה, להמחשה בלבד",
+          "סלון הפתוח לגינה, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "גינה"
       }
@@ -416,8 +416,8 @@
         "floorsDisplay": "On the 9th floor",
         "parking": "Building A (10 levels) · Facing north, west and south · Sea view from the west façade · Living room with open kitchen · 3 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Sea-facing terrace, developer's render, not contractual",
-          "Living room, developer's render, not contractual"
+          "Sea-facing terrace, render, not contractual",
+          "Living room, render, not contractual"
         ],
         "exteriorLabel": "Terrace"
       },
@@ -426,8 +426,8 @@
         "floorsDisplay": "בקומה 9",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון, מערב ודרום · נוף לים מהחזית המערבית · סלון עם מטבח פתוח · 3 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מרפסת מול הים, הדמיית היזם, להמחשה בלבד",
-          "סלון, הדמיית היזם, להמחשה בלבד"
+          "מרפסת מול הים, הדמיה, להמחשה בלבד",
+          "סלון, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -438,8 +438,8 @@
         "floorsDisplay": "On the 8th floor",
         "parking": "Building A (10 levels) · Facing north, south and west · Sea view from the west façade · Living room with open kitchen · 4 bedrooms incl. the mamad (safe room) · Master bedroom with en-suite · One underground parking space",
         "galleryTitles": [
-          "Sea-facing terrace, developer's render, not contractual",
-          "Living room with sea view, developer's render, not contractual"
+          "Sea-facing terrace, render, not contractual",
+          "Living room with sea view, render, not contractual"
         ],
         "exteriorLabel": "Terrace"
       },
@@ -448,8 +448,8 @@
         "floorsDisplay": "בקומה 8",
         "parking": "בניין A (10 מפלסים) · כיווני אוויר: צפון, דרום ומערב · נוף לים מהחזית המערבית · סלון עם מטבח פתוח · 4 חדרי שינה כולל ממ\"ד · חדר הורים עם חדר רחצה צמוד · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מרפסת מול הים, הדמיית היזם, להמחשה בלבד",
-          "סלון עם נוף לים, הדמיית היזם, להמחשה בלבד"
+          "מרפסת מול הים, הדמיה, להמחשה בלבד",
+          "סלון עם נוף לים, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסת"
       }
@@ -460,8 +460,8 @@
         "floorsDisplay": "Top floors (9th and 10th)",
         "parking": "Building B (11 levels) · Facing south, west and north · Sea view from the west façade · Duplex: 145 m² main level (living room, kitchen, 4 bedrooms incl. the mamad safe room, 3 bathrooms) with a 73 m² terrace, plus a 24 m² room with an 8 m² terrace on the second level · One underground parking space",
         "galleryTitles": [
-          "Sea-facing terrace, developer's render, not contractual",
-          "Living room with sea view, developer's render, not contractual"
+          "Sea-facing terrace, render, not contractual",
+          "Living room with sea view, render, not contractual"
         ],
         "exteriorLabel": "Terraces"
       },
@@ -470,8 +470,8 @@
         "floorsDisplay": "הקומות העליונות (9 ו-10)",
         "parking": "בניין B (11 מפלסים) · כיווני אוויר: דרום, מערב וצפון · נוף לים מהחזית המערבית · דופלקס: 145 מ\"ר במפלס הראשי (סלון, מטבח, 4 חדרי שינה כולל ממ\"ד, 3 חדרי רחצה) עם מרפסת 73 מ\"ר, וחדר של 24 מ\"ר עם מרפסת 8 מ\"ר במפלס השני · חניה תת-קרקעית אחת",
         "galleryTitles": [
-          "מרפסת מול הים, הדמיית היזם, להמחשה בלבד",
-          "סלון עם נוף לים, הדמיית היזם, להמחשה בלבד"
+          "מרפסת מול הים, הדמיה, להמחשה בלבד",
+          "סלון עם נוף לים, הדמיה, להמחשה בלבד"
         ],
         "exteriorLabel": "מרפסות"
       }

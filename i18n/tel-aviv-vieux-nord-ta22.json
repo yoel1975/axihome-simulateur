@@ -34,10 +34,10 @@
    "pay2Title": "Parking included",
    "pay2Text": "Every apartment is sold with a parking space. All prices shown include VAT.",
    "galleryTitles": [
-    "One of the two buildings, developer's rendering (the promise)",
-    "The second building, garden side, developer's rendering",
-    "Typical apartment: living and dining area, developer's rendering",
-    "Typical apartment: living room and open kitchen, developer's rendering"
+    "One of the two buildings, rendering (the promise)",
+    "The second building, garden side, rendering",
+    "Typical apartment: living and dining area, rendering",
+    "Typical apartment: living room and open kitchen, rendering"
    ],
    "highlights": "A balcony and a safe room in every apartment\nTel Aviv Port, the beach and Dizengoff Street close by\nQuiet street, with a landscaped courtyard"
   },
@@ -75,10 +75,10 @@
    "pay2Title": "חניה כלולה",
    "pay2Text": "כל דירה נמכרת עם מקום חניה. כל המחירים כוללים מע\"מ.",
    "galleryTitles": [
-    "אחד משני הבניינים, הדמיית היזם (ההבטחה)",
-    "הבניין השני מצד הגינה, הדמיית היזם",
-    "דירה טיפוסית: סלון ופינת אוכל, הדמיית היזם",
-    "דירה טיפוסית: סלון ומטבח פתוח, הדמיית היזם"
+    "אחד משני הבניינים, הדמיה (ההבטחה)",
+    "הבניין השני מצד הגינה, הדמיה",
+    "דירה טיפוסית: סלון ופינת אוכל, הדמיה",
+    "דירה טיפוסית: סלון ומטבח פתוח, הדמיה"
    ],
    "highlights": "מרפסת וממ\"ד בכל דירה\nנמל תל אביב, הים ורחוב דיזנגוף ממש קרוב\nרחוב שקט וחצר מגוננת"
   }

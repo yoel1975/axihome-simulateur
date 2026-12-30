@@ -35,11 +35,11 @@
    "guaranteesShort": "On every payment\nAbout 18 months\nSet by law\n1 to 7 years, then 3 years",
    "titreLong": "Bat Yam, Ramat HaNassi neighborhood — new 25-floor tower under construction, 3- and 4-bedroom apartments, delivery in about 18 months, 15/85 payment with no indexation",
    "galleryTitles": [
-    "The tower and its retail base, developer's render (the promise)",
+    "The tower and its retail base, render (the promise)",
     "The site in November 2026: the tower's structure is rising (photo published by the developer)",
-    "The tower at dusk, developer's render",
-    "The foot of the tower and the shops, developer's render",
-    "The street façade, developer's render"
+    "The tower at dusk, render",
+    "The foot of the tower and the shops, render",
+    "The street façade, render"
    ],
    "highlights": "Most of the price paid on handover, with no indexation\nMore affordable than our projects near the sea\nOpen views from the upper floors",
    "goodToKnow": "The neighbourhood is far from the beach."
@@ -79,11 +79,11 @@
    "guaranteesShort": "על כל תשלום\nכ-18 חודשים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "titreLong": "בת ים, שכונת רמת הנשיא — מגדל חדש בן 25 קומות בבנייה, דירות 4 ו-5 חדרים, מסירה בעוד כ-18 חודשים, תשלום 15/85 ללא הצמדה",
    "galleryTitles": [
-    "המגדל וקומת המסחר, הדמיית היזם (ההבטחה)",
+    "המגדל וקומת המסחר, הדמיה (ההבטחה)",
     "האתר בנובמבר 2026: שלד המגדל עולה (תמונה שפרסם היזם)",
-    "המגדל בשעת דמדומים, הדמיית היזם",
-    "בסיס המגדל והחנויות, הדמיית היזם",
-    "החזית לרחוב, הדמיית היזם"
+    "המגדל בשעת דמדומים, הדמיה",
+    "בסיס המגדל והחנויות, הדמיה",
+    "החזית לרחוב, הדמיה"
    ],
    "highlights": "רוב התשלום במסירת המפתח, ללא הצמדה למדד\nמחירים נוחים יותר מהפרויקטים שלנו ליד הים\nנוף פתוח בקומות הגבוהות",
    "goodToKnow": "השכונה רחוקה מהים."
@@ -114,7 +114,7 @@
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "galleryTitles": [
-     "Living room, developer's render, not contractual"
+     "Living room, render, not contractual"
     ]
    },
    "he": {
@@ -124,7 +124,7 @@
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "סלון, הדמיית היזם, להמחשה בלבד"
+     "סלון, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -152,7 +152,7 @@
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "galleryTitles": [
-     "Living room, developer's render, not contractual"
+     "Living room, render, not contractual"
     ]
    },
    "he": {
@@ -162,7 +162,7 @@
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "סלון, הדמיית היזם, להמחשה בלבד"
+     "סלון, הדמיה, להמחשה בלבד"
     ]
    }
   }

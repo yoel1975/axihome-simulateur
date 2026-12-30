@@ -36,8 +36,8 @@
    "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of warranty.",
    "guaranteesShort": "Sale Law\nAbout 18 months\nSet by law\n1 to 7 years, then 3 years",
    "galleryTitles": [
-    "The building from the street, developer's render (the promise)",
-    "The building at an angle, developer's render"
+    "The building from the street, render (the promise)",
+    "The building at an angle, render"
    ]
   },
   "he": {
@@ -76,8 +76,8 @@
    "g4Text": "החוק מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
    "guaranteesShort": "חוק המכר\nכ-18 חודשים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "galleryTitles": [
-    "הבניין מהרחוב, הדמיית היזם (ההבטחה)",
-    "הבניין בזווית, הדמיית היזם"
+    "הבניין מהרחוב, הדמיה (ההבטחה)",
+    "הבניין בזווית, הדמיה"
    ]
   }
  },
@@ -89,8 +89,8 @@
     "priceType": "Price",
     "parking": "North and west facing, rear side · Living room with open kitchen of about 3.85 × 4.70 m, large window to the west · Safe-room bedroom (mamad) of about 2.70 × 4.25 m with wardrobe · Shower room · Laundry niche · No balcony, no parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Living room and kitchen of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Living room and kitchen of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -99,8 +99,8 @@
     "priceType": "מחיר",
     "parking": "כיוונים צפון ומערב, עורפית · סלון עם מטבח פתוח, כ-3.85 × 4.70 מ', חלון גדול למערב · חדר שינה ממ\"ד, כ-2.70 × 4.25 מ', עם ארון · חדר רחצה עם מקלחון · נישת כביסה · ללא מרפסת וללא חניה",
     "galleryTitles": [
-     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "סלון ומטבח בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה טיפוסית, הדמיה, להמחשה בלבד",
+     "סלון ומטבח בדירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -111,8 +111,8 @@
     "priceType": "Price",
     "parking": "South and west facing, rear side · Living room, dining area and open kitchen about 7 m long, large window to the west · Master bedroom of about 2.90 × 3.80 m · Safe-room bedroom (mamad) of about 3 × 3.70 m · Shower room with washing-machine space · No balcony, no parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Living room and kitchen of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Living room and kitchen of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -121,8 +121,8 @@
     "priceType": "מחיר",
     "parking": "כיוונים דרום ומערב, עורפית · סלון, פינת אוכל ומטבח פתוח באורך כ-7 מ', חלון גדול למערב · חדר שינה הורים, כ-2.90 × 3.80 מ' · חדר שינה ממ\"ד, כ-3 × 3.70 מ' · חדר רחצה עם מקום למכונת כביסה · ללא מרפסת וללא חניה",
     "galleryTitles": [
-     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "סלון ומטבח בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה טיפוסית, הדמיה, להמחשה בלבד",
+     "סלון ומטבח בדירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -133,8 +133,8 @@
     "priceType": "From",
     "parking": "South and east facing, street side · Living room, dining area and open kitchen about 7 m long, large window to the east · Master bedroom of about 2.95 × 3.80 m · Safe-room bedroom (mamad) of about 2.95 × 3.60 m · Shower room with washing-machine space · No balcony, no parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Living room and kitchen of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Living room and kitchen of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -143,8 +143,8 @@
     "priceType": "החל מ-",
     "parking": "כיוונים דרום ומזרח, חזיתית · סלון, פינת אוכל ומטבח פתוח באורך כ-7 מ', חלון גדול למזרח · חדר שינה הורים, כ-2.95 × 3.80 מ' · חדר שינה ממ\"ד, כ-2.95 × 3.60 מ' · חדר רחצה עם מקום למכונת כביסה · ללא מרפסת וללא חניה",
     "galleryTitles": [
-     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "סלון ומטבח בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה טיפוסית, הדמיה, להמחשה בלבד",
+     "סלון ומטבח בדירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -156,8 +156,8 @@
     "priceType": "Price",
     "parking": "Three aspects: east, north and west · Terrace of about 13 m² across the full width of the living room, facing east · Living room with island kitchen of about 5.55 × 5.95 m · Master suite of about 3.05 × 5 m with shower room · Safe-room bedroom (mamad) of about 2.90 × 3 m · Bathroom with bathtub · Laundry niche · No parking",
     "galleryTitles": [
-     "Penthouse living room, developer's render, not contractual",
-     "Penthouse island kitchen and dining area, developer's render, not contractual"
+     "Penthouse living room, render, not contractual",
+     "Penthouse island kitchen and dining area, render, not contractual"
     ]
    },
    "he": {
@@ -167,8 +167,8 @@
     "priceType": "מחיר",
     "parking": "שלושה כיוונים: מזרח, צפון ומערב · מרפסת כ-13 מ\"ר לכל רוחב הסלון, למזרח · סלון עם מטבח ואי, כ-5.55 × 5.95 מ' · סוויטת הורים, כ-3.05 × 5 מ', עם חדר רחצה · חדר שינה ממ\"ד, כ-2.90 × 3 מ' · חדר אמבטיה · נישת כביסה · ללא חניה",
     "galleryTitles": [
-     "סלון הפנטהאוז, הדמיית היזם, להמחשה בלבד",
-     "מטבח עם אי ופינת אוכל בפנטהאוז, הדמיית היזם, להמחשה בלבד"
+     "סלון הפנטהאוז, הדמיה, להמחשה בלבד",
+     "מטבח עם אי ופינת אוכל בפנטהאוז, הדמיה, להמחשה בלבד"
     ]
    }
   }

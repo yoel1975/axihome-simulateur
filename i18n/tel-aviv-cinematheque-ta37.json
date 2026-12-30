@@ -36,10 +36,10 @@
    "guaranteesShort": "Sale Law\nAugust 2029 (estimate)\nSet by law\n1 to 7 years, then 3 years",
    "highlights": "Rothschild, Sarona and the light rail on foot\n20/80 payment: 80% on delivery\nLarge common area with workstations",
    "galleryTitles": [
-    "The building by day, developer's render (the promise)",
-    "The building in the evening, developer's render",
-    "The shop at the foot of the building, developer's render",
-    "The lobby and common area, developer's render"
+    "The building by day, render (the promise)",
+    "The building in the evening, render",
+    "The shop at the foot of the building, render",
+    "The lobby and common area, render"
    ]
   },
   "he": {
@@ -78,10 +78,10 @@
    "guaranteesShort": "חוק המכר\nאוגוסט 2029 (הערכה)\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "highlights": "רוטשילד, שרונה והרכבת הקלה במרחק הליכה\nתשלום 20/80: 80% במסירה\nמרחב משותף גדול עם עמדות עבודה",
    "galleryTitles": [
-    "הבניין ביום, הדמיית היזם (ההבטחה)",
-    "הבניין בערב, הדמיית היזם",
-    "המסחר בקומת הקרקע, הדמיית היזם",
-    "הלובי והמרחב המשותף, הדמיית היזם"
+    "הבניין ביום, הדמיה (ההבטחה)",
+    "הבניין בערב, הדמיה",
+    "המסחר בקומת הקרקע, הדמיה",
+    "הלובי והמרחב המשותף, הדמיה"
    ]
   }
  },
@@ -93,7 +93,7 @@
     "priceType": "From",
     "parking": "Living room more than 5 m wide, dining area and open kitchen · Safe-room bedroom (mamad) with wardrobe · Shower room with toilet · Washing machine space · No balcony · No parking",
     "galleryTitles": [
-     "Living room and kitchen of an apartment without balcony, developer's render, not contractual"
+     "Living room and kitchen of an apartment without balcony, render, not contractual"
     ]
    },
    "he": {
@@ -102,7 +102,7 @@
     "priceType": "החל מ-",
     "parking": "סלון ברוחב של יותר מ-5 מ', פינת אוכל ומטבח פתוח · חדר שינה ממ\"ד עם ארון · חדר רחצה עם שירותים · מקום למכונת כביסה · ללא מרפסת · ללא חניה",
     "galleryTitles": [
-     "סלון ומטבח בדירה ללא מרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון ומטבח בדירה ללא מרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -113,7 +113,7 @@
     "priceType": "From",
     "parking": "Living room, dining area and L-shaped kitchen more than 7 m long · Safe-room bedroom (mamad) with wardrobe · Shower room with toilet and washing machine space · No balcony · No parking",
     "galleryTitles": [
-     "Living room and kitchen of an apartment without balcony, developer's render, not contractual"
+     "Living room and kitchen of an apartment without balcony, render, not contractual"
     ]
    },
    "he": {
@@ -122,7 +122,7 @@
     "priceType": "החל מ-",
     "parking": "סלון, פינת אוכל ומטבח בצורת ר לאורך של יותר מ-7 מ' · חדר שינה ממ\"ד עם ארון · חדר רחצה עם שירותים ומקום למכונת כביסה · ללא מרפסת · ללא חניה",
     "galleryTitles": [
-     "סלון ומטבח בדירה ללא מרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון ומטבח בדירה ללא מרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -133,7 +133,7 @@
     "priceType": "From",
     "parking": "Living room with four windows along the whole façade · Dining area and open kitchen · Safe-room bedroom (mamad) with wardrobe · Shower room with toilet · Separate laundry closet · No balcony · No parking",
     "galleryTitles": [
-     "Living room and kitchen of an apartment without balcony, developer's render, not contractual"
+     "Living room and kitchen of an apartment without balcony, render, not contractual"
     ]
    },
    "he": {
@@ -142,7 +142,7 @@
     "priceType": "החל מ-",
     "parking": "סלון עם ארבעה חלונות לאורך כל החזית · פינת אוכל ומטבח פתוח · חדר שינה ממ\"ד עם ארון · חדר רחצה עם שירותים · ארון כביסה נפרד · ללא מרפסת · ללא חניה",
     "galleryTitles": [
-     "סלון ומטבח בדירה ללא מרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון ומטבח בדירה ללא מרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -154,7 +154,7 @@
     "priceType": "From",
     "parking": "Balcony along the full width of the living room · Dining area and open kitchen · Safe-room bedroom (mamad) with wardrobe · Shower room with toilet · No parking",
     "galleryTitles": [
-     "Living room opening onto the balcony, developer's render, not contractual"
+     "Living room opening onto the balcony, render, not contractual"
     ]
    },
    "he": {
@@ -164,7 +164,7 @@
     "priceType": "החל מ-",
     "parking": "מרפסת לכל רוחב הסלון · פינת אוכל ומטבח פתוח · חדר שינה ממ\"ד עם ארון · חדר רחצה עם שירותים · ללא חניה",
     "galleryTitles": [
-     "סלון הפתוח למרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון הפתוח למרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -175,7 +175,7 @@
     "priceType": "From",
     "parking": "Living room, dining area and open kitchen · Master bedroom with wardrobe · Second bedroom is the safe room (mamad), with desk space · Shower room with toilet · No balcony · No parking",
     "galleryTitles": [
-     "Living room and kitchen of an apartment without balcony, developer's render, not contractual"
+     "Living room and kitchen of an apartment without balcony, render, not contractual"
     ]
    },
    "he": {
@@ -184,7 +184,7 @@
     "priceType": "החל מ-",
     "parking": "סלון, פינת אוכל ומטבח פתוח · חדר שינה הורים עם ארון · חדר שינה שני ממ\"ד עם פינת עבודה · חדר רחצה עם שירותים · ללא מרפסת · ללא חניה",
     "galleryTitles": [
-     "סלון ומטבח בדירה ללא מרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון ומטבח בדירה ללא מרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -196,7 +196,7 @@
     "priceType": "From",
     "parking": "Balcony along the full width of the living room · Open kitchen with dining island · Master bedroom is the safe room (mamad), with wardrobe · Second bedroom with desk space · Shower room with toilet · No parking",
     "galleryTitles": [
-     "Living room opening onto the balcony, developer's render, not contractual"
+     "Living room opening onto the balcony, render, not contractual"
     ]
    },
    "he": {
@@ -206,7 +206,7 @@
     "priceType": "החל מ-",
     "parking": "מרפסת לכל רוחב הסלון · מטבח פתוח עם אי אוכל · חדר שינה הורים ממ\"ד עם ארון · חדר שינה שני עם פינת עבודה · חדר רחצה עם שירותים · ללא חניה",
     "galleryTitles": [
-     "סלון הפתוח למרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון הפתוח למרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -218,7 +218,7 @@
     "priceType": "From",
     "parking": "Corner living room opening onto the balcony · Kitchen with island and separate dining area · Master bedroom with wardrobe · Second bedroom is the safe room (mamad), with desk space · Large shower room with toilet and washing machine space · No parking",
     "galleryTitles": [
-     "Corner living room with balcony, developer's render, not contractual"
+     "Corner living room with balcony, render, not contractual"
     ]
    },
    "he": {
@@ -228,7 +228,7 @@
     "priceType": "החל מ-",
     "parking": "סלון פינתי הפתוח למרפסת · מטבח עם אי ופינת אוכל נפרדת · חדר שינה הורים עם ארון · חדר שינה שני ממ\"ד עם פינת עבודה · חדר רחצה גדול עם שירותים ומקום למכונת כביסה · ללא חניה",
     "galleryTitles": [
-     "סלון פינתי עם מרפסת, הדמיית היזם, להמחשה בלבד"
+     "סלון פינתי עם מרפסת, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -240,7 +240,7 @@
     "priceType": "Price",
     "parking": "Garden level of about 69 m²: living room, dining area and kitchen with island opening onto the private garden of about 83 m², safe-room bedroom (mamad), shower room · Lower level of about 71 m²: large family room, bedroom, shower room, gym corner · Balcony of about 10 m² on the lower level, serving as a light well · Parking included",
     "galleryTitles": [
-     "Living room opening onto the garden, developer's render, not contractual"
+     "Living room opening onto the garden, render, not contractual"
     ]
    },
    "he": {
@@ -250,7 +250,7 @@
     "priceType": "מחיר",
     "parking": "קומת גן כ-69 מ\"ר: סלון, פינת אוכל ומטבח עם אי הפתוחים לגינה פרטית של כ-83 מ\"ר, חדר שינה ממ\"ד, חדר רחצה · מפלס תחתון כ-71 מ\"ר: חדר משפחה גדול, חדר שינה, חדר רחצה ופינת כושר · מרפסת כ-10 מ\"ר במפלס התחתון המשמשת פיר אור · כולל חניה",
     "galleryTitles": [
-     "סלון הפתוח לגינה, הדמיית היזם, להמחשה בלבד"
+     "סלון הפתוח לגינה, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -262,11 +262,11 @@
     "priceType": "Price",
     "parking": "Main level of about 150 m² surrounded by terraces with private pool: large living room, dining room and kitchen with island, three bedrooms including a master suite with dressing room · Lower level of about 60 m²: family room, safe-room bedroom (mamad), shower room, separate entrance · 2 parking spaces included",
     "galleryTitles": [
-     "The terrace and pool, developer's render, not contractual",
-     "The living room facing the pool, developer's render, not contractual",
-     "The living and dining room, developer's render, not contractual",
-     "The master suite, developer's render, not contractual",
-     "The penthouse and its terraces, developer's render, not contractual"
+     "The terrace and pool, render, not contractual",
+     "The living room facing the pool, render, not contractual",
+     "The living and dining room, render, not contractual",
+     "The master suite, render, not contractual",
+     "The penthouse and its terraces, render, not contractual"
     ]
    },
    "he": {
@@ -276,11 +276,11 @@
     "priceType": "מחיר",
     "parking": "מפלס עיקרי כ-150 מ\"ר מוקף מרפסות עם בריכה פרטית: סלון גדול, פינת אוכל ומטבח עם אי, שלושה חדרי שינה כולל סוויטת הורים עם חדר ארונות · מפלס תחתון כ-60 מ\"ר: חדר משפחה, חדר שינה ממ\"ד, חדר רחצה וכניסה נפרדת · כולל 2 חניות",
     "galleryTitles": [
-     "המרפסת והבריכה, הדמיית היזם, להמחשה בלבד",
-     "הסלון מול הבריכה, הדמיית היזם, להמחשה בלבד",
-     "הסלון ופינת האוכל, הדמיית היזם, להמחשה בלבד",
-     "סוויטת ההורים, הדמיית היזם, להמחשה בלבד",
-     "הפנטהאוז והמרפסות, הדמיית היזם, להמחשה בלבד"
+     "המרפסת והבריכה, הדמיה, להמחשה בלבד",
+     "הסלון מול הבריכה, הדמיה, להמחשה בלבד",
+     "הסלון ופינת האוכל, הדמיה, להמחשה בלבד",
+     "סוויטת ההורים, הדמיה, להמחשה בלבד",
+     "הפנטהאוז והמרפסות, הדמיה, להמחשה בלבד"
     ]
    }
   }

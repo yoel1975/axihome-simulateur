@@ -35,12 +35,12 @@
    "guaranteesShort": "On every payment\nAbout 3 years\nSet by law\n1 to 7 years, then 3 years",
    "titreLong": "Central Bat Yam, HaNassi neighborhood, by HaNassi park — 4 new 9-floor buildings, 1- and 3-bedroom apartments with parking and central air conditioning",
    "galleryTitles": [
-    "The 4 buildings by the park, developer's render (the promise)",
-    "The buildings in the evening, developer's render",
-    "Aerial view of the 4 buildings towards Tel Aviv, developer's render",
-    "Façades and balconies, developer's render",
-    "Building entrance on the garden side, developer's render",
-    "The park at the foot of the buildings, developer's render"
+    "The 4 buildings by the park, render (the promise)",
+    "The buildings in the evening, render",
+    "Aerial view of the 4 buildings towards Tel Aviv, render",
+    "Façades and balconies, render",
+    "Building entrance on the garden side, render",
+    "The park at the foot of the buildings, render"
    ],
    "highlights": "Light rail, train station and mall within walking distance\nLarge balconies and shared gardens\nHalf of the price paid only on delivery",
    "goodToKnow": "The neighbourhood is further from the beach than our other Bat Yam projects."
@@ -80,12 +80,12 @@
    "guaranteesShort": "על כל תשלום\nכ-3 שנים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "titreLong": "מרכז בת ים, שכונת הנשיא, ליד פארק הנשיא — 4 בניינים חדשים בני 9 קומות, דירות 2 ו-4 חדרים עם חניה ומיזוג מרכזי",
    "galleryTitles": [
-    "4 הבניינים ליד הפארק, הדמיית היזם (ההבטחה)",
-    "הבניינים בערב, הדמיית היזם",
-    "מבט אווירי על 4 הבניינים לכיוון תל אביב, הדמיית היזם",
-    "החזיתות והמרפסות, הדמיית היזם",
-    "הכניסה לבניינים מצד הגינה, הדמיית היזם",
-    "הפארק למרגלות הבניינים, הדמיית היזם"
+    "4 הבניינים ליד הפארק, הדמיה (ההבטחה)",
+    "הבניינים בערב, הדמיה",
+    "מבט אווירי על 4 הבניינים לכיוון תל אביב, הדמיה",
+    "החזיתות והמרפסות, הדמיה",
+    "הכניסה לבניינים מצד הגינה, הדמיה",
+    "הפארק למרגלות הבניינים, הדמיה"
    ],
    "highlights": "הרכבת הקלה, תחנת הרכבת והקניון במרחק הליכה\nמרפסות גדולות וגינות משותפות\nחצי מהמחיר משלמים רק במסירה",
    "goodToKnow": "השכונה רחוקה יותר מהים מהפרויקטים האחרים שלנו בבת ים."
@@ -116,7 +116,7 @@
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "galleryTitles": [
-     "Living room, developer's render, not contractual"
+     "Living room, render, not contractual"
     ]
    },
    "he": {
@@ -126,7 +126,7 @@
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "סלון, הדמיית היזם, להמחשה בלבד"
+     "סלון, הדמיה, להמחשה בלבד"
     ]
    }
   }

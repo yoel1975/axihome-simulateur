@@ -36,9 +36,9 @@
    "g2Text": "In about 3 years, at the end of 2029 (estimate).",
    "guaranteesShort": "Sale Law\nAbout 3 years\nSet by law\n1 to 7 years, then 3 years",
    "galleryTitles": [
-    "The project's buildings, developer's render (the promise)",
-    "One of the project's buildings from the street, developer's render",
-    "Rear of one of the project's buildings, developer's render"
+    "The project's buildings, render (the promise)",
+    "One of the project's buildings from the street, render",
+    "Rear of one of the project's buildings, render"
    ]
   },
   "he": {
@@ -77,9 +77,9 @@
    "g2Text": "בעוד כ-3 שנים, בסוף 2029 (הערכה).",
    "guaranteesShort": "חוק המכר\nכ-3 שנים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "galleryTitles": [
-    "בנייני הפרויקט, הדמיית היזם (ההבטחה)",
-    "אחד מבנייני הפרויקט מהרחוב, הדמיית היזם",
-    "העורף של אחד מבנייני הפרויקט, הדמיית היזם"
+    "בנייני הפרויקט, הדמיה (ההבטחה)",
+    "אחד מבנייני הפרויקט מהרחוב, הדמיה",
+    "העורף של אחד מבנייני הפרויקט, הדמיה"
    ]
   }
  },
@@ -92,8 +92,8 @@
     "priceType": "From",
     "parking": "North and east facing · Balcony of about 6 m² to the east, off the living room · Living room, dining area and open kitchen · Master suite with shower room and wardrobe · Safe-room bedroom (mamad) of about 4.55 × 2.80 m · Bathroom with bathtub · Laundry area · Underground parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Kitchen and dining area of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Kitchen and dining area of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -103,8 +103,8 @@
     "priceType": "החל מ-",
     "parking": "כיוונים צפון ומזרח · מרפסת כ-6 מ\"ר למזרח, מהסלון · סלון, פינת אוכל ומטבח פתוח · סוויטת הורים עם חדר רחצה וארון · חדר שינה ממ\"ד, כ-4.55 × 2.80 מ' · חדר אמבטיה · מסתור כביסה · חניה תת-קרקעית",
     "galleryTitles": [
-     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מטבח ופינת אוכל בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -116,8 +116,8 @@
     "priceType": "From",
     "parking": "Three aspects: east, south and west · Balcony of about 2.40 × 6.40 m to the west, across the full width of the living room · Living room with dining area and open kitchen about 7 m long · Master suite with shower room · Three more bedrooms, including the safe room (mamad) · Bathroom with bathtub · Laundry area · Underground parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Kitchen and dining area of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Kitchen and dining area of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -127,8 +127,8 @@
     "priceType": "החל מ-",
     "parking": "שלושה כיוונים: מזרח, דרום ומערב · מרפסת כ-2.40 × 6.40 מ' למערב, לכל רוחב הסלון · סלון עם פינת אוכל ומטבח פתוח באורך כ-7 מ' · סוויטת הורים עם חדר רחצה · שלושה חדרי שינה נוספים, כולל ממ\"ד · חדר אמבטיה · מסתור כביסה · חניה תת-קרקעית",
     "galleryTitles": [
-     "סלון בדירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "מטבח ופינת אוכל בדירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה טיפוסית, הדמיה, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -140,8 +140,8 @@
     "priceType": "Price",
     "parking": "Three aspects: east, south and west · Balcony about 6.40 m wide to the west, across the full width of the living room · Living room with dining area and open kitchen · Master suite with shower room · Three more bedrooms, including the safe room (mamad) · Bathroom with bathtub and guest toilet · Laundry area · Underground parking",
     "galleryTitles": [
-     "Living room of a 5th-floor apartment, developer's render, not contractual",
-     "Kitchen and dining area of a 5th-floor apartment, developer's render, not contractual"
+     "Living room of a 5th-floor apartment, render, not contractual",
+     "Kitchen and dining area of a 5th-floor apartment, render, not contractual"
     ]
    },
    "he": {
@@ -151,8 +151,8 @@
     "priceType": "מחיר",
     "parking": "שלושה כיוונים: מזרח, דרום ומערב · מרפסת ברוחב כ-6.40 מ' למערב, לכל רוחב הסלון · סלון עם פינת אוכל ומטבח פתוח · סוויטת הורים עם חדר רחצה · שלושה חדרי שינה נוספים, כולל ממ\"ד · חדר אמבטיה ושירותי אורחים · מסתור כביסה · חניה תת-קרקעית",
     "galleryTitles": [
-     "סלון בדירה בקומה 5, הדמיית היזם, להמחשה בלבד",
-     "מטבח ופינת אוכל בדירה בקומה 5, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה בקומה 5, הדמיה, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה בקומה 5, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -164,8 +164,8 @@
     "priceType": "Price",
     "parking": "Three aspects: east, north and west · Balcony of about 12 m² to the west off the living room and balcony of about 6 m² to the east for the master suite · Living room, dining area and island kitchen about 10 m long · Three bedrooms with a private or adjoining shower room, including the master suite · Safe-room bedroom (mamad) · Four bathrooms in total · Laundry area · Underground parking",
     "galleryTitles": [
-     "Living room of a 5th-floor apartment, developer's render, not contractual",
-     "Kitchen and dining area of a 5th-floor apartment, developer's render, not contractual"
+     "Living room of a 5th-floor apartment, render, not contractual",
+     "Kitchen and dining area of a 5th-floor apartment, render, not contractual"
     ]
    },
    "he": {
@@ -175,8 +175,8 @@
     "priceType": "מחיר",
     "parking": "שלושה כיוונים: מזרח, צפון ומערב · מרפסת כ-12 מ\"ר למערב מהסלון ומרפסת כ-6 מ\"ר למזרח לסוויטת ההורים · סלון, פינת אוכל ומטבח עם אי באורך כ-10 מ' · שלושה חדרי שינה עם חדר רחצה פרטי או צמוד, כולל סוויטת ההורים · חדר שינה ממ\"ד · ארבעה חדרי רחצה בסך הכול · מסתור כביסה · חניה תת-קרקעית",
     "galleryTitles": [
-     "סלון בדירה בקומה 5, הדמיית היזם, להמחשה בלבד",
-     "מטבח ופינת אוכל בדירה בקומה 5, הדמיית היזם, להמחשה בלבד"
+     "סלון בדירה בקומה 5, הדמיה, להמחשה בלבד",
+     "מטבח ופינת אוכל בדירה בקומה 5, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -188,8 +188,8 @@
     "priceType": "Price",
     "parking": "Four aspects, the only home on its floor · Two terraces on the living level, about 64 m² to the west and 48 m² to the east, each with an outdoor kitchen area · Roof terrace of about 86 m² via an internal staircase · Large dual-aspect living room with island kitchen · Master suite with dressing room and shower room · Second suite with shower room · Safe-room bedroom (mamad) · Bathroom and guest toilet · Underground parking",
     "galleryTitles": [
-     "Penthouse living room, developer's render, not contractual",
-     "Penthouse island kitchen, developer's render, not contractual"
+     "Penthouse living room, render, not contractual",
+     "Penthouse island kitchen, render, not contractual"
     ]
    },
    "he": {
@@ -199,8 +199,8 @@
     "priceType": "מחיר",
     "parking": "ארבעה כיוונים, דירה יחידה בקומה · שתי מרפסות במפלס הסלון, כ-64 מ\"ר למערב וכ-48 מ\"ר למזרח, בכל אחת מקום למטבח חוץ · מרפסת גג כ-86 מ\"ר בעלייה במדרגות פנימיות · סלון גדול ומפולש עם מטבח ואי · סוויטת הורים עם חדר ארונות וחדר רחצה · סוויטה שנייה עם חדר רחצה · חדר שינה ממ\"ד · חדר אמבטיה ושירותי אורחים · חניה תת-קרקעית",
     "galleryTitles": [
-     "סלון הפנטהאוז, הדמיית היזם, להמחשה בלבד",
-     "מטבח עם אי בפנטהאוז, הדמיית היזם, להמחשה בלבד"
+     "סלון הפנטהאוז, הדמיה, להמחשה בלבד",
+     "מטבח עם אי בפנטהאוז, הדמיה, להמחשה בלבד"
     ]
    }
   }
