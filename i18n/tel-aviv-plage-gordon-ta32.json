@@ -36,13 +36,13 @@
    "guaranteesShort": "Sale Law\nDelivery expected December 2029\nSet by law\n1 to 7 years, then 3 years",
    "highlights": "Gordon Beach, marina and Dizengoff on foot\nApartments delivered furnished and equipped\nYoga, gym, laundry, surfboard and bike storage",
    "galleryTitles": [
-    "The building from the street in the evening, developer's render (the promise)",
-    "The marina and the sea seen from the neighbourhood, developer's visual",
-    "The entrance lobby, developer's render",
-    "The residents' yoga room, developer's render",
-    "Surfboard, bike and scooter storage, developer's render",
-    "The residents' laundry, developer's render",
-    "Living room of a penthouse in the building, developer's render"
+    "The building from the street in the evening, render (the promise)",
+    "The marina and the sea seen from the neighbourhood, visual",
+    "The entrance lobby, render",
+    "The residents' yoga room, render",
+    "Surfboard, bike and scooter storage, render",
+    "The residents' laundry, render",
+    "Living room of a penthouse in the building, render"
    ]
   },
   "he": {
@@ -81,13 +81,13 @@
    "guaranteesShort": "חוק המכר\nמסירה צפויה דצמבר 2029\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "highlights": "חוף גורדון, המרינה ודיזנגוף ברגל\nהדירות נמסרות מרוהטות ומאובזרות\nיוגה, כושר, כביסה, חדר גלשנים ואופניים",
    "galleryTitles": [
-    "הבניין מהרחוב בערב, הדמיית היזם (ההבטחה)",
-    "המרינה והים במבט מהשכונה, הדמיית היזם",
-    "לובי הכניסה, הדמיית היזם",
-    "חדר היוגה של הדיירים, הדמיית היזם",
-    "חדר הגלשנים, האופניים והקורקינטים, הדמיית היזם",
-    "חדר הכביסה של הדיירים, הדמיית היזם",
-    "סלון של פנטהאוז בבניין, הדמיית היזם"
+    "הבניין מהרחוב בערב, הדמיה (ההבטחה)",
+    "המרינה והים במבט מהשכונה, הדמיה",
+    "לובי הכניסה, הדמיה",
+    "חדר היוגה של הדיירים, הדמיה",
+    "חדר הגלשנים, האופניים והקורקינטים, הדמיה",
+    "חדר הכביסה של הדיירים, הדמיה",
+    "סלון של פנטהאוז בבניין, הדמיה"
    ]
   }
  },
@@ -100,8 +100,8 @@
     "priceType": "From",
     "parking": "East facing, street side · Main room of about 5 × 4.60 m with kitchen, sleeping area and living area opening onto the balcony · Wardrobe by the entrance · Shower room with washing machine space · Delivered equipped and furnished · 50,000 ₪ supplement per floor · No parking",
     "galleryTitles": [
-     "Studio living area, with the sleeping area behind the glass partition, developer's render, not contractual",
-     "The sleeping area and living area, developer's render, not contractual"
+     "Studio living area, with the sleeping area behind the glass partition, render, not contractual",
+     "The sleeping area and living area, render, not contractual"
     ]
    },
    "he": {
@@ -111,8 +111,8 @@
     "priceType": "החל מ-",
     "parking": "כיוון מזרח, לרחוב · חלל מרכזי של כ-5 × 4.60 מ' עם מטבח, פינת שינה וסלון הפתוחים למרפסת · ארון בכניסה · חדר רחצה עם מקלחון ומקום למכונת כביסה · נמסרת מאובזרת ומרוהטת · תוספת של 50,000 ₪ לכל קומה · ללא חניה",
     "galleryTitles": [
-     "סלון הסטודיו ופינת השינה מאחורי מחיצת הזכוכית, הדמיית היזם, להמחשה בלבד",
-     "פינת השינה והסלון, הדמיית היזם, להמחשה בלבד"
+     "סלון הסטודיו ופינת השינה מאחורי מחיצת הזכוכית, הדמיה, להמחשה בלבד",
+     "פינת השינה והסלון, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -124,7 +124,7 @@
     "priceType": "From",
     "parking": "North-west facing · Living room with dining area and open kitchen, about 4.35 × 4.20 m, with windows on two sides · Bedroom of about 2.75 × 4.20 m with wardrobe · Shower room · Delivered equipped and furnished · 50,000 ₪ supplement per floor · No parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -134,7 +134,7 @@
     "priceType": "החל מ-",
     "parking": "כיוון צפון-מערב · סלון עם פינת אוכל ומטבח פתוח, כ-4.35 × 4.20 מ', חלונות בשני כיוונים · חדר שינה של כ-2.75 × 4.20 מ' עם ארון · חדר רחצה עם מקלחון · נמסרת מאובזרת ומרוהטת · תוספת של 50,000 ₪ לכל קומה · ללא חניה",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -146,7 +146,7 @@
     "priceType": "From",
     "parking": "West facing, at the rear of the building · Balcony about 9.90 m long across the full width of the apartment · Living room and open kitchen with breakfast bar, about 4.95 × 4.80 m · Bedroom of about 2.80 × 4.60 m with large wardrobe, opening onto the balcony · Shower room · Washing machine space · Delivered equipped and furnished · 50,000 ₪ supplement per floor · No parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -156,7 +156,7 @@
     "priceType": "החל מ-",
     "parking": "כיוון מערב, בעורף הבניין · מרפסת באורך של כ-9.90 מ' לכל רוחב הדירה · סלון ומטבח פתוח עם דלפק, כ-4.95 × 4.80 מ' · חדר שינה של כ-2.80 × 4.60 מ' עם ארון גדול ויציאה למרפסת · חדר רחצה עם מקלחון · מקום למכונת כביסה · נמסרת מאובזרת ומרוהטת · תוספת של 50,000 ₪ לכל קומה · ללא חניה",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -168,7 +168,7 @@
     "priceType": "From",
     "parking": "North-west facing · Balcony about 9.30 m long · Living room, dining area and open kitchen of about 4.35 × 5.70 m · Master suite of about 2.75 × 3.20 m with shower room · Second bedroom of about 2.70 × 4.20 m · Second shower room · Delivered equipped and furnished · 50,000 ₪ supplement per floor · No parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -178,7 +178,7 @@
     "priceType": "החל מ-",
     "parking": "כיוון צפון-מערב · מרפסת באורך של כ-9.30 מ' · סלון, פינת אוכל ומטבח פתוח, כ-4.35 × 5.70 מ' · יחידת הורים של כ-2.75 × 3.20 מ' עם חדר רחצה · חדר שינה שני של כ-2.70 × 4.20 מ' · חדר רחצה שני · נמסרת מאובזרת ומרוהטת · תוספת של 50,000 ₪ לכל קומה · ללא חניה",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -190,7 +190,7 @@
     "priceType": "From",
     "parking": "South-east facing · The largest 2-bedroom offered in the building · 10.5 m² balcony · Delivered equipped and furnished · 50,000 ₪ supplement per floor · No parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -200,7 +200,7 @@
     "priceType": "החל מ-",
     "parking": "כיוון דרום-מזרח · דירת 3 החדרים הגדולה ביותר המוצעת בבניין · מרפסת 10.5 מ\"ר · נמסרת מאובזרת ומרוהטת · תוספת של 50,000 ₪ לכל קומה · ללא חניה",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   }

@@ -35,10 +35,10 @@
    "g4Text": "Israeli law requires the developer to repair defects after handover: for 1 to 7 years depending on the item (the \"bedek\" period), then for 3 more years of warranty.",
    "guaranteesShort": "On every payment\nApril 2027\nSet by law\n1 to 7 years, then 3 years",
    "galleryTitles": [
-    "The residential building and its rear balconies in the evening, developer's render (the promise)",
-    "The complex from the street: offices in front, residential building on the right, developer's render",
-    "Upper-floor balconies and city view, developer's render",
-    "The residents' gym, developer's render"
+    "The residential building and its rear balconies in the evening, render (the promise)",
+    "The complex from the street: offices in front, residential building on the right, render",
+    "Upper-floor balconies and city view, render",
+    "The residents' gym, render"
    ],
    "highlights": "Private parking registered in the land registry, rare in this area\nFree furniture package, subject to the terms of the offer\nCustomisable finishes"
   },
@@ -77,10 +77,10 @@
    "g4Text": "החוק מחייב את היזם לתקן ליקויים לאחר מסירת המפתח: 1 עד 7 שנים לפי הרכיב (תקופת הבדק), ולאחר מכן 3 שנות אחריות נוספות.",
    "guaranteesShort": "על כל תשלום\nאפריל 2027\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "galleryTitles": [
-    "בניין המגורים ומרפסותיו בחזית האחורית בערב, הדמיית היזם (ההבטחה)",
-    "המתחם מהרחוב: בניין המשרדים מלפנים ובניין המגורים מימין, הדמיית היזם",
-    "המרפסות בקומות הגבוהות והנוף לעיר, הדמיית היזם",
-    "חדר הכושר של הדיירים, הדמיית היזם"
+    "בניין המגורים ומרפסותיו בחזית האחורית בערב, הדמיה (ההבטחה)",
+    "המתחם מהרחוב: בניין המשרדים מלפנים ובניין המגורים מימין, הדמיה",
+    "המרפסות בקומות הגבוהות והנוף לעיר, הדמיה",
+    "חדר הכושר של הדיירים, הדמיה"
    ],
    "highlights": "חניה פרטית רשומה בטאבו, דבר נדיר באזור\nחבילת ריהוט במתנה, בהתאם לתנאי המבצע\nאפשרות להתאים את הגמרים אישית"
   }
@@ -94,7 +94,7 @@
     "priceType": "Price",
     "parking": "North-west facing · 13.1 m² balcony, about 6.50 × 1.95 m, in front of the living room · Living room with dining area and open kitchen, with windows on two sides · Bedroom of about 2.80 × 3.20 m · Shower room · Laundry niche · Underground parking space included · Shared protected space on the floor",
     "galleryTitles": [
-     "Living room, developer's render, not contractual"
+     "Living room, render, not contractual"
     ]
    },
    "he": {
@@ -104,7 +104,7 @@
     "priceType": "מחיר",
     "parking": "כיוון צפון-מערב · מרפסת 13.1 מ\"ר, כ-6.50 × 1.95 מ', מול הסלון · סלון עם פינת אוכל ומטבח פתוח, חלונות בשני כיוונים · חדר שינה של כ-2.80 × 3.20 מ' · חדר רחצה עם מקלחון · נישת כביסה · חניה תת-קרקעית כלולה · מרחב מוגן קומתי משותף",
     "galleryTitles": [
-     "סלון, הדמיית היזם, להמחשה בלבד"
+     "סלון, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -116,11 +116,11 @@
     "priceType": "From",
     "parking": "East facing, street side · 6.5 m² balcony across the full width of the living room · Large living room with dining area and open L-shaped kitchen · Bedroom with wardrobe · Shower room · Laundry niche · Underground parking space included · Shared protected space on the floor",
     "galleryTitles": [
-     "Living room opening onto the balcony, developer's artist's impression, not contractual",
-     "Living and dining area, developer's artist's impression, not contractual",
-     "Living room and kitchen, developer's artist's impression, not contractual",
-     "Fitted kitchen, developer's artist's impression, not contractual",
-     "Bedroom, developer's artist's impression, not contractual"
+     "Living room opening onto the balcony, artist's impression, not contractual",
+     "Living and dining area, artist's impression, not contractual",
+     "Living room and kitchen, artist's impression, not contractual",
+     "Fitted kitchen, artist's impression, not contractual",
+     "Bedroom, artist's impression, not contractual"
     ]
    },
    "he": {
@@ -130,11 +130,11 @@
     "priceType": "החל מ-",
     "parking": "כיוון מזרח, לרחוב · מרפסת 6.5 מ\"ר לכל רוחב הסלון · סלון גדול עם פינת אוכל ומטבח פתוח בצורת ר' · חדר שינה עם ארון · חדר רחצה עם מקלחון · נישת כביסה · חניה תת-קרקעית כלולה · מרחב מוגן קומתי משותף",
     "galleryTitles": [
-     "סלון הפתוח למרפסת, הדמיה של היזם, אינה מחייבת",
-     "סלון ופינת אוכל, הדמיה של היזם, אינה מחייבת",
-     "סלון ומטבח, הדמיה של היזם, אינה מחייבת",
-     "מטבח מאובזר, הדמיה של היזם, אינה מחייבת",
-     "חדר שינה, הדמיה של היזם, אינה מחייבת"
+     "סלון הפתוח למרפסת, הדמיה, אינה מחייבת",
+     "סלון ופינת אוכל, הדמיה, אינה מחייבת",
+     "סלון ומטבח, הדמיה, אינה מחייבת",
+     "מטבח מאובזר, הדמיה, אינה מחייבת",
+     "חדר שינה, הדמיה, אינה מחייבת"
     ]
    }
   }

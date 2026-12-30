@@ -33,9 +33,9 @@
       "pay2Title": "Parking included",
       "pay2Text": "Every apartment offered is sold with its underground parking space. All prices shown include VAT.",
       "galleryTitles": [
-        "The building, developer's computer-generated image (the promise)",
-        "The façade, developer's computer-generated image",
-        "Living room, developer's computer-generated image"
+        "The building, computer-generated image (the promise)",
+        "The façade, computer-generated image",
+        "Living room, computer-generated image"
       ],
       "metaDescription": "New development in Tel Aviv's Old North, near Nordau Boulevard: from 1-bedroom flats to a penthouse with pool, parking included. Delivery June 2028, 40/60.",
       "highlights": "Yarkon Park, schools and restaurants nearby\nUpscale lobby and landscaped courtyard\nPayments covered by bank guarantees"
@@ -73,9 +73,9 @@
       "pay2Title": "חניה כלולה",
       "pay2Text": "כל דירה מוצעת נמכרת עם מקום חניה תת-קרקעי. כל המחירים כוללים מע\"מ.",
       "galleryTitles": [
-        "הבניין, הדמיית היזם (ההבטחה)",
-        "החזית, הדמיית היזם",
-        "הסלון, הדמיית היזם"
+        "הבניין, הדמיה (ההבטחה)",
+        "החזית, הדמיה",
+        "הסלון, הדמיה"
       ],
       "metaDescription": "דירות חדשות בצפון הישן של תל אביב, ליד שדרות נורדאו: מדירת 2 חדרים ועד פנטהאוז עם בריכה, חניה כלולה. מסירה ביוני 2028, 40/60.",
       "highlights": "פארק הירקון, בתי ספר ומסעדות בסביבה\nלובי יוקרתי וחצר מגוננת\nהתשלומים מובטחים בערבויות בנקאיות"
@@ -130,7 +130,7 @@
         "parking": "One underground parking space · Two terraces on the same level, 67 m² in total, front and back · Private roof of about 80 m² with pool and summer kitchen, reached by a private staircase · Living area over 10 m wide, kitchen with island · Master suite with bathroom and dressing room, second suite, safe-room bedroom and fourth bedroom · 4 bathrooms",
         "galleryTitles": [
           "Plan of the private roof with pool",
-          "Private roof with pool, developer's computer-generated image"
+          "Private roof with pool, computer-generated image"
         ]
       },
       "he": {
@@ -140,7 +140,7 @@
         "parking": "מקום חניה תת-קרקעי · שתי מרפסות באותו מפלס, 67 מ\"ר בסך הכול, בחזית ובעורף · גג פרטי של כ-80 מ\"ר עם בריכה ומטבח קיץ, עם גישה במדרגות פרטיות · חלל מגורים ברוחב של יותר מ-10 מ', מטבח עם אי · סוויטת הורים עם חדר רחצה וחדר ארונות, סוויטה נוספת, ממ\"ד וחדר שינה רביעי · 4 חדרי רחצה",
         "galleryTitles": [
           "תוכנית הגג הפרטי עם הבריכה",
-          "גג פרטי עם בריכה, הדמיית היזם"
+          "גג פרטי עם בריכה, הדמיה"
         ]
       }
     }

@@ -36,9 +36,9 @@
    "guaranteesShort": "Sale Law\nAbout 4 years (estimate)\nSet by law\n1 to 7 years, then 3 years",
    "highlights": "Only 5 residences, each with private parking\nSecond line from the sea, beach and Carmel Market on foot\n20% on signing, 80% on delivery, no indexation",
    "galleryTitles": [
-    "The building from the street, developer's render (the promise)",
-    "The building in the evening, developer's render",
-    "The building from the corner, developer's render"
+    "The building from the street, render (the promise)",
+    "The building in the evening, render",
+    "The building from the corner, render"
    ]
   },
   "he": {
@@ -77,9 +77,9 @@
    "guaranteesShort": "חוק המכר\nכ-4 שנים (צפי)\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "highlights": "5 דירות בלבד, חניה פרטית לכל אחת\nקו שני לים, החוף ושוק הכרמל במרחק הליכה\n20% בחתימה, 80% במסירה, ללא הצמדה",
    "galleryTitles": [
-    "הבניין מהרחוב, הדמיית היזם (ההבטחה)",
-    "הבניין בערב, הדמיית היזם",
-    "הבניין מהפינה, הדמיית היזם"
+    "הבניין מהרחוב, הדמיה (ההבטחה)",
+    "הבניין בערב, הדמיה",
+    "הבניין מהפינה, הדמיה"
    ]
   }
  },
@@ -92,8 +92,8 @@
     "priceType": "Price",
     "parking": "Living room, dining area and kitchen opening onto a large terrace and the private garden · Master suite with dressing area and shower room, direct access to the garden · Second bedroom is the mamad (protected room) · Second shower room · Private parking",
     "galleryTitles": [
-     "The garden and terrace, developer's render, not contractual",
-     "The living room opening onto the garden, developer's render, not contractual"
+     "The garden and terrace, render, not contractual",
+     "The living room opening onto the garden, render, not contractual"
     ]
    },
    "he": {
@@ -103,8 +103,8 @@
     "priceType": "מחיר",
     "parking": "סלון, פינת אוכל ומטבח הפתוחים למרפסת מרוצפת גדולה ולגינה פרטית · סוויטת הורים עם ארונות וחדר רחצה, יציאה ישירה לגינה · חדר שינה שני בממ\"ד · חדר רחצה נוסף · חניה פרטית",
     "galleryTitles": [
-     "הגינה והמרפסת, הדמיית היזם, אינה מחייבת",
-     "הסלון הפתוח לגינה, הדמיית היזם, אינה מחייבת"
+     "הגינה והמרפסת, הדמיה, אינה מחייבת",
+     "הסלון הפתוח לגינה, הדמיה, אינה מחייבת"
     ]
    }
   },
@@ -116,8 +116,8 @@
     "priceType": "From",
     "parking": "A single apartment per floor · Living room, dining area and kitchen with island, about 10 m long · Main balcony of about 24 m² and a second balcony of about 6 m² off the master suite · Master suite with shower room, second suite with shower room · Study or bedroom in the mamad (protected room) · Third bathroom and laundry area · Private parking",
     "galleryTitles": [
-     "The living room of a 3-bedroom apartment, developer's render, not contractual",
-     "The balcony of a 3-bedroom apartment, developer's render, not contractual"
+     "The living room of a 3-bedroom apartment, render, not contractual",
+     "The balcony of a 3-bedroom apartment, render, not contractual"
     ]
    },
    "he": {
@@ -127,8 +127,8 @@
     "priceType": "החל מ-",
     "parking": "דירה אחת בלבד בקומה · סלון, פינת אוכל ומטבח עם אי לאורך כ-10 מ' · מרפסת ראשית של כ-24 מ\"ר ומרפסת שנייה של כ-6 מ\"ר בסוויטת ההורים · סוויטת הורים עם חדר רחצה, סוויטה שנייה עם חדר רחצה · חדר עבודה או חדר שינה בממ\"ד · חדר רחצה שלישי וחדר שירות · חניה פרטית",
     "galleryTitles": [
-     "הסלון בדירת 4 חדרים, הדמיית היזם, אינה מחייבת",
-     "המרפסת בדירת 4 חדרים, הדמיית היזם, אינה מחייבת"
+     "הסלון בדירת 4 חדרים, הדמיה, אינה מחייבת",
+     "המרפסת בדירת 4 חדרים, הדמיה, אינה מחייבת"
     ]
    }
   },
@@ -140,10 +140,10 @@
     "priceType": "Price",
     "parking": "Three levels linked by an internal staircase · 4th floor: the bedrooms, including the master suite with balcony, the mamad (protected room) or study, and a family lounge opening onto a terrace · 5th floor: living room, dining area and kitchen with island between two terraces of about 47 m² and 32 m² · Private roof terrace of about 51 m² with a pool · Sea view from the roof · Private parking",
     "galleryTitles": [
-     "The living room opening onto the terrace, developer's render, not contractual",
-     "The living room and internal staircase, developer's render, not contractual",
-     "The dining area and kitchen, developer's render, not contractual",
-     "The roof terrace with pool, developer's render, not contractual"
+     "The living room opening onto the terrace, render, not contractual",
+     "The living room and internal staircase, render, not contractual",
+     "The dining area and kitchen, render, not contractual",
+     "The roof terrace with pool, render, not contractual"
     ]
    },
    "he": {
@@ -153,10 +153,10 @@
     "priceType": "מחיר",
     "parking": "שלושה מפלסים המחוברים במדרגות פנימיות · קומה 4: חדרי השינה, ובהם סוויטת הורים עם מרפסת, ממ\"ד או חדר עבודה, ופינת משפחה הפתוחה למרפסת · קומה 5: סלון, פינת אוכל ומטבח עם אי בין שתי מרפסות של כ-47 מ\"ר וכ-32 מ\"ר · מרפסת גג פרטית של כ-51 מ\"ר עם בריכה · נוף לים מהגג · חניה פרטית",
     "galleryTitles": [
-     "הסלון הפתוח למרפסת, הדמיית היזם, אינה מחייבת",
-     "הסלון והמדרגות הפנימיות, הדמיית היזם, אינה מחייבת",
-     "פינת האוכל והמטבח, הדמיית היזם, אינה מחייבת",
-     "מרפסת הגג עם הבריכה, הדמיית היזם, אינה מחייבת"
+     "הסלון הפתוח למרפסת, הדמיה, אינה מחייבת",
+     "הסלון והמדרגות הפנימיות, הדמיה, אינה מחייבת",
+     "פינת האוכל והמטבח, הדמיה, אינה מחייבת",
+     "מרפסת הגג עם הבריכה, הדמיה, אינה מחייבת"
     ]
    }
   }

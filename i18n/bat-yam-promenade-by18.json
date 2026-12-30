@@ -35,9 +35,9 @@
    "guaranteesShort": "On every payment\nAbout 2 years\nSet by law\n1 to 7 years, then 3 years",
    "titreLong": "Bat Yam seafront — new 9-floor boutique building under construction 50 m from the promenade and 200 m from the light rail, from 3-bedroom apartments to penthouses, delivery in about 2 years, 15/85 payment with no indexation",
    "galleryTitles": [
-    "The balconies facing the sunset over the sea, developer's render",
-    "The 9-floor boutique building from the street, developer's render (the promise)",
-    "The building in its neighbourhood, with the sea and the promenade behind, developer's render"
+    "The balconies facing the sunset over the sea, render",
+    "The 9-floor boutique building from the street, render (the promise)",
+    "The building in its neighbourhood, with the sea and the promenade behind, render"
    ],
    "highlights": "Even the rear apartments face a street\nMost of the price paid on delivery, with no indexation\nRobotic parking and smart-home pre-installation"
   },
@@ -76,9 +76,9 @@
    "guaranteesShort": "על כל תשלום\nכשנתיים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "titreLong": "קו הים של בת ים — בניין בוטיק חדש בן 9 קומות בבנייה, 50 מ' מהטיילת ו-200 מ' מהרכבת הקלה, מ-4 חדרים ועד פנטהאוז, מסירה בעוד כשנתיים, תשלום 15/85 ללא הצמדה",
    "galleryTitles": [
-    "המרפסות מול השקיעה בים, הדמיית היזם",
-    "בניין הבוטיק בן 9 הקומות מהרחוב, הדמיית היזם (ההבטחה)",
-    "הבניין בשכונה, עם הים והטיילת ברקע, הדמיית היזם"
+    "המרפסות מול השקיעה בים, הדמיה",
+    "בניין הבוטיק בן 9 הקומות מהרחוב, הדמיה (ההבטחה)",
+    "הבניין בשכונה, עם הים והטיילת ברקע, הדמיה"
    ],
    "highlights": "גם הדירות העורפיות פונות לרחוב\nרוב התשלום במסירה, ללא הצמדה למדד\nחניה רובוטית והכנה לבית חכם"
   }
@@ -92,7 +92,7 @@
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "galleryTitles": [
-     "Interior, developer's render, not contractual"
+     "Interior, render, not contractual"
     ]
    },
    "he": {
@@ -102,7 +102,7 @@
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+     "פנים הדירה, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -114,7 +114,7 @@
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "galleryTitles": [
-     "Interior, developer's render, not contractual"
+     "Interior, render, not contractual"
     ]
    },
    "he": {
@@ -124,7 +124,7 @@
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+     "פנים הדירה, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -152,7 +152,7 @@
     "exteriorLabel": "Balcony",
     "priceType": "From",
     "galleryTitles": [
-     "Interior, developer's render, not contractual"
+     "Interior, render, not contractual"
     ]
    },
    "he": {
@@ -162,7 +162,7 @@
     "exteriorLabel": "מרפסת",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+     "פנים הדירה, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -174,7 +174,7 @@
     "exteriorLabel": "Terrace",
     "priceType": "From",
     "galleryTitles": [
-     "Terrace with jacuzzi facing the sea, developer's render, not contractual"
+     "Terrace with jacuzzi facing the sea, render, not contractual"
     ]
    },
    "he": {
@@ -184,7 +184,7 @@
     "exteriorLabel": "מרפסת גג",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "מרפסת עם ג'קוזי מול הים, הדמיית היזם, להמחשה בלבד"
+     "מרפסת עם ג'קוזי מול הים, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -196,7 +196,7 @@
     "exteriorLabel": "Terrace",
     "priceType": "From",
     "galleryTitles": [
-     "Interior, developer's render, not contractual"
+     "Interior, render, not contractual"
     ]
    },
    "he": {
@@ -206,7 +206,7 @@
     "exteriorLabel": "מרפסת גג",
     "priceType": "החל מ-",
     "galleryTitles": [
-     "פנים הדירה, הדמיית היזם, להמחשה בלבד"
+     "פנים הדירה, הדמיה, להמחשה בלבד"
     ]
    }
   }

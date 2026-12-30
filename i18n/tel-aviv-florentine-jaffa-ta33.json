@@ -37,14 +37,14 @@
    "guaranteesShort": "Sale Law\nBuilding permit in progress, delivery in about 5 years\nSet by law\n1 to 7 years, then 3 years",
    "highlights": "Pre-sale: 10 apartments at a reduced price, limited time\n10% on signing, 90% on delivery, no indexation\nPool, gym, rooftop, shops and a 1,500 m² park",
    "galleryTitles": [
-    "The complex in the evening, developer's render (the promise)",
-    "The park and playground of the complex, developer's render",
-    "The rooftop and its pool, developer's render",
-    "The indoor pool, developer's render",
-    "The lobby, developer's render",
-    "The gym, developer's render",
-    "High-floor apartment with sea view, developer's render",
-    "High-floor living room, developer's render"
+    "The complex in the evening, render (the promise)",
+    "The park and playground of the complex, render",
+    "The rooftop and its pool, render",
+    "The indoor pool, render",
+    "The lobby, render",
+    "The gym, render",
+    "High-floor apartment with sea view, render",
+    "High-floor living room, render"
    ]
   },
   "he": {
@@ -84,14 +84,14 @@
    "guaranteesShort": "חוק המכר\nהיתר בנייה בתהליך, מסירה בעוד כ-5 שנים\nקבועות בחוק\n1 עד 7 שנים, ואז 3 שנים",
    "highlights": "פריסייל: 10 דירות במחיר מופחת, לזמן מוגבל\n10% בחתימה, 90% במסירה, ללא הצמדה\nבריכה, חדר כושר, רופטופ, מסחר ופארק של 1,500 מ\"ר",
    "galleryTitles": [
-    "המתחם בערב, הדמיית היזם (ההבטחה)",
-    "הפארק וגן המשחקים של המתחם, הדמיית היזם",
-    "הרופטופ והבריכה, הדמיית היזם",
-    "הבריכה המקורה, הדמיית היזם",
-    "הלובי, הדמיית היזם",
-    "חדר הכושר, הדמיית היזם",
-    "דירה בקומה גבוהה עם נוף לים, הדמיית היזם",
-    "סלון בקומה גבוהה, הדמיית היזם"
+    "המתחם בערב, הדמיה (ההבטחה)",
+    "הפארק וגן המשחקים של המתחם, הדמיה",
+    "הרופטופ והבריכה, הדמיה",
+    "הבריכה המקורה, הדמיה",
+    "הלובי, הדמיה",
+    "חדר הכושר, הדמיה",
+    "דירה בקומה גבוהה עם נוף לים, הדמיה",
+    "סלון בקומה גבוהה, הדמיה"
    ]
   }
  },
@@ -104,8 +104,8 @@
     "priceType": "From",
     "parking": "East facing · Living room of about 3.80 × 3.20 m opening onto the balcony, open kitchen · Bedroom of about 2.80 × 3.50 m with wardrobe · Bathroom with washing machine space · No parking",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Bedroom of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Bedroom of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -115,8 +115,8 @@
     "priceType": "החל מ-",
     "parking": "כיוון מזרח · סלון של כ-3.80 × 3.20 מ' הפתוח למרפסת, מטבח פתוח · חדר שינה של כ-2.80 × 3.50 מ' עם ארון · חדר רחצה עם מקום למכונת כביסה · ללא חניה",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "חדר שינה של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "חדר שינה של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -128,8 +128,8 @@
     "priceType": "Pre-sale price",
     "parking": "North-west facing · Living room, dining area and open kitchen of about 5.30 × 4.80 m onto the balcony · Master suite of about 3.46 × 2.80 m with shower room · Second bedroom of about 2.95 × 2.75 m · Bathroom · One underground parking space",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Bedroom of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Bedroom of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -139,8 +139,8 @@
     "priceType": "מחיר פריסייל",
     "parking": "כיוון צפון-מערב · סלון, פינת אוכל ומטבח פתוח, כ-5.30 × 4.80 מ', עם יציאה למרפסת · יחידת הורים של כ-3.46 × 2.80 מ' עם מקלחת · חדר שינה שני של כ-2.95 × 2.75 מ' · חדר אמבטיה · חניה אחת בחניון תת-קרקעי",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "חדר שינה של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "חדר שינה של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   },
@@ -152,8 +152,8 @@
     "priceType": "Pre-sale price",
     "parking": "South-east facing · Two balconies, one off the living room and one off the master suite · Master suite of about 3.75 × 3.25 m with dressing area and shower room · Two more bedrooms of about 2.85 × 3.85 m and 2.80 × 3.25 m · Bathroom and guest toilet · One underground parking space",
     "galleryTitles": [
-     "Living room of a typical apartment, developer's render, not contractual",
-     "Bedroom of a typical apartment, developer's render, not contractual"
+     "Living room of a typical apartment, render, not contractual",
+     "Bedroom of a typical apartment, render, not contractual"
     ]
    },
    "he": {
@@ -163,8 +163,8 @@
     "priceType": "מחיר פריסייל",
     "parking": "כיוון דרום-מזרח · שתי מרפסות, אחת מהסלון ואחת מיחידת ההורים · יחידת הורים של כ-3.75 × 3.25 מ' עם חדר ארונות ומקלחת · שני חדרי שינה נוספים, כ-2.85 × 3.85 מ' ו-2.80 × 3.25 מ' · חדר אמבטיה ושירותי אורחים · חניה אחת בחניון תת-קרקעי",
     "galleryTitles": [
-     "סלון של דירה טיפוסית, הדמיית היזם, להמחשה בלבד",
-     "חדר שינה של דירה טיפוסית, הדמיית היזם, להמחשה בלבד"
+     "סלון של דירה טיפוסית, הדמיה, להמחשה בלבד",
+     "חדר שינה של דירה טיפוסית, הדמיה, להמחשה בלבד"
     ]
    }
   }

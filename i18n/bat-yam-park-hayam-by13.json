@@ -29,13 +29,13 @@
    "pay2Title": "Prices incl. VAT",
    "pay2Text": "All prices shown include VAT. Each of your payments is covered by a bank guarantee (Sale Law).",
    "galleryTitles": [
-    "The tower in the Park HaYam neighbourhood, facing the sea, developer's rendering (the promise)",
+    "The tower in the Park HaYam neighbourhood, facing the sea, rendering (the promise)",
     "The tower today: façades completed, finishing works under way (real photo, 17/12/2026)",
     "The façade balconies (real photo, 17/12/2026)",
-    "The tower and its garden, developer's rendering",
-    "The top-floor terraces overlooking the park and the sea, developer's rendering",
-    "The upper floors facing the sea, developer's rendering",
-    "The building's gym, developer's rendering"
+    "The tower and its garden, rendering",
+    "The top-floor terraces overlooking the park and the sea, rendering",
+    "The upper floors facing the sea, rendering",
+    "The building's gym, rendering"
    ],
    "g1Text": "Each of your payments is covered by a bank guarantee (Sale Law).",
    "g3Title": "Compensation for delays",
@@ -73,13 +73,13 @@
    "pay2Title": "המחירים כוללים מע\"מ",
    "pay2Text": "כל המחירים כוללים מע\"מ. כל תשלום שלכם מובטח בערבות בנקאית (חוק המכר).",
    "galleryTitles": [
-    "המגדל בשכונת פארק הים מול הים, הדמיית היזם (ההבטחה)",
+    "המגדל בשכונת פארק הים מול הים, הדמיה (ההבטחה)",
     "המגדל היום: החזיתות הושלמו, עבודות הגמר בעיצומן (צילום אמיתי, 17/12/2026)",
     "המרפסות בחזית (צילום אמיתי, 17/12/2026)",
-    "המגדל והגינה שלו, הדמיית היזם",
-    "המרפסות בקומות העליונות מול הפארק והים, הדמיית היזם",
-    "הקומות העליונות מול הים, הדמיית היזם",
-    "חדר הכושר של הבניין, הדמיית היזם"
+    "המגדל והגינה שלו, הדמיה",
+    "המרפסות בקומות העליונות מול הפארק והים, הדמיה",
+    "הקומות העליונות מול הים, הדמיה",
+    "חדר הכושר של הבניין, הדמיה"
    ],
    "g1Text": "כל תשלום שלכם מובטח בערבות בנקאית (חוק המכר).",
    "g3Title": "פיצוי על איחור",
@@ -97,9 +97,9 @@
     "exteriorLabel": "Balcony",
     "parking": "North-east aspect · 9 m² balcony in front of the living room · Living room with open kitchen and dining area · Main bedroom · Bedroom-safe room (mamad) · Bathroom · 1 parking space",
     "galleryTitles": [
-     "Typical apartment: living room and kitchen, developer's rendering, not contractual",
-     "Living room and dining area, developer's rendering, not contractual",
-     "Bedroom, developer's rendering, not contractual"
+     "Typical apartment: living room and kitchen, rendering, not contractual",
+     "Living room and dining area, rendering, not contractual",
+     "Bedroom, rendering, not contractual"
     ]
    },
    "he": {
@@ -108,9 +108,9 @@
     "exteriorLabel": "מרפסת",
     "parking": "כיוון צפון-מזרח · מרפסת 9 מ\"ר מול הסלון · סלון עם מטבח פתוח ופינת אוכל · חדר הורים · חדר שינה ממ\"ד · חדר רחצה · חניה אחת",
     "galleryTitles": [
-     "דירה טיפוסית: סלון ומטבח, הדמיית היזם, לא מחייבת",
-     "סלון ופינת אוכל, הדמיית היזם, לא מחייבת",
-     "חדר שינה, הדמיית היזם, לא מחייבת"
+     "דירה טיפוסית: סלון ומטבח, הדמיה, לא מחייבת",
+     "סלון ופינת אוכל, הדמיה, לא מחייבת",
+     "חדר שינה, הדמיה, לא מחייבת"
     ]
    }
   },
@@ -121,10 +121,10 @@
     "exteriorLabel": "Balcony",
     "parking": "Sea view · 11 m² balcony in front of the living room · Living room with kitchen and dining area · Master suite with shower room · 2 other bedrooms including the safe room (mamad) · Bathroom · 1 parking space and a storage room",
     "galleryTitles": [
-     "Balcony facing the sea, developer's rendering, not contractual",
-     "Typical apartment: living room and kitchen, developer's rendering, not contractual",
-     "Living room and dining area, developer's rendering, not contractual",
-     "Bedroom, developer's rendering, not contractual"
+     "Balcony facing the sea, rendering, not contractual",
+     "Typical apartment: living room and kitchen, rendering, not contractual",
+     "Living room and dining area, rendering, not contractual",
+     "Bedroom, rendering, not contractual"
     ]
    },
    "he": {
@@ -133,10 +133,10 @@
     "exteriorLabel": "מרפסת",
     "parking": "נוף לים · מרפסת 11 מ\"ר מול הסלון · סלון עם מטבח ופינת אוכל · סוויטת הורים עם חדר רחצה · 2 חדרי שינה נוספים כולל ממ\"ד · חדר רחצה · חניה ומחסן",
     "galleryTitles": [
-     "מרפסת מול הים, הדמיית היזם, לא מחייבת",
-     "דירה טיפוסית: סלון ומטבח, הדמיית היזם, לא מחייבת",
-     "סלון ופינת אוכל, הדמיית היזם, לא מחייבת",
-     "חדר שינה, הדמיית היזם, לא מחייבת"
+     "מרפסת מול הים, הדמיה, לא מחייבת",
+     "דירה טיפוסית: סלון ומטבח, הדמיה, לא מחייבת",
+     "סלון ופינת אוכל, הדמיה, לא מחייבת",
+     "חדר שינה, הדמיה, לא מחייבת"
     ]
    }
   },
@@ -147,9 +147,9 @@
     "exteriorLabel": "Balcony",
     "parking": "13 m² balcony in front of the living room · Large living room with dining area and kitchen · Master suite with shower room · 3 other bedrooms including the safe room (mamad) · Bathroom · 1 parking space and a storage room",
     "galleryTitles": [
-     "Typical apartment: living room and kitchen, developer's rendering, not contractual",
-     "Living room and dining area, developer's rendering, not contractual",
-     "Bedroom, developer's rendering, not contractual"
+     "Typical apartment: living room and kitchen, rendering, not contractual",
+     "Living room and dining area, rendering, not contractual",
+     "Bedroom, rendering, not contractual"
     ]
    },
    "he": {
@@ -158,9 +158,9 @@
     "exteriorLabel": "מרפסת",
     "parking": "מרפסת 13 מ\"ר מול הסלון · סלון גדול עם פינת אוכל ומטבח · סוויטת הורים עם חדר רחצה · 3 חדרי שינה נוספים כולל ממ\"ד · חדר רחצה · חניה ומחסן",
     "galleryTitles": [
-     "דירה טיפוסית: סלון ומטבח, הדמיית היזם, לא מחייבת",
-     "סלון ופינת אוכל, הדמיית היזם, לא מחייבת",
-     "חדר שינה, הדמיית היזם, לא מחייבת"
+     "דירה טיפוסית: סלון ומטבח, הדמיה, לא מחייבת",
+     "סלון ופינת אוכל, הדמיה, לא מחייבת",
+     "חדר שינה, הדמיה, לא מחייבת"
     ]
    }
   },
@@ -174,9 +174,9 @@
      "Video tour of the apartment at finishing stage (December 2026)"
     ],
     "galleryTitles": [
-     "Balcony facing the sea, developer's rendering, not contractual",
-     "Living room and dining area, developer's rendering, not contractual",
-     "Bedroom, developer's rendering, not contractual"
+     "Balcony facing the sea, rendering, not contractual",
+     "Living room and dining area, rendering, not contractual",
+     "Bedroom, rendering, not contractual"
     ]
    },
    "he": {
@@ -188,9 +188,9 @@
      "סיור וידאו בדירה בשלב הגמרים (דצמבר 2026)"
     ],
     "galleryTitles": [
-     "מרפסת מול הים, הדמיית היזם, לא מחייבת",
-     "סלון ופינת אוכל, הדמיית היזם, לא מחייבת",
-     "חדר שינה, הדמיית היזם, לא מחייבת"
+     "מרפסת מול הים, הדמיה, לא מחייבת",
+     "סלון ופינת אוכל, הדמיה, לא מחייבת",
+     "חדר שינה, הדמיה, לא מחייבת"
     ]
    }
   },
@@ -201,9 +201,9 @@
     "exteriorLabel": "Terrace",
     "parking": "Alone on the floor, at the top of the tower, panoramic sea view · 100 m² terrace with swimming pool · Price includes the complete interior design by interior architect Dana Oberson · Large living and dining room with island kitchen · Master suite with walk-in closet · 4 other bedrooms including the safe room (mamad), family area · 2 parking spaces and a storage room",
     "galleryTitles": [
-     "Penthouse: panoramic living room, developer's rendering, not contractual",
-     "Penthouse: master suite, developer's rendering, not contractual",
-     "Balcony facing the sea, developer's rendering, not contractual"
+     "Penthouse: panoramic living room, rendering, not contractual",
+     "Penthouse: master suite, rendering, not contractual",
+     "Balcony facing the sea, rendering, not contractual"
     ]
    },
    "he": {
@@ -212,9 +212,9 @@
     "exteriorLabel": "מרפסת גג",
     "parking": "דירה יחידה בקומה, בראש המגדל, נוף פנורמי לים · מרפסת 100 מ\"ר עם בריכה · המחיר כולל עיצוב פנים מלא של אדריכלית הפנים דנה אוברזון · סלון ופינת אוכל גדולים עם מטבח ואי · סוויטת הורים עם חדר ארונות · 4 חדרי שינה נוספים כולל ממ\"ד, פינת משפחה · 2 חניות ומחסן",
     "galleryTitles": [
-     "פנטהאוז: סלון פנורמי, הדמיית היזם, לא מחייבת",
-     "פנטהאוז: סוויטת הורים, הדמיית היזם, לא מחייבת",
-     "מרפסת מול הים, הדמיית היזם, לא מחייבת"
+     "פנטהאוז: סלון פנורמי, הדמיה, לא מחייבת",
+     "פנטהאוז: סוויטת הורים, הדמיה, לא מחייבת",
+     "מרפסת מול הים, הדמיה, לא מחייבת"
     ]
    }
   },
@@ -225,8 +225,8 @@
     "exteriorLabel": "Terrace",
     "parking": "Sea view · 50 m² terrace with pool preparation · Large living and dining room with island kitchen · Master suite with walk-in closet and bathroom · 3 other bedrooms including the safe room (mamad) · Bathroom and guest toilet · 2 parking spaces and a storage room",
     "galleryTitles": [
-     "Penthouse: panoramic living room, developer's rendering, not contractual",
-     "Balcony facing the sea, developer's rendering, not contractual"
+     "Penthouse: panoramic living room, rendering, not contractual",
+     "Balcony facing the sea, rendering, not contractual"
     ]
    },
    "he": {
@@ -235,8 +235,8 @@
     "exteriorLabel": "מרפסת",
     "parking": "נוף לים · מרפסת 50 מ\"ר עם הכנה לבריכה · סלון ופינת אוכל גדולים עם מטבח ואי · סוויטת הורים עם חדר ארונות וחדר רחצה · 3 חדרי שינה נוספים כולל ממ\"ד · חדר רחצה ושירותי אורחים · 2 חניות ומחסן",
     "galleryTitles": [
-     "פנטהאוז: סלון פנורמי, הדמיית היזם, לא מחייבת",
-     "מרפסת מול הים, הדמיית היזם, לא מחייבת"
+     "פנטהאוז: סלון פנורמי, הדמיה, לא מחייבת",
+     "מרפסת מול הים, הדמיה, לא מחייבת"
     ]
    }
   }
